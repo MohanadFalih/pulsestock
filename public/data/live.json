@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-28T23:33:35.909413+00:00",
+ "syncedAt": "2026-11-29T00:04:00.382766+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -15388,7 +15388,7 @@
    "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": 7,
-    "lastChecked": "2026-11-28T23:17:33Z",
+    "lastChecked": "2026-11-28T23:47:48Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -31604,11 +31604,11 @@
    "sku": "K-5036",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-07-24",
    "firstOrderDate": "2026-07-24",
-   "lastOrderDate": "2026-09-07",
-   "orders": 13,
+   "lastOrderDate": "2026-11-29",
+   "orders": 14,
    "units": 13,
    "revenue": 1181000,
    "delivered": 13,
@@ -31616,8 +31616,8 @@
    "unitsBoughtFromSupplier": 12,
    "returnedStock": 1,
    "unitPrice": 97000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 83,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 36,
     "lastChecked": "2026-11-02T15:27:35Z",
@@ -35412,17 +35412,17 @@
    "stage": "selling",
    "odooCreatedDate": "2026-06-02",
    "firstOrderDate": "2026-06-03",
-   "lastOrderDate": "2026-11-27",
-   "orders": 203,
-   "units": 212,
-   "revenue": 19118000,
+   "lastOrderDate": "2026-11-29",
+   "orders": 204,
+   "units": 213,
+   "revenue": 19151000,
    "delivered": 212,
    "returned": 48,
    "unitsBoughtFromSupplier": 168,
    "returnedStock": 2,
    "unitPrice": 91000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -55778,6 +55778,11 @@
      1,
      1,
      89000
+    ],
+    "2026-11-29": [
+     1,
+     1,
+     28000
     ]
    },
    "7212": {
@@ -57650,6 +57655,11 @@
      33000
     ],
     "2026-11-27": [
+     1,
+     1,
+     33000
+    ],
+    "2026-11-29": [
      1,
      1,
      33000
@@ -63059,10 +63069,38 @@
    "2026-11-26": 38,
    "2026-11-27": 46,
    "2026-11-28": 41,
-   "2026-11-29": 3
+   "2026-11-29": 4
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35539",
+   "d": "2026-11-29",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "K-6494",
+     "pid": 725267,
+     "qty": 1,
+     "price": 33000,
+     "discPct": 0,
+     "del": 0,
+     "var": "قهوائي / Kahve, 3"
+    },
+    {
+     "sku": "K-5036-siyah-46",
+     "pid": 727684,
+     "qty": 1,
+     "price": 28000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أسود / Siyah, 46"
+    }
+   ],
+   "src": "Instagram"
+  },
   {
    "id": "S35538",
    "d": "2026-11-29",
