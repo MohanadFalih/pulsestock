@@ -810,6 +810,35 @@
    "target": "me",
    "fields": "id,name",
    "why": "read-only: whoami"
+  },
+  {
+   "id": "2026-11-29-cat-catalog2",
+   "op": "raw",
+   "target": "1416863337009116",
+   "fields": "id,name,product_count,product_feeds{id,name,schedule,update_schedule,latest_upload{start_time,end_time,num_detected_items,num_persisted_items}},product_sets{id,name,product_count,filter}",
+   "why": "read-only: LAST PIECES checks"
+  },
+  {
+   "id": "2026-11-29-cat-unseen2",
+   "op": "raw",
+   "target": "1416863337009116/products",
+   "fields": "id,retailer_id,custom_label_1,availability",
+   "why": "read-only: LAST PIECES checks",
+   "params": {
+    "filter": "{\"custom_label_1\": {\"eq\": \"UNSEEN\"}}",
+    "limit": "5",
+    "summary": "true"
+   }
+  },
+  {
+   "id": "2026-11-29-cat-sample2",
+   "op": "raw",
+   "target": "1416863337009116/products",
+   "fields": "id,retailer_id,custom_label_0,custom_label_1,availability",
+   "why": "read-only: LAST PIECES checks",
+   "params": {
+    "limit": "5"
+   }
   }
  ]
 }
