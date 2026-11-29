@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-29T12:34:17.233159+00:00",
+ "syncedAt": "2026-11-29T12:44:27.041569+00:00",
  "today": "2026-11-29",
  "window": 14,
  "byState": {
@@ -13,7 +13,7 @@
   },
   "suggested": {
    "lines": 96,
-   "pieces": 180
+   "pieces": 179
   }
  },
  "byStep": {
@@ -167,7 +167,7 @@
  },
  "priceCheck": {
   "checked": 818,
-  "mismatchCount": 17,
+  "mismatchCount": 24,
   "tasfiyaIntegrated": true,
   "modelPrices": {
    "models": 544,
@@ -176,6 +176,30 @@
   },
   "note": null,
   "mismatches": [
+   {
+    "kind": "اعادة بيع",
+    "code": "L-4671",
+    "feed": "L-4671LACICLR",
+    "adPrice": 25000,
+    "odooPrice": 41000,
+    "odooPrices": [
+     41000
+    ],
+    "fullPrice": 41000,
+    "qty": 3
+   },
+   {
+    "kind": "اعادة بيع",
+    "code": "L-4671",
+    "feed": "L-4671SIYAHCLR",
+    "adPrice": 25000,
+    "odooPrice": 41000,
+    "odooPrices": [
+     41000
+    ],
+    "fullPrice": 41000,
+    "qty": 3
+   },
    {
     "kind": "اعادة بيع",
     "code": "H-1450",
@@ -250,6 +274,18 @@
    },
    {
     "kind": "اعادة بيع",
+    "code": "L-1759",
+    "feed": "L-1759SIYAHCLR",
+    "adPrice": 38000,
+    "odooPrice": 39000,
+    "odooPrices": [
+     39000
+    ],
+    "fullPrice": 39000,
+    "qty": 1
+   },
+   {
+    "kind": "اعادة بيع",
     "code": "H-1503",
     "feed": "H-1503HAKICLR",
     "adPrice": 40000,
@@ -321,6 +357,42 @@
     "qty": 1
    },
    {
+    "kind": "اعادة بيع",
+    "code": "L-2328",
+    "feed": "L-2328ZUMRUTCLR",
+    "adPrice": 42000,
+    "odooPrice": 39000,
+    "odooPrices": [
+     39000
+    ],
+    "fullPrice": 39000,
+    "qty": 1
+   },
+   {
+    "kind": "قطعة اخيرة",
+    "code": "L-9993",
+    "feed": "L-9993TURUNCUSTD",
+    "adPrice": 37000,
+    "odooPrice": 33000,
+    "odooPrices": [
+     33000
+    ],
+    "fullPrice": 33000,
+    "qty": 1
+   },
+   {
+    "kind": "اعادة بيع",
+    "code": "L-1115",
+    "feed": "L-1115LACICLR",
+    "adPrice": 43000,
+    "odooPrice": 39000,
+    "odooPrices": [
+     39000
+    ],
+    "fullPrice": 39000,
+    "qty": 1
+   },
+   {
     "kind": "قطعة اخيرة",
     "code": "H-1365",
     "feed": "H-1365ANTRASITSTD",
@@ -330,6 +402,18 @@
      31000
     ],
     "fullPrice": 31000,
+    "qty": 1
+   },
+   {
+    "kind": "اعادة بيع",
+    "code": "L-2027",
+    "feed": "L-2027SIYAHCLR",
+    "adPrice": 45000,
+    "odooPrice": 39000,
+    "odooPrices": [
+     39000
+    ],
+    "fullPrice": 39000,
     "qty": 1
    },
    {
@@ -11931,7 +12015,7 @@
    "shown": 0,
    "offSeason": true,
    "costIssue": "missing",
-   "qty": 1,
+   "qty": 0,
    "stageStart": null,
    "nextReview": null
   },
