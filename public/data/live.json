@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-29T22:03:19.761974+00:00",
+ "syncedAt": "2026-11-29T22:33:52.886489+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -16152,15 +16152,15 @@
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
    "lastOrderDate": "2026-11-30",
-   "orders": 102,
-   "units": 102,
-   "revenue": -738501,
+   "orders": 103,
+   "units": 103,
+   "revenue": -743501,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 4.14,
+   "orderVelocity7d": 4.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
@@ -29454,20 +29454,20 @@
    "sku": "H-1886",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-08-26",
    "firstOrderDate": "2026-08-26",
-   "lastOrderDate": "2026-09-05",
-   "orders": 4,
-   "units": 4,
-   "revenue": 300200,
+   "lastOrderDate": "2026-11-30",
+   "orders": 5,
+   "units": 5,
+   "revenue": 325200,
    "delivered": 4,
    "returned": 3,
    "unitsBoughtFromSupplier": 3,
    "returnedStock": 2,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 86,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 36,
     "lastChecked": "2026-11-03T15:10:18Z",
@@ -43619,17 +43619,17 @@
    "stage": "selling",
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
-   "lastOrderDate": "2026-11-28",
-   "orders": 971,
-   "units": 1132,
-   "revenue": 38205000,
+   "lastOrderDate": "2026-11-30",
+   "orders": 972,
+   "units": 1133,
+   "revenue": 38244000,
    "delivered": 1126,
    "returned": 227,
    "unitsBoughtFromSupplier": 934,
    "returnedStock": 35,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 0.57,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 0.71,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 295,
     "lastChecked": "2026-11-29T15:02:34Z",
@@ -50158,9 +50158,9 @@
      -39500
     ],
     "2026-11-30": [
-     1,
-     1,
-     -5500
+     2,
+     2,
+     -10500
     ]
    },
    "7436": {
@@ -55135,6 +55135,11 @@
      1,
      1,
      72200
+    ],
+    "2026-11-30": [
+     1,
+     1,
+     25000
     ]
    },
    "7280": {
@@ -62302,6 +62307,11 @@
      1,
      1,
      39000
+    ],
+    "2026-11-30": [
+     1,
+     1,
+     39000
     ]
    },
    "5855": {
@@ -63741,10 +63751,56 @@
    "2026-11-27": 46,
    "2026-11-28": 42,
    "2026-11-29": 55,
-   "2026-11-30": 4
+   "2026-11-30": 6
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35601",
+   "d": "2026-11-30",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1886-siyah-50",
+     "pid": 728938,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أسود / Siyah, 50"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -5000,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "Facebook"
+  },
+  {
+   "id": "S35600",
+   "d": "2026-11-30",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1800",
+     "pid": 680501,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "var": "رصاصي / Antrasit"
+    }
+   ],
+   "src": "Facebook"
+  },
   {
    "id": "S35599",
    "d": "2026-11-30",
