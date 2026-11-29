@@ -4488,5 +4488,80 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-11-29-perms-new",
+  "op": "raw",
+  "target": "me/permissions",
+  "why": "read-only: verify new token scopes",
+  "at": "2026-11-29T10:35+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "data": [
+    {
+     "permission": "catalog_management",
+     "status": "granted"
+    },
+    {
+     "permission": "pages_show_list",
+     "status": "granted"
+    },
+    {
+     "permission": "ads_management",
+     "status": "granted"
+    },
+    {
+     "permission": "ads_read",
+     "status": "granted"
+    },
+    {
+     "permission": "business_management",
+     "status": "granted"
+    },
+    {
+     "permission": "pages_read_engagement",
+     "status": "granted"
+    },
+    {
+     "permission": "pages_manage_ads",
+     "status": "granted"
+    },
+    {
+     "permission": "public_profile",
+     "status": "granted"
+    }
+   ]
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-biz-new",
+  "op": "raw",
+  "target": "act_2373500359518271",
+  "why": "read-only: business_management check",
+  "at": "2026-11-29T10:35+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "business": {
+    "id": "929453887235866",
+    "name": "Deniz fashion - أزياء دنيز"
+   },
+   "id": "act_2373500359518271"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-cat-new",
+  "op": "raw",
+  "target": "1416863337009116",
+  "why": "read-only: catalog access with new token",
+  "at": "2026-11-29T10:35+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "id": "1416863337009116",
+   "name": "DENIZ | قطعة أخيرة",
+   "product_count": 1920
+  },
+  "result": "done"
  }
 ]
