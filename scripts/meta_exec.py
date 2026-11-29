@@ -27,7 +27,7 @@ Guards:
   * only ad sets with their own daily budget (no CBO, no lifetime budget)
 """
 import datetime as dt
-import json
+import json, re
 import os
 import sys
 import time
@@ -76,6 +76,17 @@ def call(method, path, params=None):
         raise RuntimeError(" | ".join(str(x) for x in (er.get("message"), er.get("error_subcode"),
                                                        er.get("error_user_title"), er.get("error_user_msg")) if x))
     return payload
+
+
+def scrub(o):
+    """Never let a token reach the public log: drop paging links, redact tokens."""
+    if isinstance(o, dict):
+        return {k: scrub(v) for k, v in o.items() if k not in ("next", "previous")}
+    if isinstance(o, list):
+        return [scrub(v) for v in o]
+    if isinstance(o, str) and "access_token=" in o:
+        return re.sub(r"access_token=[^&\s]+", "access_token=REDACTED", o)
+    return o
 
 
 def get_all(path, params):
@@ -395,7 +406,8 @@ def run_action(a, log, cents, today):
         if a.get("api"):
             BASE = f"https://graph.facebook.com/{a['api']}"
         try:
-            return {"raw": call("GET", target, dict(a.get("params") or {}, fields=a.get("fields", "id,name")))}
+            r = call("GET", target, dict(a.get("params") or {}, fields=a.get("fields", "id,name")))
+            return {"raw": scrub(r)}
         finally:
             BASE = old
     if op == "inspect_set":
