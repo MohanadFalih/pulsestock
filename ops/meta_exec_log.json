@@ -4283,5 +4283,38 @@
   "day": "2026-11-29",
   "result": "error",
   "reason": "Unsupported get request. Object with ID '1629907048347042' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api | 33"
+ },
+ {
+  "id": "2026-11-29-cat-lpset",
+  "op": "raw",
+  "target": "1558331459665173",
+  "why": "read-only: which catalog the LAST PIECES product set lives in",
+  "at": "2026-11-29T10:29+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "id": "1558331459665173",
+   "name": "قطعة أخيرة | متوفر",
+   "filter": "{\"availability\":{\"eq\":\"in stock\"}}",
+   "product_count": 816,
+   "product_catalog": {
+    "id": "1416863337009116",
+    "name": "DENIZ | قطعة أخيرة",
+    "product_count": 1920
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-cat-biz",
+  "op": "raw",
+  "target": "me",
+  "why": "read-only: whoami",
+  "at": "2026-11-29T10:29+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "id": "122105913339558074",
+   "name": "pulsestock-exec"
+  },
+  "result": "done"
  }
 ]
