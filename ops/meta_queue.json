@@ -881,6 +881,27 @@
     ]
    },
    "why": "owner-approved LAST PIECES plan (26 Nov): UNSEEN + in stock"
+  },
+  {
+   "id": "2026-11-29-lp-cr",
+   "op": "raw",
+   "target": "2596446234138333",
+   "fields": "name,object_type,object_story_spec,product_set_id,asset_feed_spec,degrees_of_freedom_spec,contextual_multi_ads,url_tags,template_url_spec",
+   "why": "read-only: LAST PIECES creative structure"
+  },
+  {
+   "id": "2026-11-29-lp-ad",
+   "op": "raw",
+   "target": "120252218976650723",
+   "fields": "name,status,effective_status,adset_id,tracking_specs,conversion_specs",
+   "why": "read-only: LAST PIECES ad"
+  },
+  {
+   "id": "2026-11-29-lp-set",
+   "op": "raw",
+   "target": "120252218976630723",
+   "fields": "name,status,effective_status,daily_budget,campaign_id,optimization_goal,destination_type",
+   "why": "read-only: LAST PIECES ad set"
   }
  ]
 }
