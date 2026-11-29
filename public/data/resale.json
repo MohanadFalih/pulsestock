@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-29T11:04:25.535258+00:00",
+ "syncedAt": "2026-11-29T11:34:07.101707+00:00",
  "today": "2026-11-29",
  "window": 14,
  "byState": {
@@ -167,7 +167,7 @@
  },
  "priceCheck": {
   "checked": 818,
-  "mismatchCount": 0,
+  "mismatchCount": 2,
   "tasfiyaIntegrated": true,
   "modelPrices": {
    "models": 544,
@@ -175,7 +175,32 @@
    "examples": {}
   },
   "note": null,
-  "mismatches": []
+  "mismatches": [
+   {
+    "kind": "اعادة بيع",
+    "code": "H-1552",
+    "feed": "H-1552SIYAHCLR",
+    "adPrice": 25000,
+    "odooPrice": 33000,
+    "odooPrices": [
+     33000
+    ],
+    "fullPrice": 33000,
+    "qty": 4
+   },
+   {
+    "kind": "اعادة بيع",
+    "code": "H-1496",
+    "feed": "H-1496YESILCLR",
+    "adPrice": 40000,
+    "odooPrice": 39000,
+    "odooPrices": [
+     39000
+    ],
+    "fullPrice": 39000,
+    "qty": 7
+   }
+  ]
  },
  "items": [
   {
