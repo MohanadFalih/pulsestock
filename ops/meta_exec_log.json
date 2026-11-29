@@ -4212,5 +4212,76 @@
    "effective_status": "IN_PROCESS"
   },
   "result": "done"
+ },
+ {
+  "id": "2026-11-29-cat-perms",
+  "op": "raw",
+  "target": "me/permissions",
+  "why": "read-only: LAST PIECES checks (new token)",
+  "at": "2026-11-29T10:28+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "data": [
+    {
+     "permission": "catalog_management",
+     "status": "granted"
+    },
+    {
+     "permission": "pages_show_list",
+     "status": "granted"
+    },
+    {
+     "permission": "ads_management",
+     "status": "granted"
+    },
+    {
+     "permission": "ads_read",
+     "status": "granted"
+    },
+    {
+     "permission": "pages_read_engagement",
+     "status": "granted"
+    },
+    {
+     "permission": "pages_manage_ads",
+     "status": "granted"
+    },
+    {
+     "permission": "public_profile",
+     "status": "granted"
+    }
+   ]
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-cat-catalog",
+  "op": "raw",
+  "target": "1629907048347042",
+  "why": "read-only: LAST PIECES checks (new token)",
+  "at": "2026-11-29T10:28+03:00",
+  "day": "2026-11-29",
+  "result": "error",
+  "reason": "Unsupported get request. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api | 33"
+ },
+ {
+  "id": "2026-11-29-cat-unseen",
+  "op": "raw",
+  "target": "1629907048347042/products",
+  "why": "read-only: LAST PIECES checks (new token)",
+  "at": "2026-11-29T10:28+03:00",
+  "day": "2026-11-29",
+  "result": "error",
+  "reason": "Unsupported get request. Object with ID '1629907048347042' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api | 33"
+ },
+ {
+  "id": "2026-11-29-cat-sample",
+  "op": "raw",
+  "target": "1629907048347042/products",
+  "why": "read-only: LAST PIECES checks (new token)",
+  "at": "2026-11-29T10:28+03:00",
+  "day": "2026-11-29",
+  "result": "error",
+  "reason": "Unsupported get request. Object with ID '1629907048347042' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api | 33"
  }
 ]
