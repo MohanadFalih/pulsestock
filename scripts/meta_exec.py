@@ -339,6 +339,70 @@ def create_test(a, cents):
     return out
 
 
+def lp_duplicate(a, cents):
+    """LAST PIECES: deep-copy the source ad set, point its ads at another product
+    set of the LP catalog (nothing else changes), set budgets, activate."""
+    src, ps = a["source_adset"], a["product_set"]
+    info = call("GET", ps, {"fields": "id,product_catalog{id}"})
+    if info.get("product_catalog", {}).get("id") != LP_CATALOG:
+        raise Reject("product set is not in the LAST PIECES catalog")
+    s0 = call("GET", src, {"fields": "account_id,campaign_id,daily_budget"})
+    if str(s0.get("account_id", "")).replace("act_", "") != ACCOUNT:
+        raise Reject("source not in our account")
+    for x in get_all(f"{s0['campaign_id']}/adsets", {"fields": "name"}):
+        if x["name"] == a["name"]:
+            raise Reject("ad set with this name already exists")
+    new_set = call("POST", f"{src}/copies", {"deep_copy": "true", "status_option": "PAUSED"})["copied_adset_id"]
+    out = {"adset": new_set, "ads": []}
+    step = "rename"
+    try:
+        call("POST", new_set, {"name": a["name"]})
+        for ad in get_all(f"{new_set}/ads", {"fields": "id,name,creative{id}"}):
+            step = f"read creative {ad['id']}"
+            cr = call("GET", ad["creative"]["id"], {"fields": "name,object_story_spec,product_set_id,asset_feed_spec,degrees_of_freedom_spec,contextual_multi_ads,url_tags"})
+            cp = {"name": (a.get("creative_name") or cr.get("name", "LP"))[:90],
+                  "object_story_spec": json.dumps(cr["object_story_spec"]), "product_set_id": ps}
+            if cr.get("asset_feed_spec"):
+                cp["asset_feed_spec"] = json.dumps(cr["asset_feed_spec"])
+            dof = json.loads(json.dumps(cr.get("degrees_of_freedom_spec") or {}))
+            dof.get("creative_features_spec", {}).pop("standard_enhancements", None)
+            if dof.get("creative_features_spec"):
+                cp["degrees_of_freedom_spec"] = json.dumps(dof)
+            if cr.get("contextual_multi_ads"):
+                cp["contextual_multi_ads"] = json.dumps(cr["contextual_multi_ads"])
+            if cr.get("url_tags"):
+                cp["url_tags"] = cr["url_tags"]
+            step = f"creative {ad['id']}"
+            new_cr = call("POST", f"act_{ACCOUNT}/adcreatives", cp)["id"]
+            step = f"swap {ad['id']}"
+            call("POST", ad["id"], {"creative": json.dumps({"creative_id": new_cr}),
+                                    "name": a.get("ad_name", ad["name"]), "status": "ACTIVE"})
+            out["ads"].append({"ad": ad["id"], "creative": new_cr, "old_product_set": cr.get("product_set_id")})
+        if not out["ads"]:
+            raise RuntimeError("copy has no ads")
+        step = "budget new"
+        time.sleep(35)
+        call("POST", new_set, {"daily_budget": str(int(round(float(a["budget"]) * cents)))})
+        step = "activate"
+        call("POST", new_set, {"status": "ACTIVE"})
+    except Exception as x:
+        out["error_after_copy"] = f"{step}: {str(x)[:400]}"
+        try:
+            call("POST", new_set, {"status": "PAUSED"})
+        except Exception:
+            pass
+        raise RuntimeError(json.dumps(out))
+    step = "cut source"
+    time.sleep(35)
+    call("POST", src, {"daily_budget": str(int(round(float(a["source_budget"]) * cents)))})
+    chk = call("GET", out["ads"][0]["ad"], {"fields": "effective_status,creative{product_set_id}"})
+    out["check"] = {"ad_status": chk.get("effective_status"),
+                    "product_set": chk.get("creative", {}).get("product_set_id"),
+                    "new_budget": call("GET", new_set, {"fields": "daily_budget"}).get("daily_budget"),
+                    "source_budget": call("GET", src, {"fields": "daily_budget"}).get("daily_budget")}
+    return out
+
+
 def multi_off(ad_id):
     """Replace an ad's creative with an identical one that opts out of
     multi-advertiser ads. Same post, same CTAs; the ad keeps its id."""
@@ -413,6 +477,8 @@ def run_action(a, log, cents, today):
             BASE = old
     if op == "inspect_set":
         return inspect_set(target)
+    if op == "lp_duplicate":
+        return lp_duplicate(a, cents)
     if op == "create_product_set":
         # only the LAST PIECES catalog; never edits products or prices
         if target != LP_CATALOG:
