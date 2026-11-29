@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-29T08:03:22.761204+00:00",
+ "syncedAt": "2026-11-29T08:33:57.195593+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -5132,20 +5132,20 @@
    "sku": "M-1214ORG1169",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-11-16",
    "firstOrderDate": "2026-11-17",
-   "lastOrderDate": "2026-11-21",
-   "orders": 3,
-   "units": 4,
-   "revenue": 344000,
+   "lastOrderDate": "2026-11-29",
+   "orders": 4,
+   "units": 5,
+   "revenue": 430000,
    "delivered": 4,
    "returned": 1,
    "unitsBoughtFromSupplier": 4,
    "returnedStock": 1,
    "unitPrice": 86000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 8,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -9277,17 +9277,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-11-06",
    "firstOrderDate": "2026-11-08",
-   "lastOrderDate": "2026-11-28",
-   "orders": 3,
-   "units": 3,
-   "revenue": 249000,
+   "lastOrderDate": "2026-11-29",
+   "orders": 4,
+   "units": 4,
+   "revenue": 332000,
    "delivered": 1,
    "returned": 0,
    "unitsBoughtFromSupplier": 3,
    "returnedStock": 0,
    "unitPrice": 83000.0,
-   "orderVelocity7d": 0.29,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.43,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 88,
     "lastChecked": "2026-11-28T10:08:41Z",
@@ -10179,9 +10179,9 @@
    "units": 11,
    "revenue": 869000,
    "delivered": 9,
-   "returned": 2,
+   "returned": 3,
    "unitsBoughtFromSupplier": 11,
-   "returnedStock": 2,
+   "returnedStock": 3,
    "unitPrice": 79000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 7,
@@ -13849,9 +13849,9 @@
    "units": 180,
    "revenue": 14400000,
    "delivered": 159,
-   "returned": 37,
+   "returned": 38,
    "unitsBoughtFromSupplier": 153,
-   "returnedStock": 17,
+   "returnedStock": 18,
    "unitPrice": 80000.0,
    "orderVelocity7d": 4.0,
    "daysSinceLastOrder": 1,
@@ -40021,17 +40021,17 @@
    "stage": "selling",
    "odooCreatedDate": "2025-12-07",
    "firstOrderDate": "2025-12-07",
-   "lastOrderDate": "2026-11-27",
-   "orders": 87,
-   "units": 94,
-   "revenue": 5016000,
+   "lastOrderDate": "2026-11-29",
+   "orders": 88,
+   "units": 95,
+   "revenue": 5055000,
    "delivered": 92,
    "returned": 13,
    "unitsBoughtFromSupplier": 84,
    "returnedStock": 2,
    "unitPrice": 101000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -46542,9 +46542,9 @@
   }
  ],
  "shop": {
-  "stockUnits": 1652,
-  "stockValue": 45721588,
-  "stockVariants": 1246
+  "stockUnits": 1654,
+  "stockValue": 45802592,
+  "stockVariants": 1247
  },
  "daily": {
   "days": 90,
@@ -47070,6 +47070,11 @@
      1,
      2,
      172000
+    ],
+    "2026-11-29": [
+     1,
+     1,
+     86000
     ]
    },
    "7597": {
@@ -47917,6 +47922,11 @@
      83000
     ],
     "2026-11-28": [
+     1,
+     1,
+     83000
+    ],
+    "2026-11-29": [
      1,
      1,
      83000
@@ -60053,6 +60063,11 @@
      1,
      1,
      39000
+    ],
+    "2026-11-29": [
+     1,
+     1,
+     39000
     ]
    },
    "6421": {
@@ -63001,7 +63016,7 @@
    ],
    "2026-11-29": [
     0,
-    14
+    16
    ]
   },
   "orders": {
@@ -63095,10 +63110,71 @@
    "2026-11-26": 38,
    "2026-11-27": 46,
    "2026-11-28": 41,
-   "2026-11-29": 7
+   "2026-11-29": 10
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35546",
+   "d": "2026-11-29",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-1214ORG1169",
+     "pid": 734736,
+     "qty": 1,
+     "price": 86000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "عسلي / Taba, 50"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S35545",
+   "d": "2026-11-29",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-2154OZT1013",
+     "pid": 684273,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "var": "خاكي / Haki, 48"
+    }
+   ],
+   "src": "Facebook"
+  },
+  {
+   "id": "S35544",
+   "d": "2026-11-29",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1961",
+     "pid": 733089,
+     "qty": 1,
+     "price": 83000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 54"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S35542",
    "d": "2026-11-29",
@@ -74734,11 +74810,14 @@
      "qty": 1,
      "price": 80000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "أحمر / Bordo, 5"
+     "var": "أحمر / Bordo, 5",
+     "ret": 1,
+     "rd": "2026-11-29"
     }
    ],
+   "pd": "2026-11-26",
    "src": "Facebook",
    "ful": "مدن"
   },
@@ -77387,7 +77466,7 @@
      "qty": 1,
      "price": 79000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
      "var": "نيلي / Laci, 52",
      "ret": 1,
@@ -80061,6 +80140,7 @@
      "rd": "2026-11-29"
     }
    ],
+   "pd": "2026-11-26",
    "src": "WhatsApp",
    "ful": "مدن"
   },
@@ -212878,7 +212958,7 @@
   {
    "sku": "H-1945",
    "model": "H-1945",
-   "qty": 1,
+   "qty": 2,
    "cost": 38500,
    "created": "2026-10-24"
   },
