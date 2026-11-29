@@ -349,8 +349,8 @@ def lp_duplicate(a, cents):
     s0 = call("GET", src, {"fields": "account_id,campaign_id,daily_budget"})
     if str(s0.get("account_id", "")).replace("act_", "") != ACCOUNT:
         raise Reject("source not in our account")
-    for x in get_all(f"{s0['campaign_id']}/adsets", {"fields": "name"}):
-        if x["name"] == a["name"]:
+    for x in get_all(f"{s0['campaign_id']}/adsets", {"fields": "id,name"}):
+        if x["name"] == a["name"] and x["id"] != a.get("reuse_adset"):
             raise Reject("ad set with this name already exists")
     src_ads = [x for x in get_all(f"{src}/ads", {"fields": "id,name,status,tracking_specs,creative{id}"})
                if x.get("status") == "ACTIVE"]
@@ -369,7 +369,7 @@ def lp_duplicate(a, cents):
             body[k] = f[k]
     if f.get("promoted_object"):
         body["promoted_object"] = json.dumps(f["promoted_object"])
-    new_set = call("POST", f"act_{ACCOUNT}/adsets", body)["id"]
+    new_set = a.get("reuse_adset") or call("POST", f"act_{ACCOUNT}/adsets", body)["id"]
     out = {"adset": new_set, "ads": []}
     step = "rename"
     try:
@@ -390,7 +390,7 @@ def lp_duplicate(a, cents):
                 cp["url_tags"] = cr["url_tags"]
             step = f"creative {sad['id']}"
             new_cr = call("POST", f"act_{ACCOUNT}/adcreatives", cp)["id"]
-            tracking = [t for t in sad.get("tracking_specs", []) if "post" not in t and "post.wall" not in t]
+            tracking = [t for t in sad.get("tracking_specs", []) if "post" not in t and "post.wall" not in t and len(t) > 1]
             step = f"ad {sad['id']}"
             ad = call("POST", f"act_{ACCOUNT}/ads", {
                 "name": a.get("ad_name", sad["name"]), "adset_id": new_set,
