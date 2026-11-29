@@ -1049,6 +1049,106 @@
    "op": "find_posts",
    "target": "L-1240",
    "why": "read-only: other videos for second SCALE set"
+  },
+  {
+   "id": "2026-11-29-raise-L-1240",
+   "op": "set_budget",
+   "target": "120253635497260723",
+   "usd": 14.4,
+   "rule": "6",
+   "why": "owner «نفذ» 29 Nov: L-1240 +20% (3d cost/pc 1.2$ < 0.5 BE)"
+  },
+  {
+   "id": "2026-11-29-raise-T-8048",
+   "op": "set_budget",
+   "target": "120253635555980723",
+   "usd": 14.4,
+   "rule": "6",
+   "why": "owner «نفذ» 29 Nov: T-8048 +20% (3d cost/pc 8.1$ < 0.5 BE 8.8$)"
+  },
+  {
+   "id": "2026-11-29-scale2-L-1240",
+   "op": "create_test",
+   "code": "L-1240",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "posts": [
+    "115435042437123_1637443181752135"
+   ],
+   "rule": "6",
+   "why": "owner «نفذ»: second SCALE set, another video (3d cost/pc 1.2$ < BE/3)",
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723"
+  },
+  {
+   "id": "2026-11-29-scale-T-8044",
+   "op": "create_test",
+   "code": "T-8044",
+   "prefix": "SCALE",
+   "budget": 12,
+   "posts": [
+    "115435042437123_1635045425325244"
+   ],
+   "rule": "1",
+   "why": "owner «نفذ»: early graduation T-8044 (3 counted, 4,271/$)",
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723"
+  },
+  {
+   "id": "2026-11-29-create-H-1985",
+   "op": "create_test",
+   "code": "H-1985",
+   "rule": "1",
+   "why": "owner «نفذ» 29 Nov: candidate (rule 1/10), 6$"
+  },
+  {
+   "id": "2026-11-29-create-M-6663",
+   "op": "create_test",
+   "code": "M-6663",
+   "rule": "1",
+   "why": "owner «نفذ» 29 Nov: candidate (rule 1/10), 6$"
+  },
+  {
+   "id": "2026-11-29-create-T-8038",
+   "op": "create_test",
+   "code": "T-8038",
+   "rule": "1",
+   "why": "owner «نفذ» 29 Nov: candidate (rule 1/10), 6$"
+  },
+  {
+   "id": "2026-11-29-create-T-8024",
+   "op": "create_test",
+   "code": "T-8024",
+   "rule": "1",
+   "why": "owner «نفذ» 29 Nov: candidate (rule 1/10), 6$"
+  },
+  {
+   "id": "2026-11-29-create-M-4021",
+   "op": "create_test",
+   "code": "M-4021",
+   "rule": "1",
+   "why": "owner «نفذ» 29 Nov: candidate (rule 1/10), 6$"
+  },
+  {
+   "id": "2026-11-29-create-M-827",
+   "op": "create_test",
+   "code": "M-827",
+   "rule": "1",
+   "why": "owner «نفذ» 29 Nov: candidate (rule 1/10), 6$"
+  },
+  {
+   "id": "2026-11-29-create-M-9261",
+   "op": "create_test",
+   "code": "M-9261",
+   "rule": "1",
+   "why": "owner «نفذ» 29 Nov: candidate (rule 1/10), 6$"
+  },
+  {
+   "id": "2026-11-29-create-K-6674",
+   "op": "create_test",
+   "code": "K-6674",
+   "rule": "1",
+   "why": "owner «نفذ» 29 Nov: candidate (rule 1/10), 6$"
   }
  ]
 }
