@@ -796,6 +796,20 @@
    "params": {
     "limit": "5"
    }
+  },
+  {
+   "id": "2026-11-29-cat-lpset",
+   "op": "raw",
+   "target": "1558331459665173",
+   "fields": "id,name,product_count,filter,product_catalog{id,name,product_count}",
+   "why": "read-only: which catalog the LAST PIECES product set lives in"
+  },
+  {
+   "id": "2026-11-29-cat-biz",
+   "op": "raw",
+   "target": "me",
+   "fields": "id,name",
+   "why": "read-only: whoami"
   }
  ]
 }
