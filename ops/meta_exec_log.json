@@ -4563,5 +4563,20 @@
    "product_count": 1920
   },
   "result": "done"
+ },
+ {
+  "id": "2026-11-29-lp-productset",
+  "op": "create_product_set",
+  "target": "1416863337009116",
+  "why": "owner-approved LAST PIECES plan (26 Nov): UNSEEN + in stock",
+  "at": "2026-11-29T10:36+03:00",
+  "day": "2026-11-29",
+  "product_set": {
+   "id": "1127081566859636",
+   "name": "LAST PIECES | UNSEEN",
+   "filter": "{\"and\":[{\"custom_label_1\":{\"eq\":\"UNSEEN\"}},{\"availability\":{\"eq\":\"in stock\"}}]}",
+   "product_count": 637
+  },
+  "result": "done"
  }
 ]
