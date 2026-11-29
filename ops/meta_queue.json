@@ -1029,6 +1029,26 @@
    "target": "120252218976640723/adsets",
    "fields": "id,name,status,effective_status,daily_budget",
    "why": "read-only: verify budgets"
+  },
+  {
+   "id": "2026-11-29-insp-L-1240",
+   "op": "raw",
+   "target": "120253635497270723",
+   "fields": "id,name,adset{id,name,daily_budget,status},creative{object_story_id,effective_object_story_id}",
+   "why": "read-only: before raise / second set"
+  },
+  {
+   "id": "2026-11-29-insp-T-8048",
+   "op": "raw",
+   "target": "120253635555990723",
+   "fields": "id,name,adset{id,name,daily_budget,status},creative{object_story_id,effective_object_story_id}",
+   "why": "read-only: before raise / second set"
+  },
+  {
+   "id": "2026-11-29-posts-L-1240",
+   "op": "find_posts",
+   "target": "L-1240",
+   "why": "read-only: other videos for second SCALE set"
   }
  ]
 }
