@@ -1002,6 +1002,33 @@
    "budget": 15,
    "source_budget": 33,
    "why": "owner «نفذ» — retry after rate limit"
+  },
+  {
+   "id": "2026-11-29-lp-cut-source",
+   "op": "set_budget",
+   "target": "120252218976630723",
+   "usd": 33,
+   "why": "owner «نفذ»: LAST PIECES original 48→33$"
+  },
+  {
+   "id": "2026-11-29-lp-activate-unseen",
+   "op": "activate",
+   "target": "120253676530730723",
+   "why": "owner «نفذ»: LAST PIECES UNSEEN 15$"
+  },
+  {
+   "id": "2026-11-29-lp-check-ad",
+   "op": "raw",
+   "target": "120253676540500723",
+   "fields": "id,name,status,effective_status,creative{id,product_set_id}",
+   "why": "read-only: verify UNSEEN ad"
+  },
+  {
+   "id": "2026-11-29-lp-check-sets",
+   "op": "raw",
+   "target": "120252218976640723/adsets",
+   "fields": "id,name,status,effective_status,daily_budget",
+   "why": "read-only: verify budgets"
   }
  ]
 }
