@@ -5120,5 +5120,77 @@
    }
   ],
   "result": "done"
+ },
+ {
+  "id": "2026-11-29-raise-L-1240",
+  "op": "set_budget",
+  "target": "120253635497260723",
+  "why": "owner «نفذ» 29 Nov: L-1240 +20% (3d cost/pc 1.2$ < 0.5 BE)",
+  "at": "2026-11-29T13:02+03:00",
+  "day": "2026-11-29",
+  "name": "SCALE L-1240",
+  "old_usd": 12.0,
+  "new_usd": 14.4,
+  "raise": true,
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-raise-T-8048",
+  "op": "set_budget",
+  "target": "120253635555980723",
+  "why": "owner «نفذ» 29 Nov: T-8048 +20% (3d cost/pc 8.1$ < 0.5 BE 8.8$)",
+  "at": "2026-11-29T13:02+03:00",
+  "day": "2026-11-29",
+  "name": "SCALE T-8048",
+  "old_usd": 12.0,
+  "new_usd": 14.4,
+  "raise": true,
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-scale2-L-1240",
+  "op": "create_test",
+  "target": "",
+  "why": "owner «نفذ»: second SCALE set, another video (3d cost/pc 1.2$ < BE/3)",
+  "at": "2026-11-29T13:02+03:00",
+  "day": "2026-11-29",
+  "adset": "120253677216550723",
+  "ads": [
+   {
+    "ad": "120253677217060723",
+    "post": "115435042437123_1637443181752135"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-scale-T-8044",
+  "op": "create_test",
+  "target": "",
+  "why": "owner «نفذ»: early graduation T-8044 (3 counted, 4,271/$)",
+  "at": "2026-11-29T13:02+03:00",
+  "day": "2026-11-29",
+  "adset": "120253677252070723",
+  "ads": [
+   {
+    "ad": "120253677252800723",
+    "post": "115435042437123_1635045425325244"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-create-H-1985",
+  "op": "create_test",
+  "target": "",
+  "why": "owner «نفذ» 29 Nov: candidate (rule 1/10), 6$",
+  "at": "2026-11-29T13:02+03:00",
+  "day": "2026-11-29",
+  "result": "error",
+  "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
  }
 ]
