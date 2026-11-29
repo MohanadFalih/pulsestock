@@ -357,11 +357,22 @@ def lp_duplicate(a, cents):
     if not src_ads:
         raise Reject("source ad set has no active ad")
     # shallow copy: Meta refuses deep copies of creatives that carry standard_enhancements
-    new_set = call("POST", f"{src}/copies", {"deep_copy": "false", "status_option": "PAUSED"})["copied_adset_id"]
+    # Meta also refuses to copy this ad set (stale view-through attribution), so rebuild it:
+    # same campaign, targeting, goal, destination, promoted object; Meta's default attribution.
+    f = call("GET", src, {"fields": "campaign_id,targeting,optimization_goal,billing_event,bid_strategy,bid_amount,destination_type,promoted_object,is_dynamic_creative,pacing_type"})
+    body = {"name": a["name"], "campaign_id": f["campaign_id"], "status": "PAUSED",
+            "daily_budget": str(int(round(float(a["budget"]) * cents))),
+            "targeting": json.dumps(f["targeting"]), "optimization_goal": f["optimization_goal"],
+            "billing_event": f["billing_event"]}
+    for k in ("bid_strategy", "bid_amount", "destination_type"):
+        if f.get(k):
+            body[k] = f[k]
+    if f.get("promoted_object"):
+        body["promoted_object"] = json.dumps(f["promoted_object"])
+    new_set = call("POST", f"act_{ACCOUNT}/adsets", body)["id"]
     out = {"adset": new_set, "ads": []}
     step = "rename"
     try:
-        call("POST", new_set, {"name": a["name"]})
         for sad in src_ads:
             step = f"read creative {sad['id']}"
             cr = call("GET", sad["creative"]["id"], {"fields": "name,object_story_spec,product_set_id,asset_feed_spec,degrees_of_freedom_spec,contextual_multi_ads,url_tags"})
@@ -388,9 +399,6 @@ def lp_duplicate(a, cents):
             out["ads"].append({"ad": ad, "creative": new_cr, "old_product_set": cr.get("product_set_id")})
         if not out["ads"]:
             raise RuntimeError("copy has no ads")
-        step = "budget new"
-        time.sleep(35)
-        call("POST", new_set, {"daily_budget": str(int(round(float(a["budget"]) * cents)))})
         step = "activate"
         call("POST", new_set, {"status": "ACTIVE"})
     except Exception as x:
