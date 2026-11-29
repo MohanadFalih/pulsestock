@@ -374,10 +374,16 @@ def lp_duplicate(a, cents):
     step = "rename"
     try:
         for sad in src_ads:
+            if sad["id"] in (a.get("skip_ads") or []):
+                continue
             step = f"read creative {sad['id']}"
             cr = call("GET", sad["creative"]["id"], {"fields": "name,object_story_spec,product_set_id,asset_feed_spec,degrees_of_freedom_spec,contextual_multi_ads,url_tags"})
+            oss = json.loads(json.dumps(cr["object_story_spec"]))
+            vd = oss.get("video_data")
+            if vd and vd.get("image_url") and vd.get("image_hash"):
+                vd.pop("image_url")   # Meta accepts only one of the two on creation
             cp = {"name": (a.get("creative_name") or cr.get("name", "LP"))[:90],
-                  "object_story_spec": json.dumps(cr["object_story_spec"]), "product_set_id": ps}
+                  "object_story_spec": json.dumps(oss), "product_set_id": ps}
             if cr.get("asset_feed_spec"):
                 cp["asset_feed_spec"] = json.dumps(cr["asset_feed_spec"])
             dof = json.loads(json.dumps(cr.get("degrees_of_freedom_spec") or {}))
