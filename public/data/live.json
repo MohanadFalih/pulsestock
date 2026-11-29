@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-29T18:34:19.242061+00:00",
+ "syncedAt": "2026-11-29T19:03:17.518334+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1304,20 +1304,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-11-27",
    "firstOrderDate": "2026-11-28",
-   "lastOrderDate": "2026-11-28",
-   "orders": 1,
-   "units": 2,
-   "revenue": 170000,
+   "lastOrderDate": "2026-11-29",
+   "orders": 2,
+   "units": 3,
+   "revenue": 255000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 2,
+   "unitsBoughtFromSupplier": 3,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 74,
-    "lastChecked": "2026-11-29T15:33:43Z",
+    "qty": 73,
+    "lastChecked": "2026-11-29T18:59:51Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -1348,7 +1348,7 @@
      {
       "color": "أسود / Siyah",
       "size": "4",
-      "qty": 5,
+      "qty": 4,
       "product_id": 736770
      },
      {
@@ -2243,19 +2243,19 @@
    "odooCreatedDate": "2026-11-25",
    "firstOrderDate": "2026-11-25",
    "lastOrderDate": "2026-11-29",
-   "orders": 8,
-   "units": 8,
-   "revenue": 896000,
+   "orders": 9,
+   "units": 9,
+   "revenue": 1008000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 8,
+   "unitsBoughtFromSupplier": 9,
    "returnedStock": 0,
    "unitPrice": 112000.0,
-   "orderVelocity7d": 1.14,
+   "orderVelocity7d": 1.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 201,
-    "lastChecked": "2026-11-29T18:28:42Z",
+    "qty": 200,
+    "lastChecked": "2026-11-29T18:45:04Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -2330,12 +2330,6 @@
       "size": "3",
       "qty": 14,
       "product_id": 736440
-     },
-     {
-      "color": "bebe mavisi",
-      "size": "4",
-      "qty": 1,
-      "product_id": 736441
      },
      {
       "color": "bebe mavisi",
@@ -4259,19 +4253,19 @@
    "odooCreatedDate": "2026-11-19",
    "firstOrderDate": "2026-11-20",
    "lastOrderDate": "2026-11-29",
-   "orders": 34,
-   "units": 36,
-   "revenue": 2880000,
+   "orders": 36,
+   "units": 38,
+   "revenue": 3040000,
    "delivered": 19,
    "returned": 1,
-   "unitsBoughtFromSupplier": 35,
+   "unitsBoughtFromSupplier": 37,
    "returnedStock": 0,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 3.43,
+   "orderVelocity7d": 3.71,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 227,
-    "lastChecked": "2026-11-29T15:54:05Z",
+    "qty": 224,
+    "lastChecked": "2026-11-29T18:56:29Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -4296,7 +4290,7 @@
      {
       "color": "نيلي / Laci",
       "size": "48",
-      "qty": 7,
+      "qty": 6,
       "product_id": 735429
      },
      {
@@ -4308,7 +4302,7 @@
      {
       "color": "نيلي / Laci",
       "size": "50",
-      "qty": 10,
+      "qty": 9,
       "product_id": 735431
      },
      {
@@ -4410,7 +4404,7 @@
      {
       "color": "خاكي / Haki",
       "size": "52",
-      "qty": 6,
+      "qty": 5,
       "product_id": 735448
      },
      {
@@ -47101,6 +47095,11 @@
      1,
      2,
      170000
+    ],
+    "2026-11-29": [
+     1,
+     1,
+     85000
     ]
    },
    "7689": {
@@ -47160,9 +47159,9 @@
      336000
     ],
     "2026-11-29": [
-     2,
-     2,
-     224000
+     3,
+     3,
+     336000
     ]
    },
    "7668": {
@@ -47401,9 +47400,9 @@
      160000
     ],
     "2026-11-29": [
-     4,
-     4,
-     320000
+     6,
+     6,
+     480000
     ]
    },
    "7626": {
@@ -63780,10 +63779,94 @@
    "2026-11-26": 38,
    "2026-11-27": 46,
    "2026-11-28": 41,
-   "2026-11-29": 39
+   "2026-11-29": 43
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35581",
+   "d": "2026-11-29",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1985",
+     "pid": 736766,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "نيلي / Laci, 4"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S35580",
+   "d": "2026-11-29",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1978",
+     "pid": 735428,
+     "qty": 1,
+     "price": 80000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "نيلي / Laci, 46"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S35579",
+   "d": "2026-11-29",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1978",
+     "pid": 735448,
+     "qty": 1,
+     "price": 80000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "خاكي / Haki, 52"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S35578",
+   "d": "2026-11-29",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8044",
+     "pid": 736431,
+     "qty": 1,
+     "price": 112000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "نيلي / Laci, 2"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S35577",
    "d": "2026-11-29",
@@ -234383,6 +234466,22 @@
    "qty": 0,
    "cost": 24792,
    "created": "2026-10-12",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1010",
+   "model": "L-1010",
+   "qty": 0,
+   "cost": 43917,
+   "created": "2026-11-29",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1010",
+   "model": "L-1010",
+   "qty": 0,
+   "cost": 43917,
+   "created": "2026-11-29",
    "costSrc": "vendor"
   },
   {
