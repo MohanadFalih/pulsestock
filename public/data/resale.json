@@ -1,11 +1,11 @@
 {
- "syncedAt": "2026-11-29T11:34:07.101707+00:00",
+ "syncedAt": "2026-11-29T12:04:06.930542+00:00",
  "today": "2026-11-29",
  "window": 14,
  "byState": {
   "active": {
-   "lines": 506,
-   "pieces": 811
+   "lines": 508,
+   "pieces": 810
   },
   "floor": {
    "lines": 15,
@@ -24,10 +24,10 @@
    "price": 7842000
   },
   "1": {
-   "lines": 404,
-   "pieces": 653,
-   "cost": 21240338,
-   "price": 19503000
+   "lines": 406,
+   "pieces": 652,
+   "cost": 21215407,
+   "price": 19478000
   },
   "2": {
    "lines": 19,
@@ -67,10 +67,10 @@
    "soldLast7": 10.0
   },
   "1": {
-   "openVariants": 481,
-   "openPieces": 654,
-   "entered": 770,
-   "sold": 63,
+   "openVariants": 483,
+   "openPieces": 656,
+   "entered": 772,
+   "sold": 61,
    "maturedPieces": 0,
    "maturedSold14": 0,
    "sellThrough14": null,
@@ -157,17 +157,17 @@
   },
   "2026-11-28": {
    "5": 2,
-   "1": 10,
+   "1": 9,
    "0": 2
   },
   "2026-11-29": {
-   "1": 4,
+   "1": 5,
    "4": 1
   }
  },
  "priceCheck": {
   "checked": 818,
-  "mismatchCount": 2,
+  "mismatchCount": 5,
   "tasfiyaIntegrated": true,
   "modelPrices": {
    "models": 544,
@@ -176,6 +176,42 @@
   },
   "note": null,
   "mismatches": [
+   {
+    "kind": "اعادة بيع",
+    "code": "H-1450",
+    "feed": "H-1450SIYAHCLR",
+    "adPrice": 25000,
+    "odooPrice": 39000,
+    "odooPrices": [
+     39000
+    ],
+    "fullPrice": 39000,
+    "qty": 7
+   },
+   {
+    "kind": "اعادة بيع",
+    "code": "H-1450",
+    "feed": "H-1450LACICLR",
+    "adPrice": 25000,
+    "odooPrice": 39000,
+    "odooPrices": [
+     39000
+    ],
+    "fullPrice": 39000,
+    "qty": 7
+   },
+   {
+    "kind": "اعادة بيع",
+    "code": "H-1450",
+    "feed": "H-1450HAKICLR",
+    "adPrice": 25000,
+    "odooPrice": 39000,
+    "odooPrices": [
+     39000
+    ],
+    "fullPrice": 39000,
+    "qty": 7
+   },
    {
     "kind": "اعادة بيع",
     "code": "H-1552",
@@ -4170,7 +4206,7 @@
    "shown": 11,
    "offSeason": true,
    "costIssue": null,
-   "qty": 5,
+   "qty": 4,
    "stageStart": "2026-11-18",
    "nextReview": "2026-12-02"
   },
@@ -8792,6 +8828,25 @@
    "nextReview": "2026-12-05"
   },
   {
+   "code": "T-7070 / نيلي / Laci",
+   "colour": "color: نيلي / Laci",
+   "state": "active",
+   "step": 1,
+   "proposedStep": 0,
+   "price": 29000,
+   "proposed": 0,
+   "full": 86000,
+   "cost": 48222,
+   "manual": 29000,
+   "idle": 81,
+   "shown": 10,
+   "offSeason": true,
+   "costIssue": null,
+   "qty": 0,
+   "stageStart": "2026-11-29",
+   "nextReview": "2026-12-06"
+  },
+  {
    "code": "L-3729 / نيلي / Laci",
    "colour": "color: نيلي / Laci",
    "state": "active",
@@ -9112,6 +9167,25 @@
    "costIssue": null,
    "qty": 1,
    "stageStart": "2026-11-25",
+   "nextReview": "2026-12-09"
+  },
+  {
+   "code": "T-7077 / نيلي / Laci",
+   "colour": "color: نيلي / Laci",
+   "state": "active",
+   "step": 1,
+   "proposedStep": 0,
+   "price": 32000,
+   "proposed": 0,
+   "full": 91000,
+   "cost": 53388,
+   "manual": 32000,
+   "idle": 79,
+   "shown": 3,
+   "offSeason": true,
+   "costIssue": null,
+   "qty": 0,
+   "stageStart": "2026-11-29",
    "nextReview": "2026-12-09"
   },
   {
@@ -11929,6 +12003,36 @@
  ],
  "logs": [
   {
+   "code": "T-7070 / نيلي / Laci",
+   "variant": "[T-7070-navy-1-4] T-7070 (نيلي / Laci, 4)",
+   "step": 1,
+   "price": 29000,
+   "full": 86000,
+   "cost": 48222,
+   "qty": 1,
+   "entry": "2026-11-29",
+   "exit": null,
+   "exitReason": null,
+   "sold": 0,
+   "sold14": 0,
+   "firstSale": null
+  },
+  {
+   "code": "T-7077 / نيلي / Laci",
+   "variant": "[T-7077-navy-1-4] T-7077 (نيلي / Laci, 4)",
+   "step": 1,
+   "price": 32000,
+   "full": 91000,
+   "cost": 53388,
+   "qty": 1,
+   "entry": "2026-11-29",
+   "exit": null,
+   "exitReason": null,
+   "sold": 0,
+   "sold14": 0,
+   "firstSale": null
+  },
+  {
    "code": "H-1833 / أسود / Siyah",
    "variant": "H-1833 (أسود / Siyah, 44)",
    "step": 5,
@@ -12989,9 +13093,9 @@
    "entry": "2026-11-25",
    "exit": "2026-11-29",
    "exitReason": "sold_out",
-   "sold": 1,
-   "sold14": 1,
-   "firstSale": "2026-11-28"
+   "sold": 0,
+   "sold14": 0,
+   "firstSale": null
   },
   {
    "code": "L-1320 / نيلي / Laci",
@@ -19139,9 +19243,9 @@
    "entry": "2026-11-18",
    "exit": "2026-11-29",
    "exitReason": "sold_out",
-   "sold": 1,
-   "sold14": 1,
-   "firstSale": "2026-11-28"
+   "sold": 0,
+   "sold14": 0,
+   "firstSale": null
   },
   {
    "code": "H-1836 / أخضر / Yesil",
