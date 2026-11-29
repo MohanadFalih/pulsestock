@@ -473,8 +473,15 @@ def raised_today(log, target, today):
                and e.get("day") == today for e in log)
 
 
+WRITE_OPS = {"pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
+             "keep_best", "create_product_set", "lp_duplicate"}
+
+
 def run_action(a, log, cents, today):
     op, target = a.get("op"), str(a.get("target", ""))
+    # rulebook safeguard (29 Nov): every write names the rulebook rule it executes
+    if op in WRITE_OPS and not str(a.get("rule", "")).strip():
+        raise Reject("write action without a rulebook rule number (field 'rule')")
     if op == "inspect":
         return inspect(target)
     if op == "create_test":
