@@ -760,6 +760,42 @@
    "target": "120253615384980723",
    "fields": "id,name,effective_status",
    "why": "read-only: confirm pause"
+  },
+  {
+   "id": "2026-11-29-cat-perms",
+   "op": "raw",
+   "target": "me/permissions",
+   "fields": "permission,status",
+   "why": "read-only: LAST PIECES checks (new token)"
+  },
+  {
+   "id": "2026-11-29-cat-catalog",
+   "op": "raw",
+   "target": "1629907048347042",
+   "fields": "id,name,product_count,product_feeds{id,name,schedule,update_schedule,latest_upload{start_time,end_time,num_detected_items,num_persisted_items}},product_sets{id,name,product_count,filter}",
+   "why": "read-only: LAST PIECES checks (new token)"
+  },
+  {
+   "id": "2026-11-29-cat-unseen",
+   "op": "raw",
+   "target": "1629907048347042/products",
+   "fields": "id,retailer_id,custom_label_1,availability",
+   "why": "read-only: LAST PIECES checks (new token)",
+   "params": {
+    "filter": "{\"custom_label_1\": {\"eq\": \"UNSEEN\"}}",
+    "limit": "5",
+    "summary": "true"
+   }
+  },
+  {
+   "id": "2026-11-29-cat-sample",
+   "op": "raw",
+   "target": "1629907048347042/products",
+   "fields": "id,retailer_id,custom_label_0,custom_label_1,availability",
+   "why": "read-only: LAST PIECES checks (new token)",
+   "params": {
+    "limit": "5"
+   }
   }
  ]
 }

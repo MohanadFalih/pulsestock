@@ -395,7 +395,7 @@ def run_action(a, log, cents, today):
         if a.get("api"):
             BASE = f"https://graph.facebook.com/{a['api']}"
         try:
-            return {"raw": call("GET", target, {"fields": a.get("fields", "id,name")})}
+            return {"raw": call("GET", target, dict(a.get("params") or {}, fields=a.get("fields", "id,name")))}
         finally:
             BASE = old
     if op == "inspect_set":
