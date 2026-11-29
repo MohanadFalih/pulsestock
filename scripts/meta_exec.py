@@ -352,14 +352,19 @@ def lp_duplicate(a, cents):
     for x in get_all(f"{s0['campaign_id']}/adsets", {"fields": "name"}):
         if x["name"] == a["name"]:
             raise Reject("ad set with this name already exists")
-    new_set = call("POST", f"{src}/copies", {"deep_copy": "true", "status_option": "PAUSED"})["copied_adset_id"]
+    src_ads = [x for x in get_all(f"{src}/ads", {"fields": "id,name,status,tracking_specs,creative{id}"})
+               if x.get("status") == "ACTIVE"]
+    if not src_ads:
+        raise Reject("source ad set has no active ad")
+    # shallow copy: Meta refuses deep copies of creatives that carry standard_enhancements
+    new_set = call("POST", f"{src}/copies", {"deep_copy": "false", "status_option": "PAUSED"})["copied_adset_id"]
     out = {"adset": new_set, "ads": []}
     step = "rename"
     try:
         call("POST", new_set, {"name": a["name"]})
-        for ad in get_all(f"{new_set}/ads", {"fields": "id,name,creative{id}"}):
-            step = f"read creative {ad['id']}"
-            cr = call("GET", ad["creative"]["id"], {"fields": "name,object_story_spec,product_set_id,asset_feed_spec,degrees_of_freedom_spec,contextual_multi_ads,url_tags"})
+        for sad in src_ads:
+            step = f"read creative {sad['id']}"
+            cr = call("GET", sad["creative"]["id"], {"fields": "name,object_story_spec,product_set_id,asset_feed_spec,degrees_of_freedom_spec,contextual_multi_ads,url_tags"})
             cp = {"name": (a.get("creative_name") or cr.get("name", "LP"))[:90],
                   "object_story_spec": json.dumps(cr["object_story_spec"]), "product_set_id": ps}
             if cr.get("asset_feed_spec"):
@@ -372,12 +377,15 @@ def lp_duplicate(a, cents):
                 cp["contextual_multi_ads"] = json.dumps(cr["contextual_multi_ads"])
             if cr.get("url_tags"):
                 cp["url_tags"] = cr["url_tags"]
-            step = f"creative {ad['id']}"
+            step = f"creative {sad['id']}"
             new_cr = call("POST", f"act_{ACCOUNT}/adcreatives", cp)["id"]
-            step = f"swap {ad['id']}"
-            call("POST", ad["id"], {"creative": json.dumps({"creative_id": new_cr}),
-                                    "name": a.get("ad_name", ad["name"]), "status": "ACTIVE"})
-            out["ads"].append({"ad": ad["id"], "creative": new_cr, "old_product_set": cr.get("product_set_id")})
+            tracking = [t for t in sad.get("tracking_specs", []) if "post" not in t and "post.wall" not in t]
+            step = f"ad {sad['id']}"
+            ad = call("POST", f"act_{ACCOUNT}/ads", {
+                "name": a.get("ad_name", sad["name"]), "adset_id": new_set,
+                "creative": json.dumps({"creative_id": new_cr}), "status": "ACTIVE",
+                "tracking_specs": json.dumps(tracking)})["id"]
+            out["ads"].append({"ad": ad, "creative": new_cr, "old_product_set": cr.get("product_set_id")})
         if not out["ads"]:
             raise RuntimeError("copy has no ads")
         step = "budget new"
