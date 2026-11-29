@@ -4967,5 +4967,79 @@
   "day": "2026-11-29",
   "result": "error",
   "reason": "{\"adset\": \"120253676530730723\", \"ads\": [], \"error_after_copy\": \"ad 120253345882780723: Invalid parameter | 1990065 | \\u0644\\u0627 \\u064a\\u0645\\u0643\\u0646 \\u0627\\u0633\\u062a\\u062e\\u062f\\u0627\\u0645 \\u0645\\u0639\\u0631\\u0641 \\u0645\\u062c\\u0645\\u0648\\u0639\\u0629 \\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u062f\\u0648\\u0646 \\u0645\\u0648\\u0627\\u0635\\u0641\\u0627\\u062a \\u0627\\u0644\\u0642\\u0627\\u0644\\u0628 | \\u064a\\u0631\\u062c\\u0649 \\u0625\\u0632\\u0627\\u0644\\u0629 \\u0645\\u0639\\u0631\\u0641 \\u0645\\u062c\\u0645\\u0648\\u0639\\u0629 \\u0627\\u0644\\u0645\\u0646\\u062a\\u062c\\u0627\\u062a \\u0645\\u0646 \\u062a\\u0635\\u0645\\u06"
+ },
+ {
+  "id": "2026-11-29-lp-cut-source",
+  "op": "set_budget",
+  "target": "120252218976630723",
+  "why": "owner «نفذ»: LAST PIECES original 48→33$",
+  "at": "2026-11-29T11:18+03:00",
+  "day": "2026-11-29",
+  "name": "DENIZ | LAST PIECES | CHAT",
+  "old_usd": 48.0,
+  "new_usd": 33.0,
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-lp-activate-unseen",
+  "op": "activate",
+  "target": "120253676530730723",
+  "why": "owner «نفذ»: LAST PIECES UNSEEN 15$",
+  "at": "2026-11-29T11:18+03:00",
+  "day": "2026-11-29",
+  "name": "DENIZ | LAST PIECES | UNSEEN",
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-lp-check-ad",
+  "op": "raw",
+  "target": "120253676540500723",
+  "why": "read-only: verify UNSEEN ad",
+  "at": "2026-11-29T11:18+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "id": "120253676540500723",
+   "name": "CAROUSEL UNSEEN",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE",
+   "creative": {
+    "id": "978468148355776",
+    "product_set_id": "1127081566859636"
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-lp-check-sets",
+  "op": "raw",
+  "target": "120252218976640723/adsets",
+  "why": "read-only: verify budgets",
+  "at": "2026-11-29T11:18+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "data": [
+    {
+     "id": "120253676530730723",
+     "name": "DENIZ | LAST PIECES | UNSEEN",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE",
+     "daily_budget": "1500"
+    },
+    {
+     "id": "120252218976630723",
+     "name": "DENIZ | LAST PIECES | CHAT",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE",
+     "daily_budget": "3300"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVGh1amZAjdUt6eWRPRnVvTDBBUWd3bU4xUE9rdVoyM2hEb3NpakNuZA2VGN1JsdXpaOUF3M0ZA2VDJja0pXTDJYekJTM0xPLXp5ejUzM28tVFRSSGMyZAlRB",
+     "after": "QVFIVFVJeFFGU19FV2haX0x2YTlWb3VUUkhWYXloZAXhJV0tJUTMyV1lkYnJ1YVlEV3p2OEZAZAUl8yaEFLY2l0ek1sRjZA6THAyUG9GcUhkS0x5Vlo5dzRXS3NB"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
