@@ -152,6 +152,7 @@ def inspect(ad_id):
 
 
 PAGE_ID = "115435042437123"
+LP_CATALOG = "1416863337009116"   # DENIZ | قطعة أخيرة
 _page_token = None
 
 
@@ -412,6 +413,18 @@ def run_action(a, log, cents, today):
             BASE = old
     if op == "inspect_set":
         return inspect_set(target)
+    if op == "create_product_set":
+        # only the LAST PIECES catalog; never edits products or prices
+        if target != LP_CATALOG:
+            raise Reject("product sets only in the LAST PIECES catalog")
+        name = a["name"]
+        for ps in get_all(f"{target}/product_sets", {"fields": "id,name"}):
+            if ps.get("name") == name:
+                raise Reject(f"product set already exists: {ps['id']}")
+        r = call("POST", f"{target}/product_sets", {"name": name, "filter": json.dumps(a["filter"])})
+        time.sleep(20)
+        info = call("GET", r["id"], {"fields": "id,name,product_count,filter"})
+        return {"product_set": info}
     if op == "find_posts":
         return {"posts": find_posts(target)}
     if op not in ("pause", "activate", "set_budget") or not target:

@@ -860,6 +860,27 @@
    "target": "1416863337009116",
    "fields": "id,name,product_count",
    "why": "read-only: catalog access with new token"
+  },
+  {
+   "id": "2026-11-29-lp-productset",
+   "op": "create_product_set",
+   "target": "1416863337009116",
+   "name": "LAST PIECES | UNSEEN",
+   "filter": {
+    "and": [
+     {
+      "custom_label_1": {
+       "eq": "UNSEEN"
+      }
+     },
+     {
+      "availability": {
+       "eq": "in stock"
+      }
+     }
+    ]
+   },
+   "why": "owner-approved LAST PIECES plan (26 Nov): UNSEEN + in stock"
   }
  ]
 }
