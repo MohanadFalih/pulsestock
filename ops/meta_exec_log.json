@@ -4316,5 +4316,177 @@
    "name": "pulsestock-exec"
   },
   "result": "done"
+ },
+ {
+  "id": "2026-11-29-cat-catalog2",
+  "op": "raw",
+  "target": "1416863337009116",
+  "why": "read-only: LAST PIECES checks",
+  "at": "2026-11-29T10:30+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "id": "1416863337009116",
+   "name": "DENIZ | قطعة أخيرة",
+   "product_count": 1920,
+   "product_sets": {
+    "data": [
+     {
+      "id": "1558331459665173",
+      "name": "قطعة أخيرة | متوفر",
+      "filter": "{\"availability\":{\"eq\":\"in stock\"}}",
+      "product_count": 816
+     },
+     {
+      "id": "4018727171762736",
+      "name": "All Products",
+      "product_count": 1920
+     }
+    ],
+    "paging": {
+     "cursors": {
+      "before": "QVFIVERwVGs5eHJ5bjNtc213eWlZATWN0VFI0TW0zdEttYWxMeTAyVzE5T2R6a1U4QWplNG1BeTZA0Ynpsd1FQRFB0RWhRb1dVLVUycGdLcWx5OTl6WUVpOGp3",
+      "after": "QVFIVFFPLTVzOXpCOXZATcmFUU25ZANHlZAVGpLWnFFU0FRMm1vbHBCQnlnTlFMRHVZANTA4LUtXRkwxTnZAyektoS08tODd1bk43Q3plN3JqR25pU3F1dm5qdzRR"
+     }
+    }
+   },
+   "product_feeds": {
+    "data": [
+     {
+      "id": "1324012259646564",
+      "name": "New data feed for DENIZ | قطعة أخيرة",
+      "latest_upload": {
+       "id": "1406077864773336",
+       "start_time": "2026-11-29T06:50:47+0000",
+       "end_time": "2026-11-29T07:01:21+0000",
+       "num_detected_items": 1922,
+       "num_persisted_items": 1920
+      },
+      "schedule": {
+       "id": "1613674453880267",
+       "interval": "HOURLY",
+       "url": "https://docs.google.com/spreadsheets/d/1EaE2karm7nAJ5YoNPuBQdWND1t5fSufRlnoyFukZt5g/edit?gid=0#gid=0",
+       "minute": 0,
+       "hour": 17,
+       "timezone": "Asia/Baghdad",
+       "interval_count": 1
+      }
+     }
+    ],
+    "paging": {
+     "cursors": {
+      "before": "QVFIVHQ4NDVCa3BINzA2OFBxLTJ0UU8zcHo3S0czS3lDbGllS2tLMWhRN0ppV0VKZADVIQWxBVHc2eUs1TmY3ak1PbmRWT0lUMVJnczZA4THZAOalZAwRl94U3Rn",
+      "after": "QVFIVHQ4NDVCa3BINzA2OFBxLTJ0UU8zcHo3S0czS3lDbGllS2tLMWhRN0ppV0VKZADVIQWxBVHc2eUs1TmY3ak1PbmRWT0lUMVJnczZA4THZAOalZAwRl94U3Rn"
+     }
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-cat-unseen2",
+  "op": "raw",
+  "target": "1416863337009116/products",
+  "why": "read-only: LAST PIECES checks",
+  "at": "2026-11-29T10:30+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "data": [
+    {
+     "id": "28920830570952573",
+     "availability": "in stock",
+     "retailer_id": "D-2009SIYAHCLR",
+     "custom_label_1": "UNSEEN"
+    },
+    {
+     "id": "29198692769781857",
+     "availability": "in stock",
+     "retailer_id": "D-2026LACICLR",
+     "custom_label_1": "UNSEEN"
+    },
+    {
+     "id": "29351895054448383",
+     "availability": "in stock",
+     "retailer_id": "D-2009MAVICLR",
+     "custom_label_1": "UNSEEN"
+    },
+    {
+     "id": "29393016193651893",
+     "availability": "in stock",
+     "retailer_id": "D-2026ANTRASITCLR",
+     "custom_label_1": "UNSEEN"
+    },
+    {
+     "id": "29521107184180558",
+     "availability": "in stock",
+     "retailer_id": "D-2009TABACLR",
+     "custom_label_1": "UNSEEN"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "eyJvZAmZAzZAXQiOjAsInBhZA2VfY3Vyc29yIjoiNDYxMTU2MTg5MzgyMjM5ODQxNDoyOTUyMTEwNzE4NDE4MDU1OCJ9",
+     "after": "eyJvZAmZAzZAXQiOjQsInBhZA2VfY3Vyc29yIjoiNDYxMTU2MTg5MzgyMjM5ODQxNDoyOTUyMTEwNzE4NDE4MDU1OCJ9"
+    },
+    "next": "https://graph.facebook.com/v24.0/1416863337009116/products?filter=%7B%22custom_label_1%22%3A+%7B%22eq%22%3A+%22UNSEEN%22%7D%7D&limit=5&summary=true&fields=id%2Cretailer_id%2Ccustom_label_1%2Cavailability&access_token=EAAZABHQgEsHwBTFrlV568K8SRqHDoyr4LkYMWdwrCZCib7IfwQaMuD9ZA1bu51iGjJUAj9YqvbX27TdEg40KZCmMXatcRJELP8Ov9F8zZArnjrIRtVawHQRZBwrrL21LesfJf9fF9DcE1SnJptZAvZAsWTjB0p35Op1aBXGLRAXGqcNNOBe07io3uHGGsT4ZAFAZDZD&after=eyJvZAmZAzZAXQiOjQsInBhZA2VfY3Vyc29yIjoiNDYxMTU2MTg5MzgyMjM5ODQxNDoyOTUyMTEwNzE4NDE4MDU1OCJ9",
+    "previous": "https://graph.facebook.com/v24.0/1416863337009116/products?filter=%7B%22custom_label_1%22%3A+%7B%22eq%22%3A+%22UNSEEN%22%7D%7D&limit=5&summary=true&fields=id%2Cretailer_id%2Ccustom_label_1%2Cavailability&access_token=EAAZABHQgEsHwBTFrlV568K8SRqHDoyr4LkYMWdwrCZCib7IfwQaMuD9ZA1bu51iGjJUAj9YqvbX27TdEg40KZCmMXatcRJELP8Ov9F8zZArnjrIRtVawHQRZBwrrL21LesfJf9fF9DcE1SnJptZAvZAsWTjB0p35Op1aBXGLRAXGqcNNOBe07io3uHGGsT4ZAFAZDZD&before=eyJvZAmZAzZAXQiOjAsInBhZA2VfY3Vyc29yIjoiNDYxMTU2MTg5MzgyMjM5ODQxNDoyOTUyMTEwNzE4NDE4MDU1OCJ9"
+   },
+   "summary": {
+    "total_count": 637
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-11-29-cat-sample2",
+  "op": "raw",
+  "target": "1416863337009116/products",
+  "why": "read-only: LAST PIECES checks",
+  "at": "2026-11-29T10:30+03:00",
+  "day": "2026-11-29",
+  "raw": {
+   "data": [
+    {
+     "id": "28920830570952573",
+     "availability": "in stock",
+     "retailer_id": "D-2009SIYAHCLR",
+     "custom_label_0": "اعادة بيع",
+     "custom_label_1": "UNSEEN"
+    },
+    {
+     "id": "29073887545538288",
+     "availability": "out of stock",
+     "retailer_id": "D-2009TABAS-M-L",
+     "custom_label_0": "قطعة اخيرة"
+    },
+    {
+     "id": "29198692769781857",
+     "availability": "in stock",
+     "retailer_id": "D-2026LACICLR",
+     "custom_label_0": "اعادة بيع",
+     "custom_label_1": "UNSEEN"
+    },
+    {
+     "id": "29244496045238727",
+     "availability": "out of stock",
+     "retailer_id": "D-2009SIYAHS-M-L",
+     "custom_label_0": "قطعة اخيرة"
+    },
+    {
+     "id": "29266235339648081",
+     "availability": "out of stock",
+     "retailer_id": "D-2009MAVIS-M-L",
+     "custom_label_0": "قطعة اخيرة"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "eyJvZAmZAzZAXQiOjAsInBhZA2VfY3Vyc29yIjoiNDYxMTU2MTg5MzgyMjM5ODQxNDoyOTI2NjIzNTMzOTY0ODA4MSJ9",
+     "after": "eyJvZAmZAzZAXQiOjQsInBhZA2VfY3Vyc29yIjoiNDYxMTU2MTg5MzgyMjM5ODQxNDoyOTI2NjIzNTMzOTY0ODA4MSJ9"
+    },
+    "next": "https://graph.facebook.com/v24.0/1416863337009116/products?limit=5&fields=id%2Cretailer_id%2Ccustom_label_0%2Ccustom_label_1%2Cavailability&access_token=EAAZABHQgEsHwBTFrlV568K8SRqHDoyr4LkYMWdwrCZCib7IfwQaMuD9ZA1bu51iGjJUAj9YqvbX27TdEg40KZCmMXatcRJELP8Ov9F8zZArnjrIRtVawHQRZBwrrL21LesfJf9fF9DcE1SnJptZAvZAsWTjB0p35Op1aBXGLRAXGqcNNOBe07io3uHGGsT4ZAFAZDZD&after=eyJvZAmZAzZAXQiOjQsInBhZA2VfY3Vyc29yIjoiNDYxMTU2MTg5MzgyMjM5ODQxNDoyOTI2NjIzNTMzOTY0ODA4MSJ9",
+    "previous": "https://graph.facebook.com/v24.0/1416863337009116/products?limit=5&fields=id%2Cretailer_id%2Ccustom_label_0%2Ccustom_label_1%2Cavailability&access_token=EAAZABHQgEsHwBTFrlV568K8SRqHDoyr4LkYMWdwrCZCib7IfwQaMuD9ZA1bu51iGjJUAj9YqvbX27TdEg40KZCmMXatcRJELP8Ov9F8zZArnjrIRtVawHQRZBwrrL21LesfJf9fF9DcE1SnJptZAvZAsWTjB0p35Op1aBXGLRAXGqcNNOBe07io3uHGGsT4ZAFAZDZD&before=eyJvZAmZAzZAXQiOjAsInBhZA2VfY3Vyc29yIjoiNDYxMTU2MTg5MzgyMjM5ODQxNDoyOTI2NjIzNTMzOTY0ODA4MSJ9"
+   }
+  },
+  "result": "done"
  }
 ]
