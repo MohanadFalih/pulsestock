@@ -1282,6 +1282,39 @@
    "target": "120253615384980723",
    "fields": "id,name,effective_status",
    "why": "read-only: confirm status"
+  },
+  {
+   "id": "2026-11-30-insp-H-1976",
+   "op": "raw",
+   "target": "120253615276840723",
+   "fields": "id,adset{id,name,daily_budget},creative{object_story_id,effective_object_story_id}",
+   "why": "read-only: before raise / second set"
+  },
+  {
+   "id": "2026-11-30-insp-H-1962",
+   "op": "raw",
+   "target": "120253597553130723",
+   "fields": "id,adset{id,name,daily_budget},creative{object_story_id,effective_object_story_id}",
+   "why": "read-only: before raise / second set"
+  },
+  {
+   "id": "2026-11-30-insp-L-3317",
+   "op": "raw",
+   "target": "120253655760610723",
+   "fields": "id,adset{id,name,daily_budget},creative{object_story_id,effective_object_story_id}",
+   "why": "read-only: before raise / second set"
+  },
+  {
+   "id": "2026-11-30-posts-H-1976",
+   "op": "find_posts",
+   "target": "H-1976",
+   "why": "read-only: other video for second SCALE set"
+  },
+  {
+   "id": "2026-11-30-posts-H-1962",
+   "op": "find_posts",
+   "target": "H-1962",
+   "why": "read-only: other video for second SCALE set"
   }
  ]
 }

@@ -44,7 +44,17 @@ BASE = f"https://graph.facebook.com/{API_VERSION}"
 TOKEN = os.environ.get("META_WRITE_TOKEN", "").strip()
 ACCOUNT = os.environ.get("META_AD_ACCOUNT_ID", "").strip().replace("act_", "")
 ENABLED = os.environ.get("META_EXEC_ENABLED", "").strip().lower() == "true"
-CEILING_USD = float(os.environ.get("META_EXEC_CEILING", "650"))
+def _ceiling():
+    # rulebook rule 12 (30 Nov): the ceiling is a ladder step kept in ops/limits.json,
+    # raised 20% each Sunday when the week's cost per Turkey order <= 11$. No upper limit.
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "ops", "limits.json")) as f:
+            return float(json.load(f)["ceiling_usd"])
+    except Exception:
+        return float(os.environ.get("META_EXEC_CEILING", "650"))
+
+
+CEILING_USD = _ceiling()
 MAX_RAISE = 0.20
 BAGHDAD = dt.timezone(dt.timedelta(hours=3))
 
