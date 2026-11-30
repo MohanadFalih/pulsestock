@@ -11,12 +11,13 @@ ch=C.defaultdict(list)
 for m in sorted(msgs,key=lambda m:m["date"]):
     for f,a,b in by.get(m["id"],[]): ch[(m["res_id"],m["record_name"])].append((m["date"][5:16],m["author_id"][1] if m["author_id"] else "",f,a,b))
 ids=[k[0] for k in ch]
-T={t["id"]:t for t in o.kw("product.template","read",[ids],{"fields":["list_price","deniz_oneprice_on","liq_discount_on","liq_base_price"]})} if ids else {}
+T={t["id"]:t for t in o.kw("product.template","read",[ids],{"fields":["name","list_price","deniz_oneprice_on","liq_discount_on","liq_base_price","qty_available","purchase_ok"]})} if ids else {}
 L=C.defaultdict(list)
 for it in o.kw("deniz.liquidation.item","search_read",[[["product_tmpl_id","in",ids],["state","=","live"]]],{"fields":["product_tmpl_id","sale_price","old_price"]}): L[it["product_tmpl_id"][0]].append((it["sale_price"],it["old_price"]))
 for (tid,name),xs in ch.items():
     sp=[x for x in xs if x[2].startswith("Sales")]
     if not sp: continue
     t=T.get(tid,{})
-    print("CH",str(name or tid).strip()[:24],"|",[(x[0],x[1].split()[0],int(x[3]),int(x[4])) for x in sp],"| now",t.get("list_price"),"base",t.get("liq_base_price"),"| ads",L.get(tid))
+    import json
+    print("CJ\t"+json.dumps({"tid":tid,"name":t.get("name"),"edits":[(x[0],x[1],int(x[3]),int(x[4])) for x in sp],"now":t.get("list_price"),"base":t.get("liq_base_price"),"oneprice":t.get("deniz_oneprice_on"),"qty":t.get("qty_available"),"buy":t.get("purchase_ok"),"ads":L.get(tid)},ensure_ascii=False))
 print("TOTAL price-changed models",sum(1 for xs in ch.values() if any(x[2].startswith("Sales") for x in xs)),"cost-changed",sum(1 for xs in ch.values() if any(x[2]=="Cost" for x in xs)))
