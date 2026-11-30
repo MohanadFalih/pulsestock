@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-30T14:04:10.542517+00:00",
+ "syncedAt": "2026-11-30T14:33:57.268429+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -4246,17 +4246,17 @@
    "stage": "selling",
    "odooCreatedDate": "2026-11-19",
    "firstOrderDate": "2026-11-20",
-   "lastOrderDate": "2026-11-29",
-   "orders": 36,
-   "units": 38,
-   "revenue": 3040000,
+   "lastOrderDate": "2026-11-30",
+   "orders": 37,
+   "units": 39,
+   "revenue": 3120000,
    "delivered": 20,
    "returned": 2,
    "unitsBoughtFromSupplier": 37,
    "returnedStock": 3,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 2.71,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 2.86,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 224,
     "lastChecked": "2026-11-29T18:56:29Z",
@@ -45840,7 +45840,7 @@
    "daysSinceLastOrder": 9,
    "supplierStock": {
     "qty": null,
-    "lastChecked": "2026-11-30T13:34:38Z",
+    "lastChecked": "2026-11-30T14:04:48Z",
     "source": "api",
     "status": "not_found",
     "variants": []
@@ -47461,6 +47461,11 @@
      6,
      6,
      480000
+    ],
+    "2026-11-30": [
+     1,
+     1,
+     80000
     ]
    },
    "7626": {
@@ -63863,10 +63868,31 @@
    "2026-11-27": 46,
    "2026-11-28": 42,
    "2026-11-29": 56,
-   "2026-11-30": 28
+   "2026-11-30": 29
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35626",
+   "d": "2026-11-30",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1978",
+     "pid": 735442,
+     "qty": 1,
+     "price": 80000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 52"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S35625",
    "d": "2026-11-30",
