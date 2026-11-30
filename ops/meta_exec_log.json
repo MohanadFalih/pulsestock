@@ -5866,5 +5866,31 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-11-30-cat-K-6699",
+  "op": "product_set_exclude",
+  "target": "1699959081830476",
+  "why": "rule 9: K-6699 catalog spend 7d 34.4$, cost/pc ∞ > BE 18.9$",
+  "at": "2026-11-30T14:44+03:00",
+  "day": "2026-11-30",
+  "set": "ADS | TURKEY ACTIVE",
+  "how": "removed from include list",
+  "product_count_before": 640,
+  "product_count_after": 632,
+  "result": "done"
+ },
+ {
+  "id": "2026-11-30-cat-M-24063",
+  "op": "product_set_exclude",
+  "target": "1547043557182218",
+  "why": "rule 9: M-24063 SELVIM catalog spend 7d 20.2$, 0 Turkey pieces",
+  "at": "2026-11-30T14:44+03:00",
+  "day": "2026-11-30",
+  "set": "ADS | SELVIM NEW",
+  "how": "added name not-contains",
+  "product_count_before": 3036,
+  "product_count_after": 3036,
+  "result": "done"
  }
 ]
