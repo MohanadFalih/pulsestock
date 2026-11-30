@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-30T13:34:16.154392+00:00",
+ "syncedAt": "2026-11-30T14:04:10.542517+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -6238,20 +6238,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-11-15",
    "firstOrderDate": "2026-11-16",
-   "lastOrderDate": "2026-11-29",
-   "orders": 10,
-   "units": 10,
-   "revenue": 810000,
+   "lastOrderDate": "2026-11-30",
+   "orders": 11,
+   "units": 11,
+   "revenue": 891000,
    "delivered": 5,
    "returned": 0,
-   "unitsBoughtFromSupplier": 10,
+   "unitsBoughtFromSupplier": 11,
    "returnedStock": 2,
    "unitPrice": 81000.0,
-   "orderVelocity7d": 0.86,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.0,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 66,
-    "lastChecked": "2026-11-29T13:34:28Z",
+    "qty": 63,
+    "lastChecked": "2026-11-30T13:56:54Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -6276,13 +6276,13 @@
      {
       "color": "نيلي / Laci",
       "size": "48",
-      "qty": 4,
+      "qty": 3,
       "product_id": 734405
      },
      {
       "color": "نيلي / Laci",
       "size": "50",
-      "qty": 2,
+      "qty": 1,
       "product_id": 734406
      },
      {
@@ -6312,7 +6312,7 @@
      {
       "color": "أسود / Siyah",
       "size": "50",
-      "qty": 3,
+      "qty": 2,
       "product_id": 734411
      },
      {
@@ -45840,7 +45840,7 @@
    "daysSinceLastOrder": 9,
    "supplierStock": {
     "qty": null,
-    "lastChecked": "2026-11-30T13:03:21Z",
+    "lastChecked": "2026-11-30T13:34:38Z",
     "source": "api",
     "status": "not_found",
     "variants": []
@@ -47855,6 +47855,11 @@
      2,
      2,
      162000
+    ],
+    "2026-11-30": [
+     1,
+     1,
+     81000
     ]
    },
    "7586": {
@@ -63858,10 +63863,31 @@
    "2026-11-27": 46,
    "2026-11-28": 42,
    "2026-11-29": 56,
-   "2026-11-30": 27
+   "2026-11-30": 28
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35625",
+   "d": "2026-11-30",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1974",
+     "pid": 734415,
+     "qty": 1,
+     "price": 81000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 48"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S35624",
    "d": "2026-11-30",
@@ -69320,6 +69346,7 @@
      "var": "قهوائي / Kahve, 44"
     }
    ],
+   "pd": "2026-11-30",
    "src": "Facebook",
    "ful": "محمود"
   },
