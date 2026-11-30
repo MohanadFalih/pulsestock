@@ -23,6 +23,7 @@ import type { OpsOrder, OpsProduct, OpsStockItem } from "@/data/opsData";
 import type { ProfitPayload } from "@/data/profitData";
 import { modelOf } from "@/data/experimentEngine";
 import { adsRate } from "@/data/profitEngine";
+import { fetchData } from "@/data/dataSource";
 
 export const LAB = {
   /** Price cut, IQD (one step, same for every model). */
@@ -100,7 +101,7 @@ export function usePriceLabConfig(): LabConfig | null | undefined {
     let alive = true;
     void (async () => {
       try {
-        const res = await fetch(`${CONFIG_URL}?t=${Date.now()}`, { cache: "no-store" });
+        const res = await fetchData(`${CONFIG_URL}?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) throw new Error(String(res.status));
         const raw = (await res.json()) as { models?: unknown };
         const models = Array.isArray(raw.models) ? (raw.models as LabEntry[]) : [];

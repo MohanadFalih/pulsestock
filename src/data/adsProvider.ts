@@ -20,6 +20,7 @@
  */
 
 import type { Product } from "@/data/products";
+import { fetchData } from "@/data/dataSource";
 
 /** Serverless Meta ads endpoint (stable alias tracking latest main deploy). */
 export const ADS_API_URL =
@@ -466,7 +467,7 @@ async function fetchJson(url: string): Promise<Raw> {
   const timer = window.setTimeout(() => ctrl.abort(), FETCH_TIMEOUT_MS);
   let res: Response;
   try {
-    res = await fetch(url, { signal: ctrl.signal, cache: "no-store" });
+    res = await fetchData(url, { signal: ctrl.signal, cache: "no-store" });
   } finally {
     window.clearTimeout(timer);
   }

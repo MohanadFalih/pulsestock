@@ -39,6 +39,7 @@ import {
   subscribeWindowChange,
 } from "@/data/windowStore";
 import { setCurrency } from "@/lib/money";
+import { fetchData } from "@/data/dataSource";
 
 const LIVE_URL = "/data/live.json";
 const FETCH_TIMEOUT_MS = 8000;
@@ -241,7 +242,7 @@ export async function loadLiveData(preset?: AdsPreset): Promise<boolean> {
     const timer = window.setTimeout(() => ctrl.abort(), FETCH_TIMEOUT_MS);
     let res: Response;
     try {
-      res = await fetch(`${LIVE_URL}?t=${Date.now()}`, {
+      res = await fetchData(`${LIVE_URL}?t=${Date.now()}`, {
         signal: ctrl.signal,
         cache: "no-store",
       });
