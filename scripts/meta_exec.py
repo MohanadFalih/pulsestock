@@ -163,6 +163,7 @@ def inspect(ad_id):
 
 PAGE_ID = "115435042437123"
 LP_CATALOG = "1416863337009116"   # DENIZ | قطعة أخيرة
+MAIN_CATALOG = "1629907048347042"  # Deniz Moda - دنيز مودا (TURKEY ACTIVE, SELVIM)
 _page_token = None
 
 
@@ -484,7 +485,7 @@ def raised_today(log, target, today):
 
 
 WRITE_OPS = {"pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
-             "keep_best", "create_product_set", "lp_duplicate"}
+             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude"}
 
 
 def run_action(a, log, cents, today):
@@ -516,6 +517,28 @@ def run_action(a, log, cents, today):
             BASE = old
     if op == "inspect_set":
         return inspect_set(target)
+    if op == "product_set_exclude":
+        # rule 9: take one model out of a catalog ad product set; never touches products or prices
+        info = call("GET", target, {"fields": "id,name,filter,product_count,product_catalog{id}"})
+        if info.get("product_catalog", {}).get("id") not in (MAIN_CATALOG, LP_CATALOG):
+            raise Reject("product set not in an allowed catalog")
+        code = a["code"].strip()
+        flt = json.loads(info["filter"])
+        before = info.get("product_count")
+        removed = False
+        for part in flt.get("and", []):
+            if "or" in part:
+                keep = [c for c in part["or"]
+                        if (c.get("name", {}).get("i_contains", "").strip() != code)]
+                removed = removed or len(keep) != len(part["or"])
+                part["or"] = keep
+        if not removed:
+            flt.setdefault("and", []).append({"name": {"i_not_contains": code}})
+        call("POST", target, {"filter": json.dumps(flt, ensure_ascii=False)})
+        time.sleep(15)
+        after = call("GET", target, {"fields": "product_count"}).get("product_count")
+        return {"set": info["name"], "how": "removed from include list" if removed else "added name not-contains",
+                "product_count_before": before, "product_count_after": after}
     if op == "lp_duplicate":
         return lp_duplicate(a, cents)
     if op == "create_product_set":
