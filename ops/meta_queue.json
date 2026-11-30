@@ -1448,6 +1448,61 @@
     "time_increment": "1"
    },
    "why": "read-only: UNSEEN daily delivery"
+  },
+  {
+   "id": "2026-11-30-n-cat-K-6662",
+   "op": "product_set_exclude",
+   "target": "1699959081830476",
+   "code": "K-6662",
+   "rule": "9",
+   "why": "rule 9: K-6662 catalog spend 12.4$, cost/pc ∞ > BE 12.3$"
+  },
+  {
+   "id": "2026-11-30-n-cat-K-6688",
+   "op": "product_set_exclude",
+   "target": "1699959081830476",
+   "code": "K-6688",
+   "rule": "9",
+   "why": "rule 9: K-6688 catalog spend 6.1$, cost/pc ∞ > BE 5.8$"
+  },
+  {
+   "id": "2026-11-30-n-lp-ins",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions,reach",
+   "params": {
+    "level": "adset",
+    "date_preset": "today"
+   },
+   "why": "read-only: LP delivery today"
+  },
+  {
+   "id": "2026-11-30-n-selvim-set",
+   "op": "raw",
+   "target": "1547043557182218",
+   "fields": "product_count,filter",
+   "why": "read-only: verify M-24063 exclusion"
+  },
+  {
+   "id": "2026-11-30-n-m24063",
+   "op": "raw",
+   "target": "1629907048347042/products",
+   "fields": "id,name,retailer_id,brand,review_status",
+   "params": {
+    "filter": "{\"retailer_id\": {\"i_contains\": \"24063\"}}",
+    "limit": "5"
+   },
+   "why": "read-only: M-24063 product names"
+  },
+  {
+   "id": "2026-11-30-n-unseen-rev",
+   "op": "raw",
+   "target": "1127081566859636/products",
+   "fields": "id,retailer_id,review_status,availability",
+   "params": {
+    "limit": "25"
+   },
+   "why": "read-only: UNSEEN product review status"
   }
  ]
 }
