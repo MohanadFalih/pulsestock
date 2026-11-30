@@ -1423,6 +1423,20 @@
     "date_preset": "yesterday"
    },
    "why": "read-only: LP delivery yesterday"
+  },
+  {
+   "id": "2026-11-30-unseen-set",
+   "op": "raw",
+   "target": "120253676530730723",
+   "fields": "id,name,status,effective_status,daily_budget,learning_stage_info,issues_info",
+   "why": "read-only: UNSEEN not delivering today?"
+  },
+  {
+   "id": "2026-11-30-unseen-ad",
+   "op": "raw",
+   "target": "120253676540500723",
+   "fields": "id,name,status,effective_status,ad_review_feedback,issues_info",
+   "why": "read-only"
   }
  ]
 }
