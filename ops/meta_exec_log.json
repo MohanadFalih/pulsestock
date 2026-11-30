@@ -6368,5 +6368,261 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-11-30-n-cat-K-6662",
+  "op": "product_set_exclude",
+  "target": "1699959081830476",
+  "why": "rule 9: K-6662 catalog spend 12.4$, cost/pc ∞ > BE 12.3$",
+  "at": "2026-11-30T21:02+03:00",
+  "day": "2026-11-30",
+  "set": "ADS | TURKEY ACTIVE",
+  "how": "removed from include list",
+  "product_count_before": 632,
+  "product_count_after": 632,
+  "result": "done"
+ },
+ {
+  "id": "2026-11-30-n-cat-K-6688",
+  "op": "product_set_exclude",
+  "target": "1699959081830476",
+  "why": "rule 9: K-6688 catalog spend 6.1$, cost/pc ∞ > BE 5.8$",
+  "at": "2026-11-30T21:02+03:00",
+  "day": "2026-11-30",
+  "set": "ADS | TURKEY ACTIVE",
+  "how": "removed from include list",
+  "product_count_before": 617,
+  "product_count_after": 632,
+  "result": "done"
+ },
+ {
+  "id": "2026-11-30-n-lp-ins",
+  "op": "raw",
+  "target": "120252218976640723/insights",
+  "why": "read-only: LP delivery today",
+  "at": "2026-11-30T21:02+03:00",
+  "day": "2026-11-30",
+  "raw": {
+   "data": [
+    {
+     "adset_name": "DENIZ | LAST PIECES | CHAT",
+     "spend": "28.83",
+     "impressions": "23789",
+     "reach": "17997",
+     "date_start": "2026-11-30",
+     "date_stop": "2026-11-30"
+    },
+    {
+     "adset_name": "DENIZ | LAST PIECES | UNSEEN",
+     "spend": "13.14",
+     "impressions": "9671",
+     "reach": "7397",
+     "date_start": "2026-11-30",
+     "date_stop": "2026-11-30"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "MAZDZD",
+     "after": "MQZDZD"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-11-30-n-selvim-set",
+  "op": "raw",
+  "target": "1547043557182218",
+  "why": "read-only: verify M-24063 exclusion",
+  "at": "2026-11-30T21:02+03:00",
+  "day": "2026-11-30",
+  "raw": {
+   "id": "1547043557182218",
+   "filter": "{\"and\":[{\"brand\":{\"eq\":\"modaselvim\"}},{\"name\":{\"i_not_contains\":\"M-4043HBSK1217\"}},{\"name\":{\"i_not_contains\":\"M-2991SL432\"}},{\"name\":{\"i_not_contains\":\"M-24063UKB139\"}}]}",
+   "product_count": 2996
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-11-30-n-m24063",
+  "op": "raw",
+  "target": "1629907048347042/products",
+  "why": "read-only: M-24063 product names",
+  "at": "2026-11-30T21:02+03:00",
+  "day": "2026-11-30",
+  "raw": {
+   "data": []
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-11-30-n-unseen-rev",
+  "op": "raw",
+  "target": "1127081566859636/products",
+  "why": "read-only: UNSEEN product review status",
+  "at": "2026-11-30T21:02+03:00",
+  "day": "2026-11-30",
+  "raw": {
+   "data": [
+    {
+     "id": "29562435706712255",
+     "retailer_id": "B-2097ANTRASITCLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28920830570952573",
+     "retailer_id": "D-2009SIYAHCLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "29198692769781857",
+     "retailer_id": "D-2026LACICLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "29351895054448383",
+     "retailer_id": "D-2009MAVICLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "29393016193651893",
+     "retailer_id": "D-2026ANTRASITCLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "29521107184180558",
+     "retailer_id": "D-2009TABACLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "29650158794644372",
+     "retailer_id": "D-2009BEJCLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28784693814533957",
+     "retailer_id": "D-6401LACIVERT4",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "29134122116211350",
+     "retailer_id": "D-6569SIYAH1",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "39472082979104040",
+     "retailer_id": "D-6711LACIVERT3",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "30477758125157528",
+     "retailer_id": "F-1220SIYAHCLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28080886968187731",
+     "retailer_id": "F-7731ANTRASITCLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "27620027841029032",
+     "retailer_id": "H-1484ZUMRUTCLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "27689804437384246",
+     "retailer_id": "H-1851LACICLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "27825667997110233",
+     "retailer_id": "H-1330SIYAHSTD",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "27863898463283183",
+     "retailer_id": "H-1892BEJ44",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "27878959965136480",
+     "retailer_id": "H-1392SIYAH2",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28195456673466893",
+     "retailer_id": "H-1315HAKI1",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28208375698844042",
+     "retailer_id": "H-1023BEJ44",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28271531419192419",
+     "retailer_id": "H-1909SIYAH4",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28293494276993079",
+     "retailer_id": "H-1688LACICLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28353531167617363",
+     "retailer_id": "H-1742SIYAH42",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28405918849068773",
+     "retailer_id": "H-1386SAKS1",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28441455618861919",
+     "retailer_id": "H-1444BEJCLR",
+     "availability": "in stock",
+     "review_status": ""
+    },
+    {
+     "id": "28458224523852133",
+     "retailer_id": "H-1886LACICLR",
+     "availability": "in stock",
+     "review_status": ""
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "eyJvZAmZAzZAXQiOjAsInBhZA2VfY3Vyc29yIjoiNDYxMTU1NjkyODg0MDIwNDIzOToyODQ1ODIyNDUyMzg1MjEzMyJ9",
+     "after": "eyJvZAmZAzZAXQiOjI0LCJwYWdlX2N1cnNvciI6IjQ2MTE1NTY5Mjg4NDAyMDQyMzk6Mjg0NTgyMjQ1MjM4NTIxMzMifQZDZD"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
