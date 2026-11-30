@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-30T20:03:23.455612+00:00",
+ "syncedAt": "2026-11-30T20:33:59.053709+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -294,19 +294,19 @@
    "odooCreatedDate": "2026-11-29",
    "firstOrderDate": "2026-11-30",
    "lastOrderDate": "2026-11-30",
-   "orders": 2,
-   "units": 2,
-   "revenue": 162000,
+   "orders": 3,
+   "units": 3,
+   "revenue": 243000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 2,
+   "unitsBoughtFromSupplier": 3,
    "returnedStock": 0,
    "unitPrice": 81000.0,
-   "orderVelocity7d": 0.29,
+   "orderVelocity7d": 0.43,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 173,
-    "lastChecked": "2026-11-30T18:25:02Z",
+    "qty": 172,
+    "lastChecked": "2026-11-30T20:09:30Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -337,7 +337,7 @@
      {
       "color": "نيلي / Laci",
       "size": "52",
-      "qty": 5,
+      "qty": 4,
       "product_id": 737179
      },
      {
@@ -45952,7 +45952,7 @@
    "daysSinceLastOrder": 9,
    "supplierStock": {
     "qty": null,
-    "lastChecked": "2026-11-30T19:37:09Z",
+    "lastChecked": "2026-11-30T20:08:01Z",
     "source": "api",
     "status": "not_found",
     "variants": []
@@ -46874,9 +46874,9 @@
    },
    "7712": {
     "2026-11-30": [
-     2,
-     2,
-     162000
+     3,
+     3,
+     243000
     ]
    },
    "7705": {
@@ -63701,10 +63701,31 @@
    "2026-11-27": 46,
    "2026-11-28": 42,
    "2026-11-29": 55,
-   "2026-11-30": 47
+   "2026-11-30": 48
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35646",
+   "d": "2026-11-30",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1987",
+     "pid": 737196,
+     "qty": 1,
+     "price": 81000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "عنابي / Murdum, 48"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S35644",
    "d": "2026-11-30",
