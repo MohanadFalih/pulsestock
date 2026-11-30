@@ -1358,6 +1358,16 @@
    "code": "T-8023",
    "rule": "1",
    "why": "rule 1 entry: 4 pcs in 7 days without own ad, stock 103"
+  },
+  {
+   "id": "2026-11-30-cat-sets",
+   "op": "raw",
+   "target": "1629907048347042/product_sets",
+   "fields": "id,name,product_count,filter",
+   "params": {
+    "limit": "50"
+   },
+   "why": "read-only: Turkey/Selvim product sets for rule 9"
   }
  ]
 }
