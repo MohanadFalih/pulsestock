@@ -1437,6 +1437,17 @@
    "target": "120253676540500723",
    "fields": "id,name,status,effective_status,ad_review_feedback,issues_info",
    "why": "read-only"
+  },
+  {
+   "id": "2026-11-30-unseen-ins",
+   "op": "raw",
+   "target": "120253676540500723/insights",
+   "fields": "spend,impressions,date_start",
+   "params": {
+    "date_preset": "last_3d",
+    "time_increment": "1"
+   },
+   "why": "read-only: UNSEEN daily delivery"
   }
  ]
 }
