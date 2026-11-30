@@ -18,5 +18,5 @@ for (tid,name),xs in ch.items():
     sp=[x for x in xs if x[2].startswith("Sales")]
     if not sp: continue
     t=T.get(tid,{})
-    print("CH",name.strip()[:24],"|",[(x[0],x[1].split()[0],int(x[3]),int(x[4])) for x in sp],"| now",t.get("list_price"),"base",t.get("liq_base_price"),"| ads",L.get(tid))
+    print("CH",str(name or tid).strip()[:24],"|",[(x[0],x[1].split()[0],int(x[3]),int(x[4])) for x in sp],"| now",t.get("list_price"),"base",t.get("liq_base_price"),"| ads",L.get(tid))
 print("TOTAL price-changed models",sum(1 for xs in ch.values() if any(x[2].startswith("Sales") for x in xs)),"cost-changed",sum(1 for xs in ch.values() if any(x[2]=="Cost" for x in xs)))
