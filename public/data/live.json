@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-30T07:34:00.990491+00:00",
+ "syncedAt": "2026-11-30T08:02:21.177951+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -4796,9 +4796,9 @@
    "units": 8,
    "revenue": 624000,
    "delivered": 7,
-   "returned": 0,
+   "returned": 1,
    "unitsBoughtFromSupplier": 8,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 78000.0,
    "orderVelocity7d": 0.29,
    "daysSinceLastOrder": 4,
@@ -5370,9 +5370,9 @@
    "units": 16,
    "revenue": 1408000,
    "delivered": 13,
-   "returned": 1,
+   "returned": 2,
    "unitsBoughtFromSupplier": 15,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 88000.0,
    "orderVelocity7d": 0.57,
    "daysSinceLastOrder": 3,
@@ -14353,9 +14353,9 @@
    "units": 180,
    "revenue": 14400000,
    "delivered": 159,
-   "returned": 39,
-   "unitsBoughtFromSupplier": 152,
-   "returnedStock": 19,
+   "returned": 40,
+   "unitsBoughtFromSupplier": 151,
+   "returnedStock": 20,
    "unitPrice": 80000.0,
    "orderVelocity7d": 2.57,
    "daysSinceLastOrder": 2,
@@ -29075,7 +29075,7 @@
    "units": 147,
    "revenue": 16182950,
    "delivered": 145,
-   "returned": 27,
+   "returned": 29,
    "unitsBoughtFromSupplier": 123,
    "returnedStock": 5,
    "unitPrice": 116000.0,
@@ -47112,9 +47112,9 @@
   }
  ],
  "shop": {
-  "stockUnits": 1637,
-  "stockValue": 45124649,
-  "stockVariants": 1230
+  "stockUnits": 1642,
+  "stockValue": 45385842,
+  "stockVariants": 1234
  },
  "daily": {
   "days": 90,
@@ -63722,6 +63722,10 @@
    "2026-11-29": [
     24,
     21
+   ],
+   "2026-11-30": [
+    0,
+    5
    ]
   },
   "orders": {
@@ -69786,8 +69790,10 @@
      "qty": 1,
      "price": 116000,
      "discPct": 0,
-     "del": 1,
-     "var": "قهوائي / Kahve, 42"
+     "del": 0,
+     "var": "قهوائي / Kahve, 42",
+     "ret": 1,
+     "rd": "2026-11-30"
     },
     {
      "sku": "K-6647",
@@ -69795,8 +69801,10 @@
      "qty": 1,
      "price": 116000,
      "discPct": 0,
-     "del": 1,
-     "var": "أحمر / Bordo, 42"
+     "del": 0,
+     "var": "أحمر / Bordo, 42",
+     "ret": 1,
+     "rd": "2026-11-30"
     }
    ],
    "src": "Facebook",
@@ -70750,9 +70758,11 @@
      "qty": 1,
      "price": 80000,
      "discPct": 4.7,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "قهوائي / Kahve, 2"
+     "var": "قهوائي / Kahve, 2",
+     "ret": 1,
+     "rd": "2026-11-30"
     }
    ],
    "src": "Website",
@@ -73870,9 +73880,11 @@
      "qty": 1,
      "price": 88000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "قهوائي / Kahve, 1"
+     "var": "قهوائي / Kahve, 1",
+     "ret": 1,
+     "rd": "2026-11-30"
     }
    ],
    "src": "Facebook",
@@ -76867,9 +76879,11 @@
      "qty": 1,
      "price": 78000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "خاكي / Haki, 44"
+     "var": "خاكي / Haki, 44",
+     "ret": 1,
+     "rd": "2026-11-30"
     },
     {
      "sku": "T-8043",
@@ -193966,7 +193980,7 @@
   {
    "sku": "K-6647",
    "model": "K-6647",
-   "qty": 1,
+   "qty": 2,
    "cost": 68133,
    "created": "2026-08-31"
   },
@@ -214207,7 +214221,7 @@
   {
    "sku": "H-1945",
    "model": "H-1945",
-   "qty": 0,
+   "qty": 1,
    "cost": 38500,
    "created": "2026-10-24"
   },
@@ -218318,7 +218332,7 @@
   {
    "sku": "H-1977",
    "model": "H-1977",
-   "qty": 0,
+   "qty": 1,
    "cost": 36750,
    "created": "2026-11-18"
   },
@@ -226559,7 +226573,7 @@
   {
    "sku": "K-6647",
    "model": "K-6647",
-   "qty": 0,
+   "qty": 1,
    "cost": 70560,
    "created": "2026-10-01"
   },
@@ -279022,7 +279036,7 @@
   {
    "sku": "T-8055",
    "model": "T-8055",
-   "qty": 0,
+   "qty": 1,
    "cost": 47250,
    "created": "2026-11-17"
   },
