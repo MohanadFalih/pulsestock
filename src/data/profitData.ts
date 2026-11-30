@@ -12,6 +12,7 @@
  */
 
 import { useEffect, useState } from "react";
+import { fetchData } from "@/data/dataSource";
 
 export type ExpenseGroup = "salaries" | "turkey" | "shipping" | "other" | "drawings";
 
@@ -78,7 +79,7 @@ export function loadProfitData(): Promise<ProfitPayload | null> {
     try {
       const ctrl = new AbortController();
       const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
-      const res = await fetch(`${URL}?t=${Date.now()}`, { signal: ctrl.signal, cache: "no-store" });
+      const res = await fetchData(`${URL}?t=${Date.now()}`, { signal: ctrl.signal, cache: "no-store" });
       clearTimeout(timer);
       if (!res.ok) return null;
       const raw: unknown = await res.json();

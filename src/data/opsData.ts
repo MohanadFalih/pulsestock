@@ -13,6 +13,7 @@
  */
 
 import { useEffect, useState } from "react";
+import { fetchData } from "@/data/dataSource";
 
 export const USD_IQD = 1380;
 
@@ -118,7 +119,7 @@ export function loadOpsData(): Promise<OpsPayload | null> {
     try {
       const ctrl = new AbortController();
       const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
-      const res = await fetch(`${LIVE_URL}?t=${Date.now()}`, {
+      const res = await fetchData(`${LIVE_URL}?t=${Date.now()}`, {
         signal: ctrl.signal,
         cache: "no-store",
       });
