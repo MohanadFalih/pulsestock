@@ -1315,6 +1315,49 @@
    "op": "find_posts",
    "target": "H-1962",
    "why": "read-only: other video for second SCALE set"
+  },
+  {
+   "id": "2026-11-30-raise-L-3317",
+   "op": "set_budget",
+   "target": "120253655759330723",
+   "usd": 14.4,
+   "rule": "6",
+   "why": "rule 6: L-3317 3d cost/pc 7.6$ < 0.5 BE 10$ (5 pcs) → +20%"
+  },
+  {
+   "id": "2026-11-30-scale2-H-1976",
+   "op": "create_test",
+   "code": "H-1976",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "posts": [
+    "115435042437123_1635014441995009"
+   ],
+   "rule": "6",
+   "why": "rule 6: second SCALE set, 3d cost/pc 4.4$ < BE/3 6.2$ (8 pcs); no raise on first set (new set rule)",
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723"
+  },
+  {
+   "id": "2026-11-30-scale2-H-1962",
+   "op": "create_test",
+   "code": "H-1962",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "posts": [
+    "115435042437123_1636440148519105"
+   ],
+   "rule": "6",
+   "why": "rule 6: second SCALE set, 3d cost/pc 6.3$ <= BE/3 6.3$ (6 pcs); no raise on first set",
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723"
+  },
+  {
+   "id": "2026-11-30-create-T-8023",
+   "op": "create_test",
+   "code": "T-8023",
+   "rule": "1",
+   "why": "rule 1 entry: 4 pcs in 7 days without own ad, stock 103"
   }
  ]
 }
