@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-30T17:03:57.669208+00:00",
+ "syncedAt": "2026-11-30T17:33:32.819230+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -2858,15 +2858,15 @@
    "odooCreatedDate": "2026-11-23",
    "firstOrderDate": "2026-11-24",
    "lastOrderDate": "2026-11-30",
-   "orders": 49,
-   "units": 51,
-   "revenue": 3111000,
+   "orders": 50,
+   "units": 52,
+   "revenue": 3172000,
    "delivered": 17,
    "returned": 0,
    "unitsBoughtFromSupplier": 50,
    "returnedStock": 1,
    "unitPrice": 61000.0,
-   "orderVelocity7d": 7.0,
+   "orderVelocity7d": 7.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 118,
@@ -11498,20 +11498,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-10-31",
    "firstOrderDate": "2026-11-01",
-   "lastOrderDate": "2026-11-28",
-   "orders": 21,
-   "units": 21,
-   "revenue": 1680000,
+   "lastOrderDate": "2026-11-30",
+   "orders": 22,
+   "units": 22,
+   "revenue": 1760000,
    "delivered": 17,
    "returned": 5,
-   "unitsBoughtFromSupplier": 19,
+   "unitsBoughtFromSupplier": 20,
    "returnedStock": 4,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 0.57,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 0.71,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 286,
-    "lastChecked": "2026-11-30T15:27:31Z",
+    "qty": 285,
+    "lastChecked": "2026-11-30T17:22:55Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -11602,7 +11602,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "50",
-      "qty": 9,
+      "qty": 8,
       "product_id": 732380
      },
      {
@@ -15905,15 +15905,15 @@
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
    "lastOrderDate": "2026-11-30",
-   "orders": 106,
-   "units": 106,
-   "revenue": -758751,
+   "orders": 107,
+   "units": 107,
+   "revenue": -767001,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 4.71,
+   "orderVelocity7d": 4.86,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
@@ -22940,20 +22940,20 @@
    "sku": "L-2009",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-09-28",
    "firstOrderDate": "2026-09-28",
-   "lastOrderDate": "2026-10-18",
-   "orders": 3,
-   "units": 3,
-   "revenue": 344000,
+   "lastOrderDate": "2026-11-30",
+   "orders": 4,
+   "units": 4,
+   "revenue": 406000,
    "delivered": 3,
    "returned": 1,
    "unitsBoughtFromSupplier": 3,
    "returnedStock": 1,
    "unitPrice": 118000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 43,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 3,
     "lastChecked": "2026-11-30T15:08:17Z",
@@ -45930,7 +45930,7 @@
    "daysSinceLastOrder": 9,
    "supplierStock": {
     "qty": null,
-    "lastChecked": "2026-11-30T16:40:45Z",
+    "lastChecked": "2026-11-30T17:14:30Z",
     "source": "api",
     "status": "not_found",
     "variants": []
@@ -46995,9 +46995,9 @@
      427000
     ],
     "2026-11-30": [
-     6,
-     6,
-     366000
+     7,
+     7,
+     427000
     ]
    },
    "7658": {
@@ -48814,6 +48814,11 @@
      2,
      2,
      160000
+    ],
+    "2026-11-30": [
+     1,
+     1,
+     80000
     ]
    },
    "7485": {
@@ -49925,9 +49930,9 @@
      -39500
     ],
     "2026-11-30": [
-     5,
-     5,
-     -25750
+     6,
+     6,
+     -34000
     ]
    },
    "7436": {
@@ -52069,6 +52074,11 @@
      1,
      1,
      118000
+    ],
+    "2026-11-30": [
+     1,
+     1,
+     62000
     ]
    },
    "7359": {
@@ -63591,10 +63601,79 @@
    "2026-11-27": 46,
    "2026-11-28": 42,
    "2026-11-29": 55,
-   "2026-11-30": 35
+   "2026-11-30": 38
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35635",
+   "d": "2026-11-30",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1240",
+     "pid": 736266,
+     "qty": 1,
+     "price": 61000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "خاكي / Haki, 2"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S35634",
+   "d": "2026-11-30",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2009",
+     "pid": 730409,
+     "qty": 1,
+     "price": 62000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أسود / Siyah, 2"
+    }
+   ],
+   "src": "Facebook"
+  },
+  {
+   "id": "S35633",
+   "d": "2026-11-30",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1954",
+     "pid": 732376,
+     "qty": 1,
+     "price": 80000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 44"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -8250,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S35632",
    "d": "2026-11-30",
@@ -64874,6 +64953,7 @@
      "var": "قهوائي / Kahve, 4"
     }
    ],
+   "pd": "2026-11-30",
    "src": "Instagram",
    "ful": "محمود"
   },
@@ -76371,6 +76451,7 @@
      "var": "Toprak, 4"
     }
    ],
+   "pd": "2026-11-30",
    "src": "Instagram",
    "ful": "محمود"
   },
