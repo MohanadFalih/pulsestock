@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-30T06:33:29.618001+00:00",
+ "syncedAt": "2026-11-30T07:03:38.695932+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -2836,19 +2836,19 @@
    "odooCreatedDate": "2026-11-23",
    "firstOrderDate": "2026-11-24",
    "lastOrderDate": "2026-11-30",
-   "orders": 44,
-   "units": 46,
-   "revenue": 2806000,
+   "orders": 45,
+   "units": 47,
+   "revenue": 2867000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 46,
+   "unitsBoughtFromSupplier": 47,
    "returnedStock": 0,
    "unitPrice": 61000.0,
-   "orderVelocity7d": 6.29,
+   "orderVelocity7d": 6.43,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 127,
-    "lastChecked": "2026-11-30T06:15:58Z",
+    "qty": 122,
+    "lastChecked": "2026-11-30T06:44:40Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -2879,8 +2879,14 @@
      {
       "color": "خاكي / Haki",
       "size": "2",
-      "qty": 12,
+      "qty": 6,
       "product_id": 736266
+     },
+     {
+      "color": "خاكي / Haki",
+      "size": "3",
+      "qty": 1,
+      "product_id": 736267
      },
      {
       "color": "أحمر / Bordo",
@@ -47295,9 +47301,9 @@
      427000
     ],
     "2026-11-30": [
-     1,
-     1,
-     61000
+     2,
+     2,
+     122000
     ]
    },
    "7658": {
@@ -63800,10 +63806,31 @@
    "2026-11-27": 46,
    "2026-11-28": 42,
    "2026-11-29": 55,
-   "2026-11-30": 9
+   "2026-11-30": 10
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35605",
+   "d": "2026-11-30",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1240",
+     "pid": 736266,
+     "qty": 1,
+     "price": 61000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "خاكي / Haki, 2"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S35604",
    "d": "2026-11-30",
