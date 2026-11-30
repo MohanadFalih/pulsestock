@@ -1384,6 +1384,45 @@
    "code": "M-24063UKB139",
    "rule": "9",
    "why": "rule 9: M-24063 SELVIM catalog spend 7d 20.2$, 0 Turkey pieces"
+  },
+  {
+   "id": "2026-11-30-lp-sets",
+   "op": "raw",
+   "target": "1416863337009116/product_sets",
+   "fields": "id,name,product_count,filter",
+   "params": {
+    "limit": "30"
+   },
+   "why": "read-only: LP product sets after month plan"
+  },
+  {
+   "id": "2026-11-30-lp-cat",
+   "op": "raw",
+   "target": "1416863337009116",
+   "fields": "product_count",
+   "why": "read-only"
+  },
+  {
+   "id": "2026-11-30-lp-ins",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions,reach,frequency,cpm,actions",
+   "params": {
+    "level": "adset",
+    "date_preset": "today"
+   },
+   "why": "read-only: LP delivery today"
+  },
+  {
+   "id": "2026-11-30-lp-ins-y",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions,reach,frequency,cpm",
+   "params": {
+    "level": "adset",
+    "date_preset": "yesterday"
+   },
+   "why": "read-only: LP delivery yesterday"
   }
  ]
 }
