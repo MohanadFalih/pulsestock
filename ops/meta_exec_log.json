@@ -6343,5 +6343,30 @@
    "effective_status": "ACTIVE"
   },
   "result": "done"
+ },
+ {
+  "id": "2026-11-30-unseen-ins",
+  "op": "raw",
+  "target": "120253676540500723/insights",
+  "why": "read-only: UNSEEN daily delivery",
+  "at": "2026-11-30T14:54+03:00",
+  "day": "2026-11-30",
+  "raw": {
+   "data": [
+    {
+     "spend": "13.03",
+     "impressions": "12283",
+     "date_start": "2026-11-29",
+     "date_stop": "2026-11-29"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "MAZDZD",
+     "after": "MAZDZD"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
