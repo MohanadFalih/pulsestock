@@ -1887,6 +1887,27 @@
    ],
    "rule": "8",
    "why": "owner 1 Dec 20:00: TIME one model per ad set at 12$ like MESSAGES (spend went to curiosity model in shared set)"
+  },
+  {
+   "id": "2026-12-01-time-st-c",
+   "op": "raw",
+   "target": "120252243297710723",
+   "fields": "id,name,status,daily_budget,objective,special_ad_categories,bid_strategy,buying_type",
+   "why": "read-only: state after split error"
+  },
+  {
+   "id": "2026-12-01-time-st-s",
+   "op": "raw",
+   "target": "120252243297710723/adsets",
+   "fields": "id,name,status,effective_status,daily_spend_cap,daily_min_spend_target",
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-01-time-st-a",
+   "op": "raw",
+   "target": "120252243297780723/ads",
+   "fields": "id,name,effective_status",
+   "why": "read-only"
   }
  ]
 }
