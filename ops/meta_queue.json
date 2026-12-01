@@ -1908,6 +1908,37 @@
    "target": "120252243297780723/ads",
    "fields": "id,name,effective_status",
    "why": "read-only"
+  },
+  {
+   "id": "2026-12-01-time-budget12",
+   "op": "set_campaign_budget",
+   "target": "120252243297710723",
+   "usd": 12,
+   "rule": "8",
+   "why": "owner: one model (L-1240) in current TIME at 12$"
+  },
+  {
+   "id": "2026-12-01-time-abo",
+   "op": "time_new_campaign",
+   "source_campaign": "120252243297710723",
+   "name": "TIME | 24H – MODELS (ABO)",
+   "base_adset": "120252243297780723",
+   "template_ad": "120253711042200723",
+   "per_model": 12,
+   "models": [
+    {
+     "code": "T-8044",
+     "name": "TIME | T-8044",
+     "source_ad": "120253677252800723"
+    },
+    {
+     "code": "H-1976",
+     "name": "TIME | H-1976",
+     "source_ad": "120253615276840723"
+    }
+   ],
+   "rule": "8",
+   "why": "owner 1 Dec: per-model TIME sets at 12$ (CBO refuses caps < 53.8$)"
   }
  ]
 }

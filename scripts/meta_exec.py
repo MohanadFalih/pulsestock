@@ -498,7 +498,7 @@ def add_ad(a):
         if x["name"] == a["code"] and x["effective_status"] not in ("DELETED", "ARCHIVED"):
             raise Reject(f"ad '{a['code']}' already exists in this ad set")
     tpl = call("GET", a["template_ad"], {"fields": "adset_id,tracking_specs,creative{asset_feed_spec,degrees_of_freedom_spec,page_welcome_message,contextual_multi_ads}"})
-    if call("GET", tpl["adset_id"], {"fields": "campaign_id"}).get("campaign_id") != tinfo["campaign_id"]:
+    if not a.get("_any_template") and call("GET", tpl["adset_id"], {"fields": "campaign_id"}).get("campaign_id") != tinfo["campaign_id"]:
         raise Reject("template ad is not in the target campaign")
     cr = tpl["creative"]
     if a.get("creative_from") == "source":
@@ -567,6 +567,40 @@ def split_campaign(a, cents):
     return out
 
 
+def time_new_campaign(a, cents):
+    """Rule 8 (1 Dec): TIME/RT per-model budgets need ad-set budgets, which the old CBO campaign
+    can't take (Meta: spend cap >= 53.8$). Make a sibling campaign without campaign budget and copy
+    the base ad set into it once per model at 12$, each with the model's ad."""
+    src_camp = a["source_campaign"]
+    if src_camp not in ADD_AD_CAMPAIGNS:
+        raise Reject("only for TIME / RETARGETING")
+    c = call("GET", src_camp, {"fields": "objective,special_ad_categories,buying_type"})
+    camp = a.get("reuse_campaign") or call("POST", f"act_{ACCOUNT}/campaigns", {
+        "name": a["name"], "objective": c["objective"], "status": "ACTIVE",
+        "special_ad_categories": json.dumps(c.get("special_ad_categories") or []),
+        "is_adset_budget_sharing_enabled": "false"})["id"]
+    ADD_AD_CAMPAIGNS.add(camp)
+    out = {"campaign": camp, "sets": {}}
+    for m in a["models"]:
+        time.sleep(30)
+        new_set = call("POST", f"{a['base_adset']}/copies", {"deep_copy": "false", "status_option": "PAUSED",
+                                                             "campaign_id": camp})["copied_adset_id"]
+        time.sleep(35)
+        call("POST", new_set, {"name": m["name"], "daily_budget": str(int(float(a.get("per_model", 12)) * cents))})
+        r = add_ad({"target": new_set, "template_ad": a["template_ad"], "source_ad": m["source_ad"],
+                    "code": m["code"], "creative_from": a.get("creative_from"), "_any_template": True})
+        call("POST", new_set, {"status": "ACTIVE"})
+        out["sets"][m["name"]] = {"adset": new_set, "ad": r["ad"]}
+    return out
+
+
+def set_campaign_budget(a, cents):
+    if a["target"] not in ADD_AD_CAMPAIGNS:
+        raise Reject("only TIME / RETARGETING campaigns")
+    call("POST", a["target"], {"daily_budget": str(int(float(a["usd"]) * cents))})
+    return {"daily_budget": call("GET", a["target"], {"fields": "daily_budget"}).get("daily_budget")}
+
+
 def raised_today(log, target, today):
     return any(e.get("op") == "set_budget" and e.get("target") == target
                and e.get("result") == "done" and e.get("raise")
@@ -574,7 +608,7 @@ def raised_today(log, target, today):
 
 
 WRITE_OPS = {"pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
-             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign"}
+             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign", "time_new_campaign", "set_campaign_budget"}
 
 
 def run_action(a, log, cents, today):
@@ -590,6 +624,10 @@ def run_action(a, log, cents, today):
         return add_ad(a)
     if op == "split_campaign":
         return split_campaign(a, cents)
+    if op == "time_new_campaign":
+        return time_new_campaign(a, cents)
+    if op == "set_campaign_budget":
+        return set_campaign_budget(a, cents)
     if op == "score":
         return {"scores": {pid: post_score(pid) for pid in a.get("posts", [])}}
     if op == "keep_best":
