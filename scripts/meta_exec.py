@@ -509,7 +509,7 @@ def add_ad(a):
     if dof.get("creative_features_spec"):
         cp["degrees_of_freedom_spec"] = json.dumps(dof)
     new_cr = call("POST", f"act_{ACCOUNT}/adcreatives", cp)["id"]
-    tracking = [t for t in tpl.get("tracking_specs", []) if "post" not in t and "post.wall" not in t]
+    tracking = [t for t in tpl.get("tracking_specs", []) if "post" not in t and "post.wall" not in t and len(t) > 1]
     ad = call("POST", f"act_{ACCOUNT}/ads", {"name": a["code"], "adset_id": target,
               "creative": json.dumps({"creative_id": new_cr}), "status": "ACTIVE",
               "tracking_specs": json.dumps(tracking)})["id"]
