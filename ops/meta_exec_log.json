@@ -7718,5 +7718,93 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-01-n-pause-H-1985-test",
+  "op": "pause",
+  "target": "120253677762710723",
+  "why": "rule 5: TEST H-1985 — SCALE H-1985 running",
+  "at": "2026-12-01T21:01+03:00",
+  "day": "2026-12-01",
+  "name": "TEST H-1985",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-n-cat-L-0656",
+  "op": "product_set_exclude",
+  "target": "1699959081830476",
+  "why": "rule 9: L-0656 catalog 17.3$, cost/pc ∞ > BE 17.0$",
+  "at": "2026-12-01T21:01+03:00",
+  "day": "2026-12-01",
+  "set": "ADS | TURKEY ACTIVE",
+  "how": "removed from include list",
+  "product_count_before": 591,
+  "product_count_after": 591,
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-n-create-H-1986",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry: Huda, 2 pcs/7d no own ad, stock 69 (posting list: مرشح TEST)",
+  "at": "2026-12-01T21:01+03:00",
+  "day": "2026-12-01",
+  "adset": "120253712558960723",
+  "ads": [
+   {
+    "ad": "120253712561080723",
+    "post": "115435042437123_1639900048173115"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-n-lp-ins",
+  "op": "raw",
+  "target": "120252218976640723/insights",
+  "why": "read-only: LP delivery",
+  "at": "2026-12-01T21:01+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "data": [
+    {
+     "adset_name": "DENIZ | LAST PIECES | CHAT",
+     "spend": "18.92",
+     "impressions": "16878",
+     "date_start": "2026-12-01",
+     "date_stop": "2026-12-01"
+    },
+    {
+     "adset_name": "DENIZ | LAST PIECES | UNSEEN",
+     "spend": "17.34",
+     "impressions": "11293",
+     "date_start": "2026-12-01",
+     "date_stop": "2026-12-01"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "MAZDZD",
+     "after": "MQZDZD"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-n-st-H-1985",
+  "op": "raw",
+  "target": "120253677762710723",
+  "why": "read-only",
+  "at": "2026-12-01T21:01+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "id": "120253677762710723",
+   "name": "TEST H-1985",
+   "effective_status": "PAUSED"
+  },
+  "result": "done"
  }
 ]
