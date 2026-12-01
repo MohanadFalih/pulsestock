@@ -1939,6 +1939,32 @@
    ],
    "rule": "8",
    "why": "owner 1 Dec: per-model TIME sets at 12$ (CBO refuses caps < 53.8$)"
+  },
+  {
+   "id": "2026-12-01-time-L-1240-move",
+   "op": "time_new_campaign",
+   "source_campaign": "120252243297710723",
+   "reuse_campaign": "120253711624810723",
+   "name": "TIME | 24H – MODELS (ABO)",
+   "base_adset": "120252243297780723",
+   "template_ad": "120253711042200723",
+   "per_model": 12,
+   "models": [
+    {
+     "code": "L-1240",
+     "name": "TIME | L-1240",
+     "source_ad": "120253635497270723"
+    }
+   ],
+   "rule": "8",
+   "why": "owner 1 Dec 20:49: move L-1240 to the new TIME campaign"
+  },
+  {
+   "id": "2026-12-01-time-old-pause",
+   "op": "pause",
+   "target": "120252243297710723",
+   "rule": "8",
+   "why": "owner 1 Dec 20:49: close old TIME campaign completely"
   }
  ]
 }
