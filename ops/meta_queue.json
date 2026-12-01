@@ -1979,6 +1979,46 @@
    "target": "120253711624810723/adsets",
    "fields": "id,name,effective_status,daily_budget",
    "why": "read-only: new TIME sets"
+  },
+  {
+   "id": "2026-12-01-n-pause-H-1985-test",
+   "op": "pause",
+   "target": "120253677762710723",
+   "rule": "5",
+   "why": "rule 5: TEST H-1985 — SCALE H-1985 running"
+  },
+  {
+   "id": "2026-12-01-n-cat-L-0656",
+   "op": "product_set_exclude",
+   "target": "1699959081830476",
+   "code": "L-0656",
+   "rule": "9",
+   "why": "rule 9: L-0656 catalog 17.3$, cost/pc ∞ > BE 17.0$"
+  },
+  {
+   "id": "2026-12-01-n-create-H-1986",
+   "op": "create_test",
+   "code": "H-1986",
+   "rule": "1",
+   "why": "rule 1 entry: Huda, 2 pcs/7d no own ad, stock 69 (posting list: مرشح TEST)"
+  },
+  {
+   "id": "2026-12-01-n-lp-ins",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions",
+   "params": {
+    "level": "adset",
+    "date_preset": "today"
+   },
+   "why": "read-only: LP delivery"
+  },
+  {
+   "id": "2026-12-01-n-st-H-1985",
+   "op": "raw",
+   "target": "120253677762710723",
+   "fields": "id,name,effective_status",
+   "why": "read-only"
   }
  ]
 }
