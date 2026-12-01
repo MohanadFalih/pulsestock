@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-01T23:03:58.774438+00:00",
+ "syncedAt": "2026-12-01T23:33:23.911468+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -3175,7 +3175,7 @@
    "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": 112,
-    "lastChecked": "2026-12-01T22:59:36Z",
+    "lastChecked": "2026-12-01T23:29:37Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -28356,11 +28356,11 @@
    "sku": "H-1891",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-08-31",
    "firstOrderDate": "2026-08-31",
-   "lastOrderDate": "2026-11-09",
-   "orders": 2,
+   "lastOrderDate": "2026-12-02",
+   "orders": 3,
    "units": 2,
    "revenue": 101000,
    "delivered": 2,
@@ -28368,8 +28368,8 @@
    "unitsBoughtFromSupplier": 1,
    "returnedStock": 1,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 23,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -54853,6 +54853,11 @@
      1,
      1,
      25000
+    ],
+    "2026-12-02": [
+     1,
+     1,
+     25000
     ]
    },
    "7290": {
@@ -63806,10 +63811,29 @@
    "2026-11-29": 53,
    "2026-11-30": 48,
    "2026-12-01": 37,
-   "2026-12-02": 3
+   "2026-12-02": 4
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35687",
+   "d": "2026-12-02",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1891-navy-1-3",
+     "pid": 729184,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "نيلي / Laci, 3"
+    }
+   ],
+   "src": "WhatsApp"
+  },
   {
    "id": "S35686",
    "d": "2026-12-02",
