@@ -1965,6 +1965,20 @@
    "target": "120252243297710723",
    "rule": "8",
    "why": "owner 1 Dec 20:49: close old TIME campaign completely"
+  },
+  {
+   "id": "2026-12-01-time-verify",
+   "op": "raw",
+   "target": "120252243297710723",
+   "fields": "id,name,effective_status",
+   "why": "read-only: old TIME paused?"
+  },
+  {
+   "id": "2026-12-01-time-verify2",
+   "op": "raw",
+   "target": "120253711624810723/adsets",
+   "fields": "id,name,effective_status,daily_budget",
+   "why": "read-only: new TIME sets"
   }
  ]
 }
