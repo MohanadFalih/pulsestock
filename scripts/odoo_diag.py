@@ -113,7 +113,12 @@ def main():
             R["crons"] = o.kw("ir.cron", "search_read", [[["name","ilike","clear"]]], {"fields": ["name","lastcall","nextcall","active"], "context": {"active_test": False}})
         except Exception as e2:
             R["cron_err"] = str(e2)
-    print("DIAG_JSON_BEGIN"); print(json.dumps(R, ensure_ascii=False, default=str)); print("DIAG_JSON_END")
+    import zlib, base64
+    b = base64.b64encode(zlib.compress(json.dumps(R, ensure_ascii=False, default=str).encode(), 9)).decode()
+    print("DIAG_B64_BEGIN")
+    for i in range(0, len(b), 2000):
+        print("B64:" + b[i:i+2000], flush=True)
+    print("DIAG_B64_END")
 
 if __name__ == "__main__":
     main()
