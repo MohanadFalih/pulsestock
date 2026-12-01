@@ -1531,6 +1531,92 @@
    "op": "find_posts",
    "target": "L-1800",
    "why": "read-only: revival post"
+  },
+  {
+   "id": "2026-12-01-pause-H-1978-280723",
+   "op": "pause",
+   "target": "120253585987280723",
+   "rule": "6",
+   "why": "rule 6 guard: H-1978 7d cost/pc 21.2$ > BE 18.9$; no Meta purchase today"
+  },
+  {
+   "id": "2026-12-01-pause-H-1978-280723",
+   "op": "pause",
+   "target": "120253586117280723",
+   "rule": "6",
+   "why": "rule 6 guard: H-1978 7d cost/pc 21.2$ > BE 18.9$; no Meta purchase today"
+  },
+  {
+   "id": "2026-12-01-pause-H-1978-170723",
+   "op": "pause",
+   "target": "120253635638170723",
+   "rule": "6",
+   "why": "rule 6 guard: H-1978 7d cost/pc 21.2$ > BE 18.9$; no Meta purchase today"
+  },
+  {
+   "id": "2026-12-01-raise-L-1240",
+   "op": "set_budget",
+   "target": "120253635497260723",
+   "usd": 17.28,
+   "rule": "6",
+   "why": "rule 6: L-1240 3d 3.0$ < 0.5 BE (21 pcs); V2 opened 29 Nov, 2 days passed"
+  },
+  {
+   "id": "2026-12-01-raise-T-8059",
+   "op": "set_budget",
+   "target": "120253586076250723",
+   "usd": 16.8,
+   "rule": "6",
+   "why": "rule 6: T-8059 3d 7.3$ < 0.5 BE 9.0$ (6 pcs)"
+  },
+  {
+   "id": "2026-12-01-scale-H-1985",
+   "op": "create_test",
+   "code": "H-1985",
+   "prefix": "SCALE",
+   "budget": 12,
+   "posts": [
+    "115435042437123_1636799841816469"
+   ],
+   "rule": "1",
+   "why": "rule 1: 6 pieces in first 3 days → SCALE 12$",
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723"
+  },
+  {
+   "id": "2026-12-01-revive-L-1800",
+   "op": "create_test",
+   "code": "L-1800",
+   "prefix": "SCALE R",
+   "budget": 12,
+   "posts": [
+    "115435042437123_1639676904862096"
+   ],
+   "rule": "7",
+   "why": "rule 7: revival after rest, SCALE 12$ MESSAGES (2 pcs/7d organic, stock 286)",
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723"
+  },
+  {
+   "id": "2026-12-01-create-T-8053",
+   "op": "create_test",
+   "code": "T-8053",
+   "rule": "1",
+   "why": "rule 1 entry: candidate (T ≥4 / H,L 2-3), stock ok"
+  },
+  {
+   "id": "2026-12-01-create-H-1987",
+   "op": "create_test",
+   "code": "H-1987",
+   "rule": "1",
+   "why": "rule 1 entry: candidate (T ≥4 / H,L 2-3), stock ok"
+  },
+  {
+   "id": "2026-12-01-create-L-2242",
+   "op": "create_test",
+   "code": "L-2242",
+   "rule": "1",
+   "why": "rule 1 entry: candidate (T ≥4 / H,L 2-3), stock ok"
   }
  ]
 }
