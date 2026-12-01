@@ -70,147 +70,50 @@ class Odoo:
                        {"lazy": False})
 
 
-def name(v):
-    if isinstance(v, (list, tuple)) and len(v) == 2:
-        v = v[1]
-    if isinstance(v, dict):
-        v = next(iter(v.values()), "")
-    return v
-
-
-def section(key, fn):
-    try:
-        REPORT[key] = {"ok": True, "data": fn()}
-        log(f"  ok: {key}")
-    except Exception as e:
-        REPORT[key] = {"ok": False, "error": str(e)}
-        log(f"  FAIL: {key} -> {e}")
-
 
 def main():
-    env = {k: os.environ.get(k, "") for k in
-           ("ODOO_URL", "ODOO_DB", "ODOO_USER", "ODOO_API_KEY")}
-    if not all(env.values()):
-        raise SystemExit("missing ODOO_* env vars")
-    odoo = Odoo(env)
-    posted = ["parent_state", "=", "posted"]
-
-    # A. monthly P&L by account, Jun–Oct 2026
-    def monthly():
-        rows = odoo.rg("account.move.line",
-                       [posted, ["date", ">=", "2026-06-01"],
-                        ["date", "<=", "2026-10-19"],
-                        ["account_id.account_type", "in", PNL_TYPES]],
-                       ["balance:sum"], ["account_id", "date:month"])
-        return [{"account": name(r.get("account_id")),
-                 "month": r.get("date:month"),
-                 "balance": round(r.get("balance", 0.0)),
-                 "lines": r.get("__count")} for r in rows]
-    section("A_monthly_pnl_by_account", monthly)
-
-    # B. COGS by journal, Sep and Oct 1-19
-    def cogs_by_journal(d_from, d_to):
-        rows = odoo.rg("account.move.line",
-                       [posted, ["date", ">=", d_from], ["date", "<=", d_to],
-                        ["account_id.code", "=", "500101"]],
-                       ["debit:sum", "credit:sum", "balance:sum"],
-                       ["journal_id"])
-        return [{"journal": name(r.get("journal_id")),
-                 "debit": round(r.get("debit", 0.0)),
-                 "credit": round(r.get("credit", 0.0)),
-                 "balance": round(r.get("balance", 0.0)),
-                 "lines": r.get("__count")} for r in rows]
-    section("B_cogs_by_journal_sep", lambda: cogs_by_journal("2026-09-01", "2026-09-30"))
-    section("B_cogs_by_journal_oct", lambda: cogs_by_journal("2026-10-01", "2026-10-19"))
-
-    # C. biggest Sep COGS lines outside Inventory Valuation
-    def cogs_outliers():
-        rows = odoo.kw("account.move.line", "search_read",
-                       [[posted, ["date", ">=", "2026-09-01"],
-                         ["date", "<=", "2026-09-30"],
-                         ["account_id.code", "=", "500101"],
-                         ["journal_id.name", "!=", "Inventory Valuation"]]],
-                       {"fields": ["date", "move_id", "journal_id", "name",
-                                   "ref", "balance"],
-                        "order": "balance desc", "limit": 25})
-        return [{"date": r.get("date"), "move": name(r.get("move_id")),
-                 "journal": name(r.get("journal_id")),
-                 "label": r.get("name"), "ref": r.get("ref"),
-                 "balance": round(r.get("balance", 0.0))} for r in rows]
-    section("C_sep_cogs_non_valuation_lines", cogs_outliers)
-
-    # C2. Sep daily COGS from Inventory Valuation (spot one-off spikes)
-    def cogs_daily():
-        rows = odoo.rg("account.move.line",
-                       [posted, ["date", ">=", "2026-09-01"],
-                        ["date", "<=", "2026-10-19"],
-                        ["account_id.code", "=", "500101"]],
-                       ["balance:sum"], ["date:day"])
-        return [{"day": r.get("date:day"),
-                 "balance": round(r.get("balance", 0.0)),
-                 "lines": r.get("__count")} for r in rows]
-    section("C2_cogs_daily", cogs_daily)
-
-    # D. vendor bills: vendor x account (all account types), since Aug 1
-    def bills_where():
-        rows = odoo.rg("account.move.line",
-                       [posted, ["move_id.move_type", "=", "in_invoice"],
-                        ["date", ">=", "2026-08-01"],
-                        ["display_type", "=", "product"]],
-                       ["balance:sum"],
-                       ["partner_id", "account_id", "date:month"])
-        out = []
-        for r in rows:
-            out.append({"vendor": name(r.get("partner_id")),
-                        "account": name(r.get("account_id")),
-                        "month": r.get("date:month"),
-                        "balance_iqd": round(r.get("balance", 0.0)),
-                        "lines": r.get("__count")})
-        return sorted(out, key=lambda x: -abs(x["balance_iqd"]))
-    section("D_vendor_bills_by_vendor_account", bills_where)
-
-    # D2. account types for every account that vendor bills touch
-    def bill_accounts():
-        rows = odoo.rg("account.move.line",
-                       [posted, ["move_id.move_type", "=", "in_invoice"],
-                        ["date", ">=", "2026-08-01"]],
-                       ["balance:sum"], ["account_id"])
-        ids = [r["account_id"][0] for r in rows if r.get("account_id")]
-        accs = odoo.kw("account.account", "read",
-                       [ids, ["code", "name", "account_type"]])
-        return [{"code": a.get("code"), "name": name(a.get("name")),
-                 "type": a.get("account_type")} for a in accs]
-    section("D2_accounts_used_by_bills", bill_accounts)
-
-    # E. Salaries journal by account and month
-    def salaries():
-        rows = odoo.rg("account.move.line",
-                       [posted, ["journal_id.name", "=", "Salaries"],
-                        ["date", ">=", "2026-06-01"], ["debit", ">", 0]],
-                       ["debit:sum"], ["account_id", "date:month"])
-        return [{"account": name(r.get("account_id")),
-                 "month": r.get("date:month"),
-                 "debit": round(r.get("debit", 0.0)),
-                 "lines": r.get("__count")} for r in rows]
-    section("E_salaries_journal", salaries)
-
-    # F. rent anywhere
-    def rent():
-        rows = odoo.kw("account.move.line", "search_read",
-                       [[posted, ["date", ">=", "2026-06-01"], "|", "|", "|",
-                         ["name", "ilike", "rent"], ["name", "ilike", "ايجار"],
-                         ["name", "ilike", "إيجار"], ["ref", "ilike", "ايجار"]]],
-                       {"fields": ["date", "account_id", "name", "debit"],
-                        "limit": 20})
-        return [{"date": r.get("date"), "account": name(r.get("account_id")),
-                 "label": r.get("name"), "debit": round(r.get("debit", 0.0))}
-                for r in rows]
-    section("F_rent_lines", rent)
-
-    print("\n=====DIAG_JSON_BEGIN=====")
-    print(json.dumps(REPORT, ensure_ascii=False, indent=2, default=str))
-    print("=====DIAG_JSON_END=====")
-
+    import csv, io, datetime
+    env = {k: os.environ[k] for k in ("ODOO_URL","ODOO_DB","ODOO_USER","ODOO_API_KEY")}
+    o = Odoo(env)
+    R = {}
+    # 1. sheet: columns + rows
+    url = ("https://docs.google.com/spreadsheets/d/1EaE2karm7nAJ5YoNPuBQdWND1t5fSufRlnoyFukZt5g/export?format=csv&gid=0")
+    try:
+        with urllib.request.urlopen(url, timeout=60) as r:
+            rows = list(csv.DictReader(io.StringIO(r.read().decode("utf-8"))))
+        R["sheet_cols"] = list(rows[0].keys()) if rows else []
+        R["sheet_rows"] = [{k: (v or "")[:120] for k, v in r.items() if k in ("id","availability","price","sale_price","custom_label_0","image_link","item_group_id","title")} for r in rows]
+    except Exception as e:
+        R["sheet_err"] = str(e)
+    # 2. clearance item fields
+    try:
+        f = o.kw("deniz.clearance.item", "fields_get", [], {"attributes": ["string","type"]})
+        R["item_fields"] = {k: v["string"] for k, v in f.items()}
+        want = [k for k in f if any(s in k for s in ("image","photo","sheet","feed","oneprice","buy","error","live","step_no","state","display_code","qty","base_price","current_price"))]
+        R["items"] = o.kw("deniz.clearance.item", "search_read", [[["state","in",["suggested","active","due","floor","paused"]]]], {"fields": want})
+    except Exception as e:
+        R["item_err"] = str(e)
+    # 3. buying-off flag on templates
+    try:
+        tf = o.kw("product.template", "fields_get", [], {"attributes": ["string","type"]})
+        R["tmpl_flag_fields"] = {k: v["string"] for k, v in tf.items() if k.startswith("deniz_")}
+        fl = [k for k in tf if k.startswith("deniz_oneprice")]
+        R["oneprice_on"] = o.kw("product.template", "search_read", [[["deniz_oneprice_on","=",True]]], {"fields": ["default_code","name"] + fl, "context": {"active_test": False}})
+    except Exception as e:
+        R["tmpl_err"] = str(e)
+    # 4. recent engine/cron log messages (ir.logging) if any
+    try:
+        R["ir_logs"] = o.kw("ir.logging", "search_read", [[["create_date",">=",(datetime.date.today()-datetime.timedelta(days=2)).isoformat()],["name","ilike","clearance"]]], {"fields": ["create_date","level","message","func"], "limit": 40, "order": "id desc"})
+    except Exception as e:
+        R["log_err"] = str(e)
+    try:
+        R["crons"] = o.kw("ir.cron", "search_read", [[["cron_name","ilike","clearance"]]], {"fields": ["cron_name","lastcall","nextcall","active"], "context": {"active_test": False}})
+    except Exception as e:
+        try:
+            R["crons"] = o.kw("ir.cron", "search_read", [[["name","ilike","clear"]]], {"fields": ["name","lastcall","nextcall","active"], "context": {"active_test": False}})
+        except Exception as e2:
+            R["cron_err"] = str(e2)
+    print("DIAG_JSON_BEGIN"); print(json.dumps(R, ensure_ascii=False, default=str)); print("DIAG_JSON_END")
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()
