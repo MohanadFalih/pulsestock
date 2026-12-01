@@ -7028,5 +7028,242 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-ad",
+  "op": "raw",
+  "target": "120253586117280723",
+  "why": "read-only: TIME ad structure",
+  "at": "2026-12-01T19:18+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "id": "120253586117280723",
+   "name": "H-1978",
+   "adset_id": "120252243297780723",
+   "campaign_id": "120252243297710723",
+   "tracking_specs": [
+    {
+     "action.type": [
+      "onsite_conversion"
+     ],
+     "conversion_id": [
+      "1196181193816522",
+      "1383401461763982",
+      "1389835307794751",
+      "1486137228144394",
+      "1502059743214209",
+      "1567460009959423",
+      "1748825398484179",
+      "1749526368450861",
+      "2261030757303080",
+      "4274278132644348",
+      "4278979975534867",
+      "4665657266894570",
+      "4693976764055424",
+      "4705350212916842",
+      "4713616355354213",
+      "4718318388237373",
+      "4761842187229114",
+      "4824118921005763",
+      "5246792725446978",
+      "5328549757177169",
+      "6978861922188015"
+     ]
+    },
+    {
+     "action.type": [
+      "messenger"
+     ],
+     "page": [
+      "115435042437123"
+     ]
+    },
+    {
+     "action.type": [
+      "onsite_conversion"
+     ],
+     "page": [
+      "115435042437123"
+     ]
+    },
+    {
+     "action.type": [
+      "onsite_conversion"
+     ]
+    },
+    {
+     "action.type": [
+      "onsite_conversion"
+     ],
+     "conversion_id": [
+      "9091391787641546"
+     ]
+    },
+    {
+     "action.type": [
+      "offsite_conversion"
+     ],
+     "fb_pixel": [
+      "950131427639553"
+     ]
+    },
+    {
+     "action.type": [
+      "offline_conversion"
+     ],
+     "dataset": [
+      "950131427639553"
+     ]
+    },
+    {
+     "action.type": [
+      "post_interaction_gross"
+     ],
+     "page": [
+      "115435042437123"
+     ],
+     "post": [
+      "1627453539417766"
+     ]
+    },
+    {
+     "action.type": [
+      "post_engagement"
+     ],
+     "page": [
+      "115435042437123"
+     ],
+     "post": [
+      "1627453539417766"
+     ]
+    },
+    {
+     "action.type": [
+      "link_click"
+     ],
+     "post": [
+      "1627453539417766"
+     ],
+     "post.wall": [
+      "115435042437123"
+     ]
+    }
+   ],
+   "creative": {
+    "id": "2086617511975682",
+    "object_story_id": "115435042437123_1627453539417766",
+    "effective_object_story_id": "115435042437123_1627453539417766",
+    "call_to_action_type": "MESSAGE_PAGE",
+    "degrees_of_freedom_spec": {
+     "creative_features_spec": {
+      "ig_video_native_subtitle": {
+       "enroll_status": "OPT_IN"
+      },
+      "product_browsing": {
+       "enroll_status": "OPT_OUT"
+      },
+      "product_extensions": {
+       "enroll_status": "OPT_OUT"
+      },
+      "show_summary": {
+       "enroll_status": "OPT_IN"
+      },
+      "site_extensions": {
+       "enroll_status": "OPT_OUT"
+      },
+      "standard_enhancements": {
+       "enroll_status": "OPT_OUT"
+      }
+     }
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-sets",
+  "op": "raw",
+  "target": "120252243297710723/adsets",
+  "why": "read-only",
+  "at": "2026-12-01T19:18+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "data": [
+    {
+     "id": "120252243297780723",
+     "name": "TIME | 24H",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE",
+     "optimization_goal": "OFFSITE_CONVERSIONS",
+     "destination_type": "UNDEFINED"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVG9pcHhwZA01fSGhNLXBEamIwV2I5djdUbmJKRXZAIMzFXanZAoZAzZAHb09feHI0UnJ5OHBaMUZALSjY4YldZAMVoxQzdhU25la1dnOFFtRGVseVpJUWdjZAVNR",
+     "after": "QVFIVG9pcHhwZA01fSGhNLXBEamIwV2I5djdUbmJKRXZAIMzFXanZAoZAzZAHb09feHI0UnJ5OHBaMUZALSjY4YldZAMVoxQzdhU25la1dnOFFtRGVseVpJUWdjZAVNR"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-camp",
+  "op": "raw",
+  "target": "120252243297710723",
+  "why": "read-only",
+  "at": "2026-12-01T19:18+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "id": "120252243297710723",
+   "name": "TIME | 24H – DAILY website advantage",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_SALES",
+   "daily_budget": "6000"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-rt-sets",
+  "op": "raw",
+  "target": "120252101327950723/adsets",
+  "why": "read-only",
+  "at": "2026-12-01T19:18+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "data": [
+    {
+     "id": "120252101327960723",
+     "name": "VISITORS",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE",
+     "optimization_goal": "OFFSITE_CONVERSIONS",
+     "destination_type": "MESSAGING_INSTAGRAM_DIRECT_MESSENGER_WHATSAPP"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVFpkLWRwWHZAqY0cwZAlFBODlJRHNPVE96TkJjU1BIWjlucVBxT1BDWnhPQVdhTmd5ZAHpSRV93ZA1M2aHhsSF9MXzJDQ0ZAXSW9pTUg2cTQ5anlKbnJSYXd3",
+     "after": "QVFIVFpkLWRwWHZAqY0cwZAlFBODlJRHNPVE96TkJjU1BIWjlucVBxT1BDWnhPQVdhTmd5ZAHpSRV93ZA1M2aHhsSF9MXzJDQ0ZAXSW9pTUg2cTQ5anlKbnJSYXd3"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-rt-camp",
+  "op": "raw",
+  "target": "120252101327950723",
+  "why": "read-only",
+  "at": "2026-12-01T19:18+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "id": "120252101327950723",
+   "name": "DENIZ | RETARGETING | WARM",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_SALES",
+   "daily_budget": "3000"
+  },
+  "result": "done"
  }
 ]
