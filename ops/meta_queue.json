@@ -1511,6 +1511,26 @@
    "usd": 18,
    "rule": "13",
    "why": "month plan (clearance handoff): UNSEEN distributes impressions; delivering (13.1$ today) → +20%"
+  },
+  {
+   "id": "2026-12-01-insp-T-8059",
+   "op": "raw",
+   "target": "120253586076260723",
+   "fields": "id,adset{id,name,daily_budget}",
+   "why": "read-only: before raise"
+  },
+  {
+   "id": "2026-12-01-insp-L-1240",
+   "op": "raw",
+   "target": "120253635497260723",
+   "fields": "id,name,daily_budget",
+   "why": "read-only: before raise"
+  },
+  {
+   "id": "2026-12-01-posts-L-1800",
+   "op": "find_posts",
+   "target": "L-1800",
+   "why": "read-only: revival post"
   }
  ]
 }
