@@ -7667,5 +7667,56 @@
   "day": "2026-12-01",
   "name": "TIME | 24H – DAILY website advantage",
   "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-verify",
+  "op": "raw",
+  "target": "120252243297710723",
+  "why": "read-only: old TIME paused?",
+  "at": "2026-12-01T20:52+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "id": "120252243297710723",
+   "name": "TIME | 24H – DAILY website advantage",
+   "effective_status": "PAUSED"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-verify2",
+  "op": "raw",
+  "target": "120253711624810723/adsets",
+  "why": "read-only: new TIME sets",
+  "at": "2026-12-01T20:52+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "data": [
+    {
+     "id": "120253712488140723",
+     "name": "TIME | L-1240",
+     "effective_status": "ACTIVE",
+     "daily_budget": "1200"
+    },
+    {
+     "id": "120253711645830723",
+     "name": "TIME | H-1976",
+     "effective_status": "ACTIVE",
+     "daily_budget": "1200"
+    },
+    {
+     "id": "120253711629640723",
+     "name": "TIME | T-8044",
+     "effective_status": "ACTIVE",
+     "daily_budget": "1200"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVGdOR3NPZAVFIblI0NFU4aHA2WDM1NTFfMnBOcW1sTEs4NlJsc2xwelNISENFcmFrSmUyZAEhyY0xlVUt6T0VpNV80VTNNTjloZAFM5VkVfdjF1WWRPVDFB",
+     "after": "QVFIVHRTUTFmM2JKUGtFSTNJNjVGQlJLaldxSWV0b3BmN3lYY2tsTF9jbUJka21QZAkpKYmROYjBlUDZAKQW1KcG16TE5VaG9tNGRyRWFNRE5Ibm5tSm85SVZAB"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
