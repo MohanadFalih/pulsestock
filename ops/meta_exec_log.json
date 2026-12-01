@@ -7611,5 +7611,35 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-budget12",
+  "op": "set_campaign_budget",
+  "target": "120252243297710723",
+  "why": "owner: one model (L-1240) in current TIME at 12$",
+  "at": "2026-12-01T20:04+03:00",
+  "day": "2026-12-01",
+  "daily_budget": "1200",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-abo",
+  "op": "time_new_campaign",
+  "target": "",
+  "why": "owner 1 Dec: per-model TIME sets at 12$ (CBO refuses caps < 53.8$)",
+  "at": "2026-12-01T20:04+03:00",
+  "day": "2026-12-01",
+  "campaign": "120253711624810723",
+  "sets": {
+   "TIME | T-8044": {
+    "adset": "120253711629640723",
+    "ad": "120253711638270723"
+   },
+   "TIME | H-1976": {
+    "adset": "120253711645830723",
+    "ad": "120253711653200723"
+   }
+  },
+  "result": "done"
  }
 ]
