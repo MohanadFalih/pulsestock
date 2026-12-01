@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-01T07:04:31.635144+00:00",
+ "syncedAt": "2026-12-01T07:33:42.519182+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1444,20 +1444,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-11-27",
    "firstOrderDate": "2026-11-28",
-   "lastOrderDate": "2026-11-30",
-   "orders": 5,
-   "units": 6,
-   "revenue": 510000,
+   "lastOrderDate": "2026-12-01",
+   "orders": 6,
+   "units": 7,
+   "revenue": 595000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 6,
+   "unitsBoughtFromSupplier": 7,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 0.71,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.86,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 69,
-    "lastChecked": "2026-11-30T15:18:23Z",
+    "qty": 68,
+    "lastChecked": "2026-12-01T07:27:57Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -1512,7 +1512,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "4",
-      "qty": 5,
+      "qty": 4,
       "product_id": 736774
      },
      {
@@ -2982,7 +2982,7 @@
    "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": 117,
-    "lastChecked": "2026-12-01T05:09:45Z",
+    "lastChecked": "2026-12-01T07:25:27Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -16011,15 +16011,15 @@
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
    "lastOrderDate": "2026-12-01",
-   "orders": 110,
-   "units": 110,
-   "revenue": -784251,
+   "orders": 111,
+   "units": 111,
+   "revenue": -789251,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 4.57,
+   "orderVelocity7d": 4.71,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
@@ -25813,17 +25813,17 @@
    "stage": "selling",
    "odooCreatedDate": "2026-09-18",
    "firstOrderDate": "2026-09-18",
-   "lastOrderDate": "2026-11-26",
-   "orders": 137,
-   "units": 144,
-   "revenue": 10597400,
+   "lastOrderDate": "2026-12-01",
+   "orders": 138,
+   "units": 145,
+   "revenue": 10673400,
    "delivered": 143,
    "returned": 33,
    "unitsBoughtFromSupplier": 124,
    "returnedStock": 18,
    "unitPrice": 76000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 5,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 145,
     "lastChecked": "2026-11-30T15:09:41Z",
@@ -45632,7 +45632,7 @@
    "daysSinceLastOrder": 10,
    "supplierStock": {
     "qty": null,
-    "lastChecked": "2026-12-01T05:15:26Z",
+    "lastChecked": "2026-12-01T07:25:25Z",
     "source": "api",
     "status": "not_found",
     "variants": []
@@ -46179,7 +46179,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
-    "lastChecked": "2026-12-01T05:15:26Z",
+    "lastChecked": "2026-12-01T07:25:25Z",
     "source": "api",
     "status": "not_found",
     "variants": []
@@ -46977,6 +46977,11 @@
      2,
      2,
      170000
+    ],
+    "2026-12-01": [
+     1,
+     1,
+     85000
     ]
    },
    "7689": {
@@ -50078,9 +50083,9 @@
      -48250
     ],
     "2026-12-01": [
-     1,
-     1,
-     -3000
+     2,
+     2,
+     -8000
     ]
    },
    "7436": {
@@ -53634,6 +53639,11 @@
      76000
     ],
     "2026-11-26": [
+     1,
+     1,
+     76000
+    ],
+    "2026-12-01": [
      1,
      1,
      76000
@@ -63682,10 +63692,60 @@
    "2026-11-28": 42,
    "2026-11-29": 55,
    "2026-11-30": 48,
-   "2026-12-01": 7
+   "2026-12-01": 9
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35655",
+   "d": "2026-12-01",
+   "st": "sale",
+   "fee": 5000,
+   "disc": -5000,
+   "lines": [
+    {
+     "sku": "H-1908-mavi-54",
+     "pid": 729817,
+     "qty": 1,
+     "price": 76000,
+     "discPct": 6.2,
+     "del": 0,
+     "route": "turkey",
+     "var": "سمائي / Mavi, 54"
+    }
+   ],
+   "src": "Website",
+   "ful": "turkey"
+  },
+  {
+   "id": "S35654",
+   "d": "2026-12-01",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1985",
+     "pid": 736776,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 2"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -5000,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S35653",
    "d": "2026-12-01",
