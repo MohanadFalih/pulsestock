@@ -498,6 +498,9 @@ def add_ad(a):
     if tpl.get("adset_id") != target:
         raise Reject("template ad is not in the target ad set")
     cr = tpl["creative"]
+    if a.get("creative_from") == "source":
+        # messaging-destination ad sets need the messaging CTAs of the model's own SCALE creative
+        cr = call("GET", a["source_ad"], {"fields": "creative{asset_feed_spec,degrees_of_freedom_spec,page_welcome_message}"})["creative"]
     cp = {"name": f"{a['code']} {ADD_AD_ADSETS[target]}"[:90], "object_story_id": post,
           "contextual_multi_ads": json.dumps({"enroll_status": "OPT_OUT"})}
     if cr.get("asset_feed_spec"):
