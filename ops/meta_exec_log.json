@@ -6862,5 +6862,71 @@
   "day": "2026-12-01",
   "result": "rejected",
   "reason": "ad set 'TEST L-2242' already exists"
+ },
+ {
+  "id": "2026-12-01-st-120253585987280723",
+  "op": "raw",
+  "target": "120253585987280723",
+  "why": "read-only: confirm H-1978 pauses",
+  "at": "2026-12-01T13:39+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "id": "120253585987280723",
+   "name": "H-1978",
+   "effective_status": "PAUSED"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-st-120253586117280723",
+  "op": "raw",
+  "target": "120253586117280723",
+  "why": "read-only: confirm H-1978 pauses",
+  "at": "2026-12-01T13:39+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "id": "120253586117280723",
+   "name": "H-1978",
+   "effective_status": "PAUSED"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-st-120253635638170723",
+  "op": "raw",
+  "target": "120253635638170723",
+  "why": "read-only: confirm H-1978 pauses",
+  "at": "2026-12-01T13:39+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "id": "120253635638170723",
+   "name": "H-1978",
+   "effective_status": "PAUSED"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-find-L-2242",
+  "op": "raw",
+  "target": "act_2373500359518271/adsets",
+  "why": "read-only: existing empty TEST L-2242 set",
+  "at": "2026-12-01T13:39+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "data": [
+    {
+     "id": "120253644790710723",
+     "name": "TEST L-2242",
+     "status": "PAUSED"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVGlaUktHM1p2bjBISDNYcHhDcmZAPd19La3hfV2ZAlbDNfM2lFbXc0ckg5emdCWGxZAdkdpaXVGZAXZAvVzRZARzFQLWoZD",
+     "after": "QVFIVGlaUktHM1p2bjBISDNYcHhDcmZAPd19La3hfV2ZAlbDNfM2lFbXc0ckg5emdCWGxZAdkdpaXVGZAXZAvVzRZARzFQLWoZD"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
