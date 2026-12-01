@@ -6724,5 +6724,143 @@
    }
   ],
   "result": "done"
+ },
+ {
+  "id": "2026-12-01-pause-H-1978-280723",
+  "op": "pause",
+  "target": "120253585987280723",
+  "why": "rule 6 guard: H-1978 7d cost/pc 21.2$ > BE 18.9$; no Meta purchase today",
+  "at": "2026-12-01T13:20+03:00",
+  "day": "2026-12-01",
+  "name": "H-1978",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-pause-H-1978-280723",
+  "op": "pause",
+  "target": "120253586117280723",
+  "why": "rule 6 guard: H-1978 7d cost/pc 21.2$ > BE 18.9$; no Meta purchase today",
+  "at": "2026-12-01T13:20+03:00",
+  "day": "2026-12-01",
+  "name": "H-1978",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-pause-H-1978-170723",
+  "op": "pause",
+  "target": "120253635638170723",
+  "why": "rule 6 guard: H-1978 7d cost/pc 21.2$ > BE 18.9$; no Meta purchase today",
+  "at": "2026-12-01T13:20+03:00",
+  "day": "2026-12-01",
+  "name": "H-1978",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-raise-L-1240",
+  "op": "set_budget",
+  "target": "120253635497260723",
+  "why": "rule 6: L-1240 3d 3.0$ < 0.5 BE (21 pcs); V2 opened 29 Nov, 2 days passed",
+  "at": "2026-12-01T13:20+03:00",
+  "day": "2026-12-01",
+  "name": "SCALE L-1240",
+  "old_usd": 14.4,
+  "new_usd": 17.28,
+  "raise": true,
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-raise-T-8059",
+  "op": "set_budget",
+  "target": "120253586076250723",
+  "why": "rule 6: T-8059 3d 7.3$ < 0.5 BE 9.0$ (6 pcs)",
+  "at": "2026-12-01T13:20+03:00",
+  "day": "2026-12-01",
+  "name": "SCALE T-8059",
+  "old_usd": 14.0,
+  "new_usd": 16.8,
+  "raise": true,
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-scale-H-1985",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1: 6 pieces in first 3 days → SCALE 12$",
+  "at": "2026-12-01T13:20+03:00",
+  "day": "2026-12-01",
+  "adset": "120253706447910723",
+  "ads": [
+   {
+    "ad": "120253706449690723",
+    "post": "115435042437123_1636799841816469"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-revive-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 7: revival after rest, SCALE 12$ MESSAGES (2 pcs/7d organic, stock 286)",
+  "at": "2026-12-01T13:20+03:00",
+  "day": "2026-12-01",
+  "adset": "120253706508940723",
+  "ads": [
+   {
+    "ad": "120253706511810723",
+    "post": "115435042437123_1639676904862096"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-create-T-8053",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry: candidate (T ≥4 / H,L 2-3), stock ok",
+  "at": "2026-12-01T13:20+03:00",
+  "day": "2026-12-01",
+  "adset": "120253706573020723",
+  "ads": [
+   {
+    "ad": "120253706574850723",
+    "post": "115435042437123_1639879361508517"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-create-H-1987",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry: candidate (T ≥4 / H,L 2-3), stock ok",
+  "at": "2026-12-01T13:20+03:00",
+  "day": "2026-12-01",
+  "adset": "120253706618440723",
+  "ads": [
+   {
+    "ad": "120253706620070723",
+    "post": "115435042437123_1638971404932646"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-create-L-2242",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry: candidate (T ≥4 / H,L 2-3), stock ok",
+  "at": "2026-12-01T13:20+03:00",
+  "day": "2026-12-01",
+  "result": "rejected",
+  "reason": "ad set 'TEST L-2242' already exists"
  }
 ]
