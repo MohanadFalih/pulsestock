@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-01T17:34:02.771004+00:00",
+ "syncedAt": "2026-12-01T18:03:20.298834+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -150,20 +150,20 @@
    "sku": "M-2595SL432",
    "category": "All",
    "supplier": null,
-   "stage": "created",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-11-30",
-   "firstOrderDate": null,
-   "lastOrderDate": null,
-   "orders": 0,
-   "units": 0,
-   "revenue": 0,
+   "firstOrderDate": "2026-12-01",
+   "lastOrderDate": "2026-12-01",
+   "orders": 1,
+   "units": 2,
+   "revenue": 148000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": 74000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": null,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -2508,19 +2508,19 @@
    "odooCreatedDate": "2026-11-25",
    "firstOrderDate": "2026-11-25",
    "lastOrderDate": "2026-12-01",
-   "orders": 14,
-   "units": 14,
-   "revenue": 1568000,
+   "orders": 15,
+   "units": 15,
+   "revenue": 1680000,
    "delivered": 1,
    "returned": 0,
    "unitsBoughtFromSupplier": 14,
    "returnedStock": 0,
    "unitPrice": 112000.0,
-   "orderVelocity7d": 2.0,
+   "orderVelocity7d": 2.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 184,
-    "lastChecked": "2026-12-01T17:29:36Z",
+    "qty": 183,
+    "lastChecked": "2026-12-01T17:53:31Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -2611,7 +2611,7 @@
      {
       "color": "bebe mavisi",
       "size": "2",
-      "qty": 9,
+      "qty": 8,
       "product_id": 736443
      },
      {
@@ -3107,19 +3107,19 @@
    "odooCreatedDate": "2026-11-23",
    "firstOrderDate": "2026-11-24",
    "lastOrderDate": "2026-12-01",
-   "orders": 54,
-   "units": 56,
-   "revenue": 3416000,
+   "orders": 55,
+   "units": 57,
+   "revenue": 3477000,
    "delivered": 26,
    "returned": 0,
-   "unitsBoughtFromSupplier": 53,
+   "unitsBoughtFromSupplier": 54,
    "returnedStock": 1,
    "unitPrice": 61000.0,
-   "orderVelocity7d": 7.29,
+   "orderVelocity7d": 7.43,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 115,
-    "lastChecked": "2026-12-01T17:24:27Z",
+    "qty": 114,
+    "lastChecked": "2026-12-01T17:43:57Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -3156,7 +3156,7 @@
      {
       "color": "أحمر / Bordo",
       "size": "1",
-      "qty": 16,
+      "qty": 15,
       "product_id": 736268
      },
      {
@@ -43318,19 +43318,19 @@
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
    "lastOrderDate": "2026-12-01",
-   "orders": 972,
-   "units": 1133,
-   "revenue": 38261000,
+   "orders": 973,
+   "units": 1134,
+   "revenue": 38300000,
    "delivered": 1131,
    "returned": 227,
-   "unitsBoughtFromSupplier": 934,
+   "unitsBoughtFromSupplier": 935,
    "returnedStock": 32,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 1.0,
+   "orderVelocity7d": 1.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 286,
-    "lastChecked": "2026-12-01T08:39:29Z",
+    "qty": 285,
+    "lastChecked": "2026-12-01T17:43:57Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -43349,7 +43349,7 @@
      {
       "color": "Kırmızı",
       "size": "STD",
-      "qty": 39,
+      "qty": 38,
       "product_id": 672398
      },
      {
@@ -43446,17 +43446,30 @@
    "revenue": 39000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 0,
+   "unitsBoughtFromSupplier": 1,
    "returnedStock": 0,
    "unitPrice": 39000.0,
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
+    "qty": 35,
+    "lastChecked": "2026-12-01T17:33:54Z",
+    "source": "api",
+    "status": "available",
+    "variants": [
+     {
+      "color": "رصاصي / Antrasit",
+      "size": "STD",
+      "qty": 15,
+      "product_id": 731629
+     },
+     {
+      "color": "Acı Kahve",
+      "size": "STD",
+      "qty": 20,
+      "in_odoo": null
+     }
+    ]
    }
   },
   {
@@ -46909,6 +46922,13 @@
   "from": "2026-09-02",
   "to": "2026-12-01",
   "byProduct": {
+   "7724": {
+    "2026-12-01": [
+     1,
+     2,
+     148000
+    ]
+   },
    "7714": {
     "2026-12-01": [
      1,
@@ -47081,9 +47101,9 @@
      112000
     ],
     "2026-12-01": [
-     4,
-     4,
-     448000
+     5,
+     5,
+     560000
     ]
    },
    "7668": {
@@ -47151,9 +47171,9 @@
      488000
     ],
     "2026-12-01": [
-     3,
-     3,
-     183000
+     4,
+     4,
+     244000
     ]
    },
    "7658": {
@@ -62260,9 +62280,9 @@
      39000
     ],
     "2026-12-01": [
-     2,
-     2,
-     78000
+     3,
+     3,
+     117000
     ]
    },
    "5855": {
@@ -63749,10 +63769,104 @@
    "2026-11-28": 43,
    "2026-11-29": 53,
    "2026-11-30": 48,
-   "2026-12-01": 27
+   "2026-12-01": 31
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35677",
+   "d": "2026-12-01",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8044",
+     "pid": 736436,
+     "qty": 1,
+     "price": 112000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 3"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S35676",
+   "d": "2026-12-01",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1800",
+     "pid": 680502,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "كريمي / Krem"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S35675",
+   "d": "2026-12-01",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1240",
+     "pid": 736268,
+     "qty": 1,
+     "price": 61000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أحمر / Bordo, 1"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S35674",
+   "d": "2026-12-01",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-2595SL432",
+     "pid": 737365,
+     "qty": 1,
+     "price": 74000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 40"
+    },
+    {
+     "sku": "M-2595SL432",
+     "pid": 737370,
+     "qty": 1,
+     "price": 74000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 52"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S35673",
    "d": "2026-12-01",
