@@ -7423,5 +7423,193 @@
   "day": "2026-12-01",
   "result": "error",
   "reason": "Invalid parameter | 2446467 | الحد الأقصى للإنفاق قليل جدًا | استنادًا إلى إعدادات هذه المجموعة الإعلانية، يجب أن يكون الحد الأقصى للإنفاق ‏‎US$ ٥٣٫٨٢‎‏. ويتيح لنا هذا متابعة حملتك الإعلانية أثناء إجراء التغييرات التي طلبتها."
+ },
+ {
+  "id": "2026-12-01-time-st-c",
+  "op": "raw",
+  "target": "120252243297710723",
+  "why": "read-only: state after split error",
+  "at": "2026-12-01T20:03+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "id": "120252243297710723",
+   "name": "TIME | 24H – DAILY website advantage",
+   "status": "ACTIVE",
+   "objective": "OUTCOME_SALES",
+   "buying_type": "AUCTION",
+   "daily_budget": "3600",
+   "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+   "special_ad_categories": []
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-st-s",
+  "op": "raw",
+  "target": "120252243297710723/adsets",
+  "why": "read-only",
+  "at": "2026-12-01T20:03+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "data": [
+    {
+     "id": "120252243297780723",
+     "name": "TIME | L-1240",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVG9pcHhwZA01fSGhNLXBEamIwV2I5djdUbmJKRXZAIMzFXanZAoZAzZAHb09feHI0UnJ5OHBaMUZALSjY4YldZAMVoxQzdhU25la1dnOFFtRGVseVpJUWdjZAVNR",
+     "after": "QVFIVG9pcHhwZA01fSGhNLXBEamIwV2I5djdUbmJKRXZAIMzFXanZAoZAzZAHb09feHI0UnJ5OHBaMUZALSjY4YldZAMVoxQzdhU25la1dnOFFtRGVseVpJUWdjZAVNR"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-st-a",
+  "op": "raw",
+  "target": "120252243297780723/ads",
+  "why": "read-only",
+  "at": "2026-12-01T20:03+03:00",
+  "day": "2026-12-01",
+  "raw": {
+   "data": [
+    {
+     "id": "120253711046480723",
+     "name": "H-1976",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253711044300723",
+     "name": "T-8044",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253711042200723",
+     "name": "L-1240",
+     "effective_status": "ACTIVE"
+    },
+    {
+     "id": "120253586117280723",
+     "name": "H-1978",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253586117270723",
+     "name": "T-8055",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253555986800723",
+     "name": "M-3431",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253264310870723",
+     "name": "H-1945 V2",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253555986780723",
+     "name": "T-8041",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253555855210723",
+     "name": "M-4043",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253555986790723",
+     "name": "H-1951",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253412387250723",
+     "name": "L-1800",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253411831910723",
+     "name": "H-1916",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253367242740723",
+     "name": "L-1729",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253233744350723",
+     "name": "T-8024",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253323951740723",
+     "name": "T-8025",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253323818380723",
+     "name": "T-8035",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253274243650723",
+     "name": "H-1950",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253161800730723",
+     "name": "H-1945",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253161646900723",
+     "name": "T-8054",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253161412550723",
+     "name": "H-1938",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253089912280723",
+     "name": "K-6676",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253089516150723",
+     "name": "H-1664",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253091250420723",
+     "name": "T-8035B",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120253091782620723",
+     "name": "H-1908",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120252923145670723",
+     "name": "T-8035",
+     "effective_status": "PAUSED"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVG5vaUdmeUxoRjgtblQwdXBuVlVHT2IzRklLRjlYclhLVkJhUTlEWUtwMnVyQVZAycUcwRDZA6SmFNaTU3aUVWMHEtTGpGOWxxdUxKR2FzYmtwYjlPZADdR",
+     "after": "QVFIVDU5eFEwZAEJiWmIzVWdqMWFNdUVGWjZAiNVBTQ2taMDQtSXhhWXRqd0drd2JnMlJhVVB0dlRxWVhkQ0lFNkdFendjN1YwcnpHOXRBVWx4dnJXLUxuRVBn"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
