@@ -1648,6 +1648,14 @@
     "filtering": "[{\"field\": \"name\", \"operator\": \"CONTAIN\", \"value\": \"L-2242\"}]"
    },
    "why": "read-only: existing empty TEST L-2242 set"
+  },
+  {
+   "id": "2026-12-01-create-L-2242-b",
+   "op": "create_test",
+   "code": "L-2242",
+   "reuse_adset": "120253644790710723",
+   "rule": "1",
+   "why": "rule 1 entry (L, 2 pcs/7d); reuse empty TEST L-2242 set from 26 Nov"
   }
  ]
 }
