@@ -479,14 +479,17 @@ def set_welcome(ad_id):
 
 
 ADD_AD_ADSETS = {"120252243297780723": "TIME | 24H", "120252101327960723": "RETARGETING VISITORS"}
+ADD_AD_CAMPAIGNS = {"120252243297710723", "120252101327950723"}  # TIME, RETARGETING
 
 
 def add_ad(a):
     """Rule 8: put a proven SCALE model into TIME / RETARGETING — a new ad in the existing ad set,
     built from the ad set's own template ad with the model's post swapped in."""
     target = a["target"]
-    if target not in ADD_AD_ADSETS:
+    tinfo = call("GET", target, {"fields": "campaign_id,name"})
+    if tinfo.get("campaign_id") not in ADD_AD_CAMPAIGNS:
         raise Reject("add_ad only for TIME / RETARGETING ad sets")
+    ADD_AD_ADSETS.setdefault(target, tinfo.get("name", ""))
     src = call("GET", a["source_ad"], {"fields": "account_id,creative{effective_object_story_id,object_story_id}"})
     if str(src.get("account_id", "")).replace("act_", "") != ACCOUNT:
         raise Reject("source ad not in our account")
@@ -495,8 +498,8 @@ def add_ad(a):
         if x["name"] == a["code"] and x["effective_status"] not in ("DELETED", "ARCHIVED"):
             raise Reject(f"ad '{a['code']}' already exists in this ad set")
     tpl = call("GET", a["template_ad"], {"fields": "adset_id,tracking_specs,creative{asset_feed_spec,degrees_of_freedom_spec,page_welcome_message,contextual_multi_ads}"})
-    if tpl.get("adset_id") != target:
-        raise Reject("template ad is not in the target ad set")
+    if call("GET", tpl["adset_id"], {"fields": "campaign_id"}).get("campaign_id") != tinfo["campaign_id"]:
+        raise Reject("template ad is not in the target campaign")
     cr = tpl["creative"]
     if a.get("creative_from") == "source":
         # messaging-destination ad sets need the messaging CTAs of the model's own SCALE creative
@@ -519,6 +522,51 @@ def add_ad(a):
     return {"ad": ad, "creative": new_cr, "post": post, "adset": ADD_AD_ADSETS[target]}
 
 
+def split_campaign(a, cents):
+    """Rule 8 (1 Dec): one model per ad set inside TIME/RETARGETING, 12$ each — like MESSAGES.
+    Keeps one model in the existing ad set, copies the set for each other model."""
+    camp = a["campaign"]
+    if camp not in ADD_AD_CAMPAIGNS:
+        raise Reject("split only for TIME / RETARGETING")
+    base, per = a["base_adset"], float(a.get("per_model", 12))
+    if call("GET", base, {"fields": "campaign_id"}).get("campaign_id") != camp:
+        raise Reject("base ad set not in campaign")
+    out = {"mode": None, "sets": {}}
+    # 1) pause the other models' ads in the base set
+    for ad_id in a.get("pause_ads", []):
+        call("POST", ad_id, {"status": "PAUSED"})
+    call("POST", base, {"name": a["base_name"]})
+    # 2) budget per model: try ad-set budgets (ABO), else CBO with per-set spend cap
+    n = 1 + len(a["models"])
+    try:
+        call("POST", camp, {"daily_budget": "0"})
+        call("POST", base, {"daily_budget": str(int(per * cents))})
+        out["mode"] = "ABO"
+    except Exception as x:
+        out["abo_error"] = str(x)[:200]
+        call("POST", camp, {"daily_budget": str(int(per * n * cents))})
+        time.sleep(35)
+        call("POST", base, {"daily_spend_cap": str(int(per * cents))})
+        out["mode"] = "CBO+cap"
+    out["sets"][a["base_name"]] = base
+    # 3) one copied set per other model, with its ad
+    for m in a["models"]:
+        time.sleep(30)
+        new_set = call("POST", f"{base}/copies", {"deep_copy": "false", "status_option": "PAUSED"})["copied_adset_id"]
+        call("POST", new_set, {"name": m["name"]})
+        time.sleep(35)
+        if out["mode"] == "ABO":
+            call("POST", new_set, {"daily_budget": str(int(per * cents))})
+        else:
+            call("POST", new_set, {"daily_spend_cap": str(int(per * cents))})
+        r = add_ad({"target": new_set, "template_ad": a["template_ad"], "source_ad": m["source_ad"],
+                    "code": m["code"], "creative_from": a.get("creative_from")})
+        call("POST", new_set, {"status": "ACTIVE"})
+        out["sets"][m["name"]] = {"adset": new_set, "ad": r["ad"]}
+    out["check"] = call("GET", camp, {"fields": "daily_budget"})
+    return out
+
+
 def raised_today(log, target, today):
     return any(e.get("op") == "set_budget" and e.get("target") == target
                and e.get("result") == "done" and e.get("raise")
@@ -526,7 +574,7 @@ def raised_today(log, target, today):
 
 
 WRITE_OPS = {"pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
-             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad"}
+             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign"}
 
 
 def run_action(a, log, cents, today):
@@ -540,6 +588,8 @@ def run_action(a, log, cents, today):
         return create_test(a, cents)
     if op == "add_ad":
         return add_ad(a)
+    if op == "split_campaign":
+        return split_campaign(a, cents)
     if op == "score":
         return {"scores": {pid: post_score(pid) for pid in a.get("posts", [])}}
     if op == "keep_best":

@@ -1860,6 +1860,33 @@
    "code": "H-1976",
    "rule": "8",
    "why": "rule 8: SCALE model, 13 pcs in 7 days — retry after rate limit"
+  },
+  {
+   "id": "2026-12-01-time-split",
+   "op": "split_campaign",
+   "campaign": "120252243297710723",
+   "base_adset": "120252243297780723",
+   "base_name": "TIME | L-1240",
+   "per_model": 12,
+   "pause_ads": [
+    "120253711044300723",
+    "120253711046480723"
+   ],
+   "template_ad": "120253711042200723",
+   "models": [
+    {
+     "code": "T-8044",
+     "name": "TIME | T-8044",
+     "source_ad": "120253677252800723"
+    },
+    {
+     "code": "H-1976",
+     "name": "TIME | H-1976",
+     "source_ad": "120253615276840723"
+    }
+   ],
+   "rule": "8",
+   "why": "owner 1 Dec 20:00: TIME one model per ad set at 12$ like MESSAGES (spend went to curiosity model in shared set)"
   }
  ]
 }
