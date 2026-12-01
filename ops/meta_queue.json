@@ -1617,6 +1617,37 @@
    "code": "L-2242",
    "rule": "1",
    "why": "rule 1 entry: candidate (T ≥4 / H,L 2-3), stock ok"
+  },
+  {
+   "id": "2026-12-01-st-120253585987280723",
+   "op": "raw",
+   "target": "120253585987280723",
+   "fields": "id,name,effective_status",
+   "why": "read-only: confirm H-1978 pauses"
+  },
+  {
+   "id": "2026-12-01-st-120253586117280723",
+   "op": "raw",
+   "target": "120253586117280723",
+   "fields": "id,name,effective_status",
+   "why": "read-only: confirm H-1978 pauses"
+  },
+  {
+   "id": "2026-12-01-st-120253635638170723",
+   "op": "raw",
+   "target": "120253635638170723",
+   "fields": "id,name,effective_status",
+   "why": "read-only: confirm H-1978 pauses"
+  },
+  {
+   "id": "2026-12-01-find-L-2242",
+   "op": "raw",
+   "target": "act_2373500359518271/adsets",
+   "fields": "id,name,status",
+   "params": {
+    "filtering": "[{\"field\": \"name\", \"operator\": \"CONTAIN\", \"value\": \"L-2242\"}]"
+   },
+   "why": "read-only: existing empty TEST L-2242 set"
   }
  ]
 }
