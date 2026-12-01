@@ -478,6 +478,44 @@ def set_welcome(ad_id):
     return {"name": ad.get("name"), "creative": new}
 
 
+ADD_AD_ADSETS = {"120252243297780723": "TIME | 24H", "120252101327960723": "RETARGETING VISITORS"}
+
+
+def add_ad(a):
+    """Rule 8: put a proven SCALE model into TIME / RETARGETING — a new ad in the existing ad set,
+    built from the ad set's own template ad with the model's post swapped in."""
+    target = a["target"]
+    if target not in ADD_AD_ADSETS:
+        raise Reject("add_ad only for TIME / RETARGETING ad sets")
+    src = call("GET", a["source_ad"], {"fields": "account_id,creative{effective_object_story_id,object_story_id}"})
+    if str(src.get("account_id", "")).replace("act_", "") != ACCOUNT:
+        raise Reject("source ad not in our account")
+    post = src["creative"].get("object_story_id") or src["creative"].get("effective_object_story_id")
+    for x in get_all(f"{target}/ads", {"fields": "name,effective_status"}):
+        if x["name"] == a["code"] and x["effective_status"] not in ("DELETED", "ARCHIVED"):
+            raise Reject(f"ad '{a['code']}' already exists in this ad set")
+    tpl = call("GET", a["template_ad"], {"fields": "adset_id,tracking_specs,creative{asset_feed_spec,degrees_of_freedom_spec,page_welcome_message,contextual_multi_ads}"})
+    if tpl.get("adset_id") != target:
+        raise Reject("template ad is not in the target ad set")
+    cr = tpl["creative"]
+    cp = {"name": f"{a['code']} {ADD_AD_ADSETS[target]}"[:90], "object_story_id": post,
+          "contextual_multi_ads": json.dumps({"enroll_status": "OPT_OUT"})}
+    if cr.get("asset_feed_spec"):
+        cp["asset_feed_spec"] = json.dumps(cr["asset_feed_spec"])
+    if cr.get("page_welcome_message"):
+        cp["page_welcome_message"] = cr["page_welcome_message"]
+    dof = json.loads(json.dumps(cr.get("degrees_of_freedom_spec") or {}))
+    dof.get("creative_features_spec", {}).pop("standard_enhancements", None)
+    if dof.get("creative_features_spec"):
+        cp["degrees_of_freedom_spec"] = json.dumps(dof)
+    new_cr = call("POST", f"act_{ACCOUNT}/adcreatives", cp)["id"]
+    tracking = [t for t in tpl.get("tracking_specs", []) if "post" not in t and "post.wall" not in t]
+    ad = call("POST", f"act_{ACCOUNT}/ads", {"name": a["code"], "adset_id": target,
+              "creative": json.dumps({"creative_id": new_cr}), "status": "ACTIVE",
+              "tracking_specs": json.dumps(tracking)})["id"]
+    return {"ad": ad, "creative": new_cr, "post": post, "adset": ADD_AD_ADSETS[target]}
+
+
 def raised_today(log, target, today):
     return any(e.get("op") == "set_budget" and e.get("target") == target
                and e.get("result") == "done" and e.get("raise")
@@ -485,7 +523,7 @@ def raised_today(log, target, today):
 
 
 WRITE_OPS = {"pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
-             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude"}
+             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad"}
 
 
 def run_action(a, log, cents, today):
@@ -497,6 +535,8 @@ def run_action(a, log, cents, today):
         return inspect(target)
     if op == "create_test":
         return create_test(a, cents)
+    if op == "add_ad":
+        return add_ad(a)
     if op == "score":
         return {"scores": {pid: post_score(pid) for pid in a.get("posts", [])}}
     if op == "keep_best":
