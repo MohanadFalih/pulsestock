@@ -7641,5 +7641,31 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-L-1240-move",
+  "op": "time_new_campaign",
+  "target": "",
+  "why": "owner 1 Dec 20:49: move L-1240 to the new TIME campaign",
+  "at": "2026-12-01T20:50+03:00",
+  "day": "2026-12-01",
+  "campaign": "120253711624810723",
+  "sets": {
+   "TIME | L-1240": {
+    "adset": "120253712488140723",
+    "ad": "120253712493460723"
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-01-time-old-pause",
+  "op": "pause",
+  "target": "120252243297710723",
+  "why": "owner 1 Dec 20:49: close old TIME campaign completely",
+  "at": "2026-12-01T20:50+03:00",
+  "day": "2026-12-01",
+  "name": "TIME | 24H – DAILY website advantage",
+  "result": "done"
  }
 ]
