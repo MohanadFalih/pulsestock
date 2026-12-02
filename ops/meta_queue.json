@@ -2246,6 +2246,28 @@
    "target": "120253728518110723",
    "fields": "id,name,effective_status",
    "why": "read-only: TODAY ad review"
+  },
+  {
+   "id": "2026-12-02-n3-create-K-6729",
+   "op": "create_test",
+   "code": "K-6729",
+   "reuse_adset": "120253656484700723",
+   "rule": "1",
+   "why": "rule 1 entry: Kolik 4 pcs/7d no own ad, stock 122; 27 Nov set has no ad (post had no media), new reel posted 30 Nov/2 Dec"
+  },
+  {
+   "id": "2026-12-02-n3-scale2-T-8044",
+   "op": "create_test",
+   "code": "T-8044",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "posts": [
+    "115435042437123_1640885011407952"
+   ],
+   "rule": "6",
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "why": "rule 6: second SCALE set, 3d cost/pc 4.0$ < BE/3 5.8$ (9 pcs), SCALE age 3d, stock 191; new reel (1 Dec), no raise on first set"
   }
  ]
 }
