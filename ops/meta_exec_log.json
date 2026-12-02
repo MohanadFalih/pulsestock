@@ -8023,5 +8023,85 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-02-lp-today-check4",
+  "op": "raw",
+  "target": "1416863337009116/products",
+  "why": "read-only: TODAY batch after 18:51 upload",
+  "at": "2026-12-02T19:11+03:00",
+  "day": "2026-12-02",
+  "raw": {
+   "data": [
+    {
+     "id": "28900631999609492",
+     "availability": "in stock",
+     "retailer_id": "H-1525VIZONCLR",
+     "custom_label_2": "TODAY"
+    },
+    {
+     "id": "29257062560646130",
+     "availability": "in stock",
+     "retailer_id": "H-1815SIYAHCLR",
+     "custom_label_2": "TODAY"
+    },
+    {
+     "id": "29551265787844650",
+     "availability": "in stock",
+     "retailer_id": "H-1465SIYAHCLR",
+     "custom_label_2": "TODAY"
+    },
+    {
+     "id": "29664900463145935",
+     "availability": "in stock",
+     "retailer_id": "H-1492SIYAHCLR",
+     "custom_label_2": "TODAY"
+    },
+    {
+     "id": "29915157608077095",
+     "availability": "in stock",
+     "retailer_id": "H-1544MAVICLR",
+     "custom_label_2": "TODAY"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "eyJvZAmZAzZAXQiOjAsInBhZA2VfY3Vyc29yIjoiNDYxMTU1NjkyODg0MDIwNDIzOToyOTkxNTE1NzYwODA3NzA5NSJ9",
+     "after": "eyJvZAmZAzZAXQiOjQsInBhZA2VfY3Vyc29yIjoiNDYxMTU1NjkyODg0MDIwNDIzOToyOTkxNTE1NzYwODA3NzA5NSJ9"
+    }
+   },
+   "summary": {
+    "total_count": 37
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-02-lp-feed4",
+  "op": "raw",
+  "target": "1416863337009116/product_feeds",
+  "why": "read-only",
+  "at": "2026-12-02T19:11+03:00",
+  "day": "2026-12-02",
+  "raw": {
+   "data": [
+    {
+     "id": "1324012259646564",
+     "latest_upload": {
+      "id": "1409492284431894",
+      "start_time": "2026-12-02T15:51:08+0000",
+      "end_time": "2026-12-02T16:01:20+0000",
+      "num_detected_items": 1997
+     }
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVHQ4NDVCa3BINzA2OFBxLTJ0UU8zcHo3S0czS3lDbGllS2tLMWhRN0ppV0VKZADVIQWxBVHc2eUs1TmY3ak1PbmRWT0lUMVJnczZA4THZAOalZAwRl94U3Rn",
+     "after": "QVFIVHQ4NDVCa3BINzA2OFBxLTJ0UU8zcHo3S0czS3lDbGllS2tLMWhRN0ppV0VKZADVIQWxBVHc2eUs1TmY3ak1PbmRWT0lUMVJnczZA4THZAOalZAwRl94U3Rn"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
