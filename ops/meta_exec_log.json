@@ -8799,5 +8799,126 @@
   "offline_tracking": true,
   "status": "IN_PROCESS",
   "result": "done"
+ },
+ {
+  "id": "2026-12-03-rt-posts-L-1240",
+  "op": "find_posts",
+  "target": "L-1240",
+  "why": "read-only: L-1240 posts (khaki sold out?)",
+  "at": "2026-12-03T00:25+03:00",
+  "day": "2026-12-03",
+  "posts": [
+   {
+    "id": "115435042437123_1640690244760762",
+    "at": "2026-12-01T08:11:30+0000",
+    "type": "added_video"
+   },
+   {
+    "id": "115435042437123_1637443181752135",
+    "at": "2026-11-28T11:17:05+0000",
+    "type": "added_video"
+   },
+   {
+    "id": "115435042437123_1634055602090893",
+    "at": "2026-11-25T14:42:36+0000",
+    "type": "added_video"
+   },
+   {
+    "id": "115435042437123_1633052762191177",
+    "at": "2026-11-24T18:40:26+0000",
+    "type": "added_video"
+   },
+   {
+    "id": "115435042437123_1631964248966695",
+    "at": "2026-11-23T19:53:19+0000",
+    "type": "added_video"
+   }
+  ],
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-rt-sets",
+  "op": "raw",
+  "target": "120252101327950723/adsets",
+  "why": "read-only: RT base ad set",
+  "at": "2026-12-03T00:25+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "data": [
+    {
+     "name": "VISITORS",
+     "effective_status": "ACTIVE",
+     "id": "120252101327960723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVFpkLWRwWHZAqY0cwZAlFBODlJRHNPVE96TkJjU1BIWjlucVBxT1BDWnhPQVdhTmd5ZAHpSRV93ZA1M2aHhsSF9MXzJDQ0ZAXSW9pTUg2cTQ5anlKbnJSYXd3",
+     "after": "QVFIVFpkLWRwWHZAqY0cwZAlFBODlJRHNPVE96TkJjU1BIWjlucVBxT1BDWnhPQVdhTmd5ZAHpSRV93ZA1M2aHhsSF9MXzJDQ0ZAXSW9pTUg2cTQ5anlKbnJSYXd3"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-rt-camp",
+  "op": "raw",
+  "target": "120252101327950723",
+  "why": "read-only",
+  "at": "2026-12-03T00:25+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "id": "120252101327950723",
+   "name": "DENIZ | RETARGETING | WARM",
+   "effective_status": "ACTIVE",
+   "daily_budget": "3000"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-rt-ads-L-1240",
+  "op": "raw",
+  "target": "120253711113860723",
+  "why": "read-only: RT L-1240 post",
+  "at": "2026-12-03T00:25+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "name": "L-1240",
+   "creative": {
+    "object_story_id": "115435042437123_1631964248966695",
+    "effective_object_story_id": "115435042437123_1631964248966695",
+    "id": "1714159880055183"
+   },
+   "id": "120253711113860723"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-rt-msg-L-1240",
+  "op": "raw",
+  "target": "120253677216550723/ads",
+  "why": "read-only: V2 L-1240 post",
+  "at": "2026-12-03T00:25+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "data": [
+    {
+     "name": "L-1240",
+     "effective_status": "ACTIVE",
+     "creative": {
+      "effective_object_story_id": "115435042437123_1637443181752135",
+      "id": "1860609231742383"
+     },
+     "id": "120253677217060723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVF91dFk4N19YOFh6dGVUMlBhR280WHNBUllLVVk3QnhWcnoyc19VaWJObUJFZATZAZAU0dwZAk5CMjJVMUZAybzgtSzdSNmVadmd2SFlOZA2hnaHFqbk9xQzBR",
+     "after": "QVFIVF91dFk4N19YOFh6dGVUMlBhR280WHNBUllLVVk3QnhWcnoyc19VaWJObUJFZATZAZAU0dwZAk5CMjJVMUZAybzgtSzdSNmVadmd2SFlOZA2hnaHFqbk9xQzBR"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
