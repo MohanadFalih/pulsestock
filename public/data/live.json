@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-02T23:03:22.443499+00:00",
+ "syncedAt": "2026-12-02T23:33:17.822938+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -3331,19 +3331,19 @@
    "odooCreatedDate": "2026-11-23",
    "firstOrderDate": "2026-11-24",
    "lastOrderDate": "2026-12-03",
-   "orders": 62,
-   "units": 64,
-   "revenue": 3904000,
+   "orders": 63,
+   "units": 65,
+   "revenue": 3965000,
    "delivered": 40,
    "returned": 0,
-   "unitsBoughtFromSupplier": 60,
+   "unitsBoughtFromSupplier": 61,
    "returnedStock": 1,
    "unitPrice": 61000.0,
-   "orderVelocity7d": 5.57,
+   "orderVelocity7d": 5.71,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 107,
-    "lastChecked": "2026-12-02T22:34:09Z",
+    "qty": 106,
+    "lastChecked": "2026-12-02T23:18:34Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -3368,7 +3368,7 @@
      {
       "color": "خاكي / Haki",
       "size": "1",
-      "qty": 9,
+      "qty": 8,
       "product_id": 736265
      },
      {
@@ -15987,17 +15987,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
-   "lastOrderDate": "2026-12-02",
-   "orders": 116,
-   "units": 116,
-   "revenue": -823751,
+   "lastOrderDate": "2026-12-03",
+   "orders": 117,
+   "units": 117,
+   "revenue": -842001,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 4.14,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 4.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -47231,9 +47231,9 @@
      427000
     ],
     "2026-12-03": [
-     1,
-     1,
-     61000
+     2,
+     2,
+     122000
     ]
    },
    "7658": {
@@ -50312,6 +50312,11 @@
      4,
      4,
      -29500
+    ],
+    "2026-12-03": [
+     1,
+     1,
+     -18250
     ]
    },
    "7436": {
@@ -63742,10 +63747,40 @@
    "2026-11-29": 53,
    "2026-11-30": 47,
    "2026-12-01": 36,
-   "2026-12-02": 45
+   "2026-12-02": 45,
+   "2026-12-03": 1
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35733",
+   "d": "2026-12-03",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1240",
+     "pid": 736265,
+     "qty": 1,
+     "price": 61000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "خاكي / Haki, 1"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -18250,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S35732",
    "d": "2026-12-02",
