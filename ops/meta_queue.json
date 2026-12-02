@@ -2360,6 +2360,25 @@
    "target": "120252101327950723",
    "fields": "name,effective_status",
    "why": "read-only"
+  },
+  {
+   "id": "2026-12-03-time-chk",
+   "op": "raw",
+   "target": "120253712493460723",
+   "fields": "name,effective_status,creative{effective_object_story_id}",
+   "why": "read-only: TIME L-1240 post"
+  },
+  {
+   "id": "2026-12-03-time-red-L-1240",
+   "op": "add_ad",
+   "target": "120253712488140723",
+   "template_ad": "120253711042200723",
+   "source_ad": "120253712493460723",
+   "code": "L-1240 احمر",
+   "post": "115435042437123_1640690244760762",
+   "_any_template": true,
+   "rule": "1",
+   "why": "rule 1 availability: L-1240 khaki sizes 2-3 sold out at supplier → red video (1 Dec) in TIME"
   }
  ]
 }
