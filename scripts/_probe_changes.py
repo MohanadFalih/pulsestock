@@ -1,9 +1,8 @@
-import os,sys
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from odoo_sync import Odoo,load_env,ENV_PATH
-o=Odoo(load_env(ENV_PATH))
-def sr(m,dom,f,**k): return o.kw(m,"search_read",[dom],dict(fields=f,**k))
-T=sr("product.template",[["deniz_rot_on","=",True]],["catalog_code","name","deniz_rot_since","deniz_rot_count","deniz_shelf_qty"])
-print("ROT",len(T),[ (t["catalog_code"] or t["name"]) for t in T][:45])
-print("SYNC",sr("ir.config_parameter",[["key","in",["deniz_clearance.visibility_synced_at","deniz_clearance.rotation_size"]]],["key","value"]))
-print("EVER",o.kw("product.template","search_count",[[["deniz_rot_count",">",0]]]))
+import csv,io,urllib.request,collections as C
+for url in ["https://odoo-ps-psae-deniz-moda.odoo.com/liq/feed.csv"]:
+    t=urllib.request.urlopen(url,timeout=120).read().decode("utf-8")
+    rows=list(csv.DictReader(io.StringIO(t)))
+    print("FEED",url,len(rows),list(rows[0].keys()))
+    print("L2",C.Counter(r.get("custom_label_2") for r in rows))
+    print("L2inst",C.Counter((r.get("custom_label_2"),r["availability"]) for r in rows))
+    print("SAMPLE",[r["id"] for r in rows if r.get("custom_label_2")=="TODAY"][:10])
