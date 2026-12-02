@@ -2061,6 +2061,23 @@
     "summary": "true"
    },
    "why": "read-only: TODAY batch in catalog?"
+  },
+  {
+   "id": "2026-12-02-lp-sample2",
+   "op": "raw",
+   "target": "1416863337009116/products",
+   "fields": "id,retailer_id,custom_label_1,custom_label_2,availability",
+   "params": {
+    "limit": "8"
+   },
+   "why": "read-only: is custom_label_2 populated?"
+  },
+  {
+   "id": "2026-12-02-lp-feed",
+   "op": "raw",
+   "target": "1416863337009116/product_feeds",
+   "fields": "id,name,latest_upload{start_time,end_time,num_detected_items,num_persisted_items}",
+   "why": "read-only: last feed read"
   }
  ]
 }
