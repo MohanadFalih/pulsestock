@@ -425,9 +425,10 @@ def lp_duplicate(a, cents):
         except Exception:
             pass
         raise RuntimeError(json.dumps(out))
-    step = "cut source"
-    time.sleep(35)
-    call("POST", src, {"daily_budget": str(int(round(float(a["source_budget"]) * cents)))})
+    if a.get("source_budget") is not None:
+        step = "cut source"
+        time.sleep(35)
+        call("POST", src, {"daily_budget": str(int(round(float(a["source_budget"]) * cents)))})
     chk = call("GET", out["ads"][0]["ad"], {"fields": "effective_status,creative{product_set_id}"})
     out["check"] = {"ad_status": chk.get("effective_status"),
                     "product_set": chk.get("creative", {}).get("product_set_id"),
