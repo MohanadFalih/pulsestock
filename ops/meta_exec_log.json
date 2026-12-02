@@ -9051,5 +9051,33 @@
    "effective_status": "PAUSED"
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-03-time-chk",
+  "op": "raw",
+  "target": "120253712493460723",
+  "why": "read-only: TIME L-1240 post",
+  "at": "2026-12-03T00:32+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "name": "L-1240",
+   "effective_status": "ACTIVE",
+   "creative": {
+    "effective_object_story_id": "115435042437123_1631964248966695",
+    "id": "1647651699682288"
+   },
+   "id": "120253712493460723"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-time-red-L-1240",
+  "op": "add_ad",
+  "target": "120253712488140723",
+  "why": "rule 1 availability: L-1240 khaki sizes 2-3 sold out at supplier → red video (1 Dec) in TIME",
+  "at": "2026-12-03T00:32+03:00",
+  "day": "2026-12-03",
+  "result": "rejected",
+  "reason": "add_ad only for TIME / RETARGETING ad sets"
  }
 ]
