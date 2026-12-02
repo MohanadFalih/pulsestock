@@ -494,7 +494,8 @@ def add_ad(a):
     src = call("GET", a["source_ad"], {"fields": "account_id,creative{effective_object_story_id,object_story_id}"})
     if str(src.get("account_id", "")).replace("act_", "") != ACCOUNT:
         raise Reject("source ad not in our account")
-    post = src["creative"].get("object_story_id") or src["creative"].get("effective_object_story_id")
+    # optional post override (3 Dec): the source ad's video colour may be sold out at the supplier
+    post = a.get("post") or src["creative"].get("object_story_id") or src["creative"].get("effective_object_story_id")
     for x in get_all(f"{target}/ads", {"fields": "name,effective_status"}):
         if x["name"] == a["code"] and x["effective_status"] not in ("DELETED", "ARCHIVED"):
             raise Reject(f"ad '{a['code']}' already exists in this ad set")
@@ -589,7 +590,7 @@ def time_new_campaign(a, cents):
         time.sleep(35)
         call("POST", new_set, {"name": m["name"], "daily_budget": str(int(float(a.get("per_model", 12)) * cents))})
         r = add_ad({"target": new_set, "template_ad": a["template_ad"], "source_ad": m["source_ad"],
-                    "code": m["code"], "creative_from": a.get("creative_from"), "_any_template": True})
+                    "code": m["code"], "creative_from": a.get("creative_from"), "post": m.get("post"), "_any_template": True})
         call("POST", new_set, {"status": "ACTIVE"})
         out["sets"][m["name"]] = {"adset": new_set, "ad": r["ad"]}
     return out

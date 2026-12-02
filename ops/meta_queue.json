@@ -2268,6 +2268,40 @@
    "template_adset": "120253585987270723",
    "template_ad": "120253585987280723",
    "why": "rule 6: second SCALE set, 3d cost/pc 4.0$ < BE/3 5.8$ (9 pcs), SCALE age 3d, stock 191; new reel (1 Dec), no raise on first set"
+  },
+  {
+   "id": "2026-12-03-rt-posts-L-1240",
+   "op": "find_posts",
+   "target": "L-1240",
+   "why": "read-only: L-1240 posts (khaki sold out?)"
+  },
+  {
+   "id": "2026-12-03-rt-sets",
+   "op": "raw",
+   "target": "120252101327950723/adsets",
+   "fields": "name,effective_status,daily_budget",
+   "why": "read-only: RT base ad set"
+  },
+  {
+   "id": "2026-12-03-rt-camp",
+   "op": "raw",
+   "target": "120252101327950723",
+   "fields": "name,daily_budget,effective_status",
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-03-rt-ads-L-1240",
+   "op": "raw",
+   "target": "120253711113860723",
+   "fields": "name,creative{object_story_id,effective_object_story_id}",
+   "why": "read-only: RT L-1240 post"
+  },
+  {
+   "id": "2026-12-03-rt-msg-L-1240",
+   "op": "raw",
+   "target": "120253677216550723/ads",
+   "fields": "name,effective_status,creative{effective_object_story_id}",
+   "why": "read-only: V2 L-1240 post"
   }
  ]
 }
