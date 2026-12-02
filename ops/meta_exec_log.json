@@ -8763,5 +8763,41 @@
    "effective_status": "ACTIVE"
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-02-n3-create-K-6729",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry: Kolik 4 pcs/7d no own ad, stock 122; 27 Nov set has no ad (post had no media), new reel posted 30 Nov/2 Dec",
+  "at": "2026-12-02T21:09+03:00",
+  "day": "2026-12-02",
+  "adset": "120253656484700723",
+  "ads": [
+   {
+    "ad": "120253729877070723",
+    "post": "115435042437123_1641982657964854"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-02-n3-scale2-T-8044",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 6: second SCALE set, 3d cost/pc 4.0$ < BE/3 5.8$ (9 pcs), SCALE age 3d, stock 191; new reel (1 Dec), no raise on first set",
+  "at": "2026-12-02T21:09+03:00",
+  "day": "2026-12-02",
+  "adset": "120253729906860723",
+  "ads": [
+   {
+    "ad": "120253729908370723",
+    "post": "115435042437123_1640885011407952"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
  }
 ]
