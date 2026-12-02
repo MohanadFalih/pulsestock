@@ -43,16 +43,10 @@ print("SHELF variants ok",ok,"wrong",len(wrong),wrong[:10],"shelf no cost",nocos
 # uncovered: shelf stock templates in plan with no ad/line
 cov={a["product_tmpl_id"][0] for a in ads}|{l["product_tmpl_id"][0] for l in lines}
 print("plan models without ad/line",[ (t["catalog_code"] or t["name"]) for t in T if t["id"] not in cov][:20], len([1 for t in T if t["id"] not in cov]))
-# --- all sheet rows: stock-less + images
-A=sr("deniz.liquidation.item",[["state","=","live"]],["product_tmpl_id","sale_price","variant_ids"])
-Lall=sr("deniz.clearance.item",[["state","in",["active","paused","floor","suggested"]]],["product_tmpl_id","state","current_price","variant_ids","cdn_url","cdn_pending"])
-av=list({v for x in A+Lall for v in x["variant_ids"]})
-VV={v["id"]:v for v in o.kw("product.product","read",[av],{"fields":["deniz_shelf_qty","qty_available"]})}
-def sq(x): return sum((VV[v]["deniz_shelf_qty"] or 0) for v in x["variant_ids"] if v in VV)
-z1=[(a["product_tmpl_id"][1][:30],a["sale_price"]) for a in A if sq(a)<=0]
-z2=[(l["product_tmpl_id"][1][:30],l["state"]) for l in Lall if l["state"]=="active" and sq(l)<=0]
-print("ALL ads live",len(A),"no stock",len(z1),z1[:10])
-print("ALL lines",C.Counter(l["state"] for l in Lall),"active no stock",len(z2),z2[:10])
-act=[l for l in Lall if l["state"]=="active"]
-print("IMG active",len(act),"pending",sum(1 for l in act if l["cdn_pending"]),"no url",sum(1 for l in act if not l["cdn_url"]), [l["product_tmpl_id"][1][:25] for l in act if l["cdn_pending"] or not l["cdn_url"]][:10])
-for t in sr("product.template",[["id","in",[7311,7194,6144,6502,5930]]],["name","list_price","standard_price","deniz_month_price","deniz_month_full","qty_available","active","sale_ok"]): print("T",t)
+imps=C.Counter()
+for a in sr("deniz.liquidation.item",[["product_tmpl_id","in",list(tid)],["state","=","live"]],["product_tmpl_id","vis_imps","vis_state"]): imps[a["product_tmpl_id"][0]]+=a["vis_imps"] or 0
+for l in sr("deniz.clearance.item",[["product_tmpl_id","in",list(tid)],["state","!=","done"]],["product_tmpl_id","vis_imps"]): imps[l["product_tmpl_id"][0]]+=l["vis_imps"] or 0
+print("VIS models>=500",sum(1 for t in tid if imps[t]>=500),">=150",sum(1 for t in tid if imps[t]>=150),"zero",sum(1 for t in tid if imps[t]==0),"of",len(tid),"total imps",sum(imps.values()))
+print("SECOND",sum(1 for t in T if False))
+p=sr("ir.config_parameter",[["key","=","deniz_clearance.visibility_synced_at"]],["value"]); print("VISSYNC",p)
+for c in sr("ir.cron",[["cron_name","ilike","clearance"]],["cron_name","lastcall","nextcall","active"]): print("CRON",c)
