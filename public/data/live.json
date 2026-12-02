@@ -1,9 +1,37 @@
 {
- "syncedAt": "2026-12-02T18:03:56.633319+00:00",
+ "syncedAt": "2026-12-02T18:33:52.093247+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
  "products": [
+  {
+   "odooId": 7737,
+   "name": "M-3010SLK540",
+   "sku": "M-3010SLK540",
+   "category": "All",
+   "supplier": null,
+   "stage": "created",
+   "odooCreatedDate": "2026-12-02",
+   "firstOrderDate": null,
+   "lastOrderDate": null,
+   "orders": 0,
+   "units": 0,
+   "revenue": 0,
+   "delivered": 0,
+   "returned": 0,
+   "unitsBoughtFromSupplier": 0,
+   "returnedStock": 0,
+   "unitPrice": 82000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": null,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
   {
    "odooId": 7736,
    "name": "M-624ASNK1219",
@@ -3315,7 +3343,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 109,
-    "lastChecked": "2026-12-02T17:57:35Z",
+    "lastChecked": "2026-12-02T18:29:06Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -30325,20 +30353,20 @@
    "sku": "T-7075",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-08-12",
    "firstOrderDate": "2026-08-12",
-   "lastOrderDate": "2026-11-02",
-   "orders": 40,
-   "units": 39,
-   "revenue": 3461000,
+   "lastOrderDate": "2026-12-02",
+   "orders": 41,
+   "units": 40,
+   "revenue": 3526000,
    "delivered": 39,
    "returned": 7,
    "unitsBoughtFromSupplier": 33,
    "returnedStock": 1,
    "unitPrice": 95000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 30,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 2,
     "lastChecked": "2026-11-14T15:04:00Z",
@@ -55877,6 +55905,11 @@
      1,
      1,
      34000
+    ],
+    "2026-12-02": [
+     1,
+     1,
+     65000
     ]
    },
    "7256": {
@@ -63917,10 +63950,29 @@
    "2026-11-29": 53,
    "2026-11-30": 47,
    "2026-12-01": 36,
-   "2026-12-02": 39
+   "2026-12-02": 40
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35727",
+   "d": "2026-12-02",
+   "st": "sale",
+   "fee": 0,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-7075",
+     "pid": 728516,
+     "qty": 1,
+     "price": 65000,
+     "discPct": 0,
+     "del": 0,
+     "var": "نعناعي / Mint, 4"
+    }
+   ],
+   "src": "WhatsApp"
+  },
   {
    "id": "S35726",
    "d": "2026-12-02",
@@ -256661,6 +256713,398 @@
    "qty": 0,
    "cost": 47317,
    "created": "2026-11-28",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
    "costSrc": "vendor"
   },
   {
