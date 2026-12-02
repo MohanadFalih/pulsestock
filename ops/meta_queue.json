@@ -2172,6 +2172,80 @@
    "budget": 25,
    "rule": "13",
    "why": "month plan: TODAY rotating batch, ~15k impressions/day target; owner LP authority 150$/day"
+  },
+  {
+   "id": "2026-12-02-n2-pause-T-8023",
+   "op": "pause",
+   "target": "120253687974100723",
+   "rule": "1",
+   "why": "rule 1: T-8023 day 3, 2 pcs in first 3 days (<5), no Meta purchase today"
+  },
+  {
+   "id": "2026-12-02-n2-pause-T-8048",
+   "op": "pause",
+   "target": "120253635555990723",
+   "rule": "6",
+   "why": "rule 6 guard: T-8048 7d cost/pc 20.2$ > BE 17.7$, no Meta purchase today"
+  },
+  {
+   "id": "2026-12-02-n2-cat-T-8035",
+   "op": "product_set_exclude",
+   "target": "1699959081830476",
+   "code": "T-8035",
+   "rule": "9",
+   "why": "rule 9: T-8035 catalog 15.8$/7d, 0 pcs > BE 14.3$"
+  },
+  {
+   "id": "2026-12-02-n2-create-K-6729",
+   "op": "create_test",
+   "code": "K-6729",
+   "rule": "1",
+   "why": "rule 1 entry: Kolik 4 pcs/7d no own ad, stock 122 (posting list: قريب من التجربة)"
+  },
+  {
+   "id": "2026-12-02-n2-create-L-9803",
+   "op": "create_test",
+   "code": "L-9803",
+   "rule": "1",
+   "why": "rule 1 entry: Talia 2 pcs/7d no own ad, stock 225"
+  },
+  {
+   "id": "2026-12-02-n2-posts-T-8044",
+   "op": "find_posts",
+   "target": "T-8044",
+   "why": "read-only: second SCALE post"
+  },
+  {
+   "id": "2026-12-02-n2-lp-ins",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions,actions",
+   "params": {
+    "level": "adset",
+    "date_preset": "today"
+   },
+   "why": "read-only: LP delivery"
+  },
+  {
+   "id": "2026-12-02-n2-rt-ads",
+   "op": "raw",
+   "target": "120252101327950723/ads",
+   "fields": "name,effective_status",
+   "why": "read-only: RETARGETING eligibility"
+  },
+  {
+   "id": "2026-12-02-n2-time-sets",
+   "op": "raw",
+   "target": "120253711624810723/adsets",
+   "fields": "name,effective_status,daily_budget",
+   "why": "read-only: TIME ABO sets"
+  },
+  {
+   "id": "2026-12-02-n2-today-ad",
+   "op": "raw",
+   "target": "120253728518110723",
+   "fields": "id,name,effective_status",
+   "why": "read-only: TODAY ad review"
   }
  ]
 }
