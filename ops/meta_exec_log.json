@@ -7981,5 +7981,47 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-02-lp-today-check3",
+  "op": "raw",
+  "target": "1416863337009116/products",
+  "why": "read-only: TODAY batch (3rd)",
+  "at": "2026-12-02T18:53+03:00",
+  "day": "2026-12-02",
+  "raw": {
+   "data": [],
+   "summary": {
+    "total_count": 0
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-02-lp-feed3",
+  "op": "raw",
+  "target": "1416863337009116/product_feeds",
+  "why": "read-only",
+  "at": "2026-12-02T18:53+03:00",
+  "day": "2026-12-02",
+  "raw": {
+   "data": [
+    {
+     "id": "1324012259646564",
+     "latest_upload": {
+      "id": "1409492284431894",
+      "start_time": "2026-12-02T15:51:08+0000",
+      "num_detected_items": 0
+     }
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVHQ4NDVCa3BINzA2OFBxLTJ0UU8zcHo3S0czS3lDbGllS2tLMWhRN0ppV0VKZADVIQWxBVHc2eUs1TmY3ak1PbmRWT0lUMVJnczZA4THZAOalZAwRl94U3Rn",
+     "after": "QVFIVHQ4NDVCa3BINzA2OFBxLTJ0UU8zcHo3S0czS3lDbGllS2tLMWhRN0ppV0VKZADVIQWxBVHc2eUs1TmY3ak1PbmRWT0lUMVJnczZA4THZAOalZAwRl94U3Rn"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
