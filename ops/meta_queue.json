@@ -2135,6 +2135,28 @@
    "target": "1416863337009116/product_feeds",
    "fields": "latest_upload{start_time,end_time,num_detected_items}",
    "why": "read-only"
+  },
+  {
+   "id": "2026-12-02-lp-today-set-b",
+   "op": "create_product_set",
+   "target": "1416863337009116",
+   "name": "LAST PIECES | TODAY",
+   "filter": {
+    "and": [
+     {
+      "custom_label_2": {
+       "eq": "TODAY"
+      }
+     },
+     {
+      "availability": {
+       "eq": "in stock"
+      }
+     }
+    ]
+   },
+   "rule": "13",
+   "why": "month plan: rotating TODAY batch (now in catalog)"
   }
  ]
 }
