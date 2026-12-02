@@ -8944,5 +8944,112 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-03-rt2-pause-old",
+  "op": "pause",
+  "target": "120252101327950723",
+  "why": "owner 3 Dec: old RETARGETING CBO closed, replaced by per-model ABO 120253732172110723",
+  "at": "2026-12-03T00:31+03:00",
+  "day": "2026-12-03",
+  "name": "DENIZ | RETARGETING | WARM",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-rt2-chk",
+  "op": "raw",
+  "target": "120253732172110723/adsets",
+  "why": "read-only",
+  "at": "2026-12-03T00:31+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "data": [
+    {
+     "name": "RT | H-1976",
+     "effective_status": "ACTIVE",
+     "daily_budget": "1200",
+     "id": "120253732194510723"
+    },
+    {
+     "name": "RT | T-8044",
+     "effective_status": "ACTIVE",
+     "daily_budget": "1200",
+     "id": "120253732187240723"
+    },
+    {
+     "name": "RT | L-1240",
+     "effective_status": "ACTIVE",
+     "daily_budget": "1200",
+     "id": "120253732177370723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVDY0ZAktoVWNyRHBmM2M4WVJiMHRpa2NFQnJDVzF2OERON3lYV3VyY3hJMnZAOV29QVTAtMTFZAcW5ZAeEs0NFpPR3gtRFZAkbzJTZAkFuZAm13dVI4QmVRbzFn",
+     "after": "QVFIVGkxUzJQb2djTWRLZAHk0dE4wNDdTdE5fWm9sWGlJOTZAVRDZAvZAjdTMjFjRkZAZAVXR6dUtpRHpXUll4VlRaSjhqUktwNG1FUDhrMkd1cUx5UHR4RHFPaGVR"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-rt2-chk-ads",
+  "op": "raw",
+  "target": "120253732172110723/ads",
+  "why": "read-only",
+  "at": "2026-12-03T00:31+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "data": [
+    {
+     "name": "H-1976",
+     "effective_status": "PENDING_REVIEW",
+     "creative": {
+      "effective_object_story_id": "115435042437123_1625222556307531",
+      "id": "1161358343486318"
+     },
+     "id": "120253732198770723"
+    },
+    {
+     "name": "T-8044",
+     "effective_status": "PENDING_REVIEW",
+     "creative": {
+      "effective_object_story_id": "115435042437123_1635045425325244",
+      "id": "2183398042262580"
+     },
+     "id": "120253732191470723"
+    },
+    {
+     "name": "L-1240",
+     "effective_status": "PENDING_REVIEW",
+     "creative": {
+      "effective_object_story_id": "115435042437123_1640690244760762",
+      "id": "1181608537727940"
+     },
+     "id": "120253732183960723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVE8yTk0zemV1dFJQbnpqRUFOZA0d2YWVOQ3JaNm1zY3RZAMTA0R0dzQy1pdndrUGl5UVJJLW5FOXlGdGpzcDR1c1ZAuV3BZAMFpMUUhBZAXZAjRXNtT3RZAMml3",
+     "after": "QVFIVGxfakpiTEQxaXlDWEZArMnotaDFGXzhtdW53QVRXQWs2TUFNbXZAFOGREcVo5OFhEbVg5M2Y5d0xiZA2swSzdNLVJOd0lWUGhXZAnJmX0NMZAWx2WGlMaEN3"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-rt2-chk-old",
+  "op": "raw",
+  "target": "120252101327950723",
+  "why": "read-only",
+  "at": "2026-12-03T00:31+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "id": "120252101327950723",
+   "name": "DENIZ | RETARGETING | WARM",
+   "effective_status": "PAUSED"
+  },
+  "result": "done"
  }
 ]
