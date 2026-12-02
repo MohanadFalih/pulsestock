@@ -8103,5 +8103,20 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-02-lp-today-set-b",
+  "op": "create_product_set",
+  "target": "1416863337009116",
+  "why": "month plan: rotating TODAY batch (now in catalog)",
+  "at": "2026-12-02T19:12+03:00",
+  "day": "2026-12-02",
+  "product_set": {
+   "id": "1471567095121966",
+   "name": "LAST PIECES | TODAY",
+   "filter": "{\"and\":[{\"custom_label_2\":{\"eq\":\"TODAY\"}},{\"availability\":{\"eq\":\"in stock\"}}]}",
+   "product_count": 37
+  },
+  "result": "done"
  }
 ]
