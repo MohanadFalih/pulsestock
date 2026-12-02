@@ -2078,6 +2078,25 @@
    "target": "1416863337009116/product_feeds",
    "fields": "id,name,latest_upload{start_time,end_time,num_detected_items,num_persisted_items}",
    "why": "read-only: last feed read"
+  },
+  {
+   "id": "2026-12-02-lp-today-check2",
+   "op": "raw",
+   "target": "1416863337009116/products",
+   "fields": "id,retailer_id,custom_label_2,availability",
+   "params": {
+    "filter": "{\"custom_label_2\": {\"eq\": \"TODAY\"}}",
+    "limit": "5",
+    "summary": "true"
+   },
+   "why": "read-only: TODAY batch (2nd)"
+  },
+  {
+   "id": "2026-12-02-lp-feed2",
+   "op": "raw",
+   "target": "1416863337009116/product_feeds",
+   "fields": "latest_upload{start_time,end_time,num_detected_items}",
+   "why": "read-only"
   }
  ]
 }
