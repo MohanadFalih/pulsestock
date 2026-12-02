@@ -2049,6 +2049,18 @@
    },
    "rule": "13",
    "why": "month plan (clearance chat 2 Dec): rotating TODAY batch of ~40 least-seen models"
+  },
+  {
+   "id": "2026-12-02-lp-today-check",
+   "op": "raw",
+   "target": "1416863337009116/products",
+   "fields": "id,retailer_id,custom_label_2,availability",
+   "params": {
+    "filter": "{\"custom_label_2\": {\"eq\": \"TODAY\"}}",
+    "limit": "5",
+    "summary": "true"
+   },
+   "why": "read-only: TODAY batch in catalog?"
   }
  ]
 }
