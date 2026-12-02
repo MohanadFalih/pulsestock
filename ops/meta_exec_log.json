@@ -7844,5 +7844,99 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-02-lp-sample2",
+  "op": "raw",
+  "target": "1416863337009116/products",
+  "why": "read-only: is custom_label_2 populated?",
+  "at": "2026-12-02T16:47+03:00",
+  "day": "2026-12-02",
+  "raw": {
+   "data": [
+    {
+     "id": "29562435706712255",
+     "availability": "in stock",
+     "retailer_id": "B-2097ANTRASITCLR",
+     "custom_label_1": "UNSEEN"
+    },
+    {
+     "id": "28920830570952573",
+     "availability": "in stock",
+     "retailer_id": "D-2009SIYAHCLR",
+     "custom_label_1": "UNSEEN"
+    },
+    {
+     "id": "29073887545538288",
+     "availability": "out of stock",
+     "retailer_id": "D-2009TABAS-M-L"
+    },
+    {
+     "id": "29198692769781857",
+     "availability": "in stock",
+     "retailer_id": "D-2026LACICLR",
+     "custom_label_1": "UNSEEN"
+    },
+    {
+     "id": "29244496045238727",
+     "availability": "out of stock",
+     "retailer_id": "D-2009SIYAHS-M-L"
+    },
+    {
+     "id": "29266235339648081",
+     "availability": "out of stock",
+     "retailer_id": "D-2009MAVIS-M-L"
+    },
+    {
+     "id": "29351895054448383",
+     "availability": "in stock",
+     "retailer_id": "D-2009MAVICLR",
+     "custom_label_1": "UNSEEN"
+    },
+    {
+     "id": "29393016193651893",
+     "availability": "in stock",
+     "retailer_id": "D-2026ANTRASITCLR",
+     "custom_label_1": "UNSEEN"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "eyJvZAmZAzZAXQiOjAsInBhZA2VfY3Vyc29yIjoiNDYxMTU2MTg5MzgyMjM5ODQxNDoyOTM5MzAxNjE5MzY1MTg5MyJ9",
+     "after": "eyJvZAmZAzZAXQiOjcsInBhZA2VfY3Vyc29yIjoiNDYxMTU2MTg5MzgyMjM5ODQxNDoyOTM5MzAxNjE5MzY1MTg5MyJ9"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-02-lp-feed",
+  "op": "raw",
+  "target": "1416863337009116/product_feeds",
+  "why": "read-only: last feed read",
+  "at": "2026-12-02T16:47+03:00",
+  "day": "2026-12-02",
+  "raw": {
+   "data": [
+    {
+     "id": "1324012259646564",
+     "name": "New data feed for DENIZ | قطعة أخيرة",
+     "latest_upload": {
+      "id": "1409330137781442",
+      "start_time": "2026-12-02T12:50:35+0000",
+      "end_time": "2026-12-02T13:00:32+0000",
+      "num_detected_items": 1997,
+      "num_persisted_items": 1995
+     }
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVHQ4NDVCa3BINzA2OFBxLTJ0UU8zcHo3S0czS3lDbGllS2tLMWhRN0ppV0VKZADVIQWxBVHc2eUs1TmY3ak1PbmRWT0lUMVJnczZA4THZAOalZAwRl94U3Rn",
+     "after": "QVFIVHQ4NDVCa3BINzA2OFBxLTJ0UU8zcHo3S0czS3lDbGllS2tLMWhRN0ppV0VKZADVIQWxBVHc2eUs1TmY3ak1PbmRWT0lUMVJnczZA4THZAOalZAwRl94U3Rn"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
