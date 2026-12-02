@@ -2302,6 +2302,36 @@
    "target": "120253677216550723/ads",
    "fields": "name,effective_status,creative{effective_object_story_id}",
    "why": "read-only: V2 L-1240 post"
+  },
+  {
+   "id": "2026-12-03-rt-abo",
+   "op": "time_new_campaign",
+   "rule": "8",
+   "source_campaign": "120252101327950723",
+   "name": "DENIZ | RETARGETING | WARM – MODELS (ABO)",
+   "base_adset": "120252101327960723",
+   "template_ad": "120253711113860723",
+   "creative_from": "source",
+   "per_model": 12,
+   "models": [
+    {
+     "name": "RT | L-1240",
+     "code": "L-1240",
+     "source_ad": "120253711113860723",
+     "post": "115435042437123_1640690244760762"
+    },
+    {
+     "name": "RT | T-8044",
+     "code": "T-8044",
+     "source_ad": "120253711115910723"
+    },
+    {
+     "name": "RT | H-1976",
+     "code": "H-1976",
+     "source_ad": "120253711347850723"
+    }
+   ],
+   "why": "owner 3 Dec: RETARGETING per-model ad sets 12$ like MESSAGES/TIME (CBO put 44$ of 51$ on L-1240 on 2 Dec); L-1240 on red video (khaki sizes 2-3 sold out)"
   }
  ]
 }
