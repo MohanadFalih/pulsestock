@@ -1,15 +1,14 @@
-import os,sys,collections as C
+import os,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from odoo_sync import Odoo,load_env,ENV_PATH
 o=Odoo(load_env(ENV_PATH))
 def sr(m,dom,f,**k): return o.kw(m,"search_read",[dom],dict(fields=f,**k))
-T=sr("product.template",[["deniz_month_price",">",0]],["id","deniz_rot_on","deniz_rot_count"])
-tid={t["id"] for t in T}
-imps=C.Counter()
-for a in sr("deniz.liquidation.item",[["product_tmpl_id","in",list(tid)],["state","=","live"]],["product_tmpl_id","vis_imps"]): imps[a["product_tmpl_id"][0]]+=a["vis_imps"] or 0
-for l in sr("deniz.clearance.item",[["product_tmpl_id","in",list(tid)],["state","!=","done"]],["product_tmpl_id","vis_imps"]): imps[l["product_tmpl_id"][0]]+=l["vis_imps"] or 0
-print("VIS >=500",sum(1 for t in tid if imps[t]>=500),"zero",sum(1 for t in tid if imps[t]==0),"of",len(tid))
-print("ROT on",sum(1 for t in T if t["deniz_rot_on"]),"ever",sum(1 for t in T if t["deniz_rot_count"]))
-rot=[t["id"] for t in T if t["deniz_rot_count"]]
-print("ROT models >=500",sum(1 for t in rot if imps[t]>=500),"of",len(rot))
-print("SYNC",sr("ir.config_parameter",[["key","=","deniz_clearance.visibility_synced_at"]],["value"]))
+T=sr("product.template",["|",["catalog_code","=ilike","T-7041"],["name","=ilike","T-7041"]],["name","catalog_code","list_price","deniz_month_price","deniz_month_full","deniz_month_cost","purchase_ok","create_date"])
+for t in T:
+    print("T",t)
+    V=sr("product.product",[["product_tmpl_id","=",t["id"]]],["display_name","lst_price","standard_price","deniz_shelf_qty"])
+    for v in V: print("V",v["display_name"],v["lst_price"],v["standard_price"],v["deniz_shelf_qty"])
+    R=sr("product.pricelist.item",[["product_id","in",[v["id"] for v in V]],["deniz_resale_source","!=",False],["date_end","=",False]],["product_id","fixed_price","pricelist_id"])
+    for r in R: print("R",r["product_id"][1],r["fixed_price"],r["pricelist_id"][1])
+    for a in sr("deniz.liquidation.item",[["product_tmpl_id","=",t["id"]],["state","=","live"]],["sale_price","old_price"]): print("AD",a)
+    for l in sr("deniz.clearance.item",[["product_tmpl_id","=",t["id"]],["state","!=","done"]],["state","current_price","base_price","color_value_id"]): print("LN",l)
