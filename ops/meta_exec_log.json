@@ -10207,5 +10207,458 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-03-n-scale-H-1987",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1: H-1987 day 3, 5 pcs in first 3 days → SCALE 12$, stock 137",
+  "at": "2026-12-03T21:01+03:00",
+  "day": "2026-12-03",
+  "adset": "120253757273970723",
+  "ads": [
+   {
+    "ad": "120253757274930723",
+    "post": "115435042437123_1638971404932646"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-n-pause-T-8053",
+  "op": "pause",
+  "target": "120253706573020723",
+  "why": "rule 1: T-8053 day 3, 4 pcs (<5), no Meta purchase today",
+  "at": "2026-12-03T21:01+03:00",
+  "day": "2026-12-03",
+  "name": "TEST T-8053",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-n-raise-T-8059",
+  "op": "set_budget",
+  "target": "120253586076250723",
+  "why": "rule 6: T-8059 3d cost/pc 7.8$ < BE/2 8.3$ (7 pcs), stock 343, last raise 1 Dec",
+  "at": "2026-12-03T21:01+03:00",
+  "day": "2026-12-03",
+  "name": "SCALE T-8059",
+  "old_usd": 16.8,
+  "new_usd": 20.16,
+  "raise": true,
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-n-cat-T-8012",
+  "op": "product_set_exclude",
+  "target": "1699959081830476",
+  "why": "rule 9: T-8012 catalog 17.7$/7d, 0 pcs",
+  "at": "2026-12-03T21:01+03:00",
+  "day": "2026-12-03",
+  "set": "ADS | TURKEY ACTIVE",
+  "how": "removed from include list",
+  "product_count_before": 563,
+  "product_count_after": 547,
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-n-lp-ins",
+  "op": "raw",
+  "target": "120252218976640723/insights",
+  "why": "read-only: LP delivery",
+  "at": "2026-12-03T21:01+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "data": [
+    {
+     "adset_name": "DENIZ | LAST PIECES | CHAT",
+     "spend": "20.33",
+     "impressions": "16302",
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "1429"
+      },
+      {
+       "action_type": "post_reaction",
+       "value": "29"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+       "value": "83"
+      },
+      {
+       "action_type": "offsite_content_view_add_20_s_calls",
+       "value": "1"
+      },
+      {
+       "action_type": "landing_page_view",
+       "value": "15"
+      },
+      {
+       "action_type": "omni_landing_page_view",
+       "value": "15"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_block",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "86"
+      },
+      {
+       "action_type": "onsite_conversion.post_unlike",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "1504"
+      },
+      {
+       "action_type": "like",
+       "value": "2"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "31"
+      },
+      {
+       "action_type": "comment",
+       "value": "1"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "1506"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_welcome_message_view",
+       "value": "436"
+      },
+      {
+       "action_type": "onsite_web_view_content",
+       "value": "1"
+      },
+      {
+       "action_type": "post_interaction_net",
+       "value": "30"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "50"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "27"
+      },
+      {
+       "action_type": "onsite_web_app_view_content",
+       "value": "1"
+      },
+      {
+       "action_type": "post",
+       "value": "1"
+      },
+      {
+       "action_type": "view_content",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_comment",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "23"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_like",
+       "value": "28"
+      },
+      {
+       "action_type": "offsite_content_view_add_meta_leads",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "80"
+      },
+      {
+       "action_type": "video_view",
+       "value": "44"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "1"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "1"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-03"
+    },
+    {
+     "adset_name": "DENIZ | LAST PIECES | UNSEEN",
+     "spend": "10.46",
+     "impressions": "5943",
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "317"
+      },
+      {
+       "action_type": "post_reaction",
+       "value": "7"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+       "value": "17"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_block",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "19"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "324"
+      },
+      {
+       "action_type": "like",
+       "value": "1"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "7"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "325"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_welcome_message_view",
+       "value": "114"
+      },
+      {
+       "action_type": "post_interaction_net",
+       "value": "7"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "13"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "3"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "9"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_like",
+       "value": "7"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "17"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-03"
+    },
+    {
+     "adset_name": "DENIZ | LAST PIECES | TODAY",
+     "spend": "16.46",
+     "impressions": "11093",
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "307"
+      },
+      {
+       "action_type": "post_reaction",
+       "value": "13"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_replied_7d",
+       "value": "15"
+      },
+      {
+       "action_type": "offsite_content_view_add_20_s_calls",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "15"
+      },
+      {
+       "action_type": "onsite_conversion.post_unlike",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "321"
+      },
+      {
+       "action_type": "like",
+       "value": "1"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "14"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "322"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_welcome_message_view",
+       "value": "104"
+      },
+      {
+       "action_type": "onsite_web_view_content",
+       "value": "1"
+      },
+      {
+       "action_type": "post_interaction_net",
+       "value": "13"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "13"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "7"
+      },
+      {
+       "action_type": "onsite_web_app_view_content",
+       "value": "1"
+      },
+      {
+       "action_type": "post",
+       "value": "1"
+      },
+      {
+       "action_type": "view_content",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "5"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_like",
+       "value": "12"
+      },
+      {
+       "action_type": "offsite_content_view_add_meta_leads",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "14"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "1"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "1"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-03"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "MAZDZD",
+     "after": "MgZDZD"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-n-lp-ads",
+  "op": "raw",
+  "target": "120252218976640723/ads",
+  "why": "read-only: LP ads after retext",
+  "at": "2026-12-03T21:01+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "data": [
+    {
+     "name": "CAROUSEL UNSEEN",
+     "effective_status": "ACTIVE",
+     "id": "120253676540500723"
+    },
+    {
+     "name": "CAROUSEL TODAY",
+     "effective_status": "ACTIVE",
+     "id": "120253728518110723"
+    },
+    {
+     "name": "CAROUSEL LAST",
+     "effective_status": "ACTIVE",
+     "id": "120252218976650723"
+    },
+    {
+     "name": "LAST PIECES | PRICE HOOK",
+     "effective_status": "PAUSED",
+     "id": "120253345882780723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVE9oUnBqRVJHaU0wZAE4yV3NXVndRRlZAVSnZAod3locFlkQVNISE9CU25STllHa0c3UUJOUUxIQTYxVUtVM3VTT3EtU0FhanJqNWk2Ti00UU90aHgxODZAR",
+     "after": "QVFIVFJSanRxNmNJb0duWl9sRlRPOGJzclJ2b2ppVUpBN095UjhLSHFZAZAER1R3pvZAVRHbW5MemhJT0s4NHlXWFpSWEhaYkloSUg3MkFWLU1TeW94S3lJVWRR"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-n-rt-ads",
+  "op": "raw",
+  "target": "120253732172110723/ads",
+  "why": "read-only: RT ABO",
+  "at": "2026-12-03T21:01+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "data": [
+    {
+     "name": "H-1976",
+     "effective_status": "ACTIVE",
+     "id": "120253732198770723"
+    },
+    {
+     "name": "T-8044",
+     "effective_status": "ACTIVE",
+     "id": "120253732191470723"
+    },
+    {
+     "name": "L-1240",
+     "effective_status": "ACTIVE",
+     "id": "120253732183960723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVENrMWxqMkJFUDc5Y2dBNHlsbEJ2ak1KbnlNUEVHM1V3aElzTElNNDV0ZAEZABcGFUMm9jazluRGhqMXNCaVk5ck1ES2N5a1h4V3VzTFFZAdU5xclZAPUGlR",
+     "after": "QVFIVDBxT05EVEJkTVU4MVlCZAjdXRjRYd2tfWFFpd3did2dVczJ0UW4tR3VDRml3T0E0Q3FkcEt4TVZA1QnlwXzlqYk9hdTNRM3JVWVcwN3E2VThqVzV2TV93"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
