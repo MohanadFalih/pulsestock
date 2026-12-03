@@ -1,14 +1,16 @@
-import os,sys
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from odoo_sync import Odoo,load_env,ENV_PATH
-o=Odoo(load_env(ENV_PATH))
-def sr(m,dom,f,**k): return o.kw(m,"search_read",[dom],dict(fields=f,**k))
-T=sr("product.template",["|",["catalog_code","=ilike","T-7041"],["name","=ilike","T-7041"]],["name","catalog_code","list_price","deniz_month_price","deniz_month_full","deniz_month_cost","purchase_ok","create_date"])
-for t in T:
-    print("T",t)
-    V=sr("product.product",[["product_tmpl_id","=",t["id"]]],["display_name","lst_price","standard_price","deniz_shelf_qty"])
-    for v in V: print("V",v["display_name"],v["lst_price"],v["standard_price"],v["deniz_shelf_qty"])
-    R=sr("product.pricelist.item",[["product_id","in",[v["id"] for v in V]],["deniz_resale_source","!=",False],["date_end","=",False]],["product_id","fixed_price","pricelist_id"])
-    for r in R: print("R",r["product_id"][1],r["fixed_price"],r["pricelist_id"][1])
-    for a in sr("deniz.liquidation.item",[["product_tmpl_id","=",t["id"]],["state","=","live"]],["sale_price","old_price"]): print("AD",a)
-    for l in sr("deniz.clearance.item",[["product_tmpl_id","=",t["id"]],["state","!=","done"]],["state","current_price","base_price","color_value_id"]): print("LN",l)
+import csv,io,os,urllib.request,collections as C
+t=urllib.request.urlopen("https://odoo-ps-psae-deniz-moda.odoo.com/liq/feed.csv",timeout=120).read().decode("utf-8-sig")
+rows=list(csv.DictReader(io.StringIO(t)))
+for r in rows:
+    if r["id"].upper().startswith("T-7041"): print("ROW",{k:r[k] for k in ("id","availability","price","sale_price","image_link","custom_label_0")})
+plan={p["code"]:p for p in csv.DictReader(open(os.path.join(os.path.dirname(__file__),"_plan.csv")))}
+codes=sorted(plan,key=len,reverse=True)
+bad=0;tot=0
+for r in rows:
+    if r["availability"]!="in stock": continue
+    c=next((c for c in codes if r["id"].upper().startswith(c.upper())),None)
+    if not c: continue
+    tot+=1
+    sp=int((r["sale_price"] or r["price"]).split()[0])
+    if sp!=min(int(plan[c]["price"]),int(plan[c]["full"])): bad+=1; print("BAD",r["id"],sp,plan[c]["price"])
+print("TOT",tot,"BAD",bad)
