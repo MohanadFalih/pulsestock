@@ -1,19 +1,10 @@
-import os,json,urllib.request,urllib.parse
-TOK=os.environ["META_ACCESS_TOKEN"]
-def g(path,**p):
-    p["access_token"]=TOK
-    u="https://graph.facebook.com/v21.0/"+path+"?"+urllib.parse.urlencode(p)
-    try: return json.load(urllib.request.urlopen(u,timeout=60))
-    except urllib.error.HTTPError as e: return {"err":e.read().decode()[:300]}
-a=g("120252218976630723",fields="name,promoted_object")
-print("ADSET",a)
-ads=g("120252218976630723/ads",fields="name,effective_status,creative{product_set_id,name}")
-print("ADS",json.dumps(ads,ensure_ascii=False)[:600])
-ps=[x["creative"].get("product_set_id") for x in ads.get("data",[]) if x.get("creative",{}).get("product_set_id")][0]
-s=g(ps,fields="name,filter,product_catalog")
-print("PSET",s)
-cat=s.get("product_catalog",{}).get("id")
-print("FEEDS",json.dumps(g(cat+"/product_feeds",fields="name,schedule,latest_upload{end_time,start_time,url}"),ensure_ascii=False)[:1500])
-for rid in ["T-7041BEJCLR","T-7041_2-4","T-3070KTR750","K-3098SIYAHCLR"]:
-    r=g(cat+"/products",filter=json.dumps({"retailer_id":{"eq":rid}}),fields="retailer_id,price,sale_price,availability,image_url,image_cdn_urls,custom_label_2")
-    print("PROD",rid,json.dumps(r,ensure_ascii=False)[:700])
+import os,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from odoo_sync import Odoo,load_env,ENV_PATH
+o=Odoo(load_env(ENV_PATH))
+def sr(m,dom,f,**k): return o.kw(m,"search_read",[dom],dict(fields=f,**k))
+L=sr("deniz.clearance.item",[["state","in",["active","due","floor"]]],["feed_code","current_price","cdn_url","cdn_pending","cdn_error"])
+new=sum(1 for l in L if l["cdn_url"] and f"-{int(l['current_price'])}.jpg" in l["cdn_url"])
+print("LINES",len(L),"pending",sum(1 for l in L if l["cdn_pending"]),"newurl",new,"errors",sum(1 for l in L if l["cdn_error"]))
+print("T7041",[ (l["cdn_url"],l["cdn_pending"]) for l in L if l["feed_code"]=="T-7041BEJCLR"])
+print("BATCH",sr("ir.config_parameter",[["key","=","deniz_clearance.cdn_batch"]],["value"]))
