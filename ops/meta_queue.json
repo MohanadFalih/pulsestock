@@ -2399,6 +2399,49 @@
    "rule": "1",
    "why": "rule 1 availability: TIME L-1240 khaki video off after red ad added",
    "after": "2026-12-03-time-red-L-1240-b"
+  },
+  {
+   "id": "2026-12-03-lp-q-today",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions,reach,actions",
+   "params": {
+    "level": "adset",
+    "date_preset": "today"
+   },
+   "why": "read-only: LP sets today"
+  },
+  {
+   "id": "2026-12-03-lp-q-yday",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions,reach,actions",
+   "params": {
+    "level": "adset",
+    "date_preset": "yesterday"
+   },
+   "why": "read-only: LP sets yesterday"
+  },
+  {
+   "id": "2026-12-03-lp-q-status",
+   "op": "raw",
+   "target": "120253728516410723",
+   "fields": "name,effective_status,daily_budget",
+   "why": "read-only: TODAY set"
+  },
+  {
+   "id": "2026-12-03-lp-q-ad",
+   "op": "raw",
+   "target": "120253728518110723",
+   "fields": "name,effective_status",
+   "why": "read-only: TODAY ad"
+  },
+  {
+   "id": "2026-12-03-lp-q-set",
+   "op": "raw",
+   "target": "1471567095121966",
+   "fields": "name,product_count",
+   "why": "read-only: TODAY product count"
   }
  ]
 }
