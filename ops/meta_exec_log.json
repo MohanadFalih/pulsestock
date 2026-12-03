@@ -10030,5 +10030,182 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-03-lp-fix-pause-hook",
+  "op": "pause",
+  "target": "120253345882780723",
+  "why": "rule 8 LAST PIECES: PRICE HOOK says «تبدأ من 19 ألف», plan minimum is 25k (clearance chat 3 Dec)",
+  "at": "2026-12-03T14:57+03:00",
+  "day": "2026-12-03",
+  "name": "LAST PIECES | PRICE HOOK",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-lp-fix-chat",
+  "op": "lp_retext",
+  "target": "120252218976650723",
+  "why": "rule 8 LAST PIECES: copy said «خصم 50%» and cards «خصم 20%» — contradicts month prices (clearance chat 3 Dec)",
+  "at": "2026-12-03T14:57+03:00",
+  "day": "2026-12-03",
+  "old_creative": "2596446234138333",
+  "new_creative": "1857070815568807",
+  "replaced": [
+   "قطعة أخيرة | خصم 20%",
+   " 🌸 خصم 50%"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-lp-fix-unseen",
+  "op": "lp_retext",
+  "target": "120253676540500723",
+  "why": "rule 8 LAST PIECES: copy said «خصم 50%» and cards «خصم 20%» — contradicts month prices (clearance chat 3 Dec)",
+  "at": "2026-12-03T14:57+03:00",
+  "day": "2026-12-03",
+  "old_creative": "978468148355776",
+  "new_creative": "2659873104435055",
+  "replaced": [
+   "قطعة أخيرة | خصم 20%",
+   " 🌸 خصم 50%"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-lp-fix-today",
+  "op": "lp_retext",
+  "target": "120253728518110723",
+  "why": "rule 8 LAST PIECES: copy said «خصم 50%» and cards «خصم 20%» — contradicts month prices (clearance chat 3 Dec)",
+  "at": "2026-12-03T14:57+03:00",
+  "day": "2026-12-03",
+  "old_creative": "1172049381905990",
+  "new_creative": "898017803372734",
+  "replaced": [
+   "قطعة أخيرة | خصم 20%",
+   " 🌸 خصم 50%"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "2026-12-03-lp-fix-chk",
+  "op": "raw",
+  "target": "120252218976640723/ads",
+  "why": "read-only: verify",
+  "at": "2026-12-03T14:57+03:00",
+  "day": "2026-12-03",
+  "raw": {
+   "data": [
+    {
+     "name": "CAROUSEL TODAY",
+     "effective_status": "IN_PROCESS",
+     "creative": {
+      "id": "898017803372734",
+      "object_story_spec": {
+       "page_id": "115435042437123",
+       "instagram_user_id": "17841405579399190",
+       "template_data": {
+        "link": "https://fb.com/messenger_doc/",
+        "message": "قطعة أخيرة من كل موديل 🌸\n\nكل قطعة وحيدة — ماكو غيرها بالمخزون!\nالكود والقياس مكتوب على الصورة 📌\nدزيلنا الكود مسج ونأكدلك التوفر خلال دقائق\n\nالحجز فقط بالتأكيد — اللي تدز أولاً تاخذها ✨",
+        "name": "قطعة أخيرة",
+        "call_to_action": {
+         "type": "MESSAGE_PAGE",
+         "value": {
+          "app_destination": "MESSENGER"
+         }
+        },
+        "multi_share_end_card": false,
+        "format_option": "carousel_images_multi_items",
+        "page_welcome_message": "{\"type\":\"VISUAL_EDITOR\",\"version\":2,\"landing_screen_type\":\"welcome_message\",\"media_type\":\"text\",\"text_format\":{\"customer_action_type\":\"ice_breakers\",\"message\":{\"ice_breakers\":[{\"title\":\"كيف يمكنني تأكيد الطلب؟\",\"response\":\"بمجرد اختيارك للمنتج، يرجى إرسال صورة المنتج والمقاس المطلوب، وسنقوم بتأكيد الطلب معك مباشرة.\"},{\"title\":\"كم يستغرق التوصيل؟\",\"response\":\"مدة التوصيل تتراوح بين 2 يوم إلى 6 أيام، حسب موقعك ونوع الطلب ( متوفر في المخزن او طلب من تركيا )\"},{\"title\":\"ما هي سياسة الاستبدال؟\",\"response\":\"نقبل الاستبدال خلال ٤٨ ساعة من استلام الطلب، بشرط أن تكون القطعة غير مستخدمة وبحالتها الأصلية تماماً.\"}],\"quick_replies\":[],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"image_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"template\",\"payload\":{\"template_type\":\"generic\",\"elements\":[{\"title\":\"\",\"buttons\":[]}]}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\"}],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"video_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"video\",\"payload\":{\"attachment_id\":\"\"}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\"}],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"user_edit\":true,\"surface\":\"visual_editor_new\",\"ai_generated_icebreaker_toggle_enabled\":null,\"is_eligible_for_customized_greeting\":null,\"is_user_editing\":false,\"is_eligible_for_leveraging_inbox_faqs\":false,\"welcome_message_edited\":true,\"has_ai_generated_welcome_message\":false,\"ice_breakers_edited\":true,\"template_id\":\"4126189504297378\",\"performance_booster_enabled\":true,\"template_version\":0}"
+       }
+      }
+     },
+     "id": "120253728518110723"
+    },
+    {
+     "name": "LAST PIECES | PRICE HOOK",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "1421076010107743",
+      "object_story_spec": {
+       "page_id": "115435042437123",
+       "instagram_user_id": "17841405579399190",
+       "video_data": {
+        "video_id": "3350838478431773",
+        "call_to_action": {
+         "type": "MESSAGE_PAGE",
+         "value": {
+          "app_destination": "MESSENGER",
+          "link": "https://fb.com/messenger_doc/"
+         }
+        },
+        "image_url": "https://www.facebook.com/ads/image/?d=AQKJRsWbyI_-5huG-2zuUPzckm_VO-zSy-E7lbWNwYlLwzVkpdUfqQqxViu_DIqQ4q9tUpvDJtUoBPvTMi84m8vNDBQI2tQzDCabtJu-qaS4O1oAlyXdiDigFqLFq0XcL3C8ZLkLJhuTD6pEa5fYNUrF",
+        "image_hash": "68540d43270cbbfa60c25b794804a5ff",
+        "page_welcome_message": "{\"type\":\"VISUAL_EDITOR\",\"version\":2,\"landing_screen_type\":\"welcome_message\",\"media_type\":\"text\",\"text_format\":{\"customer_action_type\":\"ice_breakers\",\"message\":{\"ice_breakers\":[{\"title\":\"كيف يمكنني تأكيد الطلب؟\",\"response\":\"بمجرد اختيارك للمنتج، يرجى إرسال صورة المنتج والمقاس المطلوب، وسنقوم بتأكيد الطلب معك مباشرة.\"},{\"title\":\"كم يستغرق التوصيل؟\",\"response\":\"مدة التوصيل تتراوح بين 2 يوم إلى 6 أيام، حسب موقعك ونوع الطلب ( متوفر في المخزن او طلب من تركيا )\"},{\"title\":\"ما هي سياسة الاستبدال؟\",\"response\":\"نقبل الاستبدال خلال ٤٨ ساعة من استلام الطلب، بشرط أن تكون القطعة غير مستخدمة وبحالتها الأصلية تماماً.\"}],\"quick_replies\":[],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"image_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"template\",\"payload\":{\"template_type\":\"generic\",\"elements\":[{\"title\":\"\",\"buttons\":[]}]}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\"}],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"video_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"video\",\"payload\":{\"attachment_id\":\"\"}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\"}],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"user_edit\":true,\"surface\":\"visual_editor_new\",\"ai_generated_icebreaker_toggle_enabled\":true,\"is_eligible_for_customized_greeting\":null,\"is_user_editing\":false,\"is_eligible_for_leveraging_inbox_faqs\":false,\"welcome_message_edited\":true,\"has_ai_generated_welcome_message\":false,\"ice_breakers_edited\":true,\"template_id\":\"4126189504297378\",\"performance_booster_enabled\":true,\"template_version\":0}"
+       }
+      }
+     },
+     "id": "120253345882780723"
+    },
+    {
+     "name": "CAROUSEL UNSEEN",
+     "effective_status": "IN_PROCESS",
+     "creative": {
+      "id": "2659873104435055",
+      "object_story_spec": {
+       "page_id": "115435042437123",
+       "instagram_user_id": "17841405579399190",
+       "template_data": {
+        "link": "https://fb.com/messenger_doc/",
+        "message": "قطعة أخيرة من كل موديل 🌸\n\nكل قطعة وحيدة — ماكو غيرها بالمخزون!\nالكود والقياس مكتوب على الصورة 📌\nدزيلنا الكود مسج ونأكدلك التوفر خلال دقائق\n\nالحجز فقط بالتأكيد — اللي تدز أولاً تاخذها ✨",
+        "name": "قطعة أخيرة",
+        "call_to_action": {
+         "type": "MESSAGE_PAGE",
+         "value": {
+          "app_destination": "MESSENGER"
+         }
+        },
+        "multi_share_end_card": false,
+        "format_option": "carousel_images_multi_items",
+        "page_welcome_message": "{\"type\":\"VISUAL_EDITOR\",\"version\":2,\"landing_screen_type\":\"welcome_message\",\"media_type\":\"text\",\"text_format\":{\"customer_action_type\":\"ice_breakers\",\"message\":{\"ice_breakers\":[{\"title\":\"كيف يمكنني تأكيد الطلب؟\",\"response\":\"بمجرد اختيارك للمنتج، يرجى إرسال صورة المنتج والمقاس المطلوب، وسنقوم بتأكيد الطلب معك مباشرة.\"},{\"title\":\"كم يستغرق التوصيل؟\",\"response\":\"مدة التوصيل تتراوح بين 2 يوم إلى 6 أيام، حسب موقعك ونوع الطلب ( متوفر في المخزن او طلب من تركيا )\"},{\"title\":\"ما هي سياسة الاستبدال؟\",\"response\":\"نقبل الاستبدال خلال ٤٨ ساعة من استلام الطلب، بشرط أن تكون القطعة غير مستخدمة وبحالتها الأصلية تماماً.\"}],\"quick_replies\":[],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"image_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"template\",\"payload\":{\"template_type\":\"generic\",\"elements\":[{\"title\":\"\",\"buttons\":[]}]}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\"}],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"video_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"video\",\"payload\":{\"attachment_id\":\"\"}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\"}],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"user_edit\":true,\"surface\":\"visual_editor_new\",\"ai_generated_icebreaker_toggle_enabled\":null,\"is_eligible_for_customized_greeting\":null,\"is_user_editing\":false,\"is_eligible_for_leveraging_inbox_faqs\":false,\"welcome_message_edited\":true,\"has_ai_generated_welcome_message\":false,\"ice_breakers_edited\":true,\"template_id\":\"4126189504297378\",\"performance_booster_enabled\":true,\"template_version\":0}"
+       }
+      }
+     },
+     "id": "120253676540500723"
+    },
+    {
+     "name": "CAROUSEL LAST",
+     "effective_status": "IN_PROCESS",
+     "creative": {
+      "id": "1857070815568807",
+      "object_story_spec": {
+       "page_id": "115435042437123",
+       "instagram_user_id": "17841405579399190",
+       "template_data": {
+        "link": "https://fb.com/messenger_doc/",
+        "message": "قطعة أخيرة من كل موديل 🌸\n\nكل قطعة وحيدة — ماكو غيرها بالمخزون!\nالكود والقياس مكتوب على الصورة 📌\nدزيلنا الكود مسج ونأكدلك التوفر خلال دقائق\n\nالحجز فقط بالتأكيد — اللي تدز أولاً تاخذها ✨",
+        "name": "قطعة أخيرة",
+        "call_to_action": {
+         "type": "MESSAGE_PAGE",
+         "value": {
+          "app_destination": "MESSENGER"
+         }
+        },
+        "multi_share_end_card": false,
+        "format_option": "carousel_images_multi_items",
+        "page_welcome_message": "{\"type\":\"VISUAL_EDITOR\",\"version\":2,\"landing_screen_type\":\"welcome_message\",\"media_type\":\"text\",\"text_format\":{\"customer_action_type\":\"ice_breakers\",\"message\":{\"ice_breakers\":[{\"title\":\"كيف يمكنني تأكيد الطلب؟\",\"response\":\"بمجرد اختيارك للمنتج، يرجى إرسال صورة المنتج والمقاس المطلوب، وسنقوم بتأكيد الطلب معك مباشرة.\"},{\"title\":\"كم يستغرق التوصيل؟\",\"response\":\"مدة التوصيل تتراوح بين 2 يوم إلى 6 أيام، حسب موقعك ونوع الطلب ( متوفر في المخزن او طلب من تركيا )\"},{\"title\":\"ما هي سياسة الاستبدال؟\",\"response\":\"نقبل الاستبدال خلال ٤٨ ساعة من استلام الطلب، بشرط أن تكون القطعة غير مستخدمة وبحالتها الأصلية تماماً.\"}],\"quick_replies\":[],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"image_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"template\",\"payload\":{\"template_type\":\"generic\",\"elements\":[{\"title\":\"\",\"buttons\":[]}]}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\"}],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"video_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"video\",\"payload\":{\"attachment_id\":\"\"}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\"}],\"text\":\"مرحبا , {{user_first_name}}! كيف يمكننا مساعدتكِ؟\"}},\"user_edit\":true,\"surface\":\"visual_editor_new\",\"ai_generated_icebreaker_toggle_enabled\":null,\"is_eligible_for_customized_greeting\":null,\"is_user_editing\":false,\"is_eligible_for_leveraging_inbox_faqs\":false,\"welcome_message_edited\":true,\"has_ai_generated_welcome_message\":false,\"ice_breakers_edited\":true,\"template_id\":\"4126189504297378\",\"performance_booster_enabled\":true,\"template_version\":0}"
+       }
+      }
+     },
+     "id": "120252218976650723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVFMxOUNvNGRKQW5XNzR1ZAEhnemtsZAlpDYUVySmZA5aDd0bm5LbFBtYTRJRG5FcXVVYTFlZA3VfdG9SZA3M0V2luSEhmcmJxR2JXTWo4M3JrSnVBV3loTjZAR",
+     "after": "QVFIVGNHeUlSVVhxVGl6ZAEdiQXpjcGhGUDFkSm9yeWQ4bG1ObDRNTDZASV25vdTdldjhFcEV1NkZAVNnRBS2JHR015ZA3FPS29ybnB2LXpZAeWVVNjlRQUFUMHdn"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
