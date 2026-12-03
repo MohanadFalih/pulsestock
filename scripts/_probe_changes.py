@@ -7,7 +7,9 @@ def g(path,**p):
     except urllib.error.HTTPError as e: return {"err":e.read().decode()[:300]}
 a=g("120252218976630723",fields="name,promoted_object")
 print("ADSET",a)
-ps=a.get("promoted_object",{}).get("product_set_id")
+ads=g("120252218976630723/ads",fields="name,effective_status,creative{product_set_id,name}")
+print("ADS",json.dumps(ads,ensure_ascii=False)[:600])
+ps=[x["creative"].get("product_set_id") for x in ads.get("data",[]) if x.get("creative",{}).get("product_set_id")][0]
 s=g(ps,fields="name,filter,product_catalog")
 print("PSET",s)
 cat=s.get("product_catalog",{}).get("id")
