@@ -2449,6 +2449,71 @@
    "target": "120252218976640723/ads",
    "fields": "name,effective_status,adset{name},creative{id,body,title,object_story_spec,asset_feed_spec}",
    "why": "read-only: LP ad texts (owner: wrong prices in copy)"
+  },
+  {
+   "id": "2026-12-03-lp-fix-pause-hook",
+   "op": "pause",
+   "target": "120253345882780723",
+   "rule": "8",
+   "why": "rule 8 LAST PIECES: PRICE HOOK says «تبدأ من 19 ألف», plan minimum is 25k (clearance chat 3 Dec)"
+  },
+  {
+   "id": "2026-12-03-lp-fix-chat",
+   "op": "lp_retext",
+   "target": "120252218976650723",
+   "replace": [
+    [
+     "قطعة أخيرة | خصم 20%",
+     "قطعة أخيرة"
+    ],
+    [
+     " 🌸 خصم 50%",
+     " 🌸"
+    ]
+   ],
+   "rule": "8",
+   "why": "rule 8 LAST PIECES: copy said «خصم 50%» and cards «خصم 20%» — contradicts month prices (clearance chat 3 Dec)"
+  },
+  {
+   "id": "2026-12-03-lp-fix-unseen",
+   "op": "lp_retext",
+   "target": "120253676540500723",
+   "replace": [
+    [
+     "قطعة أخيرة | خصم 20%",
+     "قطعة أخيرة"
+    ],
+    [
+     " 🌸 خصم 50%",
+     " 🌸"
+    ]
+   ],
+   "rule": "8",
+   "why": "rule 8 LAST PIECES: copy said «خصم 50%» and cards «خصم 20%» — contradicts month prices (clearance chat 3 Dec)"
+  },
+  {
+   "id": "2026-12-03-lp-fix-today",
+   "op": "lp_retext",
+   "target": "120253728518110723",
+   "replace": [
+    [
+     "قطعة أخيرة | خصم 20%",
+     "قطعة أخيرة"
+    ],
+    [
+     " 🌸 خصم 50%",
+     " 🌸"
+    ]
+   ],
+   "rule": "8",
+   "why": "rule 8 LAST PIECES: copy said «خصم 50%» and cards «خصم 20%» — contradicts month prices (clearance chat 3 Dec)"
+  },
+  {
+   "id": "2026-12-03-lp-fix-chk",
+   "op": "raw",
+   "target": "120252218976640723/ads",
+   "fields": "name,effective_status,creative{id,object_story_spec}",
+   "why": "read-only: verify"
   }
  ]
 }

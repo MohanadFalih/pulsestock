@@ -596,6 +596,49 @@ def time_new_campaign(a, cents):
     return out
 
 
+LP_CAMPAIGN = "120252218976640723"
+
+
+def lp_retext(a):
+    """Rule 8 (3 Dec): LAST PIECES ad copy must not state prices/discounts that contradict the
+    month plan. Rebuild the ad's creative with text replacements and swap it in (same post/product set)."""
+    ad = a["target"]
+    info = call("GET", ad, {"fields": "campaign_id,creative{id}"})
+    if info.get("campaign_id") != LP_CAMPAIGN:
+        raise Reject("lp_retext only for LAST PIECES ads")
+    cr = call("GET", info["creative"]["id"], {"fields": "name,object_story_spec,product_set_id,asset_feed_spec,degrees_of_freedom_spec,contextual_multi_ads,url_tags"})
+    def rep(o):
+        t = json.dumps(o, ensure_ascii=False)
+        for old, new in a["replace"]:
+            t = t.replace(old, new)
+        return t
+    before = json.dumps(cr, ensure_ascii=False)
+    oss = json.loads(rep(cr["object_story_spec"]))
+    vd = oss.get("video_data")
+    if vd and vd.get("image_url") and vd.get("image_hash"):
+        vd.pop("image_url")
+    cp = {"name": (cr.get("name", "LP") + " v2")[:90], "object_story_spec": json.dumps(oss, ensure_ascii=False)}
+    if cr.get("product_set_id"):
+        cp["product_set_id"] = cr["product_set_id"]
+    if cr.get("asset_feed_spec"):
+        cp["asset_feed_spec"] = rep(cr["asset_feed_spec"])
+    dof = json.loads(json.dumps(cr.get("degrees_of_freedom_spec") or {}))
+    dof.get("creative_features_spec", {}).pop("standard_enhancements", None)
+    if dof.get("creative_features_spec"):
+        cp["degrees_of_freedom_spec"] = json.dumps(dof)
+    if cr.get("contextual_multi_ads"):
+        cp["contextual_multi_ads"] = json.dumps(cr["contextual_multi_ads"])
+    if cr.get("url_tags"):
+        cp["url_tags"] = cr["url_tags"]
+    left = [old for old, _ in a["replace"] if old in json.dumps(oss, ensure_ascii=False) + cp.get("asset_feed_spec", "")]
+    if left:
+        raise Reject(f"text still present after replace: {left}")
+    hits = [old for old, _ in a["replace"] if old in before]
+    new_cr = call("POST", f"act_{ACCOUNT}/adcreatives", cp)["id"]
+    call("POST", ad, {"creative": json.dumps({"creative_id": new_cr})})
+    return {"old_creative": cr["id"] if "id" in cr else info["creative"]["id"], "new_creative": new_cr, "replaced": hits}
+
+
 def set_campaign_budget(a, cents):
     if a["target"] not in ADD_AD_CAMPAIGNS:
         raise Reject("only TIME / RETARGETING campaigns")
@@ -610,7 +653,7 @@ def raised_today(log, target, today):
 
 
 WRITE_OPS = {"pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
-             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign", "time_new_campaign", "set_campaign_budget"}
+             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign", "time_new_campaign", "set_campaign_budget", "lp_retext"}
 
 
 def run_action(a, log, cents, today):
@@ -628,6 +671,8 @@ def run_action(a, log, cents, today):
         return split_campaign(a, cents)
     if op == "time_new_campaign":
         return time_new_campaign(a, cents)
+    if op == "lp_retext":
+        return lp_retext(a)
     if op == "set_campaign_budget":
         return set_campaign_budget(a, cents)
     if op == "score":
