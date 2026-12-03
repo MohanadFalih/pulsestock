@@ -2514,6 +2514,69 @@
    "target": "120252218976640723/ads",
    "fields": "name,effective_status,creative{id,object_story_spec}",
    "why": "read-only: verify"
+  },
+  {
+   "id": "2026-12-03-n-scale-H-1987",
+   "op": "create_test",
+   "code": "H-1987",
+   "prefix": "SCALE",
+   "budget": 12,
+   "posts": [
+    "115435042437123_1638971404932646"
+   ],
+   "rule": "1",
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "why": "rule 1: H-1987 day 3, 5 pcs in first 3 days → SCALE 12$, stock 137"
+  },
+  {
+   "id": "2026-12-03-n-pause-T-8053",
+   "op": "pause",
+   "target": "120253706573020723",
+   "rule": "1",
+   "why": "rule 1: T-8053 day 3, 4 pcs (<5), no Meta purchase today"
+  },
+  {
+   "id": "2026-12-03-n-raise-T-8059",
+   "op": "set_budget",
+   "target": "120253586076250723",
+   "usd": 20.16,
+   "raise": true,
+   "rule": "6",
+   "why": "rule 6: T-8059 3d cost/pc 7.8$ < BE/2 8.3$ (7 pcs), stock 343, last raise 1 Dec"
+  },
+  {
+   "id": "2026-12-03-n-cat-T-8012",
+   "op": "product_set_exclude",
+   "target": "1699959081830476",
+   "code": "T-8012",
+   "rule": "9",
+   "why": "rule 9: T-8012 catalog 17.7$/7d, 0 pcs"
+  },
+  {
+   "id": "2026-12-03-n-lp-ins",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions,actions",
+   "params": {
+    "level": "adset",
+    "date_preset": "today"
+   },
+   "why": "read-only: LP delivery"
+  },
+  {
+   "id": "2026-12-03-n-lp-ads",
+   "op": "raw",
+   "target": "120252218976640723/ads",
+   "fields": "name,effective_status",
+   "why": "read-only: LP ads after retext"
+  },
+  {
+   "id": "2026-12-03-n-rt-ads",
+   "op": "raw",
+   "target": "120253732172110723/ads",
+   "fields": "name,effective_status",
+   "why": "read-only: RT ABO"
   }
  ]
 }
