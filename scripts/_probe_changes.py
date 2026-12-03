@@ -2,7 +2,7 @@
 import csv,io,os,json,re,urllib.request,xmlrpc.client,collections as C
 from concurrent.futures import ThreadPoolExecutor
 U="https://odoo-ps-psae-deniz-moda.odoo.com/liq/feed.csv"
-rows=list(csv.DictReader(io.StringIO(urllib.request.urlopen(U,timeout=180).read().decode("utf-8"))))
+rows=list(csv.DictReader(io.StringIO(urllib.request.urlopen(U,timeout=180).read().decode("utf-8-sig"))))
 print("FEED",len(rows),list(rows[0].keys()))
 print("SAMPLE",json.dumps(rows[0],ensure_ascii=False)[:900])
 print("AVAIL",C.Counter(r.get("availability") for r in rows))
