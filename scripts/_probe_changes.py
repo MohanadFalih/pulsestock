@@ -1,15 +1,17 @@
-import csv,io,json,os,urllib.request,collections as C
-t=urllib.request.urlopen("https://odoo-ps-psae-deniz-moda.odoo.com/liq/feed.csv",timeout=120).read().decode("utf-8-sig")
-rows={r["id"]:r for r in csv.DictReader(io.StringIO(t))}
-v=json.load(open(os.path.join(os.path.dirname(__file__),"..","public","data","catalog-visibility.json")))
-agg=C.Counter(); top=[]
-for pid,days in v["products"].items():
-    for d,i,c in days:
-        if d in ("2026-12-01","2026-12-02"):
-            av=rows[pid]["availability"] if pid in rows else "NOT_IN_FEED"
-            agg[(d,av)]+=i
-            if av!="in stock" and d=="2026-12-02": top.append((i,pid,av,rows.get(pid,{}).get("sale_price")))
-for k in sorted(agg): print("AGG",k,agg[k])
-top.sort(reverse=True)
-for x in top[:15]: print("TOP",x)
-print("NOUT",len(top))
+import os,json,urllib.request,urllib.parse
+TOK=os.environ["META_ACCESS_TOKEN"]
+def g(path,**p):
+    p["access_token"]=TOK
+    u="https://graph.facebook.com/v21.0/"+path+"?"+urllib.parse.urlencode(p)
+    try: return json.load(urllib.request.urlopen(u,timeout=60))
+    except urllib.error.HTTPError as e: return {"err":e.read().decode()[:300]}
+a=g("120252218976630723",fields="name,promoted_object")
+print("ADSET",a)
+ps=a.get("promoted_object",{}).get("product_set_id")
+s=g(ps,fields="name,filter,product_catalog")
+print("PSET",s)
+cat=s.get("product_catalog",{}).get("id")
+print("FEEDS",json.dumps(g(cat+"/product_feeds",fields="name,schedule,latest_upload{end_time,start_time,url}"),ensure_ascii=False)[:1500])
+for rid in ["T-7041BEJCLR","T-7041_2-4","T-3070KTR750","K-3098SIYAHCLR"]:
+    r=g(cat+"/products",filter=json.dumps({"retailer_id":{"eq":rid}}),fields="retailer_id,price,sale_price,availability,image_url,image_cdn_urls,custom_label_2")
+    print("PROD",rid,json.dumps(r,ensure_ascii=False)[:700])
