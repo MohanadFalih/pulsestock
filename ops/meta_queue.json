@@ -2577,6 +2577,70 @@
    "target": "120253732172110723/ads",
    "fields": "name,effective_status",
    "why": "read-only: RT ABO"
+  },
+  {
+   "id": "2026-12-04-n-pause-H-1986",
+   "op": "pause",
+   "target": "120253712558960723",
+   "rule": "1",
+   "why": "rule 1: H-1986 day 3, 4 pcs (<5), no Meta purchase today"
+  },
+  {
+   "id": "2026-12-04-n-pause-K-6729",
+   "op": "pause",
+   "target": "120253656484700723",
+   "rule": "1",
+   "why": "rule 1: K-6729 day 3, 3 pcs (<5), no Meta purchase today"
+  },
+  {
+   "id": "2026-12-04-n-pause-test-H-1987",
+   "op": "pause",
+   "target": "120253706618440723",
+   "rule": "5",
+   "why": "rule 5: SCALE H-1987 spent 12.1$ > 2$"
+  },
+  {
+   "id": "2026-12-04-n-pause-M-5718",
+   "op": "pause",
+   "target": "120253663517150723",
+   "rule": "6",
+   "why": "rule 6 guard: M-5718 7d 26.9$ > BE 17.9$, Odoo 0 since 30 Nov, no Meta purchase today"
+  },
+  {
+   "id": "2026-12-04-n-raise-T-8059",
+   "op": "set_budget",
+   "target": "120253586076250723",
+   "usd": 24.19,
+   "raise": true,
+   "rule": "6",
+   "why": "rule 6: T-8059 3d 7.0$ < BE/2 9.2$ (8 pcs), stock 340, last raise 3 Dec"
+  },
+  {
+   "id": "2026-12-04-n-raise-H-1985",
+   "op": "set_budget",
+   "target": "120253706447910723",
+   "usd": 14.4,
+   "raise": true,
+   "rule": "6",
+   "why": "rule 6: H-1985 3d 8.1$ < BE/2 9.1$ (4 pcs), stock 63, SCALE 3 days"
+  },
+  {
+   "id": "2026-12-04-n-lp-ins",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions,actions",
+   "params": {
+    "level": "adset",
+    "date_preset": "today"
+   },
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-04-n-m5718-ads",
+   "op": "raw",
+   "target": "120253663517150723",
+   "fields": "name,effective_status",
+   "why": "read-only"
   }
  ]
 }
