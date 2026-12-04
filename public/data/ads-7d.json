@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-03T23:34:11.265538+00:00",
- "metaSyncedAt": "2026-12-03T23:34:11.265538+00:00",
+ "syncedAt": "2026-12-04T00:03:50.884338+00:00",
+ "metaSyncedAt": "2026-12-04T00:03:50.884338+00:00",
  "window": {
-  "since": "2026-11-27",
-  "until": "2026-12-03",
+  "since": "2026-11-28",
+  "until": "2026-12-04",
   "days": 7
  },
  "tz": "dates are in the ad account timezone as returned by Meta",
@@ -11,33 +11,13 @@
  "note": "Per-SKU ad-level Meta performance over the 7-day window (including today). SKUs are extracted from ad names (e.g. 'H-1920'); an ad whose name mentions several SKUs attributes its full spend/purchases to each of them. purchases7d is null when zero (same convention as the 3-day fields in ad-brief.json) and counts the single action type 'omni_purchase' (fallback 'purchase') — the Ads Manager Purchases column; offsite_conversion.* excluded, no double counting). error!=null means the ad-level fetch failed — campaigns.json is unaffected.",
  "error": null,
  "skus": {
-  "H-1906": {
-   "spend7dUSD": 0.0,
-   "purchases7d": null,
-   "campaigns": {
-    "TEST PRODUCTS": {
-     "spend7dUSD": 0.0,
-     "purchases7d": null
-    }
-   }
-  },
   "H-1916": {
-   "spend7dUSD": 14.84,
+   "spend7dUSD": 11.71,
    "purchases7d": 3,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 14.84,
+     "spend7dUSD": 11.71,
      "purchases7d": 3
-    }
-   }
-  },
-  "H-1938": {
-   "spend7dUSD": 0.0,
-   "purchases7d": null,
-   "campaigns": {
-    "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 0.0,
-     "purchases7d": null
     }
    }
   },
@@ -69,33 +49,23 @@
     }
    }
   },
-  "H-1951": {
-   "spend7dUSD": 0.0,
-   "purchases7d": null,
-   "campaigns": {
-    "DENIZ | CUSTOMERS | STARS": {
-     "spend7dUSD": 0.0,
-     "purchases7d": null
-    }
-   }
-  },
   "H-1961": {
-   "spend7dUSD": 14.25,
+   "spend7dUSD": 11.37,
    "purchases7d": 2,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 14.25,
+     "spend7dUSD": 11.37,
      "purchases7d": 2
     }
    }
   },
   "H-1962": {
-   "spend7dUSD": 130.43,
-   "purchases7d": 11,
+   "spend7dUSD": 117.41,
+   "purchases7d": 9,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 130.43,
-     "purchases7d": 11
+     "spend7dUSD": 117.41,
+     "purchases7d": 9
     }
    }
   },
@@ -110,16 +80,16 @@
    }
   },
   "H-1970": {
-   "spend7dUSD": 11.73,
-   "purchases7d": 4,
+   "spend7dUSD": 0.0,
+   "purchases7d": 1,
    "campaigns": {
     "DENIZ | RETARGETING | WARM": {
-     "spend7dUSD": 7.28,
-     "purchases7d": 1
+     "spend7dUSD": 0.0,
+     "purchases7d": null
     },
     "TEST PRODUCTS": {
-     "spend7dUSD": 4.45,
-     "purchases7d": 3
+     "spend7dUSD": 0.0,
+     "purchases7d": 1
     }
    }
   },
@@ -134,11 +104,11 @@
    }
   },
   "H-1974": {
-   "spend7dUSD": 90.57,
+   "spend7dUSD": 77.29,
    "purchases7d": 18,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 90.57,
+     "spend7dUSD": 77.29,
      "purchases7d": 18
     },
     "TEST PRODUCTS": {
@@ -148,21 +118,17 @@
    }
   },
   "H-1975": {
-   "spend7dUSD": 4.28,
+   "spend7dUSD": 0.0,
    "purchases7d": null,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 4.28,
-     "purchases7d": null
-    },
-    "TEST PRODUCTS": {
      "spend7dUSD": 0.0,
      "purchases7d": null
     }
    }
   },
   "H-1976": {
-   "spend7dUSD": 164.38,
+   "spend7dUSD": 155.23,
    "purchases7d": 17,
    "campaigns": {
     "DENIZ | RETARGETING | WARM": {
@@ -170,11 +136,11 @@
      "purchases7d": null
     },
     "DENIZ | RETARGETING | WARM – MODELS (ABO)": {
-     "spend7dUSD": 11.7,
+     "spend7dUSD": 12.7,
      "purchases7d": 2
     },
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 127.34,
+     "spend7dUSD": 116.58,
      "purchases7d": 13
     },
     "TEST PRODUCTS": {
@@ -186,7 +152,7 @@
      "purchases7d": null
     },
     "TIME | 24H – MODELS (ABO)": {
-     "spend7dUSD": 22.02,
+     "spend7dUSD": 22.63,
      "purchases7d": 2
     }
    }
@@ -202,29 +168,25 @@
    }
   },
   "H-1978": {
-   "spend7dUSD": 405.92,
-   "purchases7d": 37,
+   "spend7dUSD": 319.82,
+   "purchases7d": 29,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 117.47,
+     "spend7dUSD": 90.44,
      "purchases7d": 11
     },
-    "TEST PRODUCTS": {
-     "spend7dUSD": 0.0,
-     "purchases7d": null
-    },
     "TIME | 24H – DAILY website advantage": {
-     "spend7dUSD": 288.45,
-     "purchases7d": 26
+     "spend7dUSD": 229.38,
+     "purchases7d": 18
     }
    }
   },
   "H-1980": {
-   "spend7dUSD": 23.03,
+   "spend7dUSD": 10.57,
    "purchases7d": 1,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 23.03,
+     "spend7dUSD": 10.57,
      "purchases7d": 1
     },
     "TEST PRODUCTS": {
@@ -234,11 +196,11 @@
    }
   },
   "H-1985": {
-   "spend7dUSD": 40.9,
+   "spend7dUSD": 41.61,
    "purchases7d": 10,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 28.52,
+     "spend7dUSD": 29.23,
      "purchases7d": 3
     },
     "TEST PRODUCTS": {
@@ -248,75 +210,55 @@
    }
   },
   "H-1986": {
-   "spend7dUSD": 9.8,
+   "spend7dUSD": 10.34,
    "purchases7d": 3,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 9.8,
+     "spend7dUSD": 10.34,
      "purchases7d": 3
     }
    }
   },
   "H-1987": {
-   "spend7dUSD": 14.36,
-   "purchases7d": 4,
+   "spend7dUSD": 16.51,
+   "purchases7d": 6,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 1.06,
-     "purchases7d": null
+     "spend7dUSD": 2.88,
+     "purchases7d": 1
     },
     "TEST PRODUCTS": {
-     "spend7dUSD": 13.3,
-     "purchases7d": 4
+     "spend7dUSD": 13.63,
+     "purchases7d": 5
     }
    }
   },
   "K-6682": {
-   "spend7dUSD": 14.82,
+   "spend7dUSD": 11.54,
    "purchases7d": 1,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 14.82,
+     "spend7dUSD": 11.54,
      "purchases7d": 1
     }
    }
   },
-  "K-6688": {
-   "spend7dUSD": 0.0,
-   "purchases7d": null,
-   "campaigns": {
-    "TEST PRODUCTS": {
-     "spend7dUSD": 0.0,
-     "purchases7d": null
-    }
-   }
-  },
   "K-6729": {
-   "spend7dUSD": 11.09,
+   "spend7dUSD": 11.76,
    "purchases7d": 1,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 11.09,
+     "spend7dUSD": 11.76,
      "purchases7d": 1
     }
    }
   },
   "L-0665": {
-   "spend7dUSD": 11.35,
+   "spend7dUSD": 5.26,
    "purchases7d": null,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 11.35,
-     "purchases7d": null
-    }
-   }
-  },
-  "L-0667": {
-   "spend7dUSD": 0.0,
-   "purchases7d": null,
-   "campaigns": {
-    "TEST PRODUCTS": {
-     "spend7dUSD": 0.0,
+     "spend7dUSD": 5.26,
      "purchases7d": null
     }
    }
@@ -332,20 +274,20 @@
    }
   },
   "L-1240": {
-   "spend7dUSD": 266.51,
-   "purchases7d": 50,
+   "spend7dUSD": 255.82,
+   "purchases7d": 45,
    "campaigns": {
     "DENIZ | RETARGETING | WARM": {
      "spend7dUSD": 53.13,
      "purchases7d": 6
     },
     "DENIZ | RETARGETING | WARM – MODELS (ABO)": {
-     "spend7dUSD": 10.09,
+     "spend7dUSD": 10.77,
      "purchases7d": 1
     },
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 167.23,
-     "purchases7d": 39
+     "spend7dUSD": 155.22,
+     "purchases7d": 34
     },
     "TEST PRODUCTS": {
      "spend7dUSD": 0.0,
@@ -356,7 +298,7 @@
      "purchases7d": 2
     },
     "TIME | 24H – MODELS (ABO)": {
-     "spend7dUSD": 19.66,
+     "spend7dUSD": 20.3,
      "purchases7d": 2
     }
    }
@@ -372,40 +314,36 @@
    }
   },
   "L-1800": {
-   "spend7dUSD": 30.83,
-   "purchases7d": 16,
+   "spend7dUSD": 31.46,
+   "purchases7d": 17,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 30.83,
-     "purchases7d": 16
+     "spend7dUSD": 31.46,
+     "purchases7d": 17
+    }
+   }
+  },
+  "L-3317": {
+   "spend7dUSD": 87.21,
+   "purchases7d": 17,
+   "campaigns": {
+    "MESSAGES CAMPAIGN": {
+     "spend7dUSD": 87.21,
+     "purchases7d": 17
     },
-    "TIME | 24H – DAILY website advantage": {
+    "TEST PRODUCTS": {
      "spend7dUSD": 0.0,
      "purchases7d": null
     }
    }
   },
-  "L-3317": {
-   "spend7dUSD": 98.16,
-   "purchases7d": 21,
-   "campaigns": {
-    "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 92.98,
-     "purchases7d": 16
-    },
-    "TEST PRODUCTS": {
-     "spend7dUSD": 5.18,
-     "purchases7d": 5
-    }
-   }
-  },
   "L-7072": {
-   "spend7dUSD": 4.3,
-   "purchases7d": 2,
+   "spend7dUSD": 0.0,
+   "purchases7d": null,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 4.3,
-     "purchases7d": 2
+     "spend7dUSD": 0.0,
+     "purchases7d": null
     },
     "TEST PRODUCTS": {
      "spend7dUSD": 0.0,
@@ -414,51 +352,31 @@
    }
   },
   "L-9803": {
-   "spend7dUSD": 4.85,
+   "spend7dUSD": 4.91,
    "purchases7d": null,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 4.85,
-     "purchases7d": null
-    }
-   }
-  },
-  "M-0259": {
-   "spend7dUSD": 0.0,
-   "purchases7d": null,
-   "campaigns": {
-    "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 0.0,
+     "spend7dUSD": 4.91,
      "purchases7d": null
     }
    }
   },
   "M-045": {
-   "spend7dUSD": 13.81,
+   "spend7dUSD": 10.25,
    "purchases7d": null,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 13.81,
+     "spend7dUSD": 10.25,
      "purchases7d": null
     }
    }
   },
   "M-1005": {
-   "spend7dUSD": 16.19,
+   "spend7dUSD": 11.88,
    "purchases7d": null,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 16.19,
-     "purchases7d": null
-    }
-   }
-  },
-  "M-1006": {
-   "spend7dUSD": 0.0,
-   "purchases7d": null,
-   "campaigns": {
-    "TEST PRODUCTS": {
-     "spend7dUSD": 0.0,
+     "spend7dUSD": 11.88,
      "purchases7d": null
     }
    }
@@ -484,12 +402,12 @@
    }
   },
   "M-2183": {
-   "spend7dUSD": 10.24,
-   "purchases7d": 2,
+   "spend7dUSD": 4.48,
+   "purchases7d": null,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 10.24,
-     "purchases7d": 2
+     "spend7dUSD": 4.48,
+     "purchases7d": null
     }
    }
   },
@@ -504,42 +422,42 @@
    }
   },
   "M-267": {
-   "spend7dUSD": 13.17,
+   "spend7dUSD": 9.48,
    "purchases7d": null,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 13.17,
+     "spend7dUSD": 9.48,
      "purchases7d": null
     }
    }
   },
   "M-269": {
-   "spend7dUSD": 16.71,
-   "purchases7d": 7,
+   "spend7dUSD": 11.85,
+   "purchases7d": 5,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 16.71,
-     "purchases7d": 7
+     "spend7dUSD": 11.85,
+     "purchases7d": 5
     }
    }
   },
   "M-3354": {
-   "spend7dUSD": 14.15,
-   "purchases7d": 2,
+   "spend7dUSD": 10.78,
+   "purchases7d": null,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 14.15,
-     "purchases7d": 2
+     "spend7dUSD": 10.78,
+     "purchases7d": null
     }
    }
   },
   "M-3429": {
-   "spend7dUSD": 14.09,
-   "purchases7d": 2,
+   "spend7dUSD": 10.62,
+   "purchases7d": 1,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 14.09,
-     "purchases7d": 2
+     "spend7dUSD": 10.62,
+     "purchases7d": 1
     }
    }
   },
@@ -558,22 +476,22 @@
    }
   },
   "M-4009": {
-   "spend7dUSD": 13.71,
+   "spend7dUSD": 10.21,
    "purchases7d": 2,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 13.71,
+     "spend7dUSD": 10.21,
      "purchases7d": 2
     }
    }
   },
   "M-5678": {
-   "spend7dUSD": 22.47,
-   "purchases7d": 4,
+   "spend7dUSD": 9.71,
+   "purchases7d": 2,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 22.47,
-     "purchases7d": 4
+     "spend7dUSD": 9.71,
+     "purchases7d": 2
     },
     "TEST PRODUCTS": {
      "spend7dUSD": 0.0,
@@ -592,26 +510,26 @@
    }
   },
   "M-5718": {
-   "spend7dUSD": 85.27,
-   "purchases7d": 13,
+   "spend7dUSD": 81.33,
+   "purchases7d": 7,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 74.93,
+     "spend7dUSD": 75.83,
      "purchases7d": 7
     },
     "TEST PRODUCTS": {
-     "spend7dUSD": 10.34,
-     "purchases7d": 6
+     "spend7dUSD": 5.5,
+     "purchases7d": null
     }
    }
   },
   "T-8003": {
-   "spend7dUSD": 11.48,
-   "purchases7d": 3,
+   "spend7dUSD": 4.65,
+   "purchases7d": 1,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 11.48,
-     "purchases7d": 3
+     "spend7dUSD": 4.65,
+     "purchases7d": 1
     }
    }
   },
@@ -622,16 +540,6 @@
     "TEST PRODUCTS": {
      "spend7dUSD": 13.23,
      "purchases7d": 1
-    }
-   }
-  },
-  "T-8033": {
-   "spend7dUSD": 0.0,
-   "purchases7d": null,
-   "campaigns": {
-    "TEST PRODUCTS": {
-     "spend7dUSD": 0.0,
-     "purchases7d": null
     }
    }
   },
@@ -647,11 +555,11 @@
   },
   "T-8043": {
    "spend7dUSD": 0.0,
-   "purchases7d": 1,
+   "purchases7d": null,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
      "spend7dUSD": 0.0,
-     "purchases7d": 1
+     "purchases7d": null
     },
     "TEST PRODUCTS": {
      "spend7dUSD": 0.0,
@@ -660,47 +568,47 @@
    }
   },
   "T-8044": {
-   "spend7dUSD": 123.43,
-   "purchases7d": 17,
+   "spend7dUSD": 121.53,
+   "purchases7d": 16,
    "campaigns": {
     "DENIZ | RETARGETING | WARM": {
      "spend7dUSD": 7.01,
      "purchases7d": 2
     },
     "DENIZ | RETARGETING | WARM – MODELS (ABO)": {
-     "spend7dUSD": 12.04,
+     "spend7dUSD": 12.84,
      "purchases7d": 1
     },
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 67.17,
+     "spend7dUSD": 68.71,
      "purchases7d": 7
     },
     "TEST PRODUCTS": {
-     "spend7dUSD": 16.98,
-     "purchases7d": 5
+     "spend7dUSD": 11.79,
+     "purchases7d": 3
     },
     "TIME | 24H – MODELS (ABO)": {
-     "spend7dUSD": 20.23,
-     "purchases7d": 2
+     "spend7dUSD": 21.18,
+     "purchases7d": 3
     }
    }
   },
   "T-8045": {
-   "spend7dUSD": 14.75,
+   "spend7dUSD": 12.08,
    "purchases7d": 1,
    "campaigns": {
     "TEST PRODUCTS": {
-     "spend7dUSD": 14.75,
+     "spend7dUSD": 12.08,
      "purchases7d": 1
     }
    }
   },
   "T-8048": {
-   "spend7dUSD": 82.84,
+   "spend7dUSD": 70.52,
    "purchases7d": 12,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 82.84,
+     "spend7dUSD": 70.52,
      "purchases7d": 11
     },
     "TEST PRODUCTS": {
@@ -720,7 +628,7 @@
    }
   },
   "T-8055": {
-   "spend7dUSD": 5.12,
+   "spend7dUSD": 0.0,
    "purchases7d": 2,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
@@ -728,18 +636,18 @@
      "purchases7d": null
     },
     "TIME | 24H – DAILY website advantage": {
-     "spend7dUSD": 5.12,
+     "spend7dUSD": 0.0,
      "purchases7d": 2
     }
    }
   },
   "T-8059": {
-   "spend7dUSD": 116.03,
-   "purchases7d": 9,
+   "spend7dUSD": 101.89,
+   "purchases7d": 8,
    "campaigns": {
     "MESSAGES CAMPAIGN": {
-     "spend7dUSD": 116.03,
-     "purchases7d": 9
+     "spend7dUSD": 101.89,
+     "purchases7d": 8
     }
    }
   },

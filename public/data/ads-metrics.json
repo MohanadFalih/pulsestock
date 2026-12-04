@@ -1,9 +1,9 @@
 {
- "syncedAt": "2026-12-03T23:34:11.265538+00:00",
- "metaSyncedAt": "2026-12-03T23:34:11.265538+00:00",
+ "syncedAt": "2026-12-04T00:03:50.884338+00:00",
+ "metaSyncedAt": "2026-12-04T00:03:50.884338+00:00",
  "window": {
-  "since": "2026-11-27",
-  "until": "2026-12-03",
+  "since": "2026-11-28",
+  "until": "2026-12-04",
   "days": 7
  },
  "tz": "dates are in the ad account timezone as returned by Meta",
@@ -11,28 +11,6 @@
  "note": "Per-ad DAILY time series over the 7-day window (including today), keyed by SKU extracted from ad names (e.g. 'H-1920'); an ad mentioning several SKUs appears under each. Each ad carries a 'daily' list — one row per date with delivery (missing date = zero delivery), like campaigns.json. purchases = Meta action type 'omni_purchase' (fallback 'purchase') — the Ads Manager Purchases column; null when zero. frequency is Meta's own daily value (fallback impressions/reach; null when reach=0). cpmUSD/ctrPct/clicks/impressions/reach straight from the Insights API. Built for trend detection (rising CPM, collapsing CTR, ...). error!=null means the fetch failed — campaigns.json and ads-7d.json are unaffected.",
  "error": null,
  "skus": {
-  "H-1906": {
-   "ads": [
-    {
-     "adId": "120253474851780723",
-     "adName": "H-1906",
-     "campaignName": "TEST PRODUCTS",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    }
-   ]
-  },
   "H-1916": {
    "ads": [
     {
@@ -40,17 +18,6 @@
      "adName": "H-1916",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 3.13,
-       "purchases": null,
-       "impressions": 1338,
-       "reach": 1064,
-       "frequency": 1.26,
-       "cpmUSD": 2.34,
-       "ctrPct": 2.39,
-       "clicks": 32
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 5.96,
@@ -75,28 +42,6 @@
       },
       {
        "date": "2026-11-30",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    }
-   ]
-  },
-  "H-1938": {
-   "ads": [
-    {
-     "adId": "120253509041740723",
-     "adName": "H-1938",
-     "campaignName": "MESSAGES CAMPAIGN",
-     "daily": [
-      {
-       "date": "2026-11-27",
        "spendUSD": 0.0,
        "purchases": null,
        "impressions": 0,
@@ -139,17 +84,6 @@
      "adName": "H-1945",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -202,17 +136,6 @@
      "campaignName": "DENIZ | RETARGETING | WARM",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 0.0,
        "purchases": null,
@@ -252,17 +175,6 @@
      "adName": "H-1945 V2",
      "campaignName": "TIME | 24H – DAILY website advantage",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -311,28 +223,6 @@
     }
    ]
   },
-  "H-1951": {
-   "ads": [
-    {
-     "adId": "120253429539480723",
-     "adName": "H-1951",
-     "campaignName": "DENIZ | CUSTOMERS | STARS",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    }
-   ]
-  },
   "H-1961": {
    "ads": [
     {
@@ -340,17 +230,6 @@
      "adName": "H-1961",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 2.88,
-       "purchases": null,
-       "impressions": 1531,
-       "reach": 1238,
-       "frequency": 1.24,
-       "cpmUSD": 1.88,
-       "ctrPct": 5.42,
-       "clicks": 83
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 6.05,
@@ -429,17 +308,6 @@
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 14.24,
-       "purchases": 2,
-       "impressions": 5869,
-       "reach": 5210,
-       "frequency": 1.13,
-       "cpmUSD": 2.43,
-       "ctrPct": 5.74,
-       "clicks": 337
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 10.9,
        "purchases": null,
@@ -496,14 +364,25 @@
       },
       {
        "date": "2026-12-03",
-       "spendUSD": 11.22,
+       "spendUSD": 11.24,
        "purchases": null,
-       "impressions": 4433,
-       "reach": 3989,
+       "impressions": 4437,
+       "reach": 3992,
        "frequency": 1.11,
        "cpmUSD": 2.53,
        "ctrPct": 5.93,
        "clicks": 263
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.61,
+       "purchases": null,
+       "impressions": 343,
+       "reach": 317,
+       "frequency": 1.08,
+       "cpmUSD": 1.78,
+       "ctrPct": 6.41,
+       "clicks": 22
       }
      ]
     },
@@ -549,12 +428,23 @@
        "date": "2026-12-03",
        "spendUSD": 11.27,
        "purchases": 2,
-       "impressions": 5520,
-       "reach": 4804,
+       "impressions": 5523,
+       "reach": 4806,
        "frequency": 1.15,
        "cpmUSD": 2.04,
        "ctrPct": 5.63,
        "clicks": 311
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.59,
+       "purchases": null,
+       "impressions": 385,
+       "reach": 368,
+       "frequency": 1.05,
+       "cpmUSD": 1.53,
+       "ctrPct": 5.97,
+       "clicks": 23
       }
      ]
     }
@@ -589,17 +479,6 @@
      "adName": "H-1970",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 4.45,
-       "purchases": 2,
-       "impressions": 1279,
-       "reach": 1194,
-       "frequency": 1.07,
-       "cpmUSD": 3.48,
-       "ctrPct": 2.74,
-       "clicks": 35
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -651,17 +530,6 @@
      "adName": "H-1970",
      "campaignName": "DENIZ | RETARGETING | WARM",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 7.28,
-       "purchases": 1,
-       "impressions": 2562,
-       "reach": 2210,
-       "frequency": 1.16,
-       "cpmUSD": 2.84,
-       "ctrPct": 2.62,
-       "clicks": 67
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -729,17 +597,6 @@
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 13.93,
-       "purchases": null,
-       "impressions": 5213,
-       "reach": 4410,
-       "frequency": 1.18,
-       "cpmUSD": 2.67,
-       "ctrPct": 4.78,
-       "clicks": 249
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 11.79,
        "purchases": 1,
@@ -798,12 +655,23 @@
        "date": "2026-12-03",
        "spendUSD": 11.41,
        "purchases": null,
-       "impressions": 5555,
+       "impressions": 5556,
        "reach": 4834,
        "frequency": 1.15,
        "cpmUSD": 2.05,
        "ctrPct": 4.57,
        "clicks": 254
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.65,
+       "purchases": null,
+       "impressions": 451,
+       "reach": 422,
+       "frequency": 1.07,
+       "cpmUSD": 1.44,
+       "ctrPct": 4.66,
+       "clicks": 21
       }
      ]
     },
@@ -830,39 +698,10 @@
   "H-1975": {
    "ads": [
     {
-     "adId": "120253525857620723",
-     "adName": "H-1975",
-     "campaignName": "TEST PRODUCTS",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    },
-    {
      "adId": "120253597510820723",
      "adName": "H-1975",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 4.28,
-       "purchases": null,
-       "impressions": 1706,
-       "reach": 1571,
-       "frequency": 1.09,
-       "cpmUSD": 2.51,
-       "ctrPct": 5.69,
-       "clicks": 97
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -908,17 +747,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 0.0,
        "purchases": null,
@@ -936,17 +764,6 @@
      "adName": "H-1976",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 12.18,
-       "purchases": 1,
-       "impressions": 4759,
-       "reach": 4064,
-       "frequency": 1.17,
-       "cpmUSD": 2.56,
-       "ctrPct": 5.93,
-       "clicks": 282
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 10.46,
@@ -1004,14 +821,25 @@
       },
       {
        "date": "2026-12-03",
-       "spendUSD": 12.28,
+       "spendUSD": 12.29,
        "purchases": 1,
-       "impressions": 5485,
+       "impressions": 5488,
        "reach": 5045,
        "frequency": 1.09,
        "cpmUSD": 2.24,
        "ctrPct": 5.72,
        "clicks": 314
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.68,
+       "purchases": null,
+       "impressions": 347,
+       "reach": 327,
+       "frequency": 1.06,
+       "cpmUSD": 1.96,
+       "ctrPct": 2.88,
+       "clicks": 10
       }
      ]
     },
@@ -1055,14 +883,25 @@
       },
       {
        "date": "2026-12-03",
-       "spendUSD": 11.25,
+       "spendUSD": 11.26,
        "purchases": 1,
-       "impressions": 7478,
-       "reach": 6486,
+       "impressions": 7481,
+       "reach": 6487,
        "frequency": 1.15,
-       "cpmUSD": 1.5,
+       "cpmUSD": 1.51,
        "ctrPct": 5.27,
        "clicks": 394
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.72,
+       "purchases": 1,
+       "impressions": 605,
+       "reach": 564,
+       "frequency": 1.07,
+       "cpmUSD": 1.19,
+       "ctrPct": 5.79,
+       "clicks": 35
       }
      ]
     },
@@ -1155,12 +994,23 @@
        "date": "2026-12-03",
        "spendUSD": 13.3,
        "purchases": 2,
-       "impressions": 7422,
-       "reach": 6261,
-       "frequency": 1.19,
+       "impressions": 7424,
+       "reach": 6266,
+       "frequency": 1.18,
        "cpmUSD": 1.79,
        "ctrPct": 3.53,
        "clicks": 262
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.61,
+       "purchases": null,
+       "impressions": 574,
+       "reach": 544,
+       "frequency": 1.06,
+       "cpmUSD": 1.06,
+       "ctrPct": 4.18,
+       "clicks": 24
       }
      ]
     },
@@ -1174,11 +1024,22 @@
        "spendUSD": 11.7,
        "purchases": 2,
        "impressions": 7211,
-       "reach": 5919,
+       "reach": 5922,
        "frequency": 1.22,
        "cpmUSD": 1.62,
        "ctrPct": 4.42,
        "clicks": 319
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 1.0,
+       "purchases": null,
+       "impressions": 671,
+       "reach": 630,
+       "frequency": 1.07,
+       "cpmUSD": 1.49,
+       "ctrPct": 3.43,
+       "clicks": 23
       }
      ]
     }
@@ -1191,17 +1052,6 @@
      "adName": "H-1977",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-29",
        "spendUSD": 0.0,
@@ -1231,39 +1081,10 @@
   "H-1978": {
    "ads": [
     {
-     "adId": "120253576036580723",
-     "adName": "H-1978",
-     "campaignName": "TEST PRODUCTS",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    },
-    {
      "adId": "120253585987280723",
      "adName": "H-1978",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 13.09,
-       "purchases": null,
-       "impressions": 4755,
-       "reach": 4298,
-       "frequency": 1.11,
-       "cpmUSD": 2.75,
-       "ctrPct": 3.22,
-       "clicks": 153
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 11.5,
@@ -1338,17 +1159,6 @@
      "campaignName": "TIME | 24H – DAILY website advantage",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 59.07,
-       "purchases": 8,
-       "impressions": 33706,
-       "reach": 25795,
-       "frequency": 1.31,
-       "cpmUSD": 1.75,
-       "ctrPct": 4.48,
-       "clicks": 1509
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 67.7,
        "purchases": 5,
@@ -1413,6 +1223,17 @@
        "cpmUSD": null,
        "ctrPct": 0.0,
        "clicks": 0
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.0,
+       "purchases": null,
+       "impressions": 0,
+       "reach": 0,
+       "frequency": 0.0,
+       "cpmUSD": null,
+       "ctrPct": 0.0,
+       "clicks": 0
       }
      ]
     },
@@ -1421,17 +1242,6 @@
      "adName": "H-1978",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 13.94,
-       "purchases": null,
-       "impressions": 5126,
-       "reach": 4377,
-       "frequency": 1.17,
-       "cpmUSD": 2.72,
-       "ctrPct": 2.75,
-       "clicks": 141
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 12.44,
@@ -1499,17 +1309,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 0.0,
        "purchases": null,
@@ -1527,17 +1326,6 @@
      "adName": "H-1980",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 12.46,
-       "purchases": null,
-       "impressions": 5547,
-       "reach": 4860,
-       "frequency": 1.14,
-       "cpmUSD": 2.25,
-       "ctrPct": 4.29,
-       "clicks": 238
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 10.57,
@@ -1701,14 +1489,25 @@
       },
       {
        "date": "2026-12-03",
-       "spendUSD": 12.28,
+       "spendUSD": 12.33,
        "purchases": 1,
-       "impressions": 6508,
-       "reach": 5427,
+       "impressions": 6513,
+       "reach": 5432,
        "frequency": 1.2,
        "cpmUSD": 1.89,
        "ctrPct": 4.16,
        "clicks": 271
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.66,
+       "purchases": null,
+       "impressions": 523,
+       "reach": 466,
+       "frequency": 1.12,
+       "cpmUSD": 1.26,
+       "ctrPct": 5.16,
+       "clicks": 27
       }
      ]
     }
@@ -1734,14 +1533,25 @@
       },
       {
        "date": "2026-12-03",
-       "spendUSD": 6.15,
+       "spendUSD": 6.16,
        "purchases": 2,
-       "impressions": 3389,
-       "reach": 2832,
+       "impressions": 3393,
+       "reach": 2837,
        "frequency": 1.2,
-       "cpmUSD": 1.81,
-       "ctrPct": 4.46,
+       "cpmUSD": 1.82,
+       "ctrPct": 4.45,
        "clicks": 151
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.53,
+       "purchases": null,
+       "impressions": 300,
+       "reach": 290,
+       "frequency": 1.03,
+       "cpmUSD": 1.77,
+       "ctrPct": 5.0,
+       "clicks": 15
       }
      ]
     }
@@ -1786,6 +1596,17 @@
        "cpmUSD": 2.71,
        "ctrPct": 3.12,
        "clicks": 65
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.33,
+       "purchases": 1,
+       "impressions": 190,
+       "reach": 187,
+       "frequency": 1.02,
+       "cpmUSD": 1.74,
+       "ctrPct": 3.16,
+       "clicks": 6
       }
      ]
     },
@@ -1804,6 +1625,17 @@
        "cpmUSD": 1.82,
        "ctrPct": 2.57,
        "clicks": 15
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 1.82,
+       "purchases": 1,
+       "impressions": 917,
+       "reach": 819,
+       "frequency": 1.12,
+       "cpmUSD": 1.98,
+       "ctrPct": 4.03,
+       "clicks": 37
       }
      ]
     }
@@ -1816,17 +1648,6 @@
      "adName": "K-6682",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 3.28,
-       "purchases": null,
-       "impressions": 1653,
-       "reach": 1438,
-       "frequency": 1.15,
-       "cpmUSD": 1.98,
-       "ctrPct": 3.33,
-       "clicks": 55
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 5.64,
@@ -1864,28 +1685,6 @@
     }
    ]
   },
-  "K-6688": {
-   "ads": [
-    {
-     "adId": "120253474851730723",
-     "adName": "K-6688",
-     "campaignName": "TEST PRODUCTS",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    }
-   ]
-  },
   "K-6729": {
    "ads": [
     {
@@ -1908,12 +1707,23 @@
        "date": "2026-12-03",
        "spendUSD": 9.46,
        "purchases": 1,
-       "impressions": 4484,
-       "reach": 3698,
+       "impressions": 4489,
+       "reach": 3699,
        "frequency": 1.21,
        "cpmUSD": 2.11,
        "ctrPct": 4.48,
        "clicks": 201
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.67,
+       "purchases": null,
+       "impressions": 519,
+       "reach": 486,
+       "frequency": 1.07,
+       "cpmUSD": 1.29,
+       "ctrPct": 3.85,
+       "clicks": 20
       }
      ]
     }
@@ -1926,17 +1736,6 @@
      "adName": "L-0665",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 6.09,
-       "purchases": null,
-       "impressions": 2264,
-       "reach": 1842,
-       "frequency": 1.23,
-       "cpmUSD": 2.69,
-       "ctrPct": 2.43,
-       "clicks": 55
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 5.26,
@@ -1963,28 +1762,6 @@
     }
    ]
   },
-  "L-0667": {
-   "ads": [
-    {
-     "adId": "120253555718630723",
-     "adName": "L-0667",
-     "campaignName": "TEST PRODUCTS",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    }
-   ]
-  },
   "L-1056": {
    "ads": [
     {
@@ -1992,17 +1769,6 @@
      "adName": "L-1056",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-29",
        "spendUSD": 0.0,
@@ -2021,61 +1787,10 @@
   "L-1240": {
    "ads": [
     {
-     "adId": "120253615476050723",
-     "adName": "L-1240",
-     "campaignName": "TEST PRODUCTS",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
-       "date": "2026-11-30",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
-       "date": "2026-12-01",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    },
-    {
      "adId": "120253635497270723",
      "adName": "L-1240",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 14.21,
-       "purchases": 5,
-       "impressions": 6087,
-       "reach": 5189,
-       "frequency": 1.17,
-       "cpmUSD": 2.33,
-       "ctrPct": 4.6,
-       "clicks": 280
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 10.66,
@@ -2133,14 +1848,25 @@
       },
       {
        "date": "2026-12-03",
-       "spendUSD": 15.94,
+       "spendUSD": 15.97,
        "purchases": 3,
-       "impressions": 10981,
-       "reach": 9682,
+       "impressions": 10985,
+       "reach": 9686,
        "frequency": 1.13,
        "cpmUSD": 1.45,
-       "ctrPct": 3.81,
-       "clicks": 418
+       "ctrPct": 3.82,
+       "clicks": 420
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 1.42,
+       "purchases": null,
+       "impressions": 1182,
+       "reach": 1103,
+       "frequency": 1.07,
+       "cpmUSD": 1.2,
+       "ctrPct": 3.64,
+       "clicks": 43
       }
      ]
     },
@@ -2197,12 +1923,52 @@
        "date": "2026-12-03",
        "spendUSD": 11.44,
        "purchases": null,
-       "impressions": 7250,
+       "impressions": 7254,
        "reach": 6238,
        "frequency": 1.16,
        "cpmUSD": 1.58,
        "ctrPct": 4.63,
        "clicks": 336
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.75,
+       "purchases": null,
+       "impressions": 599,
+       "reach": 571,
+       "frequency": 1.05,
+       "cpmUSD": 1.25,
+       "ctrPct": 4.17,
+       "clicks": 25
+      }
+     ]
+    },
+    {
+     "adId": "120253615476050723",
+     "adName": "L-1240",
+     "campaignName": "TEST PRODUCTS",
+     "daily": [
+      {
+       "date": "2026-11-30",
+       "spendUSD": 0.0,
+       "purchases": null,
+       "impressions": 0,
+       "reach": 0,
+       "frequency": 0.0,
+       "cpmUSD": null,
+       "ctrPct": 0.0,
+       "clicks": 0
+      },
+      {
+       "date": "2026-12-01",
+       "spendUSD": 0.0,
+       "purchases": null,
+       "impressions": 0,
+       "reach": 0,
+       "frequency": 0.0,
+       "cpmUSD": null,
+       "ctrPct": 0.0,
+       "clicks": 0
       }
      ]
     },
@@ -2235,6 +2001,17 @@
       },
       {
        "date": "2026-12-03",
+       "spendUSD": 0.0,
+       "purchases": null,
+       "impressions": 0,
+       "reach": 0,
+       "frequency": 0.0,
+       "cpmUSD": null,
+       "ctrPct": 0.0,
+       "clicks": 0
+      },
+      {
+       "date": "2026-12-04",
        "spendUSD": 0.0,
        "purchases": null,
        "impressions": 0,
@@ -2277,12 +2054,23 @@
        "date": "2026-12-03",
        "spendUSD": 1.4,
        "purchases": 1,
-       "impressions": 919,
-       "reach": 860,
+       "impressions": 920,
+       "reach": 861,
        "frequency": 1.07,
        "cpmUSD": 1.52,
        "ctrPct": 4.46,
        "clicks": 41
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.0,
+       "purchases": null,
+       "impressions": 0,
+       "reach": 0,
+       "frequency": 0.0,
+       "cpmUSD": null,
+       "ctrPct": 0.0,
+       "clicks": 0
       }
      ]
     },
@@ -2312,6 +2100,17 @@
        "cpmUSD": 0.28,
        "ctrPct": 2.78,
        "clicks": 1
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.0,
+       "purchases": null,
+       "impressions": 0,
+       "reach": 0,
+       "frequency": 0.0,
+       "cpmUSD": null,
+       "ctrPct": 0.0,
+       "clicks": 0
       }
      ]
     },
@@ -2324,12 +2123,23 @@
        "date": "2026-12-03",
        "spendUSD": 10.09,
        "purchases": 1,
-       "impressions": 8131,
+       "impressions": 8133,
        "reach": 6592,
        "frequency": 1.23,
        "cpmUSD": 1.24,
        "ctrPct": 3.58,
        "clicks": 291
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.68,
+       "purchases": null,
+       "impressions": 521,
+       "reach": 470,
+       "frequency": 1.11,
+       "cpmUSD": 1.31,
+       "ctrPct": 4.41,
+       "clicks": 23
       }
      ]
     },
@@ -2342,12 +2152,23 @@
        "date": "2026-12-03",
        "spendUSD": 10.45,
        "purchases": 1,
-       "impressions": 6624,
+       "impressions": 6625,
        "reach": 5414,
        "frequency": 1.22,
        "cpmUSD": 1.58,
        "ctrPct": 2.49,
        "clicks": 165
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.64,
+       "purchases": null,
+       "impressions": 489,
+       "reach": 456,
+       "frequency": 1.07,
+       "cpmUSD": 1.31,
+       "ctrPct": 3.27,
+       "clicks": 16
       }
      ]
     }
@@ -2377,42 +2198,6 @@
   },
   "L-1800": {
    "ads": [
-    {
-     "adId": "120253088933820723",
-     "adName": "L-1800",
-     "campaignName": "MESSAGES CAMPAIGN",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    },
-    {
-     "adId": "120253412387250723",
-     "adName": "L-1800",
-     "campaignName": "TIME | 24H – DAILY website advantage",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    },
     {
      "adId": "120253706511810723",
      "adName": "L-1800",
@@ -2444,12 +2229,23 @@
        "date": "2026-12-03",
        "spendUSD": 12.59,
        "purchases": 2,
-       "impressions": 8318,
+       "impressions": 8322,
        "reach": 6907,
        "frequency": 1.2,
        "cpmUSD": 1.51,
-       "ctrPct": 5.0,
-       "clicks": 416
+       "ctrPct": 5.01,
+       "clicks": 417
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.63,
+       "purchases": 1,
+       "impressions": 494,
+       "reach": 454,
+       "frequency": 1.09,
+       "cpmUSD": 1.28,
+       "ctrPct": 8.1,
+       "clicks": 40
       }
      ]
     }
@@ -2462,17 +2258,6 @@
      "adName": "L-3317",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 6.93,
-       "purchases": null,
-       "impressions": 3038,
-       "reach": 2509,
-       "frequency": 1.21,
-       "cpmUSD": 2.28,
-       "ctrPct": 4.64,
-       "clicks": 141
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 11.35,
@@ -2530,14 +2315,25 @@
       },
       {
        "date": "2026-12-03",
-       "spendUSD": 14.06,
+       "spendUSD": 14.09,
        "purchases": 2,
-       "impressions": 6662,
+       "impressions": 6669,
        "reach": 5456,
        "frequency": 1.22,
        "cpmUSD": 2.11,
-       "ctrPct": 4.11,
-       "clicks": 274
+       "ctrPct": 4.14,
+       "clicks": 276
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 1.13,
+       "purchases": 1,
+       "impressions": 601,
+       "reach": 560,
+       "frequency": 1.07,
+       "cpmUSD": 1.88,
+       "ctrPct": 4.99,
+       "clicks": 30
       }
      ]
     },
@@ -2547,36 +2343,7 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 5.18,
-       "purchases": 5,
-       "impressions": 2129,
-       "reach": 1852,
-       "frequency": 1.15,
-       "cpmUSD": 2.43,
-       "ctrPct": 5.12,
-       "clicks": 109
-      },
-      {
        "date": "2026-11-28",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    },
-    {
-     "adId": "120253644832860723",
-     "adName": "L-3317 2",
-     "campaignName": "TEST PRODUCTS",
-     "daily": [
-      {
-       "date": "2026-11-27",
        "spendUSD": 0.0,
        "purchases": null,
        "impressions": 0,
@@ -2597,17 +2364,6 @@
      "adName": "L-7072",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -2637,17 +2393,6 @@
      "adName": "L-7072",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 4.3,
-       "purchases": 2,
-       "impressions": 1228,
-       "reach": 1147,
-       "frequency": 1.07,
-       "cpmUSD": 3.5,
-       "ctrPct": 5.21,
-       "clicks": 64
-      },
       {
        "date": "2026-11-29",
        "spendUSD": 0.0,
@@ -2696,34 +2441,23 @@
        "date": "2026-12-03",
        "spendUSD": 4.85,
        "purchases": null,
-       "impressions": 2193,
+       "impressions": 2195,
        "reach": 1779,
        "frequency": 1.23,
        "cpmUSD": 2.21,
-       "ctrPct": 5.43,
+       "ctrPct": 5.42,
        "clicks": 119
-      }
-     ]
-    }
-   ]
-  },
-  "M-0259": {
-   "ads": [
-    {
-     "adId": "120253509260480723",
-     "adName": "M-0259",
-     "campaignName": "MESSAGES CAMPAIGN",
-     "daily": [
+      },
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
+       "date": "2026-12-04",
+       "spendUSD": 0.06,
        "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
+       "impressions": 68,
+       "reach": 61,
+       "frequency": 1.11,
+       "cpmUSD": 0.88,
+       "ctrPct": 4.41,
+       "clicks": 3
       }
      ]
     }
@@ -2736,17 +2470,6 @@
      "adName": "M-045",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 3.56,
-       "purchases": null,
-       "impressions": 1286,
-       "reach": 987,
-       "frequency": 1.3,
-       "cpmUSD": 2.77,
-       "ctrPct": 8.4,
-       "clicks": 108
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 5.32,
@@ -2814,17 +2537,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 4.31,
-       "purchases": null,
-       "impressions": 2163,
-       "reach": 1714,
-       "frequency": 1.26,
-       "cpmUSD": 1.99,
-       "ctrPct": 9.99,
-       "clicks": 216
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 6.49,
        "purchases": null,
@@ -2883,28 +2595,6 @@
     }
    ]
   },
-  "M-1006": {
-   "ads": [
-    {
-     "adId": "120253474851770723",
-     "adName": "M-1006",
-     "campaignName": "TEST PRODUCTS",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    }
-   ]
-  },
   "M-1214": {
    "ads": [
     {
@@ -2912,17 +2602,6 @@
      "adName": "M-1214",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -2946,17 +2625,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-30",
        "spendUSD": 0.0,
        "purchases": null,
@@ -2978,17 +2646,6 @@
      "adName": "M-2183",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 5.76,
-       "purchases": 2,
-       "impressions": 2225,
-       "reach": 1850,
-       "frequency": 1.2,
-       "cpmUSD": 2.59,
-       "ctrPct": 13.57,
-       "clicks": 302
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 4.48,
@@ -3056,17 +2713,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-29",
        "spendUSD": 0.0,
        "purchases": null,
@@ -3099,17 +2745,6 @@
      "adName": "M-267",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 3.69,
-       "purchases": null,
-       "impressions": 1453,
-       "reach": 1198,
-       "frequency": 1.21,
-       "cpmUSD": 2.54,
-       "ctrPct": 12.11,
-       "clicks": 176
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 5.16,
@@ -3177,17 +2812,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 4.86,
-       "purchases": 2,
-       "impressions": 1670,
-       "reach": 1292,
-       "frequency": 1.29,
-       "cpmUSD": 2.91,
-       "ctrPct": 15.87,
-       "clicks": 265
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 6.21,
        "purchases": null,
@@ -3253,17 +2877,6 @@
      "adName": "M-3354",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 3.37,
-       "purchases": 2,
-       "impressions": 1301,
-       "reach": 1124,
-       "frequency": 1.16,
-       "cpmUSD": 2.59,
-       "ctrPct": 7.46,
-       "clicks": 97
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 5.53,
@@ -3331,17 +2944,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 3.47,
-       "purchases": 1,
-       "impressions": 1316,
-       "reach": 1105,
-       "frequency": 1.19,
-       "cpmUSD": 2.64,
-       "ctrPct": 7.83,
-       "clicks": 103
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 5.48,
        "purchases": null,
@@ -3408,17 +3010,6 @@
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 0.0,
        "purchases": null,
@@ -3447,17 +3038,6 @@
      "adName": "M-3431",
      "campaignName": "TIME | 24H – DAILY website advantage",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -3491,17 +3071,6 @@
      "adName": "M-4009",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 3.5,
-       "purchases": null,
-       "impressions": 1629,
-       "reach": 1347,
-       "frequency": 1.21,
-       "cpmUSD": 2.15,
-       "ctrPct": 12.15,
-       "clicks": 198
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 5.43,
@@ -3569,17 +3138,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 0.0,
        "purchases": null,
@@ -3608,17 +3166,6 @@
      "adName": "M-5678",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 12.76,
-       "purchases": 2,
-       "impressions": 3227,
-       "reach": 2558,
-       "frequency": 1.26,
-       "cpmUSD": 3.95,
-       "ctrPct": 7.53,
-       "clicks": 243
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 9.71,
@@ -3686,17 +3233,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 0.0,
        "purchases": null,
@@ -3729,17 +3265,6 @@
      "adName": "M-5718",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 4.84,
-       "purchases": 6,
-       "impressions": 1412,
-       "reach": 1073,
-       "frequency": 1.32,
-       "cpmUSD": 3.43,
-       "ctrPct": 8.14,
-       "clicks": 115
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 5.5,
@@ -3848,14 +3373,25 @@
       },
       {
        "date": "2026-12-03",
-       "spendUSD": 11.06,
+       "spendUSD": 11.1,
        "purchases": 2,
-       "impressions": 4700,
-       "reach": 3780,
+       "impressions": 4704,
+       "reach": 3786,
        "frequency": 1.24,
-       "cpmUSD": 2.35,
-       "ctrPct": 9.02,
+       "cpmUSD": 2.36,
+       "ctrPct": 9.01,
        "clicks": 424
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.86,
+       "purchases": null,
+       "impressions": 579,
+       "reach": 527,
+       "frequency": 1.1,
+       "cpmUSD": 1.49,
+       "ctrPct": 8.46,
+       "clicks": 49
       }
      ]
     }
@@ -3868,17 +3404,6 @@
      "adName": "T-8003",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 6.83,
-       "purchases": 2,
-       "impressions": 2610,
-       "reach": 2110,
-       "frequency": 1.24,
-       "cpmUSD": 2.62,
-       "ctrPct": 3.49,
-       "clicks": 91
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 4.65,
@@ -3960,28 +3485,6 @@
     }
    ]
   },
-  "T-8033": {
-   "ads": [
-    {
-     "adId": "120253548183630723",
-     "adName": "T-8033",
-     "campaignName": "TEST PRODUCTS",
-     "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      }
-     ]
-    }
-   ]
-  },
   "T-8041": {
    "ads": [
     {
@@ -3989,17 +3492,6 @@
      "adName": "T-8041",
      "campaignName": "DENIZ | CUSTOMERS | STARS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -4023,17 +3515,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 0.0,
        "purchases": null,
@@ -4051,17 +3532,6 @@
      "adName": "T-8043",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": 1,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -4106,17 +3576,6 @@
      "adName": "T-8044",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 5.19,
-       "purchases": 2,
-       "impressions": 2129,
-       "reach": 1833,
-       "frequency": 1.16,
-       "cpmUSD": 2.44,
-       "ctrPct": 4.04,
-       "clicks": 86
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 5.72,
@@ -4227,12 +3686,23 @@
        "date": "2026-12-03",
        "spendUSD": 10.35,
        "purchases": 1,
-       "impressions": 5914,
-       "reach": 5145,
+       "impressions": 5915,
+       "reach": 5147,
        "frequency": 1.15,
        "cpmUSD": 1.75,
        "ctrPct": 3.31,
        "clicks": 196
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 1.01,
+       "purchases": null,
+       "impressions": 612,
+       "reach": 531,
+       "frequency": 1.15,
+       "cpmUSD": 1.65,
+       "ctrPct": 3.1,
+       "clicks": 19
       }
      ]
     },
@@ -4296,12 +3766,23 @@
        "date": "2026-12-03",
        "spendUSD": 11.9,
        "purchases": 1,
-       "impressions": 8600,
-       "reach": 7003,
+       "impressions": 8605,
+       "reach": 7004,
        "frequency": 1.23,
        "cpmUSD": 1.38,
        "ctrPct": 2.88,
        "clicks": 248
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.95,
+       "purchases": 1,
+       "impressions": 860,
+       "reach": 806,
+       "frequency": 1.07,
+       "cpmUSD": 1.1,
+       "ctrPct": 3.14,
+       "clicks": 27
       }
      ]
     },
@@ -4331,6 +3812,17 @@
        "cpmUSD": 2.12,
        "ctrPct": 3.52,
        "clicks": 201
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.53,
+       "purchases": null,
+       "impressions": 308,
+       "reach": 291,
+       "frequency": 1.06,
+       "cpmUSD": 1.72,
+       "ctrPct": 1.62,
+       "clicks": 5
       }
      ]
     },
@@ -4341,14 +3833,25 @@
      "daily": [
       {
        "date": "2026-12-03",
-       "spendUSD": 12.04,
+       "spendUSD": 12.06,
        "purchases": 1,
-       "impressions": 8361,
+       "impressions": 8363,
        "reach": 6975,
        "frequency": 1.2,
        "cpmUSD": 1.44,
        "ctrPct": 3.92,
        "clicks": 328
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.78,
+       "purchases": null,
+       "impressions": 681,
+       "reach": 647,
+       "frequency": 1.05,
+       "cpmUSD": 1.15,
+       "ctrPct": 3.96,
+       "clicks": 27
       }
      ]
     }
@@ -4361,17 +3864,6 @@
      "adName": "T-8045",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 2.67,
-       "purchases": null,
-       "impressions": 1140,
-       "reach": 896,
-       "frequency": 1.27,
-       "cpmUSD": 2.34,
-       "ctrPct": 2.89,
-       "clicks": 33
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 6.4,
@@ -4439,17 +3931,6 @@
      "campaignName": "TEST PRODUCTS",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 0.0,
        "purchases": null,
@@ -4489,17 +3970,6 @@
      "adName": "T-8048",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 12.32,
-       "purchases": null,
-       "impressions": 5209,
-       "reach": 4157,
-       "frequency": 1.25,
-       "cpmUSD": 2.37,
-       "ctrPct": 3.88,
-       "clicks": 202
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 11.88,
@@ -4565,6 +4035,17 @@
        "cpmUSD": null,
        "ctrPct": 0.0,
        "clicks": 0
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 0.0,
+       "purchases": null,
+       "impressions": 0,
+       "reach": 0,
+       "frequency": 0.0,
+       "cpmUSD": null,
+       "ctrPct": 0.0,
+       "clicks": 0
       }
      ]
     }
@@ -4622,17 +4103,6 @@
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
       {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
-      {
        "date": "2026-11-28",
        "spendUSD": 0.0,
        "purchases": null,
@@ -4661,17 +4131,6 @@
      "adName": "T-8055",
      "campaignName": "TIME | 24H – DAILY website advantage",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 5.12,
-       "purchases": null,
-       "impressions": 2324,
-       "reach": 1926,
-       "frequency": 1.21,
-       "cpmUSD": 2.2,
-       "ctrPct": 3.4,
-       "clicks": 79
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -4727,17 +4186,6 @@
      "adName": "T-8059",
      "campaignName": "MESSAGES CAMPAIGN",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 16.15,
-       "purchases": 1,
-       "impressions": 4381,
-       "reach": 3319,
-       "frequency": 1.32,
-       "cpmUSD": 3.69,
-       "ctrPct": 3.54,
-       "clicks": 155
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 12.29,
@@ -4795,14 +4243,25 @@
       },
       {
        "date": "2026-12-03",
-       "spendUSD": 18.14,
+       "spendUSD": 18.15,
        "purchases": 1,
-       "impressions": 5450,
+       "impressions": 5451,
        "reach": 3835,
        "frequency": 1.42,
        "cpmUSD": 3.33,
        "ctrPct": 3.93,
        "clicks": 214
+      },
+      {
+       "date": "2026-12-04",
+       "spendUSD": 2.0,
+       "purchases": null,
+       "impressions": 683,
+       "reach": 563,
+       "frequency": 1.21,
+       "cpmUSD": 2.93,
+       "ctrPct": 4.25,
+       "clicks": 29
       }
      ]
     }
@@ -4815,17 +4274,6 @@
      "adName": "T-8061",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
@@ -4848,17 +4296,6 @@
      "adName": "T-8063",
      "campaignName": "TEST PRODUCTS",
      "daily": [
-      {
-       "date": "2026-11-27",
-       "spendUSD": 0.0,
-       "purchases": null,
-       "impressions": 0,
-       "reach": 0,
-       "frequency": 0.0,
-       "cpmUSD": null,
-       "ctrPct": 0.0,
-       "clicks": 0
-      },
       {
        "date": "2026-11-28",
        "spendUSD": 0.0,
