@@ -11272,5 +11272,67 @@
    }
   ],
   "result": "done"
+ },
+ {
+  "id": "2026-12-04-nv-scale-L-1240",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 availability + owner 4 Dec: L-1240 new Lila video (supplier 20/19/20) replaces khaki SCALE+V2 (paused), same budget as old SCALE",
+  "at": "2026-12-04T21:41+03:00",
+  "day": "2026-12-04",
+  "adset": "120253775084630723",
+  "ads": [
+   {
+    "ad": "120253775100090723",
+    "post": "115435042437123_1644827097680410"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-04-nv-scale-L-3317",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 availability + owner 4 Dec: L-3317 black 1 left → new colour video, same budget as old SCALE",
+  "at": "2026-12-04T21:41+03:00",
+  "day": "2026-12-04",
+  "adset": "120253775161150723",
+  "ads": [
+   {
+    "ad": "120253775170900723",
+    "post": "115435042437123_1644826234347163"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-04-nv-time-L-1240",
+  "op": "add_ad",
+  "target": "120253712488140723",
+  "why": "rule 1 availability: TIME L-1240 → Lila video",
+  "at": "2026-12-04T21:41+03:00",
+  "day": "2026-12-04",
+  "ad": "120253775171690723",
+  "creative": "2332205430681859",
+  "post": "115435042437123_1644827097680410",
+  "adset": "TIME | L-1240",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-04-nv-rt-L-1240",
+  "op": "add_ad",
+  "target": "120253732177370723",
+  "why": "rule 1 availability: RT L-1240 → Lila video",
+  "at": "2026-12-04T21:41+03:00",
+  "day": "2026-12-04",
+  "ad": "120253775172710723",
+  "creative": "1460694532358667",
+  "post": "115435042437123_1644827097680410",
+  "adset": "RT | L-1240",
+  "result": "done"
  }
 ]
