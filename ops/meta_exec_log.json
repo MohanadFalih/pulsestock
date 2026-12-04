@@ -11130,5 +11130,50 @@
   "day": "2026-12-04",
   "name": "RT | H-1976",
   "result": "done"
+ },
+ {
+  "id": "2026-12-04-own-pause-L-1800",
+  "op": "pause",
+  "target": "120253706508940723",
+  "why": "owner 4 Dec: kill L-1800 until new videos (revival: 1 pc since 1 Dec)",
+  "at": "2026-12-04T21:17+03:00",
+  "day": "2026-12-04",
+  "name": "SCALE R L-1800",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-04-own-pause-L-1240-scale",
+  "op": "pause",
+  "target": "120253635497270723",
+  "why": "owner 4 Dec: L-1240 MESSAGES ad off until new Lila video (khaki 8 left)",
+  "at": "2026-12-04T21:17+03:00",
+  "day": "2026-12-04",
+  "name": "L-1240",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-04-own-pause-L-1240-v2",
+  "op": "pause",
+  "target": "120253677217060723",
+  "why": "owner 4 Dec: L-1240 MESSAGES V2 ad off until new Lila video",
+  "at": "2026-12-04T21:17+03:00",
+  "day": "2026-12-04",
+  "name": "L-1240",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-04-own-chk",
+  "op": "raw",
+  "target": "120253635497270723",
+  "why": "read-only",
+  "at": "2026-12-04T21:17+03:00",
+  "day": "2026-12-04",
+  "raw": {
+   "name": "L-1240",
+   "effective_status": "IN_PROCESS",
+   "adset_id": "120253635497260723",
+   "id": "120253635497270723"
+  },
+  "result": "done"
  }
 ]
