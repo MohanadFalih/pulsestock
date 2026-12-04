@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-04T11:21:30.033461+00:00",
+ "syncedAt": "2026-12-04T11:33:39.154479+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -3645,7 +3645,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 104,
-    "lastChecked": "2026-12-04T10:52:26Z",
+    "lastChecked": "2026-12-04T11:23:34Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -42133,17 +42133,17 @@
    "stage": "selling",
    "odooCreatedDate": "2025-10-24",
    "firstOrderDate": "2025-10-25",
-   "lastOrderDate": "2026-12-02",
-   "orders": 10,
-   "units": 11,
-   "revenue": 421000,
+   "lastOrderDate": "2026-12-04",
+   "orders": 11,
+   "units": 12,
+   "revenue": 447000,
    "delivered": 11,
    "returned": 7,
    "unitsBoughtFromSupplier": 10,
    "returnedStock": 3,
    "unitPrice": 78000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -43706,17 +43706,17 @@
    "stage": "selling",
    "odooCreatedDate": "2025-09-19",
    "firstOrderDate": "2025-09-19",
-   "lastOrderDate": "2026-11-30",
-   "orders": 66,
-   "units": 79,
-   "revenue": 2309000,
+   "lastOrderDate": "2026-12-04",
+   "orders": 67,
+   "units": 80,
+   "revenue": 2334000,
    "delivered": 78,
    "returned": 10,
    "unitsBoughtFromSupplier": 70,
    "returnedStock": 4,
    "unitPrice": 60000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 4,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -61618,6 +61618,11 @@
      1,
      1,
      26000
+    ],
+    "2026-12-04": [
+     1,
+     1,
+     26000
     ]
    },
    "6099": {
@@ -62515,6 +62520,11 @@
      1,
      1,
      0
+    ],
+    "2026-12-04": [
+     1,
+     1,
+     25000
     ]
    },
    "5780": {
@@ -63959,10 +63969,38 @@
    "2026-12-01": 36,
    "2026-12-02": 45,
    "2026-12-03": 51,
-   "2026-12-04": 20
+   "2026-12-04": 21
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35809",
+   "d": "2026-12-04",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-2521MSA980",
+     "pid": 676710,
+     "qty": 1,
+     "price": 26000,
+     "discPct": 0,
+     "del": 0,
+     "var": "جملي / Camel, 44"
+    },
+    {
+     "sku": "M-3059KTR750",
+     "pid": 679581,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "Gul kurus, 46"
+    }
+   ],
+   "src": "Facebook"
+  },
   {
    "id": "S35808",
    "d": "2026-12-04",
