@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-04T06:34:00.125934+00:00",
+ "syncedAt": "2026-12-04T07:04:15.094431+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -377,17 +377,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-12-02",
    "firstOrderDate": "2026-12-03",
-   "lastOrderDate": "2026-12-03",
-   "orders": 1,
-   "units": 1,
-   "revenue": 77000,
+   "lastOrderDate": "2026-12-04",
+   "orders": 2,
+   "units": 2,
+   "revenue": 154000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 1,
    "returnedStock": 0,
    "unitPrice": 77000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -3645,7 +3645,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 104,
-    "lastChecked": "2026-12-04T06:14:14Z",
+    "lastChecked": "2026-12-04T06:44:47Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -47006,6 +47006,11 @@
      1,
      1,
      77000
+    ],
+    "2026-12-04": [
+     1,
+     1,
+     77000
     ]
    },
    "7732": {
@@ -63833,10 +63838,31 @@
    "2026-12-01": 36,
    "2026-12-02": 45,
    "2026-12-03": 50,
-   "2026-12-04": 9
+   "2026-12-04": 10
   }
  },
  "ordersDetail": [
+  {
+   "id": "S35795",
+   "d": "2026-12-04",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-6371ZNNK1102",
+     "pid": 737666,
+     "qty": 1,
+     "price": 77000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي / Antrasit, 48"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S35794",
    "d": "2026-12-04",
