@@ -25110,5 +25110,67 @@
    }
   ],
   "result": "done"
+ },
+ {
+  "id": "2026-12-05-x-revive-H-1978",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 7 revival (owner «نفذ» 5 Dec, early: rest from 1 Dec): 15 pcs/7d without ad, stock 130, new reel 5 Dec",
+  "at": "2026-12-05T22:03+03:00",
+  "day": "2026-12-05",
+  "adset": "120253792691830723",
+  "ads": [
+   {
+    "ad": "120253792692340723",
+    "post": "115435042437123_1645469097616210"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-05-x-scale-L-3317-reel",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 availability: L-3317 multi-colour reel (5 Dec) replaces weak new-colour video (0.4 conv/$)",
+  "at": "2026-12-05T22:03+03:00",
+  "day": "2026-12-05",
+  "adset": "120253792705070723",
+  "ads": [
+   {
+    "ad": "120253792706990723",
+    "post": "115435042437123_1646015700894883"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-05-x-time-L-3317-reel",
+  "op": "add_ad",
+  "target": "120253787785250723",
+  "why": "rule 1: TIME L-3317 multi-colour reel",
+  "at": "2026-12-05T22:03+03:00",
+  "day": "2026-12-05",
+  "ad": "120253792707510723",
+  "creative": "1139416155551063",
+  "post": "115435042437123_1646015700894883",
+  "adset": "TIME | L-3317",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-05-x-rt-L-3317-reel",
+  "op": "add_ad",
+  "target": "120253787813820723",
+  "why": "rule 1: RT L-3317 multi-colour reel",
+  "at": "2026-12-05T22:03+03:00",
+  "day": "2026-12-05",
+  "ad": "120253792707640723",
+  "creative": "1109285788816611",
+  "post": "115435042437123_1646015700894883",
+  "adset": "RT | L-3317",
+  "result": "done"
  }
 ]
