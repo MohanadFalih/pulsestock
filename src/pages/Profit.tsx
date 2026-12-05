@@ -450,7 +450,7 @@ function Ladder({ t, model }: { t: Totals; model: ProfitModel }) {
     ...(t.selvim > 0
       ? [
           {
-            label: "Modaselvim broker 1$ + local cargo (1,620 / piece)",
+            label: "Modaselvim broker 1$ + local cargo (≈1,620–1,650 / piece)",
             value: -t.selvim,
             note: `${Math.round(t.selvim / RULES.selvim.extraPerPieceIQD).toLocaleString("en-US")} pieces ordered`,
           },
@@ -728,11 +728,11 @@ function Notes({ t, model }: { t: Totals; model: ProfitModel }) {
             model.keep.stock * 100
           )}% of ordered value`,
           "Goods cost from delivered lines × Odoo average cost — not from Odoo's COGS account",
-          "Ads: Meta daily spend × 1,380 IQD until 5 Oct 2026, × 1,600 from 6 Oct, × 1,520 from 1 Nov (card rate)",
+          "Ads: Meta daily spend × 1,380 IQD until 5 Oct 2026, × 1,600 from 6 Oct, × 1,520 from 1 Nov, × 1,550 from 1 Dec (card rate)",
           "Fixed costs per month until Oct 2026: salaries 4.4M · rent 1.7M · electricity, internet & subscriptions 670k · other 1M · Turkey agent 450k / week",
           "From Nov 2026: salaries 3.0M · rent 1.7M · generator & internet 160k · Turkey agent 1,300$ (2.21M) / month — spread evenly over the month's days · other expenses, subscriptions and Turkey running costs (car rent etc.) = whatever Odoo posts on other expense accounts, on their posting day",
           "Cargo from Odoo (501115) on the day it is posted · sales commission 1,500 IQD per kept piece (1,800 for November 2026)",
-          "Modaselvim (M-, from 1 Nov 2026): broker 1$ + Turkish local cargo = 1,620 IQD per piece (card rate 1,520) ordered from Turkey, on top of the supplier cost in Odoo",
+          "Modaselvim (M-, from 1 Nov 2026): broker 1$ + Turkish local cargo ≈ 1,620 IQD per piece (card rate 1,520; ≈1,650 at 1,550 from Dec) ordered from Turkey, on top of the supplier cost in Odoo",
           `Orders older than ${RULES.matureAfterDays} days are final. Odoo marks an order delivered when it goes to the courier; projected mode removes the refusals still expected to come back`,
           h.syncedAt ? `Expenses & Meta synced ${new Date(h.syncedAt).toLocaleString("en-GB")}` : "Waiting for first sync",
         ].map((n) => (

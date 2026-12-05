@@ -143,7 +143,8 @@ export function fixedTableFor(date: string): FixedTable {
 /** IQD per USD paid for Meta ads on a given day. */
 export function adsRate(date: string): number {
   if (date < "2026-10-06") return 1380;
-  return date < "2026-11-01" ? 1600 : 1520; // card rate (owner, 18 Nov 2026)
+  if (date < "2026-11-01") return 1600;
+  return date < "2026-12-01" ? 1520 : 1550; // card rate (owner: 1,520 18 Nov; 1,550 from Dec, 5 Dec 2026)
 }
 
 export type FixedGroup = "salaries" | "agent" | "rent" | "utilities" | "other";
@@ -817,7 +818,8 @@ export function dayTotals(d: DayRaw, keep: KeepRates, mode: Mode): Totals {
     d.keptQty + (p ? d.trPendQty * keep.turkey + d.stPendQty * keep.stock - d.riskQty : 0);
   const commissionRate = commissionFor(d.date);
   t.commission = t.pieces * commissionRate;
-  t.selvim = d.selvimQty * RULES.selvim.extraPerPieceIQD;
+  // Broker 1$ + local cargo ~1/15$ per piece, paid by card: follows the card rate.
+  t.selvim = d.selvimQty * Math.round((adsRate(d.date) * 16) / 15 / 10) * 10;
   t.fixed = { ...d.fixed };
   t.fixedTotal = FIXED_GROUPS.reduce((s, g) => s + d.fixed[g], 0);
   t.contribution =
