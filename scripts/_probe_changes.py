@@ -43,3 +43,12 @@ lp=[(code(t),t["list_price"],t["deniz_month_full"]) for t in T if t["deniz_month
 print("LISTNEQFULL",len(lp),lp[:15])
 odd=[(code(t),t["deniz_month_price"],t["deniz_month_full"]) for t in T if t["deniz_month_price"]<25000 or (t["deniz_month_full"] and t["deniz_month_price"]>t["deniz_month_full"])]
 print("ODDPRICE",len(odd),odd[:15])
+# ---- 12-05 extra (read-only): cancels + list prices for 12-04 row
+so=sr("sale.order",[["state","=","cancel"],["date_order",">=","2026-11-29 21:00:00"]],["name","date_order","write_date","amount_total","order_line"])
+print("CANCEL",len(so))
+for s in so:
+    ls=sr("sale.order.line",[["order_id","=",s["id"]]],["product_id","product_uom_qty","price_unit"])
+    print("CXL",s["name"],s["date_order"],s["write_date"],s["amount_total"],[(l["product_id"] and l["product_id"][1],l["price_unit"]) for l in ls])
+for sk in ["L-1800","T-7069","T-8002","H-1978","T-7024","M-3907HN218","M-2639MSA980","T-8024","M-2705SL432","H-1743","H-1899"]:
+    t=sr("product.template",[["catalog_code","=",sk]],["catalog_code","list_price","deniz_month_price"])
+    print("LIST",sk,[(x["list_price"],x["deniz_month_price"]) for x in t])
