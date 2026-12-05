@@ -2926,6 +2926,94 @@
     "limit": "200"
    },
    "why": "read-only: owner 5 Dec weak day diagnosis"
+  },
+  {
+   "id": "2026-12-05-n-pause-L-9803",
+   "op": "pause",
+   "target": "120253729869270723",
+   "rule": "1",
+   "why": "rule 1: L-9803 day 3, 0 pcs"
+  },
+  {
+   "id": "2026-12-05-n-time-H-1987",
+   "op": "time_new_campaign",
+   "rule": "8",
+   "source_campaign": "120252243297710723",
+   "reuse_campaign": "120253711624810723",
+   "base_adset": "120252243297780723",
+   "template_ad": "120253711042200723",
+   "per_model": 12,
+   "models": [
+    {
+     "name": "TIME | H-1987",
+     "code": "H-1987",
+     "source_ad": "120253757274930723"
+    }
+   ],
+   "why": "rule 8: H-1987 10 pcs/7d, 3d 4.6$ < 8.9$, stock 127"
+  },
+  {
+   "id": "2026-12-05-n-rt-H-1987",
+   "op": "time_new_campaign",
+   "rule": "8",
+   "source_campaign": "120252101327950723",
+   "reuse_campaign": "120253732172110723",
+   "base_adset": "120252101327960723",
+   "template_ad": "120253711113860723",
+   "creative_from": "source",
+   "per_model": 12,
+   "models": [
+    {
+     "name": "RT | H-1987",
+     "code": "H-1987",
+     "source_ad": "120253757274930723"
+    }
+   ],
+   "why": "rule 8: H-1987"
+  },
+  {
+   "id": "2026-12-05-n-test-H-1980",
+   "op": "create_test",
+   "code": "H-1980",
+   "rule": "1",
+   "why": "rule 1 entry: Huda 5 pcs/7d no own ad, stock 95; new video 3 Dec (lost 28 Nov on older video)"
+  },
+  {
+   "id": "2026-12-05-n-time-sets",
+   "op": "raw",
+   "target": "120253711624810723/adsets",
+   "fields": "name,effective_status,daily_budget",
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-05-n-rt-sets",
+   "op": "raw",
+   "target": "120253732172110723/adsets",
+   "fields": "name,effective_status,daily_budget",
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-05-n-lp-ins",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions,actions",
+   "params": {
+    "level": "adset",
+    "date_preset": "today"
+   },
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-05-n-xt-ins",
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "fields": "campaign_name,adset_name,spend,actions",
+   "params": {
+    "level": "adset",
+    "date_preset": "today",
+    "filtering": "[{\"field\": \"campaign.id\", \"operator\": \"IN\", \"value\": [\"120253711624810723\", \"120253732172110723\"]}]"
+   },
+   "why": "read-only: TIME/RT today"
   }
  ]
 }
