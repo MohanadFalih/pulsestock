@@ -1,4 +1,4 @@
-# READ-ONLY probe: month plan daily log (2026-12-04)
+# READ-ONLY probe: month plan daily log (2026-12-05)
 import os,sys,json,collections as C
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from odoo_sync import Odoo,load_env,ENV_PATH
@@ -37,33 +37,9 @@ for l in lines:
     sh=sum(max(0,(V[v].get("deniz_shelf_qty") or 0)) for v in l["variant_ids"] if v in V)
     if fq<=0 or sh<=0: nofree.append((l["feed_code"],fq,sh))
 print("NOFREE",len(nofree),nofree[:20])
-# old prices around 2026-11-30 (tracking)
-old=C.defaultdict(list)
-for model,fname in (("deniz.liquidation.item","sale_price"),("deniz.clearance.item","current_price"),("product.template","list_price")):
-    msgs=sr("mail.message",[["model","=",model],["date",">=","2026-11-29 21:00:00"],["date","<","2026-12-01 21:00:00"],["tracking_value_ids","!=",False]],["res_id","date","tracking_value_ids"])
-    if not msgs: print("NOMSG",model); continue
-    tv=sr("mail.tracking.value",[["mail_message_id","in",[m["id"] for m in msgs]]],["mail_message_id","field_id","old_value_float","old_value_integer","new_value_float","new_value_integer"])
-    mm={m["id"]:m for m in msgs}
-    names=C.Counter(t["field_id"][1] if t["field_id"] else None for t in tv); print("TVFIELDS",model,names.most_common(8))
-    resids=list({m["res_id"] for m in msgs})
-    if model=="product.template": rt={r:r for r in resids}
-    else: rt={r["id"]:r["product_tmpl_id"][0] for r in o.kw(model,"read",[resids],{"fields":["product_tmpl_id"]}) if r["product_tmpl_id"]}
-    for t in tv:
-        if not t["field_id"]: continue
-        fn=t["field_id"][1]
-        ok=(model=="product.template" and fn.startswith("Sales Price")) or (model!="product.template" and ("Price" in fn or "سعر" in fn) and "Old" not in fn and "Base" not in fn and "الكامل" not in fn and "القديم" not in fn)
-        if not ok: continue
-        m=mm[t["mail_message_id"][0]]; tm=rt.get(m["res_id"])
-        if tm not in tid: continue
-        ov=t["old_value_float"] or t["old_value_integer"] or 0; nv=t["new_value_float"] or t["new_value_integer"] or 0
-        old[tm].append((m["date"],model[6:9],fn,int(ov),int(nv)))
-print("OLDJ\t"+json.dumps({code(tid[t]):sorted(v) for t,v in old.items()},ensure_ascii=False))
-# cancelled / returned on 2026-12-03 (Baghdad)
-a,b="2026-12-02 21:00:00","2026-12-03 21:00:00"
-pv={v for t in tid for v in []}
-canc=sr("sale.order",[["state","=","cancel"],["write_date",">=",a],["write_date","<",b]],["name","date_order","order_line"])
-cl=sr("sale.order.line",[["order_id","in",[c["id"] for c in canc]]],["order_id","product_template_id","product_uom_qty","route_id"]) if canc else []
-print("CANCEL",len(canc),[c["name"] for c in canc],"planlines",[(l["order_id"][1],code(tid[l["product_template_id"][0]]),l["route_id"]) for l in cl if l["product_template_id"] and l["product_template_id"][0] in tid])
-rets=sr("stock.picking",[["state","=","done"],["date_done",">=",a],["date_done","<",b],["picking_type_code","=","incoming"],["origin","ilike","Return"]],["name","origin"])
-rm=sr("stock.move",[["picking_id","in",[r["id"] for r in rets]]],["product_tmpl_id","product_uom_qty","picking_id"]) if rets else []
-print("RETURNS",len(rets),"planmoves",[(m["picking_id"][1],code(tid[m["product_tmpl_id"][0]]),m["product_uom_qty"]) for m in rm if m["product_tmpl_id"] and m["product_tmpl_id"][0] in tid])
+noimg=[l["feed_code"] for l in lines if l["state"]=="active" and not l["cdn_url"]]
+print("NOIMG",len(noimg),noimg[:20])
+lp=[(code(t),t["list_price"],t["deniz_month_full"]) for t in T if t["deniz_month_full"] and int(t["list_price"])!=int(t["deniz_month_full"])]
+print("LISTNEQFULL",len(lp),lp[:15])
+odd=[(code(t),t["deniz_month_price"],t["deniz_month_full"]) for t in T if t["deniz_month_price"]<25000 or (t["deniz_month_full"] and t["deniz_month_price"]>t["deniz_month_full"])]
+print("ODDPRICE",len(odd),odd[:15])
