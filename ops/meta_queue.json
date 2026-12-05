@@ -3139,6 +3139,13 @@
    "target": "120253655760610723",
    "fields": "name,effective_status,adset{name,effective_status,daily_budget}",
    "why": "read-only"
+  },
+  {
+   "id": "2026-12-05-H-1976-v2-off",
+   "op": "pause",
+   "target": "120253687855450723",
+   "rule": "1",
+   "why": "rule 1 availability + rule 8 principle (b): H-1976 supplier 18 (navy 10, black 8, sizes missing); keep first SCALE only until <10"
   }
  ]
 }
