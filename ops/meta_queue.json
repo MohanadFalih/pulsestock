@@ -3014,6 +3014,16 @@
     "filtering": "[{\"field\": \"campaign.id\", \"operator\": \"IN\", \"value\": [\"120253711624810723\", \"120253732172110723\"]}]"
    },
    "why": "read-only: TIME/RT today"
+  },
+  {
+   "id": "2026-12-05-n-find-H-1980",
+   "op": "raw",
+   "target": "act_2373500359518271/adsets",
+   "fields": "name,effective_status,ads{effective_status}",
+   "params": {
+    "filtering": "[{\"field\": \"name\", \"operator\": \"CONTAIN\", \"value\": \"H-1980\"}]"
+   },
+   "why": "read-only"
   }
  ]
 }
