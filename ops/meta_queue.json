@@ -2769,6 +2769,54 @@
    "target": "120253655760610723",
    "rule": "1",
    "why": "rule 1 availability: L-3317 black video (supplier 1) replaced by new colour SCALE NEW 120253775161150723"
+  },
+  {
+   "id": "2026-12-05-q-timeabo",
+   "op": "raw",
+   "target": "120253711624810723/insights",
+   "fields": "ad_name,adset_name,campaign_name,spend,impressions,actions",
+   "params": {
+    "level": "ad",
+    "time_range": "{\"since\": \"2026-11-28\", \"until\": \"2026-12-04\"}",
+    "time_increment": "all_days"
+   },
+   "why": "read-only: TIME/RT per-ad 7d for profits chat"
+  },
+  {
+   "id": "2026-12-05-q-rtabo",
+   "op": "raw",
+   "target": "120253732172110723/insights",
+   "fields": "ad_name,adset_name,campaign_name,spend,impressions,actions",
+   "params": {
+    "level": "ad",
+    "time_range": "{\"since\": \"2026-11-28\", \"until\": \"2026-12-04\"}",
+    "time_increment": "all_days"
+   },
+   "why": "read-only: TIME/RT per-ad 7d for profits chat"
+  },
+  {
+   "id": "2026-12-05-q-rtold",
+   "op": "raw",
+   "target": "120252101327950723/insights",
+   "fields": "ad_name,adset_name,campaign_name,spend,impressions,actions",
+   "params": {
+    "level": "ad",
+    "time_range": "{\"since\": \"2026-11-28\", \"until\": \"2026-12-04\"}",
+    "time_increment": "all_days"
+   },
+   "why": "read-only: TIME/RT per-ad 7d for profits chat"
+  },
+  {
+   "id": "2026-12-05-q-timeold",
+   "op": "raw",
+   "target": "120252243297710723/insights",
+   "fields": "ad_name,adset_name,campaign_name,spend,impressions,actions",
+   "params": {
+    "level": "ad",
+    "time_range": "{\"since\": \"2026-11-28\", \"until\": \"2026-12-04\"}",
+    "time_increment": "all_days"
+   },
+   "why": "read-only: TIME/RT per-ad 7d for profits chat"
   }
  ]
 }
