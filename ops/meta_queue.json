@@ -3125,6 +3125,20 @@
    "target": "120253787816870723",
    "rule": "1",
    "why": "rule 1: L-3317 weak new-colour video (0.4 conv/$) replaced by multi-colour reel"
+  },
+  {
+   "id": "2026-12-05-L-3317-black-on",
+   "op": "activate",
+   "target": "120253655760610723",
+   "rule": "1",
+   "why": "rule 1 availability: supplier black restocked 1 → 29; black video was the chat driver (2.9 conv/$)"
+  },
+  {
+   "id": "2026-12-05-L-3317-black-chk",
+   "op": "raw",
+   "target": "120253655760610723",
+   "fields": "name,effective_status,adset{name,effective_status,daily_budget}",
+   "why": "read-only"
   }
  ]
 }
