@@ -90,8 +90,11 @@ export const RULES = {
       rent: 1_700_000,
       utilities: 160_000, // generator 100k + internet 60k
       other: 0, // other expenses + subscriptions: as posted in Odoo (otherFromOdoo)
-      agentWeekly: 460_000, // Turkey agent, paid from the Turkish bank (48 TRY/$ × 1,700)
-      turkeyMonthly: 1_360_000, // ~800$ × 1,700: rented car, insurance, running costs
+      agentWeekly: 0,
+      // Turkey agent: fixed 1,300$/month × 1,700 (owner, 1 Dec), paid from the
+      // Turkish bank. Car rent, insurance, running costs come from Odoo
+      // (501124 etc. via otherFromOdoo), not from this table.
+      turkeyMonthly: 2_210_000,
       otherFromOdoo: true,
     },
   ],
