@@ -25202,5 +25202,35 @@
   "day": "2026-12-05",
   "name": "L-3317",
   "result": "done"
+ },
+ {
+  "id": "2026-12-05-L-3317-black-on",
+  "op": "activate",
+  "target": "120253655760610723",
+  "why": "rule 1 availability: supplier black restocked 1 → 29; black video was the chat driver (2.9 conv/$)",
+  "at": "2026-12-05T22:34+03:00",
+  "day": "2026-12-05",
+  "name": "L-3317",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-05-L-3317-black-chk",
+  "op": "raw",
+  "target": "120253655760610723",
+  "why": "read-only",
+  "at": "2026-12-05T22:34+03:00",
+  "day": "2026-12-05",
+  "raw": {
+   "name": "L-3317",
+   "effective_status": "IN_PROCESS",
+   "adset": {
+    "name": "SCALE L-3317",
+    "effective_status": "ACTIVE",
+    "daily_budget": "1440",
+    "id": "120253655759330723"
+   },
+   "id": "120253655760610723"
+  },
+  "result": "done"
  }
 ]
