@@ -2902,6 +2902,30 @@
     }
    ],
    "why": "rule 8 (owner 5 Dec): RT entry, same models"
+  },
+  {
+   "id": "2026-12-05-diag2-today",
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "fields": "campaign_name,adset_name,ad_name,spend,impressions,cpm,ctr,actions",
+   "params": {
+    "level": "ad",
+    "date_preset": "today",
+    "limit": "200"
+   },
+   "why": "read-only: owner 5 Dec weak day diagnosis"
+  },
+  {
+   "id": "2026-12-05-diag2-yday",
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "fields": "campaign_name,adset_name,ad_name,spend,impressions,cpm,ctr,actions",
+   "params": {
+    "level": "ad",
+    "date_preset": "yesterday",
+    "limit": "200"
+   },
+   "why": "read-only: owner 5 Dec weak day diagnosis"
   }
  ]
 }
