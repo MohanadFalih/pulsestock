@@ -2817,6 +2817,91 @@
     "time_increment": "all_days"
    },
    "why": "read-only: TIME/RT per-ad 7d for profits chat"
+  },
+  {
+   "id": "2026-12-05-r8-off-time-L-1240",
+   "op": "pause",
+   "target": "120253712488140723",
+   "rule": "8",
+   "why": "rule 8 (owner 5 Dec): TIME/RT stay needs model 3d cost/pc < 0.5*BE; L-1240 18.0$ vs 10.4$"
+  },
+  {
+   "id": "2026-12-05-r8-off-rt-L-1240",
+   "op": "pause",
+   "target": "120253732177370723",
+   "rule": "8",
+   "why": "rule 8 (owner 5 Dec): TIME/RT stay needs model 3d cost/pc < 0.5*BE; L-1240 18.0$ vs 10.4$"
+  },
+  {
+   "id": "2026-12-05-r8-off-time-T-8044",
+   "op": "pause",
+   "target": "120253711629640723",
+   "rule": "8",
+   "why": "rule 8 (owner 5 Dec): TIME/RT stay needs model 3d cost/pc < 0.5*BE; T-8044 25.4$ vs 8.8$"
+  },
+  {
+   "id": "2026-12-05-r8-off-rt-T-8044",
+   "op": "pause",
+   "target": "120253732187240723",
+   "rule": "8",
+   "why": "rule 8 (owner 5 Dec): TIME/RT stay needs model 3d cost/pc < 0.5*BE; T-8044 25.4$ vs 8.8$"
+  },
+  {
+   "id": "2026-12-05-r8-time-add",
+   "op": "time_new_campaign",
+   "rule": "8",
+   "source_campaign": "120252243297710723",
+   "reuse_campaign": "120253711624810723",
+   "base_adset": "120252243297780723",
+   "template_ad": "120253711042200723",
+   "per_model": 12,
+   "models": [
+    {
+     "name": "TIME | T-8059",
+     "code": "T-8059",
+     "source_ad": "120253586076260723"
+    },
+    {
+     "name": "TIME | L-3317",
+     "code": "L-3317",
+     "source_ad": "120253775170900723"
+    },
+    {
+     "name": "TIME | H-1985",
+     "code": "H-1985",
+     "source_ad": "120253706449690723"
+    }
+   ],
+   "why": "rule 8 (owner 5 Dec): TIME entry, 3d cost/pc < 0.5*BE: T-8059 5.7/9.8, L-3317 4.0/9.9 (new colour video), H-1985 9.0/9.2"
+  },
+  {
+   "id": "2026-12-05-r8-rt-add",
+   "op": "time_new_campaign",
+   "rule": "8",
+   "source_campaign": "120252101327950723",
+   "reuse_campaign": "120253732172110723",
+   "base_adset": "120252101327960723",
+   "template_ad": "120253711113860723",
+   "creative_from": "source",
+   "per_model": 12,
+   "models": [
+    {
+     "name": "RT | T-8059",
+     "code": "T-8059",
+     "source_ad": "120253586076260723"
+    },
+    {
+     "name": "RT | L-3317",
+     "code": "L-3317",
+     "source_ad": "120253775170900723"
+    },
+    {
+     "name": "RT | H-1985",
+     "code": "H-1985",
+     "source_ad": "120253706449690723"
+    }
+   ],
+   "why": "rule 8 (owner 5 Dec): RT entry, same models"
   }
  ]
 }
