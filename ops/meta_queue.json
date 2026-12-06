@@ -3337,6 +3337,33 @@
    ],
    "rule": "1",
    "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad; new video 3 Dec (lost 27-29 Nov on older video)"
+  },
+  {
+   "id": "2026-12-06-st-ps",
+   "op": "raw",
+   "target": "1547043557182218",
+   "fields": "name,filter,product_count",
+   "why": "read-only: SELVIM NEW filter"
+  },
+  {
+   "id": "2026-12-06-st-camp",
+   "op": "raw",
+   "target": "act_2373500359518271/campaigns",
+   "fields": "name,effective_status,daily_budget",
+   "params": {
+    "filtering": "[{\"field\": \"name\", \"operator\": \"CONTAIN\", \"value\": \"SELVIM\"}]"
+   },
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-06-st-sets",
+   "op": "raw",
+   "target": "1629907048347042/product_sets",
+   "fields": "name,product_count",
+   "params": {
+    "limit": "50"
+   },
+   "why": "read-only"
   }
  ]
 }
