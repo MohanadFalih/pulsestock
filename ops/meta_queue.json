@@ -3289,6 +3289,54 @@
    "op": "find_posts",
    "target": "L-0666",
    "why": "read-only"
+  },
+  {
+   "id": "2026-12-06-t2-L-8888",
+   "op": "create_test",
+   "code": "L-8888",
+   "rule": "1",
+   "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad"
+  },
+  {
+   "id": "2026-12-06-t2-L-2507",
+   "op": "create_test",
+   "code": "L-2507",
+   "reuse_adset": "120253795230020723",
+   "rule": "1",
+   "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad (set made before cancel, no ad)"
+  },
+  {
+   "id": "2026-12-06-t2-T-8043",
+   "op": "create_test",
+   "code": "T-8043",
+   "reuse_adset": "120253509436300723",
+   "posts": [
+    "115435042437123_1645471924282594"
+   ],
+   "rule": "1",
+   "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad; new video 5 Dec (old test 17 Nov)"
+  },
+  {
+   "id": "2026-12-06-t2-L-0666",
+   "op": "create_test",
+   "code": "L-0666",
+   "reuse_adset": "120253586159000723",
+   "posts": [
+    "115435042437123_1641994651296988"
+   ],
+   "rule": "1",
+   "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad; new video 2 Dec (old test 22 Nov)"
+  },
+  {
+   "id": "2026-12-06-t2-H-1916",
+   "op": "create_test",
+   "code": "H-1916",
+   "reuse_adset": "120253655768020723",
+   "posts": [
+    "115435042437123_1643194434510343"
+   ],
+   "rule": "1",
+   "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad; new video 3 Dec (lost 27-29 Nov on older video)"
   }
  ]
 }
