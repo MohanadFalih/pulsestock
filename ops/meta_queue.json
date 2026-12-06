@@ -3502,6 +3502,16 @@
    "target": "120253585987280723",
    "fields": "name,creative{call_to_action_type,asset_feed_spec,degrees_of_freedom_spec}",
    "why": "read-only: template CTA"
+  },
+  {
+   "id": "2026-12-06-cta-chk2",
+   "op": "raw",
+   "target": "act_2373500359518271/ads",
+   "fields": "name,effective_status,created_time,creative{call_to_action_type,asset_feed_spec,object_story_id,page_welcome_message}",
+   "params": {
+    "filtering": "[{\"field\": \"name\", \"operator\": \"CONTAIN\", \"value\": \"T-8039\"}]"
+   },
+   "why": "read-only: CTA check"
   }
  ]
 }
