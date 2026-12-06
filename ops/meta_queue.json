@@ -3249,6 +3249,17 @@
    "op": "find_posts",
    "target": "L-7072",
    "why": "read-only: lost before — need a new video"
+  },
+  {
+   "id": "2026-12-06-chk-tests",
+   "op": "raw",
+   "target": "act_2373500359518271/adsets",
+   "fields": "name,effective_status,created_time,ads{effective_status}",
+   "params": {
+    "filtering": "[{\"field\": \"name\", \"operator\": \"CONTAIN\", \"value\": \"TEST\"}]",
+    "limit": "60"
+   },
+   "why": "read-only: which tests got created before cancel"
   }
  ]
 }
