@@ -3512,6 +3512,13 @@
     "filtering": "[{\"field\": \"name\", \"operator\": \"CONTAIN\", \"value\": \"T-8039\"}]"
    },
    "why": "read-only: CTA check"
+  },
+  {
+   "id": "2026-12-06-post-cta-T-8039",
+   "op": "raw",
+   "target": "115435042437123_1640944561401997",
+   "fields": "call_to_action,attachments{title,type,unshimmed_url},status_type,created_time",
+   "why": "read-only: post CTA"
   }
  ]
 }
