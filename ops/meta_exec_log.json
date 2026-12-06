@@ -28613,5 +28613,64 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-06-st-cps",
+  "op": "create_product_set",
+  "target": "1629907048347042",
+  "why": "rule 9 (owner 6 Dec): Selvim models with >=3 Turkey pcs in 14 days (M-4043 excluded by rule 9)",
+  "at": "2026-12-06T12:16+03:00",
+  "day": "2026-12-06",
+  "product_set": {
+   "id": "901255989712559",
+   "name": "ADS | SELVIM TOP",
+   "filter": "{\"and\":[{\"brand\":{\"eq\":\"modaselvim\"}},{\"or\":[{\"name\":{\"i_contains\":\"M-5718ZNNK1102\"}},{\"name\":{\"i_contains\":\"M-5678ZNNK1102\"}},{\"name\":{\"i_contains\":\"M-2602ERK1158\"}},{\"name\":{\"i_contains\":\"M-269NZRK1200\"}},{\"name\":{\"i_contains\":\"M-2595SL432\"}},{\"name\":{\"i_contains\":\"M-1006MSA980\"}},{\"name\":{\"i_contains\":\"M-255BO429\"}},{\"name\":{\"i_contains\":\"M-1005MSA980\"}},{\"name\":{\"i_contains\":\"M-3431BLU797\"}}]}]}",
+   "product_count": 244
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-06-st-sets2",
+  "op": "raw",
+  "target": "120253327710670723/adsets",
+  "why": "read-only",
+  "at": "2026-12-06T12:16+03:00",
+  "day": "2026-12-06",
+  "raw": {
+   "data": [
+    {
+     "name": "CATALOG | SELVIM",
+     "effective_status": "ACTIVE",
+     "daily_budget": "3600",
+     "promoted_object": {
+      "pixel_id": "950131427639553",
+      "custom_event_type": "PURCHASE",
+      "smart_pse_enabled": false
+     },
+     "ads": {
+      "data": [
+       {
+        "effective_status": "ACTIVE",
+        "id": "120253327710690723"
+       }
+      ],
+      "paging": {
+       "cursors": {
+        "before": "QVFIVHpEeHkzcWNXZA08zeHBxZAE5QT0EzRG9wcGpzMzdhV3FxZAHlUMkdrZAEhpcE1rU2FmeVpxZAER4amlyTzBXMDBWRmNOemhueXNOQ0l4cVJKRnlIUVA5RzRn",
+        "after": "QVFIVHpEeHkzcWNXZA08zeHBxZAE5QT0EzRG9wcGpzMzdhV3FxZAHlUMkdrZAEhpcE1rU2FmeVpxZAER4amlyTzBXMDBWRmNOemhueXNOQ0l4cVJKRnlIUVA5RzRn"
+       }
+      }
+     },
+     "id": "120253327710680723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVFVpUHhoNWpaNnVQOUtmc1ZA2Q1lHeW0xVEZAxZAVRBS0lSYWV6dUVfLUotcG9GWjFQQkhWYmdjZA3ZALQ1htMlhJWFRqQmlpQk0tLXV1X2pSZAWRMSmxpaUp3",
+     "after": "QVFIVFVpUHhoNWpaNnVQOUtmc1ZA2Q1lHeW0xVEZAxZAVRBS0lSYWV6dUVfLUotcG9GWjFQQkhWYmdjZA3ZALQ1htMlhJWFRqQmlpQk0tLXV1X2pSZAWRMSmxpaUp3"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
