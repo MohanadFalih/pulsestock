@@ -3485,6 +3485,23 @@
    ],
    "rule": "1",
    "why": "rule 1 entry: L-2507 video 5 Dec (11K views); half-margin model, BE 9.9$"
+  },
+  {
+   "id": "2026-12-06-cta-chk",
+   "op": "raw",
+   "target": "act_2373500359518271/ads",
+   "fields": "name,effective_status,creative{call_to_action_type,asset_feed_spec,object_story_id,degrees_of_freedom_spec}",
+   "params": {
+    "filtering": "[{\"field\": \"name\", \"operator\": \"IN\", \"value\": [\"T-8039\", \"H-1987\", \"H-1978\"]}]"
+   },
+   "why": "read-only: CTA check"
+  },
+  {
+   "id": "2026-12-06-cta-tpl",
+   "op": "raw",
+   "target": "120253585987280723",
+   "fields": "name,creative{call_to_action_type,asset_feed_spec,degrees_of_freedom_spec}",
+   "why": "read-only: template CTA"
   }
  ]
 }
