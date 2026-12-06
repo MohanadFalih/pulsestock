@@ -3364,6 +3364,79 @@
     "limit": "50"
    },
    "why": "read-only"
+  },
+  {
+   "id": "2026-12-06-st-cps",
+   "op": "create_product_set",
+   "target": "1629907048347042",
+   "name": "ADS | SELVIM TOP",
+   "filter": {
+    "and": [
+     {
+      "brand": {
+       "eq": "modaselvim"
+      }
+     },
+     {
+      "or": [
+       {
+        "name": {
+         "i_contains": "M-5718ZNNK1102"
+        }
+       },
+       {
+        "name": {
+         "i_contains": "M-5678ZNNK1102"
+        }
+       },
+       {
+        "name": {
+         "i_contains": "M-2602ERK1158"
+        }
+       },
+       {
+        "name": {
+         "i_contains": "M-269NZRK1200"
+        }
+       },
+       {
+        "name": {
+         "i_contains": "M-2595SL432"
+        }
+       },
+       {
+        "name": {
+         "i_contains": "M-1006MSA980"
+        }
+       },
+       {
+        "name": {
+         "i_contains": "M-255BO429"
+        }
+       },
+       {
+        "name": {
+         "i_contains": "M-1005MSA980"
+        }
+       },
+       {
+        "name": {
+         "i_contains": "M-3431BLU797"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "rule": "9",
+   "why": "rule 9 (owner 6 Dec): Selvim models with >=3 Turkey pcs in 14 days (M-4043 excluded by rule 9)"
+  },
+  {
+   "id": "2026-12-06-st-sets2",
+   "op": "raw",
+   "target": "120253327710670723/adsets",
+   "fields": "name,effective_status,daily_budget,promoted_object,ads{effective_status}",
+   "why": "read-only"
   }
  ]
 }

@@ -163,6 +163,7 @@ def inspect(ad_id):
 
 PAGE_ID = "115435042437123"
 LP_CATALOG = "1416863337009116"   # DENIZ | قطعة أخيرة
+SELVIM_TOP = "ADS | SELVIM TOP"   # rule 9 (owner 6 Dec)
 MAIN_CATALOG = "1629907048347042"  # Deniz Moda - دنيز مودا (TURKEY ACTIVE, SELVIM)
 _page_token = None
 
@@ -355,8 +356,9 @@ def lp_duplicate(a, cents):
     set of the LP catalog (nothing else changes), set budgets, activate."""
     src, ps = a["source_adset"], a["product_set"]
     info = call("GET", ps, {"fields": "id,product_catalog{id}"})
-    if info.get("product_catalog", {}).get("id") != LP_CATALOG:
-        raise Reject("product set is not in the LAST PIECES catalog")
+    cat = info.get("product_catalog", {}).get("id")
+    if cat != LP_CATALOG and not (cat == MAIN_CATALOG and a.get("name", "").startswith("DENIZ | SELVIM TOP")):
+        raise Reject("product set is not in the LAST PIECES catalog (or SELVIM TOP)")
     s0 = call("GET", src, {"fields": "account_id,campaign_id,daily_budget"})
     if str(s0.get("account_id", "")).replace("act_", "") != ACCOUNT:
         raise Reject("source not in our account")
@@ -653,7 +655,7 @@ def raised_today(log, target, today):
 
 
 WRITE_OPS = {"pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
-             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign", "time_new_campaign", "set_campaign_budget", "lp_retext"}
+             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign", "time_new_campaign", "set_campaign_budget", "lp_retext", "selvim_top_codes"}
 
 
 def run_action(a, log, cents, today):
@@ -721,9 +723,10 @@ def run_action(a, log, cents, today):
         return lp_duplicate(a, cents)
     if op == "create_product_set":
         # only the LAST PIECES catalog; never edits products or prices
-        if target != LP_CATALOG:
-            raise Reject("product sets only in the LAST PIECES catalog")
         name = a["name"]
+        # LAST PIECES catalog, or the SELVIM TOP set in the main catalog (rule 9, owner 6 Dec)
+        if not (target == LP_CATALOG or (target == MAIN_CATALOG and name.startswith(SELVIM_TOP))):
+            raise Reject("product sets only in the LAST PIECES catalog (or ADS | SELVIM TOP in the main catalog)")
         for ps in get_all(f"{target}/product_sets", {"fields": "id,name"}):
             if ps.get("name") == name:
                 raise Reject(f"product set already exists: {ps['id']}")
@@ -731,6 +734,20 @@ def run_action(a, log, cents, today):
         time.sleep(20)
         info = call("GET", r["id"], {"fields": "id,name,product_count,filter"})
         return {"product_set": info}
+    if op == "selvim_top_codes":
+        # rule 9 (owner 6 Dec): refresh which Selvim models are in ADS | SELVIM TOP
+        info = call("GET", target, {"fields": "id,name,product_count,product_catalog{id}"})
+        if info.get("product_catalog", {}).get("id") != MAIN_CATALOG or not info.get("name", "").startswith(SELVIM_TOP):
+            raise Reject("only the ADS | SELVIM TOP product set")
+        codes = [c.strip() for c in a["codes"] if c.strip().startswith("M-")]
+        if not codes:
+            raise Reject("empty code list (Meta refuses empty sets)")
+        flt = {"and": [{"brand": {"eq": "modaselvim"}}, {"or": [{"name": {"i_contains": c}} for c in codes]}]}
+        before = info.get("product_count")
+        call("POST", target, {"filter": json.dumps(flt, ensure_ascii=False)})
+        time.sleep(15)
+        after = call("GET", target, {"fields": "product_count"}).get("product_count")
+        return {"codes": codes, "product_count_before": before, "product_count_after": after}
     if op == "find_posts":
         return {"posts": find_posts(target)}
     if op not in ("pause", "activate", "set_budget") or not target:
