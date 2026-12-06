@@ -3458,6 +3458,22 @@
    "budget": 15,
    "rule": "9",
    "why": "rule 9 (owner 6 Dec): SELVIM TOP ad set 15$/day (retry via copy)"
+  },
+  {
+   "id": "2026-12-06-p3-L-2507",
+   "op": "find_posts",
+   "target": "L-2507",
+   "why": "read-only: video post"
+  },
+  {
+   "id": "2026-12-06-st-ps-chk",
+   "op": "raw",
+   "target": "901255989712559/products",
+   "fields": "name",
+   "params": {
+    "limit": "300"
+   },
+   "why": "read-only: which Selvim models in TOP"
   }
  ]
 }
