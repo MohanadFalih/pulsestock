@@ -29781,5 +29781,66 @@
    "id": "120253585987280723"
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-06-cta-chk2",
+  "op": "raw",
+  "target": "act_2373500359518271/ads",
+  "why": "read-only: CTA check",
+  "at": "2026-12-06T13:33+03:00",
+  "day": "2026-12-06",
+  "raw": {
+   "data": [
+    {
+     "name": "T-8039",
+     "effective_status": "PENDING_REVIEW",
+     "created_time": "2026-12-06T07:51:22+0300",
+     "creative": {
+      "asset_feed_spec": {
+       "call_to_actions": [
+        {
+         "type": "MESSAGE_PAGE",
+         "value": {
+          "app_destination": "MESSENGER",
+          "link": "https://fb.com/messenger_doc/"
+         }
+        },
+        {
+         "type": "WHATSAPP_MESSAGE",
+         "value": {
+          "app_destination": "WHATSAPP",
+          "link": "https://api.whatsapp.com/send"
+         }
+        },
+        {
+         "type": "INSTAGRAM_MESSAGE",
+         "value": {
+          "app_destination": "INSTAGRAM_DIRECT",
+          "app_link": "instagram://direct?userid=5753521979",
+          "link": "https://www.instagram.com/"
+         }
+        }
+       ],
+       "optimization_type": "DOF_MESSAGING_DESTINATION",
+       "additional_data": {
+        "multi_share_end_card": false,
+        "is_click_to_message": true
+       }
+      },
+      "object_story_id": "115435042437123_1640944561401997",
+      "page_welcome_message": "{\"auto_follow_up\":{\"text\":\"Hi {{user_first_name}}! We wanted to follow up. Do you have any questions?\"},\"auto_follow_up_disabled\":false,\"reengagement\":{\"text\":\"Hi {{user_first_name}}! We wanted to follow up. Do you have any questions?\",\"include_products\":true},\"reengagement_disabled\":true,\"type\":\"VISUAL_EDITOR\",\"version\":2,\"landing_screen_type\":\"welcome_message\",\"media_type\":\"text\",\"text_format\":{\"customer_action_type\":\"ice_breakers\",\"message\":{\"ice_breakers\":[{\"title\":\"كم سعر الطقم؟\",\"response\":null},{\"title\":\"هل يتوفر في مقاسي؟\",\"response\":null},{\"title\":\"كيف يتم الدفع والتوصيل؟\",\"response\":null}],\"quick_replies\":[],\"text\":\"Hi, {{user_first_name}}! Please let us know how we can help you.\"}},\"image_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"template\",\"payload\":{\"template_type\":\"generic\",\"elements\":[{\"title\":\"\",\"buttons\":[],\"image_hash\":\"\"}]}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\",\"response_type\":\"text\"}],\"text\":\"Hi, {{user_first_name}}! Please let us know how we can help you.\"}},\"video_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"video\",\"payload\":{\"attachment_id\":\"\"}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\",\"response_type\":\"text\"}],\"text\":\"Hi, {{user_first_name}}! Please let us know how we can help you.\"}},\"user_edit\":false,\"surface\":\"visual_editor_new\",\"ai_generated_icebreaker_toggle_enabled\":true,\"ai_gen_welcome_message_model_version\":null,\"ai_gen_nudge_model_version\":null,\"nudge_was_ai_generated\":false,\"is_eligible_for_customized_greeting\":false,\"is_user_editing\":false,\"is_eligible_for_leveraging_inbox_faqs\":false,\"ai_gen_conversation_model_version\":\"IBV1\"}",
+      "id": "1154331390512900"
+     },
+     "id": "120253795193170723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVGVNQk5WOWFGbTA2QjJ6YmcxQjh5RkUwWEdQZA2VVWDBLdTlKNEg1TDRjSEhBUGtSblprUVRjeHpyYy1rNjFPY1AZD",
+     "after": "QVFIVGVNQk5WOWFGbTA2QjJ6YmcxQjh5RkUwWEdQZA2VVWDBLdTlKNEg1TDRjSEhBUGtSblprUVRjeHpyYy1rNjFPY1AZD"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
