@@ -28470,5 +28470,148 @@
   "offline_tracking": true,
   "status": "IN_PROCESS",
   "result": "done"
+ },
+ {
+  "id": "2026-12-06-st-ps",
+  "op": "raw",
+  "target": "1547043557182218",
+  "why": "read-only: SELVIM NEW filter",
+  "at": "2026-12-06T12:14+03:00",
+  "day": "2026-12-06",
+  "raw": {
+   "id": "1547043557182218",
+   "name": "ADS | SELVIM NEW",
+   "filter": "{\"and\":[{\"brand\":{\"eq\":\"modaselvim\"}},{\"name\":{\"i_not_contains\":\"M-4043HBSK1217\"}},{\"name\":{\"i_not_contains\":\"M-2991SL432\"}},{\"name\":{\"i_not_contains\":\"M-24063UKB139\"}}]}",
+   "product_count": 3402
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-06-st-camp",
+  "op": "raw",
+  "target": "act_2373500359518271/campaigns",
+  "why": "read-only",
+  "at": "2026-12-06T12:14+03:00",
+  "day": "2026-12-06",
+  "raw": {
+   "data": [
+    {
+     "name": "CATALOG | SELVIM",
+     "effective_status": "ACTIVE",
+     "id": "120253327710670723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVGVRYjdqcUFUVEZAFRndoTGlfVW9wbjlFTFF0NVBGRERISXlXYWlxbnl2bUFSMVVsMnU2MTNrM0d4Mm43RHRhSE8ZD",
+     "after": "QVFIVGVRYjdqcUFUVEZAFRndoTGlfVW9wbjlFTFF0NVBGRERISXlXYWlxbnl2bUFSMVVsMnU2MTNrM0d4Mm43RHRhSE8ZD"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-06-st-sets",
+  "op": "raw",
+  "target": "1629907048347042/product_sets",
+  "why": "read-only",
+  "at": "2026-12-06T12:14+03:00",
+  "day": "2026-12-06",
+  "raw": {
+   "data": [
+    {
+     "id": "916980744314485",
+     "name": "All Products",
+     "product_count": 10958
+    },
+    {
+     "id": "1547043557182218",
+     "name": "ADS | SELVIM NEW",
+     "product_count": 3402
+    },
+    {
+     "id": "1699959081830476",
+     "name": "ADS | TURKEY ACTIVE",
+     "product_count": 547
+    },
+    {
+     "id": "37713532641624266",
+     "name": "كيلوت",
+     "product_count": 23
+    },
+    {
+     "id": "27826525233642821",
+     "name": "الاكثر مبيعاً",
+     "product_count": 424
+    },
+    {
+     "id": "28261634420109135",
+     "name": "توصيل سريع",
+     "product_count": 2323
+    },
+    {
+     "id": "27901520662801221",
+     "name": "تخفيضات",
+     "product_count": 30
+    },
+    {
+     "id": "27859313603702836",
+     "name": "وصل حديثاً",
+     "product_count": 6759
+    },
+    {
+     "id": "28389046244035133",
+     "name": "قميص",
+     "product_count": 248
+    },
+    {
+     "id": "28509688151952546",
+     "name": "Home page",
+     "product_count": 16
+    },
+    {
+     "id": "28067652342832610",
+     "name": "عبايه",
+     "product_count": 137
+    },
+    {
+     "id": "27827802400147657",
+     "name": "فستان",
+     "product_count": 1737
+    },
+    {
+     "id": "27502236286106211",
+     "name": "سوت",
+     "product_count": 1113
+    },
+    {
+     "id": "27464186636596256",
+     "name": "كاب",
+     "product_count": 2259
+    },
+    {
+     "id": "27455967597394351",
+     "name": "جبه",
+     "product_count": 180
+    },
+    {
+     "id": "27343149122017044",
+     "name": "جمبسوت",
+     "product_count": 74
+    },
+    {
+     "id": "26909561738721321",
+     "name": "توب",
+     "product_count": 1071
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVFNLOWlLbWVhamcyd0tGZA3FZAWkVUQUl6UnN6cTljTmhBamRIeVBmVmxZALXZAqVDF5VkVGV1BSY3d3dWhaM3Y3Rm55OUpqajk0Nng1N2d6UjVqZA3hNY1NB",
+     "after": "QVFIVGdwLW02YkE5cnJIS3hRbU1iU2s4ZAmZAfX1NJRVAwUXFXcXoySTRYbDdXOS1INEo3eFRzR3ItWkdTd2xjOFczWUpHQ1dNaEtHMkVOQTkzVEJoVUZArYl9B"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
