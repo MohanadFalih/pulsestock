@@ -28388,5 +28388,87 @@
    }
   ],
   "result": "done"
+ },
+ {
+  "id": "2026-12-06-t2-L-8888",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad",
+  "at": "2026-12-06T09:35+03:00",
+  "day": "2026-12-06",
+  "adset": "120253796117350723",
+  "ads": [
+   {
+    "ad": "120253796118390723",
+    "post": "115435042437123_1645727290923724"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-06-t2-L-2507",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad (set made before cancel, no ad)",
+  "at": "2026-12-06T09:35+03:00",
+  "day": "2026-12-06",
+  "result": "error",
+  "reason": "{\"adset\": \"120253795230020723\", \"ads\": [], \"error_after_copy\": \"creative 1: Invalid parameter | 1772101 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0627\\u0644\\u0645\\u0646\\u0634\\u0648\\u0631 \\u0639\\u0644\\u0649 \\u0648\\u0633\\u0627\\u0626\\u0637 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0645\\u0646\\u0634\\u0648\\u0631\\u0643 \\u0639\\u0644\\u0649 \\u0635\\u0648\\u0631\\u0629 \\u0623\\u0648 \\u0641\\u064a\\u062f\\u064a\\u0648. \\u062a\\u062f\\u0639\\u0645 \\u0625\\u0639\\u0644\\u0627\\u0646\\u0627\\u062a Instagram \\u0641\\u0642\\u0637 \\u0645\\u0646\\u0634\\u0648\\u0631\\u0627\\u062a \\u0627\\u0644\\u0631\\u0648\\u0627\\u0628\\u0637 \\u"
+ },
+ {
+  "id": "2026-12-06-t2-T-8043",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad; new video 5 Dec (old test 17 Nov)",
+  "at": "2026-12-06T09:35+03:00",
+  "day": "2026-12-06",
+  "adset": "120253509436300723",
+  "ads": [
+   {
+    "ad": "120253796152180723",
+    "post": "115435042437123_1645471924282594"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-06-t2-L-0666",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad; new video 2 Dec (old test 22 Nov)",
+  "at": "2026-12-06T09:35+03:00",
+  "day": "2026-12-06",
+  "adset": "120253586159000723",
+  "ads": [
+   {
+    "ad": "120253796162620723",
+    "post": "115435042437123_1641994651296988"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-06-t2-H-1916",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry (owner 6 Dec): >=1 piece/7d without own ad; new video 3 Dec (lost 27-29 Nov on older video)",
+  "at": "2026-12-06T09:35+03:00",
+  "day": "2026-12-06",
+  "adset": "120253655768020723",
+  "ads": [
+   {
+    "ad": "120253796173120723",
+    "post": "115435042437123_1643194434510343"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
  }
 ]
