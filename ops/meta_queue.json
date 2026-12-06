@@ -3539,6 +3539,60 @@
    "template_ad": "120253585987280723",
    "rule": "7",
    "why": "rule 7/11 revival: L-1729 past star (BE 19.2$), no ad and ~0 sales 14d, new colour videos 4-5 Dec; supplier brown/navy/beige 60 each"
+  },
+  {
+   "id": "2026-12-06-n-test-T-8073",
+   "op": "create_test",
+   "code": "T-8073",
+   "posts": [
+    "115435042437123_1646113987551721"
+   ],
+   "rule": "1",
+   "why": "rule 1 entry: T-8073 1 pc/7d no own ad, stock 313, video 5 Dec"
+  },
+  {
+   "id": "2026-12-06-n-cat-T-8024",
+   "op": "product_set_exclude",
+   "target": "1699959081830476",
+   "code": "T-8024",
+   "rule": "9",
+   "why": "rule 9: T-8024 catalog 16.6$/pc > BE 15.9$ (now in TEST)"
+  },
+  {
+   "id": "2026-12-06-n-lp-ins",
+   "op": "raw",
+   "target": "120252218976640723/insights",
+   "fields": "adset_name,spend,impressions,actions",
+   "params": {
+    "level": "adset",
+    "date_preset": "today"
+   },
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-06-n-xt",
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "fields": "campaign_name,adset_name,spend,actions",
+   "params": {
+    "level": "adset",
+    "time_range": "{\"since\": \"2026-12-02\", \"until\": \"2026-12-06\"}",
+    "filtering": "[{\"field\": \"campaign.id\", \"operator\": \"IN\", \"value\": [\"120253711624810723\", \"120253732172110723\"]}]",
+    "limit": "50"
+   },
+   "why": "read-only: TIME/RT 2-6 Dec"
+  },
+  {
+   "id": "2026-12-06-n-ads",
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "fields": "campaign_name,ad_name,spend,cpm,actions",
+   "params": {
+    "level": "ad",
+    "date_preset": "today",
+    "limit": "200"
+   },
+   "why": "read-only: spend without result"
   }
  ]
 }
