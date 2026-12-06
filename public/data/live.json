@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-06T09:33:28.131228+00:00",
+ "syncedAt": "2026-12-06T10:03:57.967154+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1236,7 +1236,7 @@
    "revenue": 154000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 1,
+   "unitsBoughtFromSupplier": 2,
    "returnedStock": 0,
    "unitPrice": 77000.0,
    "orderVelocity7d": 0.29,
@@ -1544,7 +1544,7 @@
    "revenue": 222000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 2,
+   "unitsBoughtFromSupplier": 3,
    "returnedStock": 0,
    "unitPrice": 74000.0,
    "orderVelocity7d": 0.29,
@@ -4492,7 +4492,7 @@
    "daysSinceLastOrder": 2,
    "supplierStock": {
     "qty": 103,
-    "lastChecked": "2026-12-06T09:23:58Z",
+    "lastChecked": "2026-12-06T09:55:42Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -4965,9 +4965,9 @@
    "units": 7,
    "revenue": 581000,
    "delivered": 5,
-   "returned": 0,
+   "returned": 1,
    "unitsBoughtFromSupplier": 7,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 83000.0,
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 6,
@@ -5890,14 +5890,14 @@
    "revenue": 3760000,
    "delivered": 40,
    "returned": 6,
-   "unitsBoughtFromSupplier": 45,
+   "unitsBoughtFromSupplier": 46,
    "returnedStock": 7,
    "unitPrice": 80000.0,
    "orderVelocity7d": 1.43,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 128,
-    "lastChecked": "2026-12-05T15:28:19Z",
+    "lastChecked": "2026-12-06T09:32:56Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -7316,9 +7316,9 @@
    "units": 8,
    "revenue": 584000,
    "delivered": 7,
-   "returned": 3,
+   "returned": 4,
    "unitsBoughtFromSupplier": 6,
-   "returnedStock": 2,
+   "returnedStock": 3,
    "unitPrice": 73000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 12,
@@ -7993,9 +7993,9 @@
    "units": 11,
    "revenue": 869000,
    "delivered": 10,
-   "returned": 0,
+   "returned": 1,
    "unitsBoughtFromSupplier": 11,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 79000.0,
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 6,
@@ -10703,14 +10703,14 @@
    "revenue": 678000,
    "delivered": 2,
    "returned": 0,
-   "unitsBoughtFromSupplier": 5,
+   "unitsBoughtFromSupplier": 6,
    "returnedStock": 0,
    "unitPrice": 113000.0,
    "orderVelocity7d": 0.57,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 137,
-    "lastChecked": "2026-12-05T18:07:30Z",
+    "qty": 136,
+    "lastChecked": "2026-12-06T09:33:15Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -10777,7 +10777,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "2",
-      "qty": 5,
+      "qty": 4,
       "product_id": 733191
      },
      {
@@ -15301,9 +15301,9 @@
    "units": 180,
    "revenue": 14400000,
    "delivered": 177,
-   "returned": 45,
+   "returned": 47,
    "unitsBoughtFromSupplier": 151,
-   "returnedStock": 20,
+   "returnedStock": 22,
    "unitPrice": 80000.0,
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 3,
@@ -47549,9 +47549,9 @@
   }
  ],
  "shop": {
-  "stockUnits": 1610,
-  "stockValue": 48716133,
-  "stockVariants": 1214
+  "stockUnits": 1615,
+  "stockValue": 48904433,
+  "stockVariants": 1219
  },
  "daily": {
   "days": 90,
@@ -64178,7 +64178,7 @@
    ],
    "2026-12-06": [
     0,
-    10
+    15
    ]
   },
   "orders": {
@@ -74527,9 +74527,11 @@
      "qty": 1,
      "price": 83000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "نيلي / Laci, 2"
+     "var": "نيلي / Laci, 2",
+     "ret": 1,
+     "rd": "2026-12-06"
     }
    ],
    "src": "Instagram",
@@ -76712,9 +76714,11 @@
      "qty": 1,
      "price": 73000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "جملي / Camel, 46"
+     "var": "جملي / Camel, 46",
+     "ret": 1,
+     "rd": "2026-12-06"
     }
    ],
    "src": "Facebook",
@@ -78852,9 +78856,11 @@
      "qty": 1,
      "price": 79000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "أسود / Siyah, 2"
+     "var": "أسود / Siyah, 2",
+     "ret": 1,
+     "rd": "2026-12-06"
     }
    ],
    "src": "Facebook",
@@ -218789,7 +218795,7 @@
   {
    "sku": "H-1975",
    "model": "H-1975",
-   "qty": 0,
+   "qty": 1,
    "cost": 31500,
    "created": "2026-11-16"
   },
@@ -266851,7 +266857,7 @@
   {
    "sku": "M-5678ZNNK1102",
    "model": "M-5678ZNNK1102",
-   "qty": 0,
+   "qty": 1,
    "cost": 37800,
    "created": "2026-11-15"
   },
@@ -267569,7 +267575,7 @@
   {
    "sku": "M-5718ZNNK1102",
    "model": "M-5718ZNNK1102",
-   "qty": 0,
+   "qty": 1,
    "cost": 42000,
    "created": "2026-11-22"
   },
