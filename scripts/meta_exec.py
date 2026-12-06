@@ -382,7 +382,15 @@ def lp_duplicate(a, cents):
             body[k] = f[k]
     if f.get("promoted_object"):
         body["promoted_object"] = json.dumps(f["promoted_object"])
-    new_set = a.get("reuse_adset") or call("POST", f"act_{ACCOUNT}/adsets", body)["id"]
+    if a.get("reuse_adset"):
+        new_set = a["reuse_adset"]
+    elif a.get("copy_mode") == "copies":   # SELVIM TOP: Meta refuses the rebuild (#3), so shallow-copy the set
+        new_set = call("POST", f"{src}/copies", {"deep_copy": "false", "status_option": "PAUSED"})["copied_adset_id"]
+        call("POST", new_set, {"name": a["name"]})
+        time.sleep(35)
+        call("POST", new_set, {"daily_budget": str(int(round(float(a["budget"]) * cents)))})
+    else:
+        new_set = call("POST", f"act_{ACCOUNT}/adsets", body)["id"]
     out = {"adset": new_set, "ads": []}
     step = "rename"
     try:
