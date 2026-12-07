@@ -55,6 +55,23 @@ def _ceiling():
 
 
 CEILING_USD = _ceiling()
+
+
+def _lp_freeze_until():
+    # system map decision 1 (owner 7 Dec): LAST PIECES budgets stay fixed until the clearance
+    # month is measured (15 Dec) — a bigger budget would muddy the clearance reading.
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "ops", "limits.json")) as f:
+            return str(json.load(f).get("lp_freeze_until") or "")
+    except Exception:
+        return ""
+
+
+LP_FREEZE_UNTIL = _lp_freeze_until()
+
+
+def lp_frozen(today):
+    return bool(LP_FREEZE_UNTIL) and today <= LP_FREEZE_UNTIL
 MAX_RAISE = 0.20
 BAGHDAD = dt.timezone(dt.timedelta(hours=3))
 
@@ -362,6 +379,10 @@ def lp_duplicate(a, cents):
     s0 = call("GET", src, {"fields": "account_id,campaign_id,daily_budget"})
     if str(s0.get("account_id", "")).replace("act_", "") != ACCOUNT:
         raise Reject("source not in our account")
+    if s0.get("campaign_id") == LP_CAMPAIGN and lp_frozen(dt.datetime.now(BAGHDAD).date().isoformat()):
+        cur = int(s0.get("daily_budget") or 0) / cents
+        if a.get("source_budget") is None or float(a["budget"]) + float(a["source_budget"]) > cur + 0.01:
+            raise Reject(f"LAST PIECES budget frozen until {LP_FREEZE_UNTIL}: a copy must split the source budget, not add to it")
     for x in get_all(f"{s0['campaign_id']}/adsets", {"fields": "id,name"}):
         if x["name"] == a["name"] and x["id"] != a.get("reuse_adset"):
             raise Reject("ad set with this name already exists")
@@ -779,6 +800,8 @@ def run_action(a, log, cents, today):
             add = int(call("GET", target, {"fields": "daily_budget"}).get("daily_budget") or 0) / cents
         except RuntimeError:
             add = 0  # an ad: no budget field
+        if add and lp_frozen(today) and call("GET", target, {"fields": "campaign_id"}).get("campaign_id") == LP_CAMPAIGN:
+            raise Reject(f"LAST PIECES budget frozen until {LP_FREEZE_UNTIL}: no extra ad set")
         if add:
             total = active_daily_total(cents)
             if total + add > CEILING_USD:
@@ -787,7 +810,7 @@ def run_action(a, log, cents, today):
         return entry
 
     # set_budget
-    s = call("GET", target, {"fields": "daily_budget,lifetime_budget"})
+    s = call("GET", target, {"fields": "daily_budget,lifetime_budget,campaign_id"})
     if not s.get("daily_budget") or s.get("lifetime_budget") not in (None, "0", 0):
         raise Reject("ad set has no own daily budget (CBO or lifetime)")
     cur = int(s["daily_budget"]) / cents
@@ -796,6 +819,8 @@ def run_action(a, log, cents, today):
         raise Reject("budget below 1$")
     entry.update(old_usd=cur, new_usd=new)
     if new > cur:
+        if s.get("campaign_id") == LP_CAMPAIGN and lp_frozen(today):
+            raise Reject(f"LAST PIECES budget frozen until {LP_FREEZE_UNTIL}")
         if new > cur * (1 + MAX_RAISE) + 0.01:
             raise Reject(f"raise {cur}->{new} exceeds +20%")
         if raised_today(log, target, today):
