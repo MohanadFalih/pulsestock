@@ -3593,6 +3593,33 @@
     "limit": "200"
    },
    "why": "read-only: spend without result"
+  },
+  {
+   "id": "2026-12-07-clr-H-1869KAHVECLR",
+   "op": "raw",
+   "target": "1416863337009116/products",
+   "fields": "retailer_id,name,price,sale_price,image_url,availability,custom_label_0,custom_label_1,custom_label_2,review_status,visibility",
+   "params": {
+    "filter": "{\"retailer_id\": {\"eq\": \"H-1869KAHVECLR\"}}"
+   },
+   "why": "read-only: clearance chat — product image/price at Meta"
+  },
+  {
+   "id": "2026-12-07-clr-T-7041BEJCLR",
+   "op": "raw",
+   "target": "1416863337009116/products",
+   "fields": "retailer_id,name,price,sale_price,image_url,availability,custom_label_0,custom_label_1,custom_label_2,review_status,visibility",
+   "params": {
+    "filter": "{\"retailer_id\": {\"eq\": \"T-7041BEJCLR\"}}"
+   },
+   "why": "read-only: clearance chat — product image/price at Meta"
+  },
+  {
+   "id": "2026-12-07-clr-feeds",
+   "op": "raw",
+   "target": "1416863337009116/product_feeds",
+   "fields": "id,name,schedule,update_schedule,latest_upload{id,start_time,end_time,error_count,warning_count,num_detected_items,num_persisted_items,url}",
+   "why": "read-only: LP data source schedule"
   }
  ]
 }
