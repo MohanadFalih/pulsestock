@@ -3620,6 +3620,30 @@
    "target": "1416863337009116/product_feeds",
    "fields": "id,name,schedule,update_schedule,latest_upload{id,start_time,end_time,error_count,warning_count,num_detected_items,num_persisted_items,url}",
    "why": "read-only: LP data source schedule"
+  },
+  {
+   "id": "2026-12-07-clr2-uploads",
+   "op": "raw",
+   "target": "1324012259646564/uploads",
+   "fields": "id,start_time,end_time,error_count,warning_count,num_detected_items,num_persisted_items,num_deleted_items",
+   "params": {
+    "limit": "8"
+   },
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-07-clr2-cdn",
+   "op": "raw",
+   "target": "29359022033727696",
+   "fields": "image_url,image_cdn_urls,additional_image_cdn_urls,updated_time",
+   "why": "read-only: cached image"
+  },
+  {
+   "id": "2026-12-07-clr2-cdn2",
+   "op": "raw",
+   "target": "29496998266560935",
+   "fields": "image_url,image_cdn_urls,updated_time",
+   "why": "read-only"
   }
  ]
 }
