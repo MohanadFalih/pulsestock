@@ -38354,5 +38354,50 @@
    ]
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-07-clr3-err",
+  "op": "raw",
+  "target": "1414180167296439/errors",
+  "why": "read-only: feed upload error",
+  "at": "2026-12-07T09:00+03:00",
+  "day": "2026-12-07",
+  "raw": {
+   "data": [
+    {
+     "id": "1414187320629057",
+     "summary": "لا يمكن تكرار المعرفات",
+     "description": "يجب أن يتوفر تعريف في ‏‎Products‎‏ للتشغيل في الإعلانات. يجب إضافة معرفات فريدة لكل منتج في ملف قائمة المنتجات وتحميله مرة أخرى. إذا كنت تريد إضافة متغيرات لأحد المنتجات، يمكنك جمعها معًا بإضافة نفس المعرف لكل عنصر ضمن العمود \"item_group_ID\".",
+     "severity": "fatal",
+     "samples": {
+      "data": [
+       {
+        "id": "1884248086062053",
+        "retailer_id": "D-6711KAHVE1",
+        "row_number": 604
+       },
+       {
+        "id": "1166836235723109",
+        "retailer_id": "D-6711KAHVE1",
+        "row_number": 1097
+       }
+      ],
+      "paging": {
+       "cursors": {
+        "before": "QVFIVE1KZADZAsWi16ZAE9Xb1V2S2d6dVIyY0VpRi0ycGVZAUkJWZAzFuemdBZAVNOa0F4YUtNbWtVb0dFM2UxNXNscjYtdUNxNWZASZAjZAIc2lCNHppekVQX2F0a2l3",
+        "after": "QVFIVC1kZAk1sdHFiRGRIVURSWTNJWWxfNUtRNGlSaXlIdi03cmVuN3dSQnQwU1VEWHp4UlBfQ29QZAEFWeUhoMGVpeGdqMHNCRHc5WlJOMEJ1TEpvRHg2MzFB"
+       }
+      }
+     }
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVGI4N0ppQ2xGUmltR0JkR3VKZAlc3TFZAqVGpOLUlMcTdocEE1ckUxcFFJRl9YSGgzRDJVdFRZAYVk2R1cwLWRLaHlJaHRNTF9uVkZANUTNESWk2OWR2eWJn",
+     "after": "QVFIVGI4N0ppQ2xGUmltR0JkR3VKZAlc3TFZAqVGpOLUlMcTdocEE1ckUxcFFJRl9YSGgzRDJVdFRZAYVk2R1cwLWRLaHlJaHRNTF9uVkZANUTNESWk2OWR2eWJn"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
