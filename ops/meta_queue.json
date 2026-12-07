@@ -3905,6 +3905,16 @@
    "code": "L-6336",
    "rule": "1",
    "why": "rule 1 entry: 2 pcs/7d no own ad, stock 118 (retry after rate limit)"
+  },
+  {
+   "id": "2026-12-07-n3-find-T-8063",
+   "op": "raw",
+   "target": "act_2373500359518271/adsets",
+   "fields": "name,effective_status",
+   "params": {
+    "filtering": "[{\"field\": \"name\", \"operator\": \"CONTAIN\", \"value\": \"T-8063\"}]"
+   },
+   "why": "read-only"
   }
  ]
 }
