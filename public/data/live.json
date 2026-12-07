@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-07T07:34:12.247894+00:00",
+ "syncedAt": "2026-12-07T07:54:59.241643+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -757,14 +757,14 @@
    "revenue": 220000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 1,
+   "unitsBoughtFromSupplier": 2,
    "returnedStock": 0,
    "unitPrice": 110000.0,
    "orderVelocity7d": 0.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 359,
-    "lastChecked": "2026-12-06T15:17:59Z",
+    "lastChecked": "2026-12-07T07:33:53Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -4727,7 +4727,7 @@
    "daysSinceLastOrder": 3,
    "supplierStock": {
     "qty": 103,
-    "lastChecked": "2026-12-07T07:16:39Z",
+    "lastChecked": "2026-12-07T07:47:29Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -15417,9 +15417,9 @@
    "units": 20,
    "revenue": 1674000,
    "delivered": 19,
-   "returned": 4,
+   "returned": 5,
    "unitsBoughtFromSupplier": 18,
-   "returnedStock": 3,
+   "returnedStock": 4,
    "unitPrice": 85000.0,
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 6,
@@ -47764,9 +47764,9 @@
   }
  ],
  "shop": {
-  "stockUnits": 1601,
-  "stockValue": 48470829,
-  "stockVariants": 1210
+  "stockUnits": 1602,
+  "stockValue": 48514579,
+  "stockVariants": 1211
  },
  "daily": {
   "days": 90,
@@ -64509,6 +64509,10 @@
    "2026-12-06": [
     15,
     15
+   ],
+   "2026-12-07": [
+    0,
+    1
    ]
   },
   "orders": {
@@ -73429,9 +73433,11 @@
      "qty": 1,
      "price": 85000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "قهوائي / Kahve, 4"
+     "var": "قهوائي / Kahve, 4",
+     "ret": 1,
+     "rd": "2026-12-07"
     }
    ],
    "src": "Instagram",
@@ -288122,7 +288128,7 @@
   {
    "sku": "T-8048",
    "model": "T-8048",
-   "qty": 0,
+   "qty": 1,
    "cost": 43750,
    "created": "2026-10-25"
   },
