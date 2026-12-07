@@ -44318,5 +44318,97 @@
   "day": "2026-12-07",
   "result": "error",
   "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
+ },
+ {
+  "id": "2026-12-07-n-test-H-1992",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry: >=1 pc/7d without own ad, colours available",
+  "at": "2026-12-07T21:20+03:00",
+  "day": "2026-12-07",
+  "adset": "120253819897120723",
+  "ads": [
+   {
+    "ad": "120253819901250723",
+    "post": "115435042437123_1648108157352304"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-07-n-test-L-3854",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry: >=1 pc/7d without own ad, colours available",
+  "at": "2026-12-07T21:20+03:00",
+  "day": "2026-12-07",
+  "result": "rejected",
+  "reason": "no page post found for L-3854"
+ },
+ {
+  "id": "2026-12-07-n-posts-T-8063",
+  "op": "find_posts",
+  "target": "T-8063",
+  "why": "read-only: new video?",
+  "at": "2026-12-07T21:20+03:00",
+  "day": "2026-12-07",
+  "posts": [
+   {
+    "id": "115435042437123_1648097797353340",
+    "at": "2026-12-07T13:48:14+0000",
+    "type": "added_video"
+   },
+   {
+    "id": "115435042437123_1626232682873185",
+    "at": "2026-11-18T20:01:38+0000",
+    "type": "added_video"
+   },
+   {
+    "id": "115435042437123_1626021812894272",
+    "at": "2026-11-18T15:34:55+0000",
+    "type": "added_video"
+   }
+  ],
+  "result": "done"
+ },
+ {
+  "id": "2026-12-07-n2-pause-H-1980",
+  "op": "pause",
+  "target": "120253586159010723",
+  "why": "rule 1: H-1980 day 3, 2 pcs, no Meta purchase today",
+  "at": "2026-12-07T21:20+03:00",
+  "day": "2026-12-07",
+  "name": "TEST H-1980",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-07-n2-selvim-top-on",
+  "op": "activate",
+  "target": "120253797602680723",
+  "why": "rule 9 (owner 6 Dec): SELVIM TOP ad set on — owner created the ad",
+  "at": "2026-12-07T21:20+03:00",
+  "day": "2026-12-07",
+  "name": "DENIZ | SELVIM TOP",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-07-n3-test-L-6336",
+  "op": "create_test",
+  "target": "",
+  "why": "rule 1 entry: 2 pcs/7d no own ad, stock 118 (retry after rate limit)",
+  "at": "2026-12-07T21:20+03:00",
+  "day": "2026-12-07",
+  "adset": "120253819991370723",
+  "ads": [
+   {
+    "ad": "120253819992360723",
+    "post": "115435042437123_1648109524018834"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
  }
 ]
