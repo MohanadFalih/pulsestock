@@ -4,7 +4,7 @@
  * A model that has been in Odoo for a while and barely sold gets its price
  * cut by one fixed step and its own small ad (~$6/day). The lower price
  * leaves a smaller margin, so the ad gets a smaller limit per piece: what is
- * left after a fixed net profit per piece. After 7 days the model either
+ * left after a fixed net profit per piece. After 3 days the model either
  * stays (it sells within the limit) or its ad goes off and its price goes
  * back. A model that keeps selling while the supplier still has it is
  * flagged so we ask the supplier for a discount with the sales as proof.
@@ -15,7 +15,8 @@
  * (Meta spend per model per day).
  *
  * Owner's rules (21 Nov 2026): simple first version, improved daily from
- * the lab's own numbers. Pure functions, no React.
+ * the lab's own numbers. Rulebook rule 3 (owner 7 Dec): 3-day verdict,
+ * Modaselvim included on the same terms. Pure functions, no React.
  */
 
 import { useEffect, useState } from "react";
@@ -32,8 +33,8 @@ export const LAB = {
   netTargetUSD: 6.5,
   /** Ad budget per model per day, USD. */
   dailyBudgetUSD: 6,
-  /** Days of the test before the verdict. */
-  testDays: 7,
+  /** Days of the test before the verdict (rule 3, owner 7 Dec: same 3-day verdict as trials). */
+  testDays: 3,
   /** A model passes with at least this many Turkey pieces in the test… */
   minUnitsPass: 3,
   /** …and its ad cost per piece within its limit. Early off: spend since
@@ -373,7 +374,7 @@ export interface LabResult {
 
 function judge(r: Omit<LabRow, "status" | "askSupplier">, today: string): LabStatus {
   const limit = r.adLimit ?? 0;
-  const doneDay = addDays(r.start, LAB.testDays); // first day after 7 full days
+  const doneDay = addDays(r.start, LAB.testDays); // first day after the full test days
   const finished = (r.end ?? today) >= doneDay;
   if (r.spend === 0 && !r.end) return "noAd";
   if (finished) {
