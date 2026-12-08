@@ -188,7 +188,17 @@ export default function Guardian() {
       g: computeGuardian(model, ops.ordersDetail, ops.products ?? [], profit ?? null, w.win, w.cmp),
     };
   }, [model, ops, profit, period, range]);
-  const trend = useMemo(() => (model ? guardianTrend(model, 90) : []), [model]);
+  const [span, setSpan] = useState<string>("90");
+  const [chartRange, setChartRange] = useState<Window>(() => {
+    const y = addDays(new Date().toISOString().slice(0, 10), -1);
+    return { from: addDays(y, -29), to: y };
+  });
+  const allTrend = useMemo(() => (model ? guardianTrend(model, 100_000) : []), [model]);
+  const trend = useMemo(() => {
+    if (span !== "custom") return allTrend.slice(-Number(span));
+    const [a, b] = chartRange.from <= chartRange.to ? [chartRange.from, chartRange.to] : [chartRange.to, chartRange.from];
+    return allTrend.filter((p) => p.date >= a && p.date <= b);
+  }, [allTrend, span, chartRange]);
   const months = useMemo(() => (model ? guardianMonths(model, 6) : []), [model]);
 
   if (!model || !view) return <EmptyState title="Loading" message="Waiting for the Odoo sync data…" />;
@@ -284,7 +294,47 @@ export default function Guardian() {
       {/* How we are moving */}
       <div className="grid gap-4 xl:grid-cols-[2fr_1fr]">
         <section className="rounded-xl border border-hairline bg-surface p-5">
-          <h2 className="font-display text-[15px] font-semibold text-text-primary">Day by day · last 90 days</h2>
+          <div className="flex flex-wrap items-center gap-3">
+            <h2 className="font-display text-[15px] font-semibold text-text-primary">Day by day</h2>
+            <div className="ml-auto flex flex-wrap items-center gap-2">
+              <FilterPills
+                layoutId="guardian-chart-span"
+                options={[
+                  { value: "15", label: "15d" },
+                  { value: "30", label: "30d" },
+                  { value: "60", label: "60d" },
+                  { value: "90", label: "90d" },
+                  { value: "180", label: "180d" },
+                  { value: "custom", label: "Custom" },
+                ]}
+                value={span}
+                onChange={(v) => setSpan(v)}
+              />
+              {span === "custom" && (
+                <div className="flex items-center gap-2 text-[12.5px] text-text-secondary">
+                  <input
+                    type="date"
+                    value={chartRange.from}
+                    min={allTrend[0]?.date}
+                    max={addDays(model.today, -1)}
+                    onChange={(e) => setChartRange({ ...chartRange, from: e.target.value })}
+                    className="rounded-lg border border-white/10 bg-white/5 px-2 py-1 text-text-primary [color-scheme:dark]"
+                    aria-label="Chart from"
+                  />
+                  <span>→</span>
+                  <input
+                    type="date"
+                    value={chartRange.to}
+                    min={allTrend[0]?.date}
+                    max={addDays(model.today, -1)}
+                    onChange={(e) => setChartRange({ ...chartRange, to: e.target.value })}
+                    className="rounded-lg border border-white/10 bg-white/5 px-2 py-1 text-text-primary [color-scheme:dark]"
+                    aria-label="Chart to"
+                  />
+                </div>
+              )}
+            </div>
+          </div>
           <p className="text-[11.5px] text-text-muted">
             Bars = Turkey profit before fixed costs that day. Dashed = fixed costs per day (30-day average, so one-off
             bookings do not spike). Line = operating profit, 7-day average: above zero we cover everything and keep the
