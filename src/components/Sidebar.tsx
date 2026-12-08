@@ -5,7 +5,6 @@ import {
   Archive,
   ChevronsLeft,
   ChevronsRight,
-  LogOut,
   ShieldCheck,
   Tags,
   TrendingUp,
@@ -185,29 +184,6 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
               </>
             )}
           </button>
-          <div className="my-3 h-px bg-hairline" />
-          <div
-            className={cn(
-              "flex items-center gap-2.5 rounded-lg px-2 py-1.5",
-              collapsed && "justify-center px-0"
-            )}
-          >
-            <img src="/avatar.png" alt="Maya K." className="h-7 w-7 shrink-0 rounded-full border border-hairline object-cover" />
-            {!collapsed && (
-              <>
-                <div className="min-w-0 flex-1">
-                  <p className="truncate text-[12.5px] font-semibold text-text-primary">Maya K.</p>
-                  <p className="truncate text-[11px] text-text-muted">Store operator</p>
-                </div>
-                <button
-                  className="rounded-md p-1.5 text-text-muted transition-colors hover:bg-panel-hover hover:text-text-secondary"
-                  aria-label="Log out"
-                >
-                  <LogOut className="h-4 w-4" />
-                </button>
-              </>
-            )}
-          </div>
         </div>
       </motion.aside>
     </TooltipProvider>
