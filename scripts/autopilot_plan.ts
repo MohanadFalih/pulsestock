@@ -7,7 +7,11 @@
  *
  * Writes ops/autopilot_queue.json (one id per action per day, so a second
  * run the same night never repeats a done action).
- * Run: node --experimental-strip-types scripts/autopilot_plan.ts
+ * Modes (owner 8 Dec): AUTOPILOT_MODE=enter (10:05 and 16:05) opens every ready
+ * trial at once — no reason to wait for the night; AUTOPILOT_MODE=night
+ * (21:05) runs everything: verdicts, guard, graduations, raises, retiring
+ * TEST sets, and the trials still waiting.
+ * Run: AUTOPILOT_MODE=night node --experimental-strip-types scripts/autopilot_plan.ts
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { computeTonight } from "../src/data/tonightEngine.ts";
@@ -18,6 +22,7 @@ const profit = read("public/data/profit.json");
 const OUT = "ops/autopilot_queue.json";
 const SCALE_TEMPLATE = { template_adset: "120253585987270723", template_ad: "120253585987280723" };
 
+const MODE = (process.env.AUTOPILOT_MODE || "night").toLowerCase() === "enter" ? "enter" : "night";
 const now = new Date();
 const today = new Date(now.getTime() + 3 * 3_600_000).toISOString().slice(0, 10); // Baghdad
 const t = computeTonight(live.ordersDetail, live.stockDetail, live.products ?? [], profit, today);
@@ -29,7 +34,10 @@ const onScale = (code: string) => (camp[code] ?? []).some((r) => /^MESSAGES/i.te
 const pauses: Q[] = [];
 const creates: Q[] = [];
 const raises: Q[] = [];
-const id = (kind: string, code: string) => `ap-${today}-${kind}-${code}`;
+const slot = MODE === "enter" ? `${String(now.getUTCHours() + 3).padStart(2, "0")}h-` : "";
+// Trial entries carry the run slot: one rejected under the ceiling is retried at the next run
+// (the executor refuses a second set with the same name, so nothing doubles).
+const id = (kind: string, code: string) => `ap-${today}-${kind === "test" ? slot : ""}${kind}-${code}`;
 
 for (const a of t.actions) {
   const why = `autopilot rule ${a.rule}: ${a.model} ${a.why}`;
@@ -72,12 +80,15 @@ for (const [code, rows] of Object.entries(camp)) {
 }
 
 // Order: switch-offs first (frees budget under the ceiling), then new sets, then raises.
-const plan = [...pauses, ...creates, ...raises];
+// Day runs only open trials; every verdict waits for the full day (night run).
+const plan = MODE === "enter" ? creates.filter((a) => a.id.includes("-test-")) : [...pauses, ...creates, ...raises];
 const prev: { actions?: Q[] } = existsSync(OUT) ? read(OUT) : {};
-const keep = (prev.actions ?? []).filter((a) => !a.id.startsWith(`ap-${today}-`)).slice(-300);
+// Keep earlier runs (their ids are in the log); replace only this run's own slot.
+const mine = (a: Q) => (MODE === "enter" ? a.id.startsWith(`ap-${today}-${slot}`) : a.id.startsWith(`ap-${today}-`) && !/-\d\dh-/.test(a.id));
+const keep = (prev.actions ?? []).filter((a) => !mine(a)).slice(-300);
 writeFileSync(
   OUT,
-  JSON.stringify({ generatedAt: now.toISOString(), today, summary: { underAd: t.underAd, leaving: t.leaving, ready: t.candidates, needVideo: t.needVideo }, actions: [...keep, ...plan] }, null, 1) + "\n"
+  JSON.stringify({ generatedAt: now.toISOString(), today, mode: MODE, summary: { underAd: t.underAd, leaving: t.leaving, ready: t.candidates, needVideo: t.needVideo }, actions: [...keep, ...plan] }, null, 1) + "\n"
 );
-console.log(`autopilot ${today}: ${pauses.length} off, ${creates.length} new sets, ${raises.length} raises`);
+console.log(`autopilot ${today} (${MODE}): ${plan.length} action(s)`);
 for (const a of plan) console.log(`  ${a.op} ${(a as { code?: string }).code ?? ""} rule ${a.rule}`);
