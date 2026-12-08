@@ -1,7 +1,7 @@
 name: Autopilot (rulebook, nightly)
 
-# Owner 8 Dec 2026: the tool applies the rulebook itself every night at
-# 21:05 Baghdad — trial verdicts (rule 1), guard (rule 6), raises (rule 6),
+# Owner 8 Dec 2026: the tool applies the rulebook itself — trials open at
+# 10:05 and 16:05, every verdict at 21:05 Baghdad — trial verdicts (rule 1), guard (rule 6), raises (rule 6),
 # retiring TEST sets after graduation (rule 5) and opening every ready trial
 # (rules 1, 4, 10). scripts/autopilot_plan.ts plans from the Guardian engine;
 # scripts/meta_exec.py executes with its usual guards and logs every result.
@@ -10,8 +10,16 @@ name: Autopilot (rulebook, nightly)
 
 on:
   schedule:
-    - cron: "5 18 * * *"        # 21:05 Asia/Baghdad
+    - cron: "5 7 * * *"         # 10:05 Baghdad — open ready trials
+    - cron: "5 13 * * *"        # 16:05 Baghdad — open trials that became ready
+    - cron: "5 18 * * *"        # 21:05 Baghdad — night: every verdict
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "enter = open ready trials only; night = every verdict"
+        default: "enter"
+        type: choice
+        options: [enter, night]
 
 permissions:
   contents: write
@@ -32,7 +40,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Plan tonight from the rulebook (Guardian engine)
+      - name: Plan from the rulebook (Guardian engine)
+        env:
+          AUTOPILOT_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event.schedule == '5 18 * * *' && 'night' || 'enter') }}
         run: node --experimental-strip-types --no-warnings scripts/autopilot_plan.ts
       - uses: actions/setup-python@v5
         with:
