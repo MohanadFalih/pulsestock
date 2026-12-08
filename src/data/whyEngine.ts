@@ -1,5 +1,5 @@
 /**
- * Guardian layers 1 and 2 (owner, 8 Dec 2026).
+ * Guardian layers 1 and 2 (owner, 8 Dec 2026) — trust, then attribution.
  *
  * Layer 1 — can we trust today's numbers? Freshness and reconciliation
  * checks. A failed check says "do not trust this number today" instead of
