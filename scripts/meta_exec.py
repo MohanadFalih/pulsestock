@@ -36,7 +36,7 @@ import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-QUEUE = os.path.join(ROOT, "ops", "meta_queue.json")
+QUEUE = os.environ.get("META_QUEUE_PATH") or os.path.join(ROOT, "ops", "meta_queue.json")
 LOG = os.path.join(ROOT, "ops", "meta_exec_log.json")
 
 API_VERSION = "v21.0"
@@ -683,8 +683,56 @@ def raised_today(log, target, today):
                and e.get("day") == today for e in log)
 
 
-WRITE_OPS = {"pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
+WRITE_OPS = {"pause_model", "raise_model", "pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
              "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign", "time_new_campaign", "set_campaign_budget", "lp_retext", "selvim_top_codes", "lp_set_filter"}
+
+
+# ─── Autopilot ops (owner 8 Dec 2026): model-level, resolved here at run time ──
+# The Guardian autopilot plans by model code; these ops find the model's own
+# ad sets by name and reuse the same guarded pause / set_budget paths.
+OWN_SET_RE = r"^(TEST|SCALE[A-Z0-9 ]*|TIME[^A-Z0-9]*|RT[^A-Z0-9]*|LAB[^A-Z0-9]*)\s*\b{code}\b"
+
+
+def model_adsets(code, scope):
+    """ACTIVE ad sets that belong to one model. scope 'test' = TEST <code> only;
+    'own' = its TEST / SCALE / TIME / RT / LAB sets (never LAST PIECES or catalogs)."""
+    import re as _re
+    code = code.strip().upper()
+    sets = get_all(f"act_{ACCOUNT}/adsets", {"fields": "id,name,status,effective_status,campaign_id,daily_budget"})
+    out = []
+    for x in sets:
+        if x.get("status") != "ACTIVE" or x.get("campaign_id") == LP_CAMPAIGN:
+            continue
+        name = (x.get("name") or "").strip().upper()
+        if scope == "test":
+            if name == f"TEST {code}":
+                out.append(x)
+        elif _re.match(OWN_SET_RE.format(code=_re.escape(code)), name):
+            out.append(x)
+    return out
+
+
+def pause_model(a, log, cents, today):
+    sets = model_adsets(a["code"], a.get("scope", "test"))
+    if not sets:
+        return {"note": f"no active {a.get('scope', 'test')} ad set for {a['code']}", "paused": []}
+    done = []
+    for x in sets:
+        run_action({"op": "pause", "target": x["id"], "rule": a["rule"]}, log, cents, today)
+        done.append(x.get("name"))
+    return {"paused": done}
+
+
+def raise_model(a, log, cents, today):
+    code = a["code"].strip().upper()
+    sets = [x for x in model_adsets(code, "own") if (x.get("name") or "").upper().startswith("SCALE") and x.get("daily_budget")]
+    if not sets:
+        raise Reject(f"no active SCALE ad set with its own budget for {code}")
+    first = sorted(sets, key=lambda x: (x["name"].upper() != f"SCALE {code}", x["name"]))[0]
+    cur = int(first["daily_budget"]) / cents
+    new = round(cur * (1 + float(a.get("pct", 20)) / 100), 2)
+    r = run_action({"op": "set_budget", "target": first["id"], "usd": new, "raise": True, "rule": a["rule"]}, log, cents, today)
+    return {"set": first.get("name"), **r}
 
 
 def run_action(a, log, cents, today):
@@ -692,6 +740,10 @@ def run_action(a, log, cents, today):
     # rulebook safeguard (29 Nov): every write names the rulebook rule it executes
     if op in WRITE_OPS and not str(a.get("rule", "")).strip():
         raise Reject("write action without a rulebook rule number (field 'rule')")
+    if op == "pause_model":
+        return pause_model(a, log, cents, today)
+    if op == "raise_model":
+        return raise_model(a, log, cents, today)
     if op == "inspect":
         return inspect(target)
     if op == "create_test":

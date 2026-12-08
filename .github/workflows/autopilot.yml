@@ -1,0 +1,55 @@
+name: Autopilot (rulebook, nightly)
+
+# Owner 8 Dec 2026: the tool applies the rulebook itself every night at
+# 21:05 Baghdad — trial verdicts (rule 1), guard (rule 6), raises (rule 6),
+# retiring TEST sets after graduation (rule 5) and opening every ready trial
+# (rules 1, 4, 10). scripts/autopilot_plan.ts plans from the Guardian engine;
+# scripts/meta_exec.py executes with its usual guards and logs every result.
+# Kill switches: repo variable AUTOPILOT_ENABLED=false stops this workflow;
+# META_EXEC_ENABLED (not 'true') stops every write to Meta.
+
+on:
+  schedule:
+    - cron: "5 18 * * *"        # 21:05 Asia/Baghdad
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meta-exec              # never write to Meta in parallel with meta-exec.yml
+  cancel-in-progress: false
+
+jobs:
+  autopilot:
+    if: ${{ vars.AUTOPILOT_ENABLED != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Plan tonight from the rulebook (Guardian engine)
+        run: node --experimental-strip-types --no-warnings scripts/autopilot_plan.ts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Execute with the executor's guards
+        env:
+          META_WRITE_TOKEN: ${{ secrets.META_WRITE_TOKEN }}
+          META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
+          META_EXEC_ENABLED: ${{ vars.META_EXEC_ENABLED }}
+          META_QUEUE_PATH: ops/autopilot_queue.json
+        run: python3 scripts/meta_exec.py
+      - name: Commit plan and log
+        if: always()
+        run: |
+          git config user.name "pulsestock-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add ops/autopilot_queue.json ops/meta_exec_log.json
+          git diff --cached --quiet && exit 0
+          git commit -m "ops: autopilot $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
