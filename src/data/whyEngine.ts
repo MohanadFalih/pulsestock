@@ -17,7 +17,7 @@
  */
 import type { OpsOrder, OpsProduct } from "./opsData";
 import type { ProfitPayload } from "./profitData";
-import type { ProfitModel } from "./profitEngine";
+import type { ProfitModel } from "./profitEngine.ts";
 
 /** First day of the current regime (rulebook: data before 26 Nov is for understanding only). */
 export const REGIME_START = "2026-11-26";
