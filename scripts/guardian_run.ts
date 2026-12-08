@@ -139,7 +139,14 @@ const justClosed: Alert[] = (prev.open ?? [])
     ...a,
     status: "closed",
     closedAt: nowIso,
-    closedWhy: a.id.startsWith("wave:") ? "verdicts and trials executed, or the day ended" : "condition no longer true",
+    closedWhy: a.id.startsWith("wave:")
+      ? a.id === `wave:${today}`
+        ? "executed: switch-offs and trials done"
+        : (() => {
+            const m = /Switch off \((\d+)\/(\d+) done\).*Enter a trial \((\d+)\/(\d+) done\)/.exec(a.detail);
+            return m && m[1] === m[2] ? "day ended — executed" : `day ended — NOT fully executed (${m ? `${m[1]}/${m[2]} off, ${m[3]}/${m[4]} trials` : "unknown"})`;
+          })()
+      : "condition no longer true",
   }));
 const cutoff = Date.now() - 3 * 86_400_000;
 const closed = [...justClosed, ...(prev.closed ?? [])].filter((a) => Date.parse(a.closedAt ?? nowIso) > cutoff).slice(0, 50);
