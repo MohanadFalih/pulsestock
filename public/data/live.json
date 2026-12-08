@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-08T17:03:49.089848+00:00",
+ "syncedAt": "2026-12-08T17:33:57.572028+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -24007,20 +24007,20 @@
    "sku": "L-6283",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-09-29",
    "firstOrderDate": "2026-09-30",
-   "lastOrderDate": "2026-10-18",
-   "orders": 12,
-   "units": 12,
-   "revenue": 1230000,
+   "lastOrderDate": "2026-12-08",
+   "orders": 13,
+   "units": 13,
+   "revenue": 1295000,
    "delivered": 12,
    "returned": 1,
    "unitsBoughtFromSupplier": 12,
    "returnedStock": 1,
    "unitPrice": 105000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 51,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 2,
     "lastChecked": "2026-12-08T15:06:31Z",
@@ -41459,20 +41459,20 @@
    "stage": "selling",
    "odooCreatedDate": "2025-11-26",
    "firstOrderDate": "2025-11-26",
-   "lastOrderDate": "2026-12-02",
-   "orders": 46,
-   "units": 47,
-   "revenue": 2499000,
+   "lastOrderDate": "2026-12-08",
+   "orders": 47,
+   "units": 48,
+   "revenue": 2580000,
    "delivered": 47,
    "returned": 6,
-   "unitsBoughtFromSupplier": 42,
+   "unitsBoughtFromSupplier": 43,
    "returnedStock": 2,
    "unitPrice": 81000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 6,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 219,
-    "lastChecked": "2026-12-08T15:04:41Z",
+    "lastChecked": "2026-12-08T17:17:18Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -54043,6 +54043,11 @@
      1,
      1,
      105000
+    ],
+    "2026-12-08": [
+     1,
+     1,
+     65000
     ]
    },
    "7364": {
@@ -61979,6 +61984,11 @@
      1,
      1,
      81000
+    ],
+    "2026-12-08": [
+     1,
+     1,
+     81000
     ]
    },
    "6350": {
@@ -65053,10 +65063,31 @@
    "2026-12-05": 38,
    "2026-12-06": 45,
    "2026-12-07": 51,
-   "2026-12-08": 35
+   "2026-12-08": 36
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36008",
+   "d": "2026-12-08",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-9803",
+     "pid": 717414,
+     "qty": 1,
+     "price": 81000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36007",
    "d": "2026-12-08",
@@ -66169,6 +66200,15 @@
      "pid": 674649,
      "qty": 1,
      "price": 83000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أسود / Siyah, 3"
+    },
+    {
+     "sku": "L-6283",
+     "pid": 730532,
+     "qty": 1,
+     "price": 65000,
      "discPct": 0,
      "del": 0,
      "var": "أسود / Siyah, 3"
@@ -71071,6 +71111,7 @@
      "del": 0
     }
    ],
+   "pd": "2026-12-08",
    "src": "Facebook",
    "ful": "محمود"
   },
