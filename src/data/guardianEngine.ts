@@ -182,7 +182,7 @@ export function computeGuardian(
   const ordPrev = ordersIn(p0, p1);
 
   // Meta account totals by day.
-  const detail = profit?.meta?.detail ?? {};
+  const detail: Record<string, unknown> = profit?.meta?.detail ?? {};
   const metaSum = (a: string, b: string, f: "conv" | "spend") =>
     Object.entries(detail).reduce((s, [d, v]) => (d >= a && d <= b ? s + ((v as Record<string, number>)[f] ?? 0) : s), 0);
   const convCur = metaSum(w0, y, "conv");
@@ -244,9 +244,9 @@ export function computeGuardian(
     const perDay = daily.reduce((a, b) => a + b, 0) / 7;
     const top = selling.map(([m, d]) => [m, sumRange(d, w0, y)] as const).sort((a, b) => b[1] - a[1])[0];
     const topShare = top && pcsCur ? top[1] / pcsCur : 0;
-    const camp = profit?.meta?.skuCampaigns7d ?? {};
+    const camp: Record<string, { campaign: string; spend: number }[]> = profit?.meta?.skuCampaigns7d ?? {};
     const inCamp = (re: RegExp) =>
-      Object.entries(camp).filter(([, rows]) => (rows as { campaign: string; spend: number }[]).some((r) => re.test(r.campaign) && r.spend > 0)).length;
+      Object.entries(camp).filter(([, rows]) => rows.some((r) => re.test(r.campaign) && r.spend > 0)).length;
     const trials = inCamp(/^TEST/i);
     const scaled = inCamp(/^MESSAGES/i);
     const m: Metric[] = [
@@ -416,13 +416,14 @@ export function computeGuardian(
 
   // 5. Supplier stock behind the ads
   {
-    const todaySpend = (profit?.meta?.skuDaily ?? {})[today] ?? (profit?.meta?.skuDaily ?? {})[y] ?? {};
+    const skuDaily: Record<string, Record<string, number>> = profit?.meta?.skuDaily ?? {};
+    const todaySpend: Record<string, number> = skuDaily[today] ?? skuDaily[y] ?? {};
     const stock = new Map<string, number | null>();
     for (const p of products) {
       const m = modelKey(p.sku);
       if (m && p.supplierStock && !m.startsWith("M-")) stock.set(m, p.supplierStock.qty ?? null);
     }
-    const advertised = Object.entries(todaySpend).filter(([m, v]) => m !== "OTHER" && (v as number) > 0 && !m.startsWith("M-"));
+    const advertised = Object.entries(todaySpend).filter(([m, v]) => m !== "OTHER" && v > 0 && !m.startsWith("M-"));
     const low = advertised
       .map(([m]) => [m, stock.get(m)] as const)
       .filter(([, q]) => q != null && (q as number) < 30)
