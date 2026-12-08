@@ -4,7 +4,8 @@
  * One goal: operating profit (Turkey orders after ads, cargo, commission and
  * all fixed costs). Every number here belongs to one driver of that goal and
  * carries a plain "how to read" line. Windows: the last full day (yesterday,
- * Baghdad) and the 7 full days ending yesterday vs the 7 before.
+ * Baghdad); the chosen window (this month to yesterday by default) vs a
+ * comparison window (the same days of last month). Values are per day.
  *
  * Status per metric: a rule from the rulebook when one exists (e.g. returns
  * ≤ 25%, top model ≤ 15% of pieces, ≥ 30 models selling), otherwise the move
@@ -44,24 +45,81 @@ export interface Driver {
   notes: string[];
 }
 
+/** Totals over the chosen window and the comparison window (IQD). */
 export interface GoalView {
-  asOf: string; // last full day
+  asOf: string; // last full day in the window
+  days: number;
+  cmpDays: number;
   operatingDay: number; // last full day
-  operating7: number; // per day, last 7 full days
-  operatingPrev7: number; // per day, the 7 before
-  beforeFixed7: number;
-  beforeFixedPrev7: number;
-  fixed7: number;
-  /** Lump-sum "other" expenses inside the window (booked on one day). */
-  lumps7: number;
-  monthToDate: number;
-  monthDays: number;
+  operating: number;
+  operatingCmp: number;
+  beforeFixed: number;
+  beforeFixedCmp: number;
+  fixed: number;
+  /** One-off "other" expenses inside the window (booked on one day in Odoo). */
+  lumps: number;
   status: Status;
+}
+
+export interface TrendPoint {
+  date: string;
+  /** Turkey profit before fixed costs that day. */
+  beforeFixed: number;
+  /** Fixed costs per day, smoothed over 30 days so one-off bookings do not spike. */
+  fixedSmooth: number;
+  /** Operating profit, 7-day average ending that day, with smoothed fixed costs. */
+  operatingAvg7: number;
+  mature: boolean;
+}
+
+export interface MonthPoint {
+  month: string;
+  days: number;
+  /** Operating profit per day in that month (actual fixed costs). */
+  operatingPerDay: number;
+  beforeFixedPerDay: number;
 }
 
 export interface Guardian {
   goal: GoalView;
   drivers: Driver[];
+}
+
+/** Daily trend for the chart: last `n` full days. */
+export function guardianTrend(model: ProfitModel, n = 90): TrendPoint[] {
+  const y = addDays(model.today, -1);
+  const days = model.days.filter((d) => d.date <= y);
+  const rows = days.map((d) => {
+    const t = dayTotals(d, model.keep, "projected");
+    return { date: d.date, beforeFixed: t.trContribution, fixed: t.fixedTotal, mature: d.mature };
+  });
+  const out: TrendPoint[] = [];
+  for (let i = 0; i < rows.length; i++) {
+    const f = rows.slice(Math.max(0, i - 29), i + 1);
+    const fixedSmooth = f.reduce((s, r) => s + r.fixed, 0) / f.length;
+    const w = rows.slice(Math.max(0, i - 6), i + 1);
+    const bf7 = w.reduce((s, r) => s + r.beforeFixed, 0) / w.length;
+    out.push({ date: rows[i].date, beforeFixed: rows[i].beforeFixed, fixedSmooth, operatingAvg7: bf7 - fixedSmooth, mature: rows[i].mature });
+  }
+  return out.slice(-n);
+}
+
+/** Operating profit per day by month (last `n` months, current month to yesterday). */
+export function guardianMonths(model: ProfitModel, n = 6): MonthPoint[] {
+  const y = addDays(model.today, -1);
+  const by = new Map<string, DayRaw[]>();
+  for (const d of model.days) {
+    if (d.date > y) continue;
+    const m = d.date.slice(0, 7);
+    by.set(m, [...(by.get(m) ?? []), d]);
+  }
+  return [...by.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .slice(-n)
+    .map(([month, ds]) => {
+      const t = sumDays(ds, model.keep, "projected");
+      return { month, days: ds.length, operatingPerDay: t.trNet / ds.length, beforeFixedPerDay: t.trContribution / ds.length };
+    });
 }
 
 // ─── helpers ─────────────────────────────────────────────────────────────────
@@ -111,42 +169,51 @@ function windowDays(model: ProfitModel, from: string, to: string): DayRaw[] {
 
 // ─── engine ──────────────────────────────────────────────────────────────────
 
+export interface Window {
+  from: string;
+  to: string;
+}
+
+function spanDays(w: Window): number {
+  return Math.round((Date.parse(`${w.to}T12:00:00Z`) - Date.parse(`${w.from}T12:00:00Z`)) / 86_400_000) + 1;
+}
+
 export function computeGuardian(
   model: ProfitModel,
   orders: OpsOrder[],
   products: OpsProduct[],
-  profit: ProfitPayload | null
+  profit: ProfitPayload | null,
+  win: Window,
+  cmp: Window
 ): Guardian {
   const today = model.today;
-  const y = addDays(today, -1);
-  const w0 = addDays(y, -6);
-  const p1 = addDays(w0, -1);
-  const p0 = addDays(p1, -6);
+  const y = win.to; // last full day of the window
+  const w0 = win.from;
+  const p0 = cmp.from;
+  const p1 = cmp.to;
+  const nC = Math.max(1, spanDays(win));
+  const nP = Math.max(1, spanDays(cmp));
   const mode = "projected" as const;
 
   const cur = sumDays(windowDays(model, w0, y), model.keep, mode);
   const prev = sumDays(windowDays(model, p0, p1), model.keep, mode);
   const yDay = model.days.find((d) => d.date === y);
   const yT: Totals | null = yDay ? dayTotals(yDay, model.keep, mode) : null;
-  const month = y.slice(0, 7);
-  const mtd = sumDays(windowDays(model, `${month}-01`, y), model.keep, mode);
   const lumps = windowDays(model, w0, y).reduce((s, d) => s + (d.fixed.other ?? 0), 0);
 
-  const goalDelta = change(cur.trNet / 7, prev.trNet / 7);
   const goal: GoalView = {
     asOf: y,
+    days: nC,
+    cmpDays: nP,
     operatingDay: yT?.trNet ?? 0,
-    operating7: cur.trNet / 7,
-    operatingPrev7: prev.trNet / 7,
-    beforeFixed7: cur.trContribution / 7,
-    beforeFixedPrev7: prev.trContribution / 7,
-    fixed7: cur.fixedTotal / 7,
-    lumps7: lumps,
-    monthToDate: mtd.trNet,
-    monthDays: Number(y.slice(8, 10)),
-    status: cur.trNet < 0 ? "bad" : trend(change(cur.trContribution, prev.trContribution)),
+    operating: cur.trNet,
+    operatingCmp: prev.trNet,
+    beforeFixed: cur.trContribution,
+    beforeFixedCmp: prev.trContribution,
+    fixed: cur.fixedTotal,
+    lumps,
+    status: cur.trNet < 0 ? "bad" : trend(change(cur.trNet / nC, prev.trNet / nP)),
   };
-  void goalDelta;
 
   // Turkey lines per model per day, last 14 days (for demand / wave / supply).
   const pieces = new Map<string, Map<string, number>>();
@@ -166,9 +233,12 @@ export function computeGuardian(
     }
     if (!turkey) continue;
     ordersByDay.set(o.d, (ordersByDay.get(o.d) ?? 0) + 1);
+    const inCur = o.d >= w0 && o.d <= y;
+    const inCmp = o.d >= p0 && o.d <= p1;
+    if (!inCur && !inCmp) continue;
     const src = o.src || "Other";
     const row = bySrc.get(src) ?? [0, 0];
-    row[o.d >= w0 ? 0 : 1] += 1;
+    row[inCur ? 0 : 1] += 1;
     bySrc.set(src, row);
   }
   const sumRange = (m: Map<string, number> | undefined, a: string, b: string) =>
@@ -198,19 +268,19 @@ export function computeGuardian(
       {
         key: "orders",
         label: "Turkey orders / day",
-        value: num(ordCur / 7),
-        ref: num(ordPrev / 7),
-        delta: change(ordCur, ordPrev),
-        status: trend(change(ordCur, ordPrev)),
+        value: num(ordCur / nC),
+        ref: num(ordPrev / nP),
+        delta: change(ordCur / nC, ordPrev / nP),
+        status: trend(change(ordCur / nC, ordPrev / nP)),
         read: "Bookings from Turkey per day. Falls with spend, weak models or slow chat replies.",
       },
       {
         key: "conv",
         label: "Conversations / day (all ads, incl. LAST PIECES)",
-        value: num(convCur / 7, 0),
-        ref: num(convPrev / 7, 0),
-        delta: change(convCur, convPrev),
-        status: trend(change(convCur, convPrev)),
+        value: num(convCur / nC, 0),
+        ref: num(convPrev / nP, 0),
+        delta: change(convCur / nC, convPrev / nP),
+        status: trend(change(convCur / nC, convPrev / nP)),
         read: "Chats the ads open. Up with flat orders = curiosity models or a sales-desk problem.",
       },
       {
@@ -237,11 +307,11 @@ export function computeGuardian(
   {
     const selling = [...pieces.entries()].filter(([, d]) => sumRange(d, w0, y) > 0);
     const daily: number[] = [];
-    for (let i = 0; i < 7; i++) {
+    for (let i = 0; i < nC; i++) {
       const d = addDays(w0, i);
       daily.push([...pieces.values()].filter((m) => (m.get(d) ?? 0) > 0).length);
     }
-    const perDay = daily.reduce((a, b) => a + b, 0) / 7;
+    const perDay = daily.reduce((a, b) => a + b, 0) / nC;
     const top = selling.map(([m, d]) => [m, sumRange(d, w0, y)] as const).sort((a, b) => b[1] - a[1])[0];
     const topShare = top && pcsCur ? top[1] / pcsCur : 0;
     const camp: Record<string, { campaign: string; spend: number }[]> = profit?.meta?.skuCampaigns7d ?? {};
@@ -270,7 +340,7 @@ export function computeGuardian(
       },
       {
         key: "trials",
-        label: "Models in trials (7d)",
+        label: "Models in trials now (7d spend)",
         value: `${trials}`,
         ref: null,
         delta: null,
@@ -279,7 +349,7 @@ export function computeGuardian(
       },
       {
         key: "scaled",
-        label: "Models on SCALE (7d)",
+        label: "Models on SCALE now (7d spend)",
         value: `${scaled}`,
         ref: null,
         delta: null,
@@ -379,9 +449,9 @@ export function computeGuardian(
       {
         key: "spend",
         label: "Turkey ad spend / day",
-        value: usd(cur.trAds / rate / 7),
-        ref: usd(prev.trAds / rate / 7),
-        delta: change(cur.trAds, prev.trAds),
+        value: usd(cur.trAds / rate / nC),
+        ref: usd(prev.trAds / rate / nP),
+        delta: change(cur.trAds / nC, prev.trAds / nP),
         status: "none",
         read: "Spend follows proven winners (rule 12). A number to watch, not a target.",
       },
@@ -453,15 +523,15 @@ export function computeGuardian(
   // 6. Channels
   {
     const srcRows = [...bySrc.entries()].sort((a, b) => b[1][0] - a[1][0]);
-    const clrCur = (cur.stRev + cur.stDelivery - cur.stAds - cur.stCommission) / 7;
-    const clrPrev = (prev.stRev + prev.stDelivery - prev.stAds - prev.stCommission) / 7;
+    const clrCur = (cur.stRev + cur.stDelivery - cur.stAds - cur.stCommission) / nC;
+    const clrPrev = (prev.stRev + prev.stDelivery - prev.stAds - prev.stCommission) / nP;
     const m: Metric[] = srcRows.map(([src, [c, p]]) => ({
       key: `src-${src}`,
       label: `${src} — Turkey orders / day`,
-      value: num(c / 7),
-      ref: num(p / 7),
-      delta: change(c, p),
-      status: src === "Website" || src === "WhatsApp" ? "none" : trend(change(c, p)),
+      value: num(c / nC),
+      ref: num(p / nP),
+      delta: change(c / nC, p / nP),
+      status: src === "Website" || src === "WhatsApp" ? "none" : trend(change(c / nC, p / nP)),
       read:
         src === "Website"
           ? "Shopify. Small today; a channel to grow, not a target yet."
@@ -499,8 +569,8 @@ export function computeGuardian(
 
   // 7. Cash
   {
-    const frozenCur = cur.cash.frozenCost / 7;
-    const frozenPrev = prev.cash.frozenCost / 7;
+    const frozenCur = cur.cash.frozenCost / nC;
+    const frozenPrev = prev.cash.frozenCost / nP;
     const cover = cur.fixedTotal ? cur.trContribution / cur.fixedTotal : 0;
     const m: Metric[] = [
       {
