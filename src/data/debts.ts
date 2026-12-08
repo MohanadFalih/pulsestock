@@ -10,8 +10,17 @@ import type { ProfitPayload } from "./profitData";
 export interface DebtConfig {
   id: string;
   name: string;
-  account: string;
+  /** Odoo account whose entries are repayments (null = payments listed by hand in `manual`). */
+  account: string | null;
+  /** Debt in dollars (for an IQD debt: its IQD total ÷ its rate). */
   totalUSD: number;
+  /** For a debt held in dinars: the amount in IQD and the rate used to show it in dollars. */
+  iqd?: { total: number; rate: number };
+  /** Payments not in Odoo, told to Claude: date → USD (or IQD for an IQD debt). */
+  manual?: Record<string, number>;
+  /** Monthly return paid on top (not a repayment) — counted in fixed costs. */
+  monthlyReturnIQD?: number;
+  note?: string;
   /** IQD → USD rate by period: the latest `from` on or before the payment date applies. */
   rates: { from: string; rate: number }[];
   /** Payments made in dollars: date → exact USD. */
@@ -31,6 +40,28 @@ export const DEBTS: DebtConfig[] = [
     pinned: {
       "2026-12-05": 200, // owner 8 Dec: paid 200$ (booked 336,000 IQD)
     },
+  },
+  {
+    id: "anas",
+    name: "Anas (أنس)",
+    account: null,
+    totalUSD: 10_000,
+    rates: [{ from: "0000-01-01", rate: 1_700 }],
+    pinned: {},
+    manual: {}, // owner 8 Dec: nothing repaid yet
+    note: "Payments are not in Odoo — tell Claude each one (amount in $).",
+  },
+  {
+    id: "investor",
+    name: "Investor (مستثمر)",
+    account: null,
+    totalUSD: 20_000_000 / 1_700,
+    iqd: { total: 20_000_000, rate: 1_700 },
+    rates: [{ from: "0000-01-01", rate: 1_700 }],
+    pinned: {},
+    manual: {},
+    monthlyReturnIQD: 300_000,
+    note: "Capital stays in the business; ~300,000 IQD a month is his profit share, counted in fixed costs from 8 Dec 2026 (never booked in Odoo before).",
   },
 ];
 
@@ -54,7 +85,7 @@ export interface DebtLedger {
 }
 
 export function debtLedger(debt: DebtConfig, profit: ProfitPayload | null, today: string): DebtLedger {
-  const daily = (profit?.odoo?.daily ?? {}) as Record<string, { drawings?: number }>;
+  const daily = (debt.account ? profit?.odoo?.daily ?? {} : {}) as Record<string, { drawings?: number }>;
   const rateOn = (d: string) =>
     [...debt.rates].sort((a, b) => a.from.localeCompare(b.from)).filter((r) => r.from <= d).pop()?.rate ?? null;
   const payments: DebtPayment[] = Object.entries(daily)
@@ -66,6 +97,11 @@ export function debtLedger(debt: DebtConfig, profit: ProfitPayload | null, today
       const rate = rateOn(date);
       return { date, iqd, rate: pin != null ? null : rate, usd: pin ?? (rate ? iqd / rate : 0), pinned: pin != null };
     });
+  for (const [date, amount] of Object.entries(debt.manual ?? {})) {
+    const usd = debt.iqd ? amount / debt.iqd.rate : amount;
+    payments.push({ date, iqd: debt.iqd ? amount : 0, rate: debt.iqd ? debt.iqd.rate : null, usd, pinned: !debt.iqd });
+  }
+  payments.sort((a, b) => a.date.localeCompare(b.date));
   const paidUSD = payments.reduce((s, p) => s + p.usd, 0);
   const remainingUSD = Math.max(0, debt.totalUSD - paidUSD);
   // Pace: payments since the start of the month three months back.

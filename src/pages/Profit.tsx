@@ -59,6 +59,7 @@ const FIXED_LABEL: Record<FixedGroup, string> = {
   agent: "Turkey (agent + running costs)",
   rent: "Rent",
   utilities: "Electricity · internet · subscriptions",
+  investor: "Investor return (300k / month, from 8 Dec)",
   other: "Other (to Oct: fixed 1M · from Nov: Odoo other accounts)",
 };
 
