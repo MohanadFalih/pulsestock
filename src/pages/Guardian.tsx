@@ -38,6 +38,8 @@ import {
 import FilterPills from "@/components/FilterPills";
 import { dayWhy, trustChecks } from "@/data/whyEngine";
 import { TrustBar, WhySection } from "@/sections/guardian/WhySection";
+import { computeTonight } from "@/data/tonightEngine";
+import { TonightSection } from "@/sections/guardian/TonightSection";
 import { EmptyState } from "@/components/EmptyState";
 import { cn } from "@/lib/utils";
 
@@ -204,6 +206,10 @@ export default function Guardian() {
   const months = useMemo(() => (model ? guardianMonths(model, 6) : []), [model]);
   const [whyDay, setWhyDay] = useState<string>(() => addDays(new Date().toISOString().slice(0, 10), -1));
   const checks = useMemo(() => (model ? trustChecks(model, ops?.syncedAt, profit ?? null) : []), [model, ops, profit]);
+  const tonight = useMemo(
+    () => (model && ops ? computeTonight(ops.ordersDetail, ops.stockDetail, ops.products ?? [], profit ?? null, model.today) : null),
+    [model, ops, profit]
+  );
   const why = useMemo(
     () => (model && ops ? dayWhy(ops.ordersDetail, ops.products ?? [], profit ?? null, whyDay, model.today) : null),
     [model, ops, profit, whyDay]
@@ -300,6 +306,8 @@ export default function Guardian() {
           the next two days.
         </p>
       </section>
+
+      {tonight && <TonightSection t={tonight} />}
 
       {why && <WhySection w={why} day={whyDay} onDay={setWhyDay} maxDay={model.today} />}
 
