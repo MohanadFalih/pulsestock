@@ -3926,6 +3926,41 @@
    ],
    "rule": "1",
    "why": "rule 1 entry: T-8063 1 pc/7d, stock 192, new video 7 Dec (lost before on 18 Nov video)"
+  },
+  {
+   "id": "2026-12-08-a-find-L-2507",
+   "op": "raw",
+   "target": "act_2373500359518271/adsets",
+   "fields": "name,effective_status,campaign{name}",
+   "params": {
+    "filtering": "[{\"field\": \"name\", \"operator\": \"CONTAIN\", \"value\": \"L-2507\"}]"
+   },
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-08-a-full",
+   "op": "raw",
+   "target": "1416863337009116/products",
+   "fields": "retailer_id,custom_label_2",
+   "params": {
+    "filter": "{\"custom_label_2\": {\"eq\": \"FULL\"}}",
+    "limit": "50"
+   },
+   "why": "read-only: FULL label present?"
+  },
+  {
+   "id": "2026-12-08-a-lpsets",
+   "op": "raw",
+   "target": "1416863337009116/product_sets",
+   "fields": "id,name,filter,product_count",
+   "why": "read-only"
+  },
+  {
+   "id": "2026-12-08-a-lpadsets",
+   "op": "raw",
+   "target": "120252218976640723/ads",
+   "fields": "name,effective_status,adset{name},creative{product_set_id}",
+   "why": "read-only"
   }
  ]
 }
