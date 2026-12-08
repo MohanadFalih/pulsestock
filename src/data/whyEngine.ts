@@ -166,7 +166,6 @@ export function dayWhy(
   let baseFrom = addDays(day, -7);
   if (baseFrom < REGIME_START) baseFrom = REGIME_START;
   const baseDays = Math.max(0, Math.round((Date.parse(`${baseTo}T12:00:00Z`) - Date.parse(`${baseFrom}T12:00:00Z`)) / 86_400_000) + 1);
-  const inBase = (d: string) => d >= baseFrom && d <= baseTo;
 
   // Turkey pieces per model per day, Turkey orders per day.
   const pcs = new Map<string, Map<string, number>>();
