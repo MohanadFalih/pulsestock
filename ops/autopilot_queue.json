@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-08T14:17:10.910Z",
+ "generatedAt": "2026-12-08T18:38:20.321Z",
  "today": "2026-12-08",
- "mode": "enter",
+ "mode": "night",
  "summary": {
-  "underAd": 27,
+  "underAd": 32,
   "leaving": 11,
   "ready": 2,
-  "needVideo": 6
+  "needVideo": 7
  },
  "actions": [
   {
@@ -71,6 +71,129 @@
    "code": "T-8055",
    "rule": "1",
    "why": "autopilot rule 1: T-8055 1 pc(s) in 7 days with no own ad · supplier 24 (low — check the video colour ≥ 10)"
+  },
+  {
+   "id": "ap-2026-12-08-off-H-1916",
+   "op": "pause_model",
+   "code": "H-1916",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1916 day 3: 1 pcs at $15.6/pc → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-08-guard-H-1974",
+   "op": "pause_model",
+   "code": "H-1974",
+   "scope": "own",
+   "rule": "6",
+   "why": "autopilot rule 6: H-1974 7 days $81.3 for 4 pcs ($20.3/pc) > break-even $17.7 → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-08-off-H-1981",
+   "op": "pause_model",
+   "code": "H-1981",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1981 day 3: 2 pcs at $7.1/pc → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-08-off-K-6669",
+   "op": "pause_model",
+   "code": "K-6669",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: K-6669 day 3: 0 pcs → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-08-off-L-0666",
+   "op": "pause_model",
+   "code": "L-0666",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: L-0666 day 3: 0 pcs → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-08-off-L-2020",
+   "op": "pause_model",
+   "code": "L-2020",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: L-2020 day 3: 1 pcs at $14.9/pc → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-08-off-L-8888",
+   "op": "pause_model",
+   "code": "L-8888",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: L-8888 day 3: 2 pcs at $7.0/pc → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-08-off-T-8043",
+   "op": "pause_model",
+   "code": "T-8043",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8043 day 3: 0 pcs → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-08-guard-T-8044",
+   "op": "pause_model",
+   "code": "T-8044",
+   "scope": "own",
+   "rule": "6",
+   "why": "autopilot rule 6: T-8044 7 days $227.7 for 10 pcs ($22.8/pc) > break-even $17.7 → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-08-off-T-8046",
+   "op": "pause_model",
+   "code": "T-8046",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8046 day 3: 2 pcs at $7.4/pc → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-08-off-T-8056",
+   "op": "pause_model",
+   "code": "T-8056",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8056 day 3: 0 pcs → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-08-retire-H-1985",
+   "op": "pause_model",
+   "code": "H-1985",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE H-1985 spent $81.7 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-08-retire-H-1987",
+   "op": "pause_model",
+   "code": "H-1987",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE H-1987 spent $49.5 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-08-retire-L-2507",
+   "op": "pause_model",
+   "code": "L-2507",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE L-2507 spent $5.1 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-08-scale-T-8039",
+   "op": "create_test",
+   "code": "T-8039",
+   "prefix": "SCALE",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8039 day 3: 7 pcs (5–7) → SCALE 12$"
   }
  ]
 }

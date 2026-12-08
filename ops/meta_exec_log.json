@@ -44954,5 +44954,124 @@
   "product_count_before": 868,
   "product_count_after": 868,
   "result": "done"
+ },
+ {
+  "id": "ap-2026-12-08-off-H-1916",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: H-1916 day 3: 1 pcs at $15.6/pc → switch off and replace tonight",
+  "at": "2026-12-08T21:38+03:00",
+  "day": "2026-12-08",
+  "paused": [
+   "TEST H-1916"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-08-guard-H-1974",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: H-1974 7 days $81.3 for 4 pcs ($20.3/pc) > break-even $17.7 → all ads off, rest 7–10 days",
+  "at": "2026-12-08T21:38+03:00",
+  "day": "2026-12-08",
+  "paused": [
+   "SCALE H-1974"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-08-off-H-1981",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: H-1981 day 3: 2 pcs at $7.1/pc → switch off and replace tonight",
+  "at": "2026-12-08T21:38+03:00",
+  "day": "2026-12-08",
+  "paused": [
+   "TEST H-1981"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-08-off-K-6669",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: K-6669 day 3: 0 pcs → switch off and replace tonight",
+  "at": "2026-12-08T21:38+03:00",
+  "day": "2026-12-08",
+  "paused": [
+   "TEST K-6669"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-08-off-L-0666",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: L-0666 day 3: 0 pcs → switch off and replace tonight",
+  "at": "2026-12-08T21:38+03:00",
+  "day": "2026-12-08",
+  "paused": [
+   "TEST L-0666"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-08-off-L-2020",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: L-2020 day 3: 1 pcs at $14.9/pc → switch off and replace tonight",
+  "at": "2026-12-08T21:38+03:00",
+  "day": "2026-12-08",
+  "paused": [
+   "TEST L-2020"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-08-off-L-8888",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: L-8888 day 3: 2 pcs at $7.0/pc → switch off and replace tonight",
+  "at": "2026-12-08T21:38+03:00",
+  "day": "2026-12-08",
+  "paused": [
+   "TEST L-8888"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-08-off-T-8043",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: T-8043 day 3: 0 pcs → switch off and replace tonight",
+  "at": "2026-12-08T21:38+03:00",
+  "day": "2026-12-08",
+  "paused": [
+   "TEST T-8043"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-08-guard-T-8044",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: T-8044 7 days $227.7 for 10 pcs ($22.8/pc) > break-even $17.7 → all ads off, rest 7–10 days",
+  "at": "2026-12-08T21:38+03:00",
+  "day": "2026-12-08",
+  "paused": [
+   "SCALE V2 T-8044",
+   "SCALE T-8044"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-08-off-T-8046",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: T-8046 day 3: 2 pcs at $7.4/pc → switch off and replace tonight",
+  "at": "2026-12-08T21:38+03:00",
+  "day": "2026-12-08",
+  "result": "error",
+  "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
  }
 ]
