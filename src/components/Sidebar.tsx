@@ -2,25 +2,17 @@ import { useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
-  Boxes,
+  Archive,
   ChevronsLeft,
   ChevronsRight,
-  LayoutDashboard,
-  ListChecks,
   LogOut,
-  Megaphone,
-  Package,
+  ShieldCheck,
   Tags,
-  Settings,
   TrendingUp,
-  Truck,
-  Wallet,
-  Zap,
   type LucideIcon,
 } from "lucide-react";
-import { globalKpis } from "@/data/products";
 import { isLiveMode, liveSyncLabel } from "@/data/liveSync";
-import { getAdsSnapshot, isAdsOffline } from "@/data/adsProvider";
+import { isAdsOffline } from "@/data/adsProvider";
 import { useAdsVersion } from "@/data/windowStore";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
@@ -38,17 +30,10 @@ interface NavItem {
 
 function navItems(): NavItem[] {
   return [
-    { label: "Overview", to: "/", icon: LayoutDashboard },
-    { label: "Products", to: "/products", icon: Package, count: globalKpis.totalProducts },
-    { label: "Decisions", to: "/decisions", icon: Zap, count: globalKpis.needsAttention, countTone: "amber" },
-    { label: "Ads", to: "/ads", icon: Megaphone, count: getAdsSnapshot()?.summary.totalAds },
-    { label: "Daily Tasks", to: "/tasks", icon: ListChecks },
+    { label: "Guardian", to: "/", icon: ShieldCheck },
     { label: "Real Profit", to: "/profit", icon: TrendingUp },
-    { label: "Finance", to: "/finance", icon: Wallet },
-    { label: "Inventory", to: "/inventory", icon: Boxes },
     { label: "Resale ladder", to: "/resale", icon: Tags },
-    { label: "Suppliers", to: "/suppliers", icon: Truck, disabled: true },
-    { label: "Settings", to: "/settings", icon: Settings, disabled: true },
+    { label: "Archive", to: "/archive", icon: Archive },
   ];
 }
 

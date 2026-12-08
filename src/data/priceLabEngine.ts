@@ -141,8 +141,8 @@ function median(xs: number[]): number {
   return s.length % 2 ? s[i] : (s[i - 1] + s[i]) / 2;
 }
 
-/** Card rate used to turn IQD margins into dollars of ad room. */
-const CARD_RATE = 1520;
+/** Ads dollar rate used to turn IQD margins into dollars of ad room (system map: 1,550 from 1 Dec). */
+const CARD_RATE = 1550;
 
 interface Keep {
   keep: number;
