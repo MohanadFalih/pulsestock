@@ -16,7 +16,7 @@
  */
 import type { OpsOrder, OpsProduct } from "./opsData";
 import type { ProfitPayload } from "./profitData";
-import { adsRate, dayTotals, sumDays, type DayRaw, type ProfitModel, type Totals } from "./profitEngine";
+import { adsRate, dayTotals, sumDays, type DayRaw, type ProfitModel, type Totals } from "./profitEngine.ts";
 
 export type Status = "good" | "watch" | "bad" | "none";
 

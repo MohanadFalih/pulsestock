@@ -15,7 +15,7 @@
  */
 import type { OpsOrder, OpsProduct, OpsStockItem } from "./opsData";
 import type { ProfitPayload } from "./profitData";
-import { adsRate } from "./profitEngine";
+import { adsRate } from "./profitEngine.ts";
 
 const OWN_AD_MIN = 1;
 const U = {
