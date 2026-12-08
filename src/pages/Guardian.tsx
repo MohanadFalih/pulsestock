@@ -36,6 +36,8 @@ import {
   type Window,
 } from "@/data/guardianEngine";
 import FilterPills from "@/components/FilterPills";
+import { dayWhy, trustChecks } from "@/data/whyEngine";
+import { TrustBar, WhySection } from "@/sections/guardian/WhySection";
 import { EmptyState } from "@/components/EmptyState";
 import { cn } from "@/lib/utils";
 
@@ -200,6 +202,12 @@ export default function Guardian() {
     return allTrend.filter((p) => p.date >= a && p.date <= b);
   }, [allTrend, span, chartRange]);
   const months = useMemo(() => (model ? guardianMonths(model, 6) : []), [model]);
+  const [whyDay, setWhyDay] = useState<string>(() => addDays(new Date().toISOString().slice(0, 10), -1));
+  const checks = useMemo(() => (model ? trustChecks(model, ops?.syncedAt, profit ?? null) : []), [model, ops, profit]);
+  const why = useMemo(
+    () => (model && ops ? dayWhy(ops.ordersDetail, ops.products ?? [], profit ?? null, whyDay, model.today) : null),
+    [model, ops, profit, whyDay]
+  );
 
   if (!model || !view) return <EmptyState title="Loading" message="Waiting for the Odoo sync data…" />;
   const goal = view.g.goal;
@@ -250,6 +258,8 @@ export default function Guardian() {
         </div>
       </div>
 
+      <TrustBar checks={checks} />
+
       {/* The goal */}
       <section className={cn("rounded-xl border bg-surface p-5", RING[goal.status])}>
         <p className="text-[11px] font-semibold uppercase tracking-[1.2px] text-text-muted">
@@ -290,6 +300,8 @@ export default function Guardian() {
           the next two days.
         </p>
       </section>
+
+      {why && <WhySection w={why} day={whyDay} onDay={setWhyDay} maxDay={model.today} />}
 
       {/* How we are moving */}
       <div className="grid gap-4 xl:grid-cols-[2fr_1fr]">
