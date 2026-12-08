@@ -44930,5 +44930,29 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-08-n-full-unseen",
+  "op": "lp_set_filter",
+  "target": "1127081566859636",
+  "why": "rule 8 (owner 8 Dec, clearance handoff): exclude saturated FULL models from UNSEEN",
+  "at": "2026-12-08T21:33+03:00",
+  "day": "2026-12-08",
+  "old_filter": "{\"and\":[{\"custom_label_1\":{\"eq\":\"UNSEEN\"}},{\"availability\":{\"eq\":\"in stock\"}}]}",
+  "product_count_before": 198,
+  "product_count_after": 198,
+  "result": "done"
+ },
+ {
+  "id": "2026-12-08-n-full-chat",
+  "op": "lp_set_filter",
+  "target": "1558331459665173",
+  "why": "rule 8 (owner 8 Dec, clearance handoff): exclude saturated FULL models from CHAT set",
+  "at": "2026-12-08T21:33+03:00",
+  "day": "2026-12-08",
+  "old_filter": "{\"availability\":{\"eq\":\"in stock\"}}",
+  "product_count_before": 868,
+  "product_count_after": 868,
+  "result": "done"
  }
 ]
