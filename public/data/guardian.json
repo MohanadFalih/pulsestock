@@ -1,0 +1,76 @@
+{
+ "generatedAt": "2026-12-08T10:52:58.073Z",
+ "today": "2026-12-08",
+ "goal": {
+  "month": "2026-12",
+  "operatingPerDay": 267516,
+  "operatingPerDayLastMonthSameDays": 244167
+ },
+ "tonight": {
+  "underAd": 25,
+  "leaving": 12,
+  "ready": 7,
+  "needVideo": 6,
+  "tomorrowIfReplaced": 20,
+  "offDone": 0,
+  "enterDone": 0
+ },
+ "open": [
+  {
+   "id": "wave:2026-12-08",
+   "severity": "red",
+   "title": "Wave: 12 leave the ads tonight, 7 ready to replace (25 → 20 tomorrow)",
+   "detail": "Switch off (0/12 done): H-1916, H-1974, H-1981, H-1994, K-6669, L-0666, L-2020, L-8888, T-8043, T-8044, T-8046, T-8056. Enter a trial (0/7 done): H-1970, L-3854, T-8025, T-8029, H-1951, T-8055, L-1648. Need a new video first: H-1986, T-8053, K-6729, T-8023, T-8045, L-9803.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-08T10:52:58.073Z"
+  },
+  {
+   "id": "grow:2026-12-08",
+   "severity": "amber",
+   "title": "Grow the winners: 2 model(s) earned more budget today",
+   "detail": "L-2507 (star, rule 1), T-8039 (graduate, rule 1)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-08T10:52:58.073Z"
+  },
+  {
+   "id": "driver:wave:models",
+   "severity": "amber",
+   "title": "Wave: Models selling a day = 23.7 (target ≥ 30)",
+   "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
+   "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-08T10:52:58.073Z"
+  },
+  {
+   "id": "driver:margin:ret",
+   "severity": "amber",
+   "title": "Unit margin: Worst supplier return rate = M 26.4% (limit 25%)",
+   "detail": "Settled Turkey pieces sent back, by supplier. Over 25% = every sale freezes cash in the warehouse. · M 26.4% · H 20.0% · T 19.8% · K 19.7% · L 16.3%",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Owner",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-08T10:52:58.073Z"
+  },
+  {
+   "id": "driver:ads:cpp",
+   "severity": "amber",
+   "title": "Ads: Ad cost per Turkey piece = $9.0 ($7.3)",
+   "detail": "Under half the break-even = raise (rule 6); above the break-even = losing.",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-08T10:52:58.073Z"
+  }
+ ],
+ "closed": []
+}
