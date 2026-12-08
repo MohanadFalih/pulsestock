@@ -3979,6 +3979,53 @@
     "limit": "50"
    },
    "why": "read-only: FULL label present? (21:30 check)"
+  },
+  {
+   "id": "2026-12-08-n-full-unseen",
+   "op": "lp_set_filter",
+   "target": "1127081566859636",
+   "rule": "8",
+   "filter": {
+    "and": [
+     {
+      "custom_label_1": {
+       "eq": "UNSEEN"
+      }
+     },
+     {
+      "availability": {
+       "eq": "in stock"
+      }
+     },
+     {
+      "custom_label_2": {
+       "neq": "FULL"
+      }
+     }
+    ]
+   },
+   "why": "rule 8 (owner 8 Dec, clearance handoff): exclude saturated FULL models from UNSEEN"
+  },
+  {
+   "id": "2026-12-08-n-full-chat",
+   "op": "lp_set_filter",
+   "target": "1558331459665173",
+   "rule": "8",
+   "filter": {
+    "and": [
+     {
+      "availability": {
+       "eq": "in stock"
+      }
+     },
+     {
+      "custom_label_2": {
+       "neq": "FULL"
+      }
+     }
+    ]
+   },
+   "why": "rule 8 (owner 8 Dec, clearance handoff): exclude saturated FULL models from CHAT set"
   }
  ]
 }
