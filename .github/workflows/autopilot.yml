@@ -10,9 +10,14 @@ name: Autopilot (rulebook, nightly)
 
 on:
   schedule:
+    # GitHub can delay or drop a scheduled run under load, so every slot has a
+    # backup 30 min later; action ids make a second run repeat nothing.
     - cron: "5 7 * * *"         # 10:05 Baghdad — open ready trials
+    - cron: "35 7 * * *"        # 10:35 backup
     - cron: "5 13 * * *"        # 16:05 Baghdad — open trials that became ready
+    - cron: "35 13 * * *"       # 16:35 backup
     - cron: "5 18 * * *"        # 21:05 Baghdad — night: every verdict
+    - cron: "35 18 * * *"       # 21:35 backup (night)
   workflow_dispatch:
     inputs:
       mode:
@@ -42,7 +47,7 @@ jobs:
           node-version: "22"
       - name: Plan from the rulebook (Guardian engine)
         env:
-          AUTOPILOT_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event.schedule == '5 18 * * *' && 'night' || 'enter') }}
+          AUTOPILOT_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || ((github.event.schedule == '5 18 * * *' || github.event.schedule == '35 18 * * *') && 'night' || 'enter') }}
         run: node --experimental-strip-types --no-warnings scripts/autopilot_plan.ts
       - uses: actions/setup-python@v5
         with:
