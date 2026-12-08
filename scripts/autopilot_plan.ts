@@ -22,6 +22,11 @@ const profit = read("public/data/profit.json");
 const OUT = "ops/autopilot_queue.json";
 const SCALE_TEMPLATE = { template_adset: "120253585987270723", template_ad: "120253585987280723" };
 
+// Trials the executor refused today for a reason a person must fix (no post, an old set with
+// the same name) are not retried every run — the Guardian shows them as "a person is needed".
+const execLog: { id?: string; day?: string; result?: string; reason?: string }[] = existsSync("ops/meta_exec_log.json")
+  ? read("ops/meta_exec_log.json")
+  : [];
 const MODE = (process.env.AUTOPILOT_MODE || "night").toLowerCase() === "enter" ? "enter" : "night";
 const now = new Date();
 const today = new Date(now.getTime() + 3 * 3_600_000).toISOString().slice(0, 10); // Baghdad
@@ -64,6 +69,16 @@ for (const a of t.actions) {
       raises.push({ id: id("raise", a.model), op: "raise_model", code: a.model, pct: 20, rule: a.rule, why });
       break;
     case "enter":
+      if (
+        execLog.some(
+          (e) =>
+            e.day === today &&
+            e.result === "rejected" &&
+            String(e.id ?? "").endsWith(`-test-${a.model}`) &&
+            /no page post|already exists/i.test(e.reason ?? "")
+        )
+      )
+        break;
       if (!a.why.includes("ONLY")) creates.push({ id: id("test", a.model), op: "create_test", code: a.model, rule: a.rule, why });
       break;
     default:
