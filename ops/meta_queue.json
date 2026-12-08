@@ -3968,6 +3968,17 @@
    "target": "120253797732310723",
    "rule": "5",
    "why": "rule 5: SCALE L-2507 running (owner-made TEST set still active)"
+  },
+  {
+   "id": "2026-12-08-n-full",
+   "op": "raw",
+   "target": "1416863337009116/products",
+   "fields": "retailer_id,custom_label_2",
+   "params": {
+    "filter": "{\"custom_label_2\": {\"eq\": \"FULL\"}}",
+    "limit": "50"
+   },
+   "why": "read-only: FULL label present? (21:30 check)"
   }
  ]
 }
