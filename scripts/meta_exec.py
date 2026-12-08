@@ -684,7 +684,7 @@ def raised_today(log, target, today):
 
 
 WRITE_OPS = {"pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
-             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign", "time_new_campaign", "set_campaign_budget", "lp_retext", "selvim_top_codes"}
+             "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign", "time_new_campaign", "set_campaign_budget", "lp_retext", "selvim_top_codes", "lp_set_filter"}
 
 
 def run_action(a, log, cents, today):
@@ -763,6 +763,19 @@ def run_action(a, log, cents, today):
         time.sleep(20)
         info = call("GET", r["id"], {"fields": "id,name,product_count,filter"})
         return {"product_set": info}
+    if op == "lp_set_filter":
+        # rule 8 (owner 8 Dec): change a LAST PIECES product-set filter (e.g. exclude custom_label_2 = FULL)
+        info = call("GET", target, {"fields": "id,name,product_count,filter,product_catalog{id}"})
+        if info.get("product_catalog", {}).get("id") != LP_CATALOG:
+            raise Reject("lp_set_filter only for LAST PIECES catalog product sets")
+        before = info.get("product_count")
+        call("POST", target, {"filter": json.dumps(a["filter"], ensure_ascii=False)})
+        time.sleep(15)
+        after = call("GET", target, {"fields": "product_count"}).get("product_count")
+        if not after:
+            call("POST", target, {"filter": info.get("filter")})
+            raise Reject(f"new filter left the set empty — reverted (before {before})")
+        return {"old_filter": info.get("filter"), "product_count_before": before, "product_count_after": after}
     if op == "selvim_top_codes":
         # rule 9 (owner 6 Dec): refresh which Selvim models are in ADS | SELVIM TOP
         info = call("GET", target, {"fields": "id,name,product_count,product_catalog{id}"})

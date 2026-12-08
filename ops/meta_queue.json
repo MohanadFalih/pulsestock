@@ -3961,6 +3961,13 @@
    "target": "120252218976640723/ads",
    "fields": "name,effective_status,adset{name},creative{product_set_id}",
    "why": "read-only"
+  },
+  {
+   "id": "2026-12-08-a-pause-test-L-2507",
+   "op": "pause",
+   "target": "120253797732310723",
+   "rule": "5",
+   "why": "rule 5: SCALE L-2507 running (owner-made TEST set still active)"
   }
  ]
 }
