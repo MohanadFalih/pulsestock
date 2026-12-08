@@ -44452,5 +44452,184 @@
   "offline_tracking": true,
   "status": "IN_PROCESS",
   "result": "done"
+ },
+ {
+  "id": "2026-12-08-a-find-L-2507",
+  "op": "raw",
+  "target": "act_2373500359518271/adsets",
+  "why": "read-only",
+  "at": "2026-12-08T11:16+03:00",
+  "day": "2026-12-08",
+  "raw": {
+   "data": [
+    {
+     "name": "SCALE V2 L-2507",
+     "effective_status": "ACTIVE",
+     "campaign": {
+      "name": "MESSAGES CAMPAIGN",
+      "id": "120252141524090723"
+     },
+     "id": "120253818467570723"
+    },
+    {
+     "name": "SCALE L-2507",
+     "effective_status": "ACTIVE",
+     "campaign": {
+      "name": "MESSAGES CAMPAIGN",
+      "id": "120252141524090723"
+     },
+     "id": "120253818403180723"
+    },
+    {
+     "name": "TEST L-2507",
+     "effective_status": "ACTIVE",
+     "campaign": {
+      "name": "TEST PRODUCTS",
+      "id": "120253253012680723"
+     },
+     "id": "120253797732310723"
+    },
+    {
+     "name": "TEST L-2507",
+     "effective_status": "PAUSED",
+     "campaign": {
+      "name": "TEST PRODUCTS",
+      "id": "120253253012680723"
+     },
+     "id": "120253795230020723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVDc0VnZACOFBIMUpncmFoV3lDeHFTc0pBcUNTcTR3X25EZAWI0dGdTN0FrMER3NDliQzRFekM2RE1HQk5FMWF4TDAZD",
+     "after": "QVFIVDBHTTFUN2xBTFVQVnRkTjRnMThZARmttT01Xby1waF81T3dVY2RJX2pzQjFtaDhaOFlTY25UeTBQMTRiUV84cDAZD"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-08-a-full",
+  "op": "raw",
+  "target": "1416863337009116/products",
+  "why": "read-only: FULL label present?",
+  "at": "2026-12-08T11:16+03:00",
+  "day": "2026-12-08",
+  "raw": {
+   "data": []
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-08-a-lpsets",
+  "op": "raw",
+  "target": "1416863337009116/product_sets",
+  "why": "read-only",
+  "at": "2026-12-08T11:16+03:00",
+  "day": "2026-12-08",
+  "raw": {
+   "data": [
+    {
+     "id": "1558331459665173",
+     "name": "قطعة أخيرة | متوفر",
+     "filter": "{\"availability\":{\"eq\":\"in stock\"}}",
+     "product_count": 873
+    },
+    {
+     "id": "4018727171762736",
+     "name": "All Products",
+     "product_count": 2025
+    },
+    {
+     "id": "1471567095121966",
+     "name": "LAST PIECES | TODAY",
+     "filter": "{\"and\":[{\"custom_label_2\":{\"eq\":\"TODAY\"}},{\"availability\":{\"eq\":\"in stock\"}}]}",
+     "product_count": 50
+    },
+    {
+     "id": "1127081566859636",
+     "name": "LAST PIECES | UNSEEN",
+     "filter": "{\"and\":[{\"custom_label_1\":{\"eq\":\"UNSEEN\"}},{\"availability\":{\"eq\":\"in stock\"}}]}",
+     "product_count": 218
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVERwVGs5eHJ5bjNtc213eWlZATWN0VFI0TW0zdEttYWxMeTAyVzE5T2R6a1U4QWplNG1BeTZA0Ynpsd1FQRFB0RWhRb1dVLVUycGdLcWx5OTl6WUVpOGp3",
+     "after": "QVFIVG9RYmpDVWZA3V3pRSEZAGQWU1bWxwYjdSYy1NUVZArd0tLT3MxTndyMmtuMWw1NTJ2VFRiSWpFUzVkV0tQdjUzTjJ6eDdsV1NvazM3RzlhQUEtOGYydnFR"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-08-a-lpadsets",
+  "op": "raw",
+  "target": "120252218976640723/ads",
+  "why": "read-only",
+  "at": "2026-12-08T11:16+03:00",
+  "day": "2026-12-08",
+  "raw": {
+   "data": [
+    {
+     "name": "CAROUSEL UNSEEN",
+     "effective_status": "ACTIVE",
+     "adset": {
+      "name": "DENIZ | LAST PIECES | UNSEEN",
+      "id": "120253676530730723"
+     },
+     "creative": {
+      "product_set_id": "1127081566859636",
+      "id": "2659873104435055"
+     },
+     "id": "120253676540500723"
+    },
+    {
+     "name": "CAROUSEL TODAY",
+     "effective_status": "ACTIVE",
+     "adset": {
+      "name": "DENIZ | LAST PIECES | TODAY",
+      "id": "120253728516410723"
+     },
+     "creative": {
+      "product_set_id": "1471567095121966",
+      "id": "898017803372734"
+     },
+     "id": "120253728518110723"
+    },
+    {
+     "name": "CAROUSEL LAST",
+     "effective_status": "ACTIVE",
+     "adset": {
+      "name": "DENIZ | LAST PIECES | CHAT",
+      "id": "120252218976630723"
+     },
+     "creative": {
+      "product_set_id": "1558331459665173",
+      "id": "1857070815568807"
+     },
+     "id": "120252218976650723"
+    },
+    {
+     "name": "LAST PIECES | PRICE HOOK",
+     "effective_status": "PAUSED",
+     "adset": {
+      "name": "DENIZ | LAST PIECES | CHAT",
+      "id": "120252218976630723"
+     },
+     "creative": {
+      "id": "1421076010107743"
+     },
+     "id": "120253345882780723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVE9oUnBqRVJHaU0wZAE4yV3NXVndRRlZAVSnZAod3locFlkQVNISE9CU25STllHa0c3UUJOUUxIQTYxVUtVM3VTT3EtU0FhanJqNWk2Ti00UU90aHgxODZAR",
+     "after": "QVFIVFJSanRxNmNJb0duWl9sRlRPOGJzclJ2b2ppVUpBN095UjhLSHFZAZAER1R3pvZAVRHbW5MemhJT0s4NHlXWFpSWEhaYkloSUg3MkFWLU1TeW94S3lJVWRR"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
