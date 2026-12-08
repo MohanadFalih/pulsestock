@@ -808,8 +808,6 @@ export default function Profit() {
           layoutId="profit-tab"
           options={[
             { value: "profit", label: "Profit" },
-            { value: "experiment", label: "Budget experiment" },
-            { value: "models", label: "Ad models" },
             { value: "lab", label: "Price lab" },
           ]}
           value={tab}

@@ -11,13 +11,17 @@ import Finance from "@/pages/Finance";
 import Profit from "@/pages/Profit";
 import Inventory from "@/pages/Inventory";
 import Resale from "@/pages/Resale";
+import Guardian from "@/pages/Guardian";
+import Archive from "@/pages/Archive";
 
 export default function App() {
   return (
     <BrowserRouter>
       <Layout>
         <Routes>
-          <Route path="/" element={<Overview />} />
+          <Route path="/" element={<Guardian />} />
+          <Route path="/overview" element={<Overview />} />
+          <Route path="/archive" element={<Archive />} />
           <Route path="/products" element={<Products />} />
           <Route path="/products/:id" element={<ProductDetail />} />
           <Route path="/decisions" element={<Decisions />} />
@@ -27,7 +31,7 @@ export default function App() {
           <Route path="/profit" element={<Profit />} />
           <Route path="/inventory" element={<Inventory />} />
           <Route path="/resale" element={<Resale />} />
-          <Route path="*" element={<Overview />} />
+          <Route path="*" element={<Guardian />} />
         </Routes>
       </Layout>
       <Toaster
