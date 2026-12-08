@@ -45073,5 +45073,47 @@
   "day": "2026-12-08",
   "result": "error",
   "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
+ },
+ {
+  "id": "2026-12-08-n-lpsets2",
+  "op": "raw",
+  "target": "1416863337009116/product_sets",
+  "why": "read-only: counts after FULL exclusion",
+  "at": "2026-12-08T21:43+03:00",
+  "day": "2026-12-08",
+  "raw": {
+   "data": [
+    {
+     "id": "4018727171762736",
+     "name": "All Products",
+     "product_count": 2025
+    },
+    {
+     "id": "1471567095121966",
+     "name": "LAST PIECES | TODAY",
+     "filter": "{\"and\":[{\"custom_label_2\":{\"eq\":\"TODAY\"}},{\"availability\":{\"eq\":\"in stock\"}}]}",
+     "product_count": 51
+    },
+    {
+     "id": "1127081566859636",
+     "name": "LAST PIECES | UNSEEN",
+     "filter": "{\"and\":[{\"custom_label_1\":{\"eq\":\"UNSEEN\"}},{\"availability\":{\"eq\":\"in stock\"}},{\"custom_label_2\":{\"neq\":\"FULL\"}}]}",
+     "product_count": 194
+    },
+    {
+     "id": "1558331459665173",
+     "name": "قطعة أخيرة | متوفر",
+     "filter": "{\"and\":[{\"availability\":{\"eq\":\"in stock\"}},{\"custom_label_2\":{\"neq\":\"FULL\"}}]}",
+     "product_count": 840
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVFFPLTVzOXpCOXZATcmFUU25ZANHlZAVGpLWnFFU0FRMm1vbHBCQnlnTlFMRHVZANTA4LUtXRkwxTnZAyektoS08tODd1bk43Q3plN3JqR25pU3F1dm5qdzRR",
+     "after": "QVFIVHJkTkY5NXZAMTkpLcU1jVnVKNXhFZAmxrd2xmWnhydkhXQUV5dGhaNjJlV2pYaXMwcDRDc25ZAeTF4VERyOUlkdEsycWRNNXJPT0w5bXlYUmNjM0xaTGFn"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
