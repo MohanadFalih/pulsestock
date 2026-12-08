@@ -4026,6 +4026,13 @@
     ]
    },
    "why": "rule 8 (owner 8 Dec, clearance handoff): exclude saturated FULL models from CHAT set"
+  },
+  {
+   "id": "2026-12-08-n-lpsets2",
+   "op": "raw",
+   "target": "1416863337009116/product_sets",
+   "fields": "id,name,filter,product_count",
+   "why": "read-only: counts after FULL exclusion"
   }
  ]
 }
