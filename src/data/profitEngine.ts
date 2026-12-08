@@ -65,6 +65,20 @@ import type { ProfitPayload } from "@/data/profitData";
 
 // ─── Business rules (confirmed by the owner) ────────────────────────────────
 
+/** One version of the owner's monthly fixed-cost table (IQD per month unless named weekly). */
+export interface FixedTableRow {
+  from: string;
+  salaries: number;
+  rent: number;
+  utilities: number;
+  other: number;
+  agentWeekly: number;
+  turkeyMonthly: number;
+  otherFromOdoo: boolean;
+  /** Investor profit share per month (from 8 Dec 2026). */
+  investorMonthly?: number;
+}
+
 export const RULES = {
   rentMonthlyIQD: 1_700_000,
   /** Owner's fixed-cost table, IQD, versioned by the first day it applies.
@@ -97,7 +111,20 @@ export const RULES = {
       turkeyMonthly: 2_210_000,
       otherFromOdoo: true,
     },
-  ],
+    {
+      from: "2026-12-08",
+      salaries: 3_000_000,
+      rent: 1_700_000,
+      utilities: 160_000,
+      other: 0,
+      agentWeekly: 0,
+      turkeyMonthly: 2_210_000,
+      otherFromOdoo: true,
+      // Investor: 20,000,000 IQD in the business, ~300,000/month profit share
+      // (owner 8 Dec 2026: paid for months, never in Odoo — counted from today).
+      investorMonthly: 300_000,
+    },
+  ] as FixedTableRow[],
   /** Sales team commission per kept piece, IQD. */
   commissionPerPiece: 1_500,
   /** One-off rates by month (owner): November 2026 paid 1,800 as a bonus
@@ -131,7 +158,7 @@ export const RULES = {
   since: "2026-06-01",
 } as const;
 
-export type FixedTable = (typeof RULES.fixedTables)[number];
+export type FixedTable = FixedTableRow;
 
 /** The fixed-cost table in force on a given day (YYYY-MM-DD). */
 export function fixedTableFor(date: string): FixedTable {
@@ -147,8 +174,8 @@ export function adsRate(date: string): number {
   return date < "2026-12-01" ? 1520 : 1550; // card rate (owner: 1,520 18 Nov; 1,550 from Dec, 5 Dec 2026)
 }
 
-export type FixedGroup = "salaries" | "agent" | "rent" | "utilities" | "other";
-export const FIXED_GROUPS: FixedGroup[] = ["salaries", "agent", "rent", "utilities", "other"];
+export type FixedGroup = "salaries" | "agent" | "rent" | "utilities" | "investor" | "other";
+export const FIXED_GROUPS: FixedGroup[] = ["salaries", "agent", "rent", "utilities", "investor", "other"];
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -384,7 +411,7 @@ function unitCost(sku: string, c: CostLookup): number | null {
 }
 
 function zeroFixed(): Record<FixedGroup, number> {
-  return { salaries: 0, agent: 0, rent: 0, utilities: 0, other: 0 };
+  return { salaries: 0, agent: 0, rent: 0, utilities: 0, investor: 0, other: 0 };
 }
 
 // ─── Model build ─────────────────────────────────────────────────────────────
@@ -722,6 +749,7 @@ export function buildProfitModel(
     day.fixed.utilities = F.utilities / dim;
     day.fixed.other = F.otherFromOdoo ? odooDaily[day.date]?.other ?? 0 : F.other / dim;
     day.fixed.agent = F.agentWeekly / 7 + F.turkeyMonthly / dim;
+    day.fixed.investor = (F.investorMonthly ?? 0) / dim;
   }
 
   return {

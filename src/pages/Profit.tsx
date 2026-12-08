@@ -28,6 +28,8 @@ import BudgetExperiment from "@/sections/profit/BudgetExperiment";
 import ModelScout from "@/sections/profit/ModelScout";
 import { computeScout } from "@/data/modelScout";
 import PriceLab from "@/sections/profit/PriceLab";
+import Debts from "@/sections/profit/Debts";
+import { DEBTS, debtLedger } from "@/data/debts";
 import { computePriceLab, usePriceLabConfig } from "@/data/priceLabEngine";
 import {
   RULES,
@@ -57,6 +59,7 @@ const FIXED_LABEL: Record<FixedGroup, string> = {
   agent: "Turkey (agent + running costs)",
   rent: "Rent",
   utilities: "Electricity · internet · subscriptions",
+  investor: "Investor return (300k / month, from 8 Dec)",
   other: "Other (to Oct: fixed 1M · from Nov: Odoo other accounts)",
 };
 
@@ -774,9 +777,9 @@ export default function Profit() {
     [model, period, range, mode]
   );
   const months = useMemo(() => (model ? monthRows(model, mode) : []), [model, mode]);
-  type Tab = "profit" | "experiment" | "models" | "lab";
+  type Tab = "profit" | "experiment" | "models" | "lab" | "debts";
   const tabFromHash = (h: string): Tab =>
-    h === "#experiment" ? "experiment" : h === "#models" ? "models" : h === "#lab" ? "lab" : "profit";
+    h === "#experiment" ? "experiment" : h === "#models" ? "models" : h === "#lab" ? "lab" : h === "#debts" ? "debts" : "profit";
   const [tab, setTab] = useState<Tab>(() => {
     try {
       return tabFromHash(window.location.hash);
@@ -809,6 +812,7 @@ export default function Profit() {
           options={[
             { value: "profit", label: "Profit" },
             { value: "lab", label: "Price lab" },
+            { value: "debts", label: "Debts" },
           ]}
           value={tab}
           onChange={(v) => {
@@ -822,7 +826,13 @@ export default function Profit() {
           }}
         />
       </div>
-      {tab === "lab" ? (
+      {tab === "debts" ? (
+        model ? (
+          <Debts ledgers={DEBTS.map((d) => debtLedger(d, profit ?? null, model.today))} />
+        ) : (
+          <EmptyState title="Loading" message="Waiting for the Odoo sync data…" />
+        )
+      ) : tab === "lab" ? (
         lab ? (
           <PriceLab r={lab} />
         ) : (
