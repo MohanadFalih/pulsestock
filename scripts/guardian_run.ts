@@ -108,6 +108,26 @@ if (promoteOpen.length)
     owner: "Ads chat",
   });
 
+// Autopilot refusals today that need a person (no post, an old set with the same name…).
+const refused = new Map<string, string>();
+for (const e of execLog) {
+  if (e.day !== today || !String(e.id ?? "").startsWith("ap-") || e.result !== "rejected") continue;
+  const code = /-([A-Z]{1,4}-\d{3,6})$/.exec(String(e.id))?.[1];
+  const reason = String((e as { reason?: string }).reason ?? "");
+  if (!code || /ceiling|already raised|already exists.*SCALE/i.test(reason)) continue;
+  const done = execLog.some((x) => x.day === today && x.result === "done" && String(x.id ?? "").endsWith(code) && x.op === "create_test");
+  if (!done) refused.set(code, /no page post/i.test(reason) ? "no post on the page — needs a video" : /already exists/i.test(reason) ? "tried before (old TEST set) — needs a new video" : reason.slice(0, 80));
+}
+if (refused.size)
+  alerts.push({
+    id: `refused:${today}`,
+    severity: "amber",
+    title: `Autopilot could not open ${refused.size} trial(s) — a person is needed`,
+    detail: [...refused.entries()].map(([c, r]) => `${c}: ${r}`).join(" · "),
+    fix: "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
+    owner: "Posting (staff)",
+  });
+
 // 3. Drivers in red (this month to yesterday vs the same days of last month).
 const pm = addDays(`${y.slice(0, 7)}-01`, -1).slice(0, 7);
 const cmpTo = `${pm}-${String(Math.min(Number(y.slice(8, 10)), new Date(Date.UTC(Number(pm.slice(0, 4)), Number(pm.slice(5, 7)), 0)).getUTCDate())).padStart(2, "0")}`;
