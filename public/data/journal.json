@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T18:39:53.435Z",
+ "generatedAt": "2026-12-09T19:12:25.069Z",
  "today": "2026-12-09",
  "since": "2026-11-26",
  "lesson": [
@@ -13,56 +13,56 @@
    "day": "2026-12-09",
    "weekday": "Wed",
    "complete": false,
-   "orders": 34,
-   "pieces": 38,
-   "spend": 408.4,
-   "chats": 617,
-   "rate": 5.5,
+   "orders": 38,
+   "pieces": 43,
+   "spend": 422.3,
+   "chats": 635,
+   "rate": 6,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
-   "modelsUnderAd": 24,
-   "modelsSelling": 22,
-   "fromChats": -7.9,
-   "fromRate": 9.1,
+   "modelsUnderAd": 26,
+   "modelsSelling": 24,
+   "fromChats": -7.1,
+   "fromRate": 12.4,
    "carriers": [
     {
      "model": "L-2507",
      "group": "trial",
      "pieces": 14,
      "delta": 11.6,
-     "spend": 21.3
+     "spend": 22
+    },
+    {
+     "model": "L-1800",
+     "group": "none",
+     "pieces": 3,
+     "delta": 2.9,
+     "spend": 0
     },
     {
      "model": "T-8029",
      "group": "trial",
      "pieces": 3,
      "delta": 2.9,
-     "spend": 5.1
+     "spend": 5.2
+    },
+    {
+     "model": "L-6336",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.7,
+     "spend": 5.3
     },
     {
      "model": "L-1729",
      "group": "trial",
      "pieces": 2,
      "delta": 1.7,
-     "spend": 10.6
+     "spend": 11
     },
     {
      "model": "M-3008",
-     "group": "none",
-     "pieces": 1,
-     "delta": 1,
-     "spend": 0
-    },
-    {
-     "model": "M-267",
-     "group": "none",
-     "pieces": 1,
-     "delta": 1,
-     "spend": 0
-    },
-    {
-     "model": "M-1005",
      "group": "none",
      "pieces": 1,
      "delta": 1,
@@ -75,28 +75,28 @@
      "group": "scale",
      "pieces": 0,
      "delta": -3.9,
-     "spend": 47.2
+     "spend": 48.4
     },
     {
      "model": "H-1976",
      "group": "scale",
      "pieces": 0,
      "delta": -1.9,
-     "spend": 9
+     "spend": 9.5
     },
     {
      "model": "L-3317",
      "group": "scale",
      "pieces": 1,
      "delta": -1.7,
-     "spend": 26.4
+     "spend": 27.2
     },
     {
      "model": "H-1985",
      "group": "scale",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 12
+     "spend": 12.4
     },
     {
      "model": "T-8044",
@@ -221,12 +221,42 @@
      "model": "T-8045",
      "result": "done",
      "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "L-9803",
+     "result": "rejected",
+     "note": "ad set 'TEST V2 L-9803' already exists"
+    },
+    {
+     "kind": "test",
+     "model": "L-1800",
+     "result": "rejected",
+     "note": "ad set 'TEST V2 L-1800' already exists"
+    },
+    {
+     "kind": "scale",
+     "model": "T-8039",
+     "result": "rejected",
+     "note": "ad set 'SCALE T-8039' already exists"
+    },
+    {
+     "kind": "scale2",
+     "model": "T-8039",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "raise",
+     "model": "L-1729",
+     "result": "done",
+     "note": ""
     }
    ],
    "events": [
     "TEST T-8073 switched off a day early by a late run (06:32), back on at 10:20"
    ],
-   "writtenAt": "2026-12-09T18:39:53.435Z"
+   "writtenAt": "2026-12-09T19:12:25.069Z"
   },
   {
    "day": "2026-12-08",
@@ -237,9 +267,9 @@
    "spend": 559.7,
    "chats": 894,
    "rate": 3.2,
-   "beforeFixed": 192048,
-   "operating": -107534,
-   "operatingAvg7": 236236,
+   "beforeFixed": 192033,
+   "operating": -107550,
+   "operatingAvg7": 236234,
    "modelsUnderAd": 31,
    "modelsSelling": 24,
    "fromChats": 3.5,
@@ -446,7 +476,7 @@
     "Autopilot live (first day): 5 trials opened by the tool in the afternoon",
     "Night run stopped at Meta's call limit after 9 of 15 actions (rest done 03:00)"
    ],
-   "writtenAt": "2026-12-09T18:39:53.435Z"
+   "writtenAt": "2026-12-09T19:12:25.069Z"
   },
   {
    "day": "2026-12-07",
