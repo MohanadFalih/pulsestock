@@ -29,7 +29,11 @@ const execLog: { id?: string; day?: string; result?: string; reason?: string }[]
   : [];
 const MODE = (process.env.AUTOPILOT_MODE || "night").toLowerCase() === "enter" ? "enter" : "night";
 const now = new Date();
-const today = new Date(now.getTime() + 3 * 3_600_000).toISOString().slice(0, 10); // Baghdad
+const baghdad = new Date(now.getTime() + 3 * 3_600_000);
+// A night run that starts late (after midnight, before noon) still judges the evening it
+// belongs to: on 9 Dec a 06:32 run judged T-8073 on "day 3" one day early.
+const lateNight = MODE === "night" && baghdad.getUTCHours() < 12;
+const today = new Date(baghdad.getTime() - (lateNight ? 86_400_000 : 0)).toISOString().slice(0, 10);
 const t = computeTonight(live.ordersDetail, live.stockDetail, live.products ?? [], profit, today);
 
 type Q = Record<string, unknown> & { id: string; op: string; rule: string; why: string };

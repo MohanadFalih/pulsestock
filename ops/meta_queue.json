@@ -4033,6 +4033,21 @@
    "target": "1416863337009116/product_sets",
    "fields": "id,name,filter,product_count",
    "why": "read-only: counts after FULL exclusion"
+  },
+  {
+   "id": "2026-12-09-revive-T-8073",
+   "op": "activate",
+   "target": "120253801829190723",
+   "rule": "1",
+   "why": "rule 1: TEST T-8073 was switched off one day early (06:32 late night run judged day 3 on day 2; 2 pcs at $4.5/pc). Back on until its real day-3 verdict tonight."
+  },
+  {
+   "id": "2026-12-09-off-T-8046",
+   "op": "pause_model",
+   "code": "T-8046",
+   "scope": "test",
+   "rule": "1",
+   "why": "rule 1: T-8046 day-3 verdict last night was off; the run stopped at Meta's call limit before it. Carried over."
   }
  ]
 }
