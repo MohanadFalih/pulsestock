@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-09T08:34:15.649011+00:00",
+ "syncedAt": "2026-12-09T09:03:36.202057+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1639,20 +1639,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-12-04",
    "firstOrderDate": "2026-12-06",
-   "lastOrderDate": "2026-12-06",
-   "orders": 2,
-   "units": 2,
-   "revenue": 198000,
+   "lastOrderDate": "2026-12-09",
+   "orders": 3,
+   "units": 3,
+   "revenue": 297000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 2,
    "returnedStock": 0,
    "unitPrice": 99000.0,
-   "orderVelocity7d": 0.29,
-   "daysSinceLastOrder": 3,
+   "orderVelocity7d": 0.43,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 118,
-    "lastChecked": "2026-12-08T15:19:32Z",
+    "lastChecked": "2026-12-09T09:00:13Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -48048,6 +48048,11 @@
      2,
      2,
      198000
+    ],
+    "2026-12-09": [
+     1,
+     1,
+     99000
     ]
    },
    "7749": {
@@ -64834,10 +64839,31 @@
    "2026-12-06": 45,
    "2026-12-07": 51,
    "2026-12-08": 41,
-   "2026-12-09": 18
+   "2026-12-09": 19
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36036",
+   "d": "2026-12-09",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-6336",
+     "pid": 738144,
+     "qty": 1,
+     "price": 99000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي غامق / Acı Kahve, 3"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36035",
    "d": "2026-12-09",
