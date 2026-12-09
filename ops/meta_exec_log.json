@@ -45312,5 +45312,125 @@
    "data": []
   },
   "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-16h-test-T-8014",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8014 1 pc(s) in 7 days with no own ad · supplier 192",
+  "at": "2026-12-09T16:41+03:00",
+  "day": "2026-12-09",
+  "result": "rejected",
+  "reason": "ad set 'TEST T-8014' already exists"
+ },
+ {
+  "id": "ap-2026-12-09-16h-test-H-1986",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1986 6 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 136 · new video 2026-12-09",
+  "at": "2026-12-09T16:41+03:00",
+  "day": "2026-12-09",
+  "adset": "120253847121230723",
+  "ads": [
+   {
+    "ad": "120253847128620723",
+    "post": "115435042437123_1650421053787681"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-16h-test-K-6729",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: K-6729 4 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 116 · new video 2026-12-09",
+  "at": "2026-12-09T16:41+03:00",
+  "day": "2026-12-09",
+  "adset": "120253847333160723",
+  "ads": [
+   {
+    "ad": "120253847340580723",
+    "post": "115435042437123_1650510110445442"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-16h-test-T-8053",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8053 3 pc(s) in 7 days · trial ended 2026-12-03 → enters ONLY with a new video · supplier 132 · new video 2026-12-09",
+  "at": "2026-12-09T16:41+03:00",
+  "day": "2026-12-09",
+  "adset": "120253847546390723",
+  "ads": [
+   {
+    "ad": "120253847548690723",
+    "post": "115435042437123_1650476607115459"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-16h-test-T-8023",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8023 2 pc(s) in 7 days · trial ended 2026-12-02 → enters ONLY with a new video · supplier 96 · new video 2026-12-08",
+  "at": "2026-12-09T16:41+03:00",
+  "day": "2026-12-09",
+  "adset": "120253847601940723",
+  "ads": [
+   {
+    "ad": "120253847603500723",
+    "post": "115435042437123_1649157150580738"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-16h-test-T-8045",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8045 2 pc(s) in 7 days · trial ended 2026-11-29 → enters ONLY with a new video · supplier 109 · new video 2026-12-08",
+  "at": "2026-12-09T16:41+03:00",
+  "day": "2026-12-09",
+  "adset": "120253847641950723",
+  "ads": [
+   {
+    "ad": "120253847643140723",
+    "post": "115435042437123_1649164570579996"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-16h-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 219 · new video 2026-12-08",
+  "at": "2026-12-09T16:41+03:00",
+  "day": "2026-12-09",
+  "result": "error",
+  "reason": "{\"adset\": \"120253847679460723\", \"ads\": [], \"error_after_copy\": \"creative 1: Invalid parameter | 1772101 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0627\\u0644\\u0645\\u0646\\u0634\\u0648\\u0631 \\u0639\\u0644\\u0649 \\u0648\\u0633\\u0627\\u0626\\u0637 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0645\\u0646\\u0634\\u0648\\u0631\\u0643 \\u0639\\u0644\\u0649 \\u0635\\u0648\\u0631\\u0629 \\u0623\\u0648 \\u0641\\u064a\\u062f\\u064a\\u0648. \\u062a\\u062f\\u0639\\u0645 \\u0625\\u0639\\u0644\\u0627\\u0646\\u0627\\u062a Instagram \\u0641\\u0642\\u0637 \\u0645\\u0646\\u0634\\u0648\\u0631\\u0627\\u062a \\u0627\\u0644\\u0631\\u0648\\u0627\\u0628\\u0637 \\u"
+ },
+ {
+  "id": "ap-2026-12-09-16h-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 1 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 273 · new video 2026-12-07",
+  "at": "2026-12-09T16:41+03:00",
+  "day": "2026-12-09",
+  "result": "error",
+  "reason": "{\"adset\": \"120253847722930723\", \"ads\": [], \"error_after_copy\": \"creative 1: Invalid parameter | 1772101 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0627\\u0644\\u0645\\u0646\\u0634\\u0648\\u0631 \\u0639\\u0644\\u0649 \\u0648\\u0633\\u0627\\u0626\\u0637 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0645\\u0646\\u0634\\u0648\\u0631\\u0643 \\u0639\\u0644\\u0649 \\u0635\\u0648\\u0631\\u0629 \\u0623\\u0648 \\u0641\\u064a\\u062f\\u064a\\u0648. \\u062a\\u062f\\u0639\\u0645 \\u0625\\u0639\\u0644\\u0627\\u0646\\u0627\\u062a Instagram \\u0641\\u0642\\u0637 \\u0645\\u0646\\u0634\\u0648\\u0631\\u0627\\u062a \\u0627\\u0644\\u0631\\u0648\\u0627\\u0628\\u0637 \\u"
  }
 ]
