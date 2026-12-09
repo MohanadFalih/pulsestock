@@ -761,6 +761,12 @@ def balance(a, log, cents, today):
     total = active_daily_total(cents)
     done = {"total_before": round(total, 2), "cuts": [], "raises": [], "lp": []}
 
+    def recent(x, days=3):
+        # one charter change per ad set every 3 days, so Meta's learning is not reset nightly
+        cut = (dt.date.fromisoformat(today) - dt.timedelta(days=days - 1)).isoformat()
+        return any(e.get("target") == x["id"] and e.get("rule") == "charter" and e.get("result") == "done"
+                   and (e.get("day") or "") >= cut for e in log)
+
     def setb(x, new, why):
         nonlocal total
         new = round(max(new, 1.0), 2)
@@ -789,6 +795,8 @@ def balance(a, log, cents, today):
         for x in own(code):
             if total + reserve <= CEILING_USD:
                 break
+            if recent(x):
+                continue
             done["cuts"].append({"model": code, "set": x.get("name"),
                                  "to": setb(x, usd[x["id"]] * 0.8, f"charter: make room inside {CEILING_USD:.0f}$ — {code} is among the weakest (cost/pc vs break-even)")})
     # C. Fill to the floor with the strongest SCALE sets (+20% at most, once a day).
@@ -799,7 +807,7 @@ def balance(a, log, cents, today):
             for x in own(code):
                 if total >= floor or not (x.get("name") or "").upper().startswith("SCALE"):
                     continue
-                if raised_today(log, x["id"], today):
+                if raised_today(log, x["id"], today) or recent(x):
                     continue
                 room = min(usd[x["id"]] * MAX_RAISE, CEILING_USD - total)
                 if room < 0.5:

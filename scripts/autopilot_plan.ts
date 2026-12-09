@@ -129,9 +129,13 @@ for (const [code, rows] of Object.entries(camp)) {
 // cost per piece over 7 days ÷ break-even: the weakest give room, the strongest fill the floor.
 const MODEL_RE = /^([A-Za-z]{1,4})-(\d{3,6})/;
 const pcs7 = new Map<string, number>();
-const from7 = new Date(Date.parse(`${today}T12:00:00Z`) - 6 * 86_400_000).toISOString().slice(0, 10);
+// Only complete days (3+ days old): ~43% of ad orders book 1–2 days late, so the last days
+// under-count and would cut models that are merely unlucky (independent review 9 Dec).
+const dayN = (n: number) => new Date(Date.parse(`${today}T12:00:00Z`) - n * 86_400_000).toISOString().slice(0, 10);
+const from7 = dayN(9);
+const to7 = dayN(3);
 for (const o of live.ordersDetail as { d: string; st: string; lines: { sku: string; qty: number; route?: string; discPct?: number }[] }[]) {
-  if (o.st === "cancel" || o.d < from7 || o.d > today) continue;
+  if (o.st === "cancel" || o.d < from7 || o.d > to7) continue;
   for (const l of o.lines) {
     if (l.route !== "turkey" || (l.discPct ?? 0) >= 100 || !(l.qty > 0)) continue;
     const m = MODEL_RE.exec((l.sku ?? "").trim());
@@ -141,11 +145,11 @@ for (const o of live.ordersDetail as { d: string; st: string; lines: { sku: stri
 const sdAll: Record<string, Record<string, number>> = profit?.meta?.skuDaily ?? {};
 const spend7 = (m: string) => {
   let s = 0;
-  for (let i = 0; i < 7; i++) s += sdAll[new Date(Date.parse(`${today}T12:00:00Z`) - i * 86_400_000).toISOString().slice(0, 10)]?.[m] ?? 0;
+  for (let i = 3; i <= 9; i++) s += sdAll[dayN(i)]?.[m] ?? 0;
   return s;
 };
 const ranked = Object.keys(camp)
-  .filter((m) => onScale(m) && t.breakEven[m])
+  .filter((m) => onScale(m) && t.breakEven[m] && spend7(m) >= 20) // enough spend to judge
   .map((m) => ({ m, ratio: (pcs7.get(m) ? spend7(m) / pcs7.get(m)! : Infinity) / t.breakEven[m] }))
   .sort((a, b) => b.ratio - a.ratio);
 const weak = ranked.map((r) => r.m);
