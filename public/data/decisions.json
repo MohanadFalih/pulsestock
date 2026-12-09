@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T13:11:23.045Z",
+ "generatedAt": "2026-12-09T13:41:10.221Z",
  "today": "2026-12-09",
  "summary": {
   "byKind": {
@@ -7,6 +7,12 @@
     "right": 0,
     "wrong": 0,
     "pending": 9,
+    "info": 0
+   },
+   "raise": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 1,
     "info": 0
    },
    "star": {
@@ -21,16 +27,10 @@
     "pending": 1,
     "info": 0
    },
-   "extend": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 1,
-    "info": 0
-   },
    "off": {
     "right": 0,
     "wrong": 0,
-    "pending": 8,
+    "pending": 9,
     "info": 0
    },
    "guard": {
@@ -47,6 +47,10 @@
    }
   },
   "trialsBySupplier": {
+   "T": {
+    "won": 1,
+    "lost": 3
+   },
    "H": {
     "won": 0,
     "lost": 2
@@ -58,10 +62,6 @@
    "L": {
     "won": 0,
     "lost": 3
-   },
-   "T": {
-    "won": 1,
-    "lost": 2
    }
   }
  },
@@ -75,6 +75,19 @@
    "why": "1 pc(s) in 7 days with no own ad · supplier 100",
    "breakEven": 16.09,
    "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2026-12-16",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-09:raise:L-1729",
+   "day": "2026-12-09",
+   "model": "L-1729",
+   "kind": "raise",
+   "rule": "6",
+   "why": "3 days $7.9/pc < half break-even $9.7 with 4 pcs → +20% on the SCALE set",
+   "breakEven": 19.32,
+   "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $19.3",
    "dueOn": "2026-12-16",
    "executed": false,
    "grade": "pending"
@@ -137,7 +150,7 @@
    "model": "T-8059",
    "kind": "cut",
    "rule": "4",
-   "why": "$35.0 spent since the last booking (2026-12-08) > 1.5 × break-even $27.2 → switch the spending ad off",
+   "why": "$35.8 spent since the last booking (2026-12-08) > 1.5 × break-even $27.2 → switch the spending ad off",
    "breakEven": 18.1,
    "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
    "dueOn": "2026-12-12",
@@ -145,16 +158,16 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-09:extend:T-8073",
+   "id": "2026-12-09:off:T-8073",
    "day": "2026-12-09",
    "model": "T-8073",
-   "kind": "extend",
+   "kind": "off",
    "rule": "1",
-   "why": "day 3: 3 pcs at $4.2/pc < half break-even $8.9 → 3 more days at 6$",
+   "why": "day 3: 2 pcs at $6.3/pc → switch off and replace tonight",
    "breakEven": 17.88,
-   "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $17.9",
-   "dueOn": "2026-12-12",
-   "executed": null,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2026-12-16",
+   "executed": true,
    "grade": "pending"
   },
   {
