@@ -45432,5 +45432,87 @@
   "day": "2026-12-09",
   "result": "error",
   "reason": "{\"adset\": \"120253847722930723\", \"ads\": [], \"error_after_copy\": \"creative 1: Invalid parameter | 1772101 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0627\\u0644\\u0645\\u0646\\u0634\\u0648\\u0631 \\u0639\\u0644\\u0649 \\u0648\\u0633\\u0627\\u0626\\u0637 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0645\\u0646\\u0634\\u0648\\u0631\\u0643 \\u0639\\u0644\\u0649 \\u0635\\u0648\\u0631\\u0629 \\u0623\\u0648 \\u0641\\u064a\\u062f\\u064a\\u0648. \\u062a\\u062f\\u0639\\u0645 \\u0625\\u0639\\u0644\\u0627\\u0646\\u0627\\u062a Instagram \\u0641\\u0642\\u0637 \\u0645\\u0646\\u0634\\u0648\\u0631\\u0627\\u062a \\u0627\\u0644\\u0631\\u0648\\u0627\\u0628\\u0637 \\u"
+ },
+ {
+  "id": "ap-2026-12-09-16h-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 219 · new video 2026-12-08",
+  "at": "2026-12-09T21:10+03:00",
+  "day": "2026-12-09",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 L-9803' already exists"
+ },
+ {
+  "id": "ap-2026-12-09-16h-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 1 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 273 · new video 2026-12-07",
+  "at": "2026-12-09T21:10+03:00",
+  "day": "2026-12-09",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 L-1800' already exists"
+ },
+ {
+  "id": "ap-2026-12-09-scale-T-8039",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8039 8 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-09T21:10+03:00",
+  "day": "2026-12-09",
+  "result": "rejected",
+  "reason": "ad set 'SCALE T-8039' already exists"
+ },
+ {
+  "id": "ap-2026-12-09-scale2-T-8039",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8039 8 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-09T21:10+03:00",
+  "day": "2026-12-09",
+  "adset": "120253850076460723",
+  "ads": [
+   {
+    "ad": "120253850077020723",
+    "post": "115435042437123_1644576961038757"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 2 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 271 · new video 2026-12-07",
+  "at": "2026-12-09T21:10+03:00",
+  "day": "2026-12-09",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 L-1800' already exists"
+ },
+ {
+  "id": "ap-2026-12-09-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 218 · new video 2026-12-09",
+  "at": "2026-12-09T21:10+03:00",
+  "day": "2026-12-09",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 L-9803' already exists"
+ },
+ {
+  "id": "ap-2026-12-09-raise-L-1729",
+  "op": "raise_model",
+  "target": "",
+  "why": "autopilot rule 6: L-1729 3 days $8.5/pc < half break-even $9.7 with 4 pcs → +20% on the SCALE set",
+  "at": "2026-12-09T21:10+03:00",
+  "day": "2026-12-09",
+  "set": "SCALE R L-1729",
+  "name": "SCALE R L-1729",
+  "old_usd": 12.0,
+  "new_usd": 14.4,
+  "raise": true,
+  "result": "done"
  }
 ]
