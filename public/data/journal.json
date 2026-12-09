@@ -1,51 +1,58 @@
 {
- "generatedAt": "2026-12-09T16:40:16.968Z",
+ "generatedAt": "2026-12-09T17:11:27.033Z",
  "today": "2026-12-09",
  "since": "2026-11-26",
  "lesson": [
-  "Tue 2026-12-08: 29 orders (-13 vs day before, +1 vs last Tue), operating -107k IQD, spend $559.6, chat→order 3.2% (still growing: ~43% of a day's ad orders book in the next 2 days).",
+  "Tue 2026-12-08: 29 orders (-13 vs day before, +1 vs last Tue), operating -107k IQD, spend $559.7, chat→order 3.2% (still growing: ~43% of a day's ad orders book in the next 2 days).",
   "Why: the chat→order rate moved most (chats +3.5 orders, rate -7 orders vs the 7-day base). Carried by H-1978 (+2.9, trial), L-1729 (+2, trial), M-5718 (+1.9, none). Dropped: T-8044 (-2.1, scale), L-1240 (-2.1, none), T-8059 (-1.6, scale).",
   "Events: Autopilot live (first day): 5 trials opened by the tool in the afternoon · Night run stopped at Meta's call limit after 9 of 15 actions (rest done 03:00)",
-  "Today: 3 model(s) leave the ads tonight, 3 trial(s) ready to open, 2 need a new video first (L-9803, L-1800)."
+  "Today: 3 model(s) leave the ads tonight, 3 trial(s) ready to open, 2 need a new video first (L-1800, L-9803)."
  ],
  "pages": [
   {
    "day": "2026-12-09",
    "weekday": "Wed",
    "complete": false,
-   "orders": 31,
-   "pieces": 34,
-   "spend": 355.7,
-   "chats": 528,
-   "rate": 5.9,
+   "orders": 33,
+   "pieces": 37,
+   "spend": 368.2,
+   "chats": 548,
+   "rate": 6,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
    "modelsUnderAd": 21,
-   "modelsSelling": 18,
-   "fromChats": -11.4,
-   "fromRate": 9.7,
+   "modelsSelling": 21,
+   "fromChats": -10.6,
+   "fromRate": 10.9,
    "carriers": [
     {
      "model": "L-2507",
      "group": "trial",
      "pieces": 14,
      "delta": 11.6,
-     "spend": 18.4
+     "spend": 19.2
     },
     {
      "model": "T-8029",
      "group": "trial",
      "pieces": 3,
      "delta": 2.9,
-     "spend": 4.8
+     "spend": 4.9
     },
     {
      "model": "L-1729",
      "group": "trial",
      "pieces": 2,
      "delta": 1.7,
-     "spend": 9.5
+     "spend": 9.8
+    },
+    {
+     "model": "M-3008",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
     },
     {
      "model": "M-267",
@@ -60,13 +67,6 @@
      "pieces": 1,
      "delta": 1,
      "spend": 0
-    },
-    {
-     "model": "T-8014",
-     "group": "none",
-     "pieces": 1,
-     "delta": 1,
-     "spend": 0.5
     }
    ],
    "droppers": [
@@ -75,28 +75,28 @@
      "group": "scale",
      "pieces": 0,
      "delta": -3.9,
-     "spend": 41.8
+     "spend": 42.9
     },
     {
      "model": "H-1976",
      "group": "scale",
      "pieces": 0,
      "delta": -1.9,
-     "spend": 8.2
+     "spend": 8.4
     },
     {
      "model": "L-3317",
      "group": "scale",
      "pieces": 1,
      "delta": -1.7,
-     "spend": 23.7
+     "spend": 24.3
     },
     {
      "model": "H-1985",
      "group": "scale",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 10.7
+     "spend": 11.2
     },
     {
      "model": "T-8044",
@@ -226,7 +226,7 @@
    "events": [
     "TEST T-8073 switched off a day early by a late run (06:32), back on at 10:20"
    ],
-   "writtenAt": "2026-12-09T16:40:16.968Z"
+   "writtenAt": "2026-12-09T17:11:27.033Z"
   },
   {
    "day": "2026-12-08",
@@ -234,12 +234,12 @@
    "complete": true,
    "orders": 29,
    "pieces": 34,
-   "spend": 559.6,
+   "spend": 559.7,
    "chats": 894,
    "rate": 3.2,
-   "beforeFixed": 192126,
-   "operating": -107457,
-   "operatingAvg7": 236249,
+   "beforeFixed": 192095,
+   "operating": -107488,
+   "operatingAvg7": 236245,
    "modelsUnderAd": 31,
    "modelsSelling": 24,
    "fromChats": 3.5,
@@ -446,7 +446,7 @@
     "Autopilot live (first day): 5 trials opened by the tool in the afternoon",
     "Night run stopped at Meta's call limit after 9 of 15 actions (rest done 03:00)"
    ],
-   "writtenAt": "2026-12-09T16:40:16.968Z"
+   "writtenAt": "2026-12-09T17:11:27.033Z"
   },
   {
    "day": "2026-12-07",
