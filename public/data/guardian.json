@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-09T07:56:38.214Z",
+ "generatedAt": "2026-12-09T08:11:15.118Z",
  "today": "2026-12-09",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 231241,
+  "operatingPerDay": 230280,
   "operatingPerDayLastMonthSameDays": 251838
  },
  "tonight": {
@@ -17,6 +17,17 @@
  },
  "open": [
   {
+   "id": "trust:odooErr",
+   "severity": "red",
+   "title": "Data: Odoo accounting sync — failing",
+   "detail": "HTTP Error 503: SERVICE UNAVAILABLE",
+   "fix": "Do not act on the affected numbers until fixed. Check the sync in GitHub Actions or the cost in Odoo.",
+   "owner": "Dashboard chat / owner",
+   "status": "open",
+   "firstSeen": "2026-12-09T08:11:15.118Z",
+   "lastSeen": "2026-12-09T08:11:15.118Z"
+  },
+  {
    "id": "wave:2026-12-09",
    "severity": "red",
    "title": "Wave: 3 leave the ads tonight, 2 ready to replace (31 → 30 tomorrow)",
@@ -25,7 +36,7 @@
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-09T00:10:36.973Z",
-   "lastSeen": "2026-12-09T07:56:38.214Z"
+   "lastSeen": "2026-12-09T08:11:15.118Z"
   },
   {
    "id": "grow:2026-12-09",
@@ -36,7 +47,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-09T00:10:36.973Z",
-   "lastSeen": "2026-12-09T07:56:38.214Z"
+   "lastSeen": "2026-12-09T08:11:15.118Z"
   },
   {
    "id": "refused:2026-12-09",
@@ -47,7 +58,7 @@
    "owner": "Posting (staff)",
    "status": "open",
    "firstSeen": "2026-12-09T00:40:25.919Z",
-   "lastSeen": "2026-12-09T07:56:38.214Z"
+   "lastSeen": "2026-12-09T08:11:15.118Z"
   },
   {
    "id": "driver:wave:models",
@@ -58,7 +69,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-09T07:56:38.214Z"
+   "lastSeen": "2026-12-09T08:11:15.118Z"
   },
   {
    "id": "driver:margin:ret",
@@ -69,7 +80,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-09T07:56:38.214Z"
+   "lastSeen": "2026-12-09T08:11:15.118Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -80,7 +91,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-09T07:56:38.214Z"
+   "lastSeen": "2026-12-09T08:11:15.118Z"
   }
  ],
  "closed": [
