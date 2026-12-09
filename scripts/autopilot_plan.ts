@@ -125,7 +125,47 @@ for (const [code, rows] of Object.entries(camp)) {
 
 // Order: switch-offs first (frees budget under the ceiling), then new sets, then raises.
 // Day runs only open trials; every verdict waits for the full day (night run).
-const plan = MODE === "enter" ? creates.filter((a) => a.id.includes("-test-")) : [...pauses, ...creates, ...raises];
+// Experiment charter (owner 9 Dec): total budget 390–400$. Rank the models on their own sets by
+// cost per piece over 7 days ÷ break-even: the weakest give room, the strongest fill the floor.
+const MODEL_RE = /^([A-Za-z]{1,4})-(\d{3,6})/;
+const pcs7 = new Map<string, number>();
+const from7 = new Date(Date.parse(`${today}T12:00:00Z`) - 6 * 86_400_000).toISOString().slice(0, 10);
+for (const o of live.ordersDetail as { d: string; st: string; lines: { sku: string; qty: number; route?: string; discPct?: number }[] }[]) {
+  if (o.st === "cancel" || o.d < from7 || o.d > today) continue;
+  for (const l of o.lines) {
+    if (l.route !== "turkey" || (l.discPct ?? 0) >= 100 || !(l.qty > 0)) continue;
+    const m = MODEL_RE.exec((l.sku ?? "").trim());
+    if (m) pcs7.set(`${m[1].toUpperCase()}-${m[2]}`, (pcs7.get(`${m[1].toUpperCase()}-${m[2]}`) ?? 0) + l.qty);
+  }
+}
+const sdAll: Record<string, Record<string, number>> = profit?.meta?.skuDaily ?? {};
+const spend7 = (m: string) => {
+  let s = 0;
+  for (let i = 0; i < 7; i++) s += sdAll[new Date(Date.parse(`${today}T12:00:00Z`) - i * 86_400_000).toISOString().slice(0, 10)]?.[m] ?? 0;
+  return s;
+};
+const ranked = Object.keys(camp)
+  .filter((m) => onScale(m) && t.breakEven[m])
+  .map((m) => ({ m, ratio: (pcs7.get(m) ? spend7(m) / pcs7.get(m)! : Infinity) / t.breakEven[m] }))
+  .sort((a, b) => b.ratio - a.ratio);
+const weak = ranked.map((r) => r.m);
+const strong = ranked.filter((r) => r.ratio < 1).map((r) => r.m).reverse();
+const budgetOf = (a: Q) => Number((a as { budget?: number }).budget ?? 6);
+const room = (list: Q[], fill: boolean, tag: string): Q => ({
+  id: `ap-${today}-${MODE === "enter" ? slot : ""}${tag}`,
+  op: "balance",
+  rule: "charter",
+  reserve_usd: list.reduce((s, a) => s + budgetOf(a), 0),
+  fill,
+  weak,
+  strong,
+  why: `charter: total 390–400$ — ${fill ? "fill to the floor with the strongest" : "make room for tonight's new sets from the weakest"}`,
+});
+const dayCreates = creates.filter((a) => a.id.includes("-test-"));
+const plan =
+  MODE === "enter"
+    ? dayCreates.length ? [room(dayCreates, false, "room"), ...dayCreates] : []
+    : [...pauses, room(creates, false, "room"), ...creates, ...raises, room([], true, "fill")];
 const prev: { actions?: Q[] } = existsSync(OUT) ? read(OUT) : {};
 // Keep earlier runs (their ids are in the log); replace only this run's own slot.
 const mine = (a: Q) => (MODE === "enter" ? a.id.startsWith(`ap-${today}-${slot}`) : a.id.startsWith(`ap-${today}-`) && !/-\d\dh-/.test(a.id));
