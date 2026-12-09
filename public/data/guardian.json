@@ -1,21 +1,78 @@
 {
- "generatedAt": "2026-12-08T23:42:26.377Z",
- "today": "2026-12-08",
+ "generatedAt": "2026-12-09T00:10:36.973Z",
+ "today": "2026-12-09",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 273226,
-  "operatingPerDayLastMonthSameDays": 244167
+  "operatingPerDay": 230747,
+  "operatingPerDayLastMonthSameDays": 251838
  },
  "tonight": {
-  "underAd": 32,
-  "leaving": 11,
+  "underAd": 31,
+  "leaving": 3,
   "ready": 2,
   "needVideo": 7,
-  "tomorrowIfReplaced": 23,
+  "tomorrowIfReplaced": 30,
   "offDone": 0,
   "enterDone": 0
  },
  "open": [
+  {
+   "id": "wave:2026-12-09",
+   "severity": "red",
+   "title": "Wave: 3 leave the ads tonight, 2 ready to replace (31 → 30 tomorrow)",
+   "detail": "Switch off (0/3 done): H-1974, T-8044, T-8073. Enter a trial (0/2 done): T-8057, L-3854. Need a new video first: H-1986, K-6729, T-8053, T-8023, T-8045, L-9803, L-1800.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
+   "status": "open",
+   "firstSeen": "2026-12-09T00:10:36.973Z",
+   "lastSeen": "2026-12-09T00:10:36.973Z"
+  },
+  {
+   "id": "grow:2026-12-09",
+   "severity": "amber",
+   "title": "Grow the winners: 1 model(s) earned more budget today",
+   "detail": "L-2507 (star, rule 1)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-09T00:10:36.973Z",
+   "lastSeen": "2026-12-09T00:10:36.973Z"
+  },
+  {
+   "id": "driver:wave:models",
+   "severity": "amber",
+   "title": "Wave: Models selling a day = 23.8 (target ≥ 30)",
+   "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
+   "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-09T00:10:36.973Z"
+  },
+  {
+   "id": "driver:margin:ret",
+   "severity": "amber",
+   "title": "Unit margin: Worst supplier return rate = M 25.8% (limit 25%)",
+   "detail": "Settled Turkey pieces sent back, by supplier. Over 25% = every sale freezes cash in the warehouse. · M 25.8% · T 20.1% · H 19.9% · K 19.6% · L 15.8%",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Owner",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-09T00:10:36.973Z"
+  },
+  {
+   "id": "driver:ads:cpp",
+   "severity": "amber",
+   "title": "Ads: Ad cost per Turkey piece = $9.5 ($7.3)",
+   "detail": "Under half the break-even = raise (rule 6); above the break-even = losing.",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-09T00:10:36.973Z"
+  }
+ ],
+ "closed": [
   {
    "id": "wave:2026-12-08",
    "severity": "red",
@@ -23,9 +80,11 @@
    "detail": "Switch off (0/11 done): H-1916, H-1974, H-1981, K-6669, L-0666, L-2020, L-8888, T-8043, T-8044, T-8046, T-8056. Enter a trial (0/2 done): L-3854, T-8055. Need a new video first: H-1986, T-8053, K-6729, T-8023, L-9803, T-8045, L-1800.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-08T23:42:26.377Z"
+   "lastSeen": "2026-12-08T23:42:26.377Z",
+   "closedAt": "2026-12-09T00:10:36.973Z",
+   "closedWhy": "day ended — NOT fully executed (0/11 off, 0/2 trials)"
   },
   {
    "id": "grow:2026-12-08",
@@ -34,9 +93,11 @@
    "detail": "L-2507 (star, rule 1), T-8039 (graduate, rule 1)",
    "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
    "owner": "Ads chat",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-08T23:42:26.377Z"
+   "lastSeen": "2026-12-08T23:42:26.377Z",
+   "closedAt": "2026-12-09T00:10:36.973Z",
+   "closedWhy": "condition no longer true"
   },
   {
    "id": "refused:2026-12-08",
@@ -45,43 +106,11 @@
    "detail": "L-3854: no post on the page — needs a video · T-8055: tried before (old TEST set) — needs a new video",
    "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
    "owner": "Posting (staff)",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-08T14:40:26.070Z",
-   "lastSeen": "2026-12-08T23:42:26.377Z"
-  },
-  {
-   "id": "driver:wave:models",
-   "severity": "amber",
-   "title": "Wave: Models selling a day = 23.9 (target ≥ 30)",
-   "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
-   "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-08T23:42:26.377Z"
-  },
-  {
-   "id": "driver:margin:ret",
-   "severity": "amber",
-   "title": "Unit margin: Worst supplier return rate = M 26.4% (limit 25%)",
-   "detail": "Settled Turkey pieces sent back, by supplier. Over 25% = every sale freezes cash in the warehouse. · M 26.4% · H 20.0% · T 19.8% · K 19.7% · L 16.3%",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Owner",
-   "status": "open",
-   "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-08T23:42:26.377Z"
-  },
-  {
-   "id": "driver:ads:cpp",
-   "severity": "amber",
-   "title": "Ads: Ad cost per Turkey piece = $9.0 ($7.3)",
-   "detail": "Under half the break-even = raise (rule 6); above the break-even = losing.",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-08T23:42:26.377Z"
+   "lastSeen": "2026-12-08T23:42:26.377Z",
+   "closedAt": "2026-12-09T00:10:36.973Z",
+   "closedWhy": "condition no longer true"
   }
- ],
- "closed": []
+ ]
 }
