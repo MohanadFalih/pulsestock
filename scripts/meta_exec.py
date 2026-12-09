@@ -910,9 +910,11 @@ def run_action(a, log, cents, today):
 def main():
     queue = load(QUEUE, {"actions": []})
     log = load(LOG, [])
-    # an action that failed with a transient error (call limit, timeout) is tried again next run;
-    # done and rejected actions never repeat
-    done_ids = {e.get("id") for e in log if e.get("result") != "error"}
+    # an action that failed with a transient error (call limit, timeout) TODAY is tried again
+    # next run; done, rejected and older errored actions never repeat (9 Dec: retrying every
+    # old error re-ran weeks-old creates until the run was cancelled)
+    today0 = dt.datetime.now(BAGHDAD).date().isoformat()
+    done_ids = {e.get("id") for e in log if e.get("result") != "error" or e.get("day") != today0}
     todo = [a for a in queue.get("actions", []) if a.get("id") not in done_ids]
     if not todo:
         print("nothing to do")
@@ -941,7 +943,7 @@ def main():
         except Exception as x:
             e.update(result="error", reason=str(x)[:600])
         log.append(e)
-        print(json.dumps(e, ensure_ascii=False))
+        print(json.dumps(e, ensure_ascii=False), flush=True)
         if e["result"] == "error" and ("limit" in e["reason"].lower() or "#613" in e["reason"] or "#17" in e["reason"]):
             print("rate limited — stopping this run; remaining actions stay queued")
             break
