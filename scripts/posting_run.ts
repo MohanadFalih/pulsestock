@@ -29,7 +29,6 @@ const profit = read("public/data/profit.json");
 const resale = opt("public/data/resale.json");
 const posted: { models: Record<string, { last: string; lastVideo: string | null }> } | null = opt("public/data/posted.json");
 const log: { day: string; model: string; kind: string; video: string }[] = opt("ops/posting_log.json") ?? [];
-const tg: { posting_chat_id?: number } | null = opt("ops/telegram.json");
 
 const now = new Date();
 const today = new Date(now.getTime() + 3 * 3_600_000).toISOString().slice(0, 10);
@@ -235,54 +234,23 @@ interface Story {
   code: string;
   price: number;
   full: number;
+  tmpl: number | null;
+  colourId: number | null;
 }
 const storyLog = log.filter((x) => x.kind === "story" && ageOf(x.day) <= 7).map((x) => x.model);
-const stories: Story[] = ((resale?.items ?? []) as { code: string; state: string; price: number; full: number; qty: number; offSeason?: boolean; stageStart?: string }[])
+const stories: Story[] = ((resale?.items ?? []) as { code: string; state: string; price: number; full: number; qty: number; offSeason?: boolean; stageStart?: string; tmpl?: number; colourId?: number }[])
   .filter((x) => x.state === "active" && !x.offSeason && x.qty > 0 && x.price > 0 && x.full > x.price && !storyLog.includes(x.code))
   .sort((a, b) => (b.stageStart ?? "").localeCompare(a.stageStart ?? "") || b.full - b.price - (a.full - a.price))
   .filter((x, i, arr) => arr.findIndex((y) => y.code.split("/")[0] === x.code.split("/")[0]) === i) // one colour per model a day
   .slice(0, 10)
-  .map((x) => ({ code: x.code, price: x.price, full: x.full }));
+  .map((x) => ({ code: x.code, price: x.price, full: x.full, tmpl: x.tmpl ?? null, colourId: x.colourId ?? null }));
 
 // ─── Output ──────────────────────────────────────────────────────────────────
-const k = (n: number) => `${Math.round(n / 1000)} ألف`;
-const lines = [
-  `📋 نشر اليوم ${today} — ${list.length} فيديو`,
-  "",
-  ...list.map((it, i) => `${i + 1}. ${it.model} — ${it.video} · ${it.kind}${it.ad !== "لا" ? ` · إعلان ${it.ad}` : ""}\n   ${it.why}`),
-  "",
-  "⚠️ فيديوهات الإعلان: بدون موسيقى من مكتبة إنستغرام، والكود بأول الكابشن (الكود : T-8039).",
-  "فاصل ساعة بين المنشورات، والفيديو الثاني لنفس الموديل بعد 6 ساعات.",
-  ...(followUp.length ? ["", "❓ متابعة:", ...followUp] : []),
-];
-const storyLines = stories.length
-  ? [`📸 ستوري التصفية اليوم — ${stories.length} قطع`, "", ...stories.map((s, i) => `${i + 1}. ${s.code} — ${k(s.price)} بدل ${k(s.full)}`)]
-  : [];
-const out = { generatedAt: now.toISOString(), today, postedIndex: !!posted, items: list, stories, text: lines.join("\n"), storyText: storyLines.join("\n") };
+const dm = (d: string) => `${Number(d.slice(8, 10))}/${Number(d.slice(5, 7))}`;
+// Staff message (owner 9 Dec): codes and the video colour only — the reasons stay in posting.json.
+const lines = [`📋 نشر اليوم ${dm(today)}`, "", ...list.map((it) => `${it.model} — ${it.video}`), "", "الكود بأول الكابشن"];
+const out = { generatedAt: now.toISOString(), today, postedIndex: !!posted, items: list, followUp, stories, text: lines.join("\n") };
 writeFileSync("public/data/posting.json", JSON.stringify(out, null, 1) + "\n");
 console.log(out.text);
-console.log(out.storyText);
+for (const f of followUp) console.log("follow-up: " + f);
 
-async function send(text: string) {
-  const token = process.env.TELEGRAM_BOT_TOKEN;
-  if (!token || !tg?.posting_chat_id || !text) return;
-  const r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ chat_id: tg.posting_chat_id, text }),
-  });
-  const j = (await r.json()) as { ok: boolean; description?: string };
-  if (!j.ok) throw new Error(`telegram: ${j.description}`);
-}
-if (process.env.POSTING_SEND === "1") {
-  if (log.some((x) => x.day === today && x.kind !== "story")) {
-    console.log("already sent today — not sending again");
-  } else {
-    await send(out.text);
-    await send(out.storyText);
-    for (const it of list) log.push({ day: today, model: it.model, kind: it.kind, video: it.video });
-    for (const s of stories) log.push({ day: today, model: s.code, kind: "story", video: "" });
-    writeFileSync("ops/posting_log.json", JSON.stringify(log.filter((x) => ageOf(x.day) <= 90), null, 1) + "\n");
-    console.log("sent to Telegram");
-  }
-}

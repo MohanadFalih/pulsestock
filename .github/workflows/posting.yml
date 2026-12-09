@@ -32,11 +32,16 @@ jobs:
           META_WRITE_TOKEN: ${{ secrets.META_WRITE_TOKEN }}
           META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
         run: python3 scripts/posts_index.py
-      - name: Build and send the list
+      - name: Build the list
+        run: node --experimental-strip-types --no-warnings scripts/posting_run.ts
+      - name: Send to the posting group (codes + clearance photos)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          POSTING_SEND: "1"
-        run: node --experimental-strip-types --no-warnings scripts/posting_run.ts
+          ODOO_URL: ${{ secrets.ODOO_URL }}
+          ODOO_DB: ${{ secrets.ODOO_DB }}
+          ODOO_USER: ${{ secrets.ODOO_USER }}
+          ODOO_API_KEY: ${{ secrets.ODOO_API_KEY }}
+        run: python3 scripts/posting_send.py
       - name: Commit
         if: always()
         run: |
