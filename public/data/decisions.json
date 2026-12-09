@@ -1,18 +1,24 @@
 {
- "generatedAt": "2026-12-09T10:40:27.512Z",
+ "generatedAt": "2026-12-09T11:10:41.466Z",
  "today": "2026-12-09",
  "summary": {
   "byKind": {
+   "enter": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 9,
+    "info": 0
+   },
    "star": {
     "right": 0,
     "wrong": 0,
     "pending": 1,
     "info": 0
    },
-   "enter": {
+   "cut": {
     "right": 0,
     "wrong": 0,
-    "pending": 8,
+    "pending": 1,
     "info": 0
    },
    "off": {
@@ -55,12 +61,25 @@
  },
  "decisions": [
   {
+   "id": "2026-12-09:enter:K-66501",
+   "day": "2026-12-09",
+   "model": "K-66501",
+   "kind": "enter",
+   "rule": "1",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 100",
+   "breakEven": 16.09,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2026-12-16",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
    "id": "2026-12-09:star:L-2507",
    "day": "2026-12-09",
    "model": "L-2507",
    "kind": "star",
    "rule": "1",
-   "why": "24 pcs in 4 day(s) since its ads started (≥ 8): keep SCALE 12$ + second SCALE 12$ with another video",
+   "why": "26 pcs in 4 day(s) since its ads started (≥ 8): keep SCALE 12$ + second SCALE 12$ with another video",
    "breakEven": 10.04,
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $10.0",
    "dueOn": "2026-12-16",
@@ -107,12 +126,25 @@
    "grade": "pending"
   },
   {
+   "id": "2026-12-09:cut:T-8059",
+   "day": "2026-12-09",
+   "model": "T-8059",
+   "kind": "cut",
+   "rule": "4",
+   "why": "$28.3 spent since the last booking (2026-12-08) > 1.5 × break-even $27.2 → switch the spending ad off",
+   "breakEven": 18.1,
+   "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
+   "dueOn": "2026-12-12",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
    "id": "2026-12-09:off:T-8073",
    "day": "2026-12-09",
    "model": "T-8073",
    "kind": "off",
    "rule": "1",
-   "why": "day 3: 2 pcs at $5.6/pc → switch off and replace tonight",
+   "why": "day 3: 2 pcs at $5.8/pc → switch off and replace tonight",
    "breakEven": 17.88,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-16",
