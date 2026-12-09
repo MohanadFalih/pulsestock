@@ -45254,5 +45254,63 @@
   "note": "no active test ad set for L-2507",
   "paused": [],
   "result": "done"
+ },
+ {
+  "id": "2026-12-09-revive-T-8073",
+  "op": "activate",
+  "target": "120253801829190723",
+  "why": "rule 1: TEST T-8073 was switched off one day early (06:32 late night run judged day 3 on day 2; 2 pcs at $4.5/pc). Back on until its real day-3 verdict tonight.",
+  "at": "2026-12-09T10:20+03:00",
+  "day": "2026-12-09",
+  "name": "TEST T-8073",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-09-off-T-8046",
+  "op": "pause_model",
+  "target": "",
+  "why": "rule 1: T-8046 day-3 verdict last night was off; the run stopped at Meta's call limit before it. Carried over.",
+  "at": "2026-12-09T10:20+03:00",
+  "day": "2026-12-09",
+  "paused": [
+   "TEST T-8046"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "2026-12-09-check-new-adsets",
+  "op": "raw",
+  "target": "act_2373500359518271/adsets",
+  "why": "read-only: anything created during the cancelled 9 Dec run",
+  "at": "2026-12-09T10:20+03:00",
+  "day": "2026-12-09",
+  "raw": {
+   "data": []
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-09-check-new-ads",
+  "op": "raw",
+  "target": "act_2373500359518271/ads",
+  "why": "read-only: anything created during the cancelled 9 Dec run",
+  "at": "2026-12-09T10:20+03:00",
+  "day": "2026-12-09",
+  "raw": {
+   "data": []
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-09-check-new-campaigns",
+  "op": "raw",
+  "target": "act_2373500359518271/campaigns",
+  "why": "read-only: anything created during the cancelled 9 Dec run",
+  "at": "2026-12-09T10:20+03:00",
+  "day": "2026-12-09",
+  "raw": {
+   "data": []
+  },
+  "result": "done"
  }
 ]
