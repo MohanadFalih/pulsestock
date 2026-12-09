@@ -1,9 +1,69 @@
-# READ-ONLY probe 12-08 c: is PR #244 live (deniz_clearance version + deniz_rot_full field)?
-import os,sys
+# READ-ONLY probe: month plan daily log (2026-12-09, row 12-08)
+import os,sys,json,collections as C
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from odoo_sync import Odoo,load_env,ENV_PATH
 o=Odoo(load_env(ENV_PATH))
-m=o.kw("ir.module.module","search_read",[[["name","=","deniz_clearance"]]],dict(fields=["state","latest_version","installed_version","write_date"]))
-print("MOD",m)
-f=o.kw("ir.model.fields","search_count",[[["model","=","product.template"],["name","=","deniz_rot_full"]]])
-print("FIELD",f)
+def sr(m,dom,f,**k): return o.kw(m,"search_read",[dom],dict(fields=f,**k))
+T=sr("product.template",[["deniz_month_price",">",0]],["catalog_code","name","deniz_month_price","deniz_month_full","deniz_rot_on","deniz_rot_count","list_price"])
+tid={t["id"]:t for t in T}
+code=lambda t:(t["catalog_code"] or t["name"] or "").strip()
+print("MONTH",len(T))
+imps=C.Counter()
+ads=sr("deniz.liquidation.item",[["product_tmpl_id","in",list(tid)],["state","=","live"]],["product_tmpl_id","vis_imps","sale_price","old_price","variant_ids"])
+lines=sr("deniz.clearance.item",[["product_tmpl_id","in",list(tid)],["state","!=","done"]],["product_tmpl_id","vis_imps","state","current_price","base_price","variant_ids","cdn_url","feed_code"])
+for a in ads: imps[a["product_tmpl_id"][0]]+=a["vis_imps"] or 0
+for l in lines: imps[l["product_tmpl_id"][0]]+=l["vis_imps"] or 0
+print("VIS >=500",sum(1 for t in tid if imps[t]>=500),"zero",sum(1 for t in tid if imps[t]==0),"of",len(tid),"total",sum(imps.values()))
+print("ROT on",sum(1 for t in T if t["deniz_rot_on"]),"ever",sum(1 for t in T if t["deniz_rot_count"]))
+print("VISSYNC",sr("ir.config_parameter",[["key","=","deniz_clearance.visibility_synced_at"]],["value"]))
+print("IMPSJ\t"+json.dumps({code(tid[t]):imps[t] for t in tid},ensure_ascii=False))
+# price mismatches
+bad=[]
+for a in ads:
+    t=tid[a["product_tmpl_id"][0]]; want=min(t["deniz_month_price"],t["deniz_month_full"])
+    if int(a["sale_price"])!=want: bad.append(("ad",code(t),a["sale_price"],want))
+for l in lines:
+    t=tid[l["product_tmpl_id"][0]]; want=min(t["deniz_month_price"],t["deniz_month_full"])
+    if l["state"] in ("active","paused","due","floor") and int(l["current_price"])!=want: bad.append(("line",code(t),l["state"],l["current_price"],want))
+print("PRICEBAD",len(bad),bad[:15])
+print("LINESTATES",C.Counter(l["state"] for l in lines))
+# sheet lines available with no free shelf piece
+vids=list({v for l in lines for v in l["variant_ids"]})
+V={v["id"]:v for v in o.kw("product.product","read",[vids],{"fields":["deniz_shelf_qty","free_qty","qty_available"]})} if vids else {}
+nofree=[]
+for l in lines:
+    if l["state"]!="active" or not l["cdn_url"]: continue
+    fq=sum(max(0,(V[v].get("free_qty") or 0)) for v in l["variant_ids"] if v in V)
+    sh=sum(max(0,(V[v].get("deniz_shelf_qty") or 0)) for v in l["variant_ids"] if v in V)
+    if fq<=0 or sh<=0: nofree.append((l["feed_code"],fq,sh))
+print("NOFREE",len(nofree),nofree[:20])
+noimg=[l["feed_code"] for l in lines if l["state"]=="active" and not l["cdn_url"]]
+print("NOIMG",len(noimg),noimg[:20])
+lp=[(code(t),t["list_price"],t["deniz_month_full"]) for t in T if t["deniz_month_full"] and int(t["list_price"])!=int(t["deniz_month_full"])]
+print("LISTNEQFULL",len(lp),lp[:15])
+odd=[(code(t),t["deniz_month_price"],t["deniz_month_full"]) for t in T if t["deniz_month_price"]<25000 or (t["deniz_month_full"] and t["deniz_month_price"]>t["deniz_month_full"])]
+print("ODDPRICE",len(odd),odd[:15])
+oldimg=[(l["feed_code"],l["current_price"]) for l in lines if l["state"]=="active" and l["cdn_url"] and f"-{int(l['current_price'])}.jpg" not in l["cdn_url"]]
+# cancels / returns for 12-07 Baghdad (UTC 12-06 21:00 .. 12-07 21:00)
+so=sr("sale.order",[["state","=","cancel"],["date_order",">=","2026-12-07 21:00:00"],["date_order","<","2026-12-08 21:00:00"]],["name","date_order","write_date","amount_total"])
+print("CANCEL",len(so))
+for s in so:
+    ls=sr("sale.order.line",[["order_id","=",s["id"]]],["product_id","product_uom_qty","price_unit"])
+    print("CXL",s["name"],s["date_order"],s["write_date"],s["amount_total"],[(l["product_id"] and l["product_id"][1],l["price_unit"]) for l in ls])
+rp=sr("stock.picking",[["picking_type_code","=","incoming"],["origin","ilike","Return"],["write_date",">=","2026-12-07 21:00:00"]],["name","origin","state","date_done","write_date"])
+print("RETPICK",len(rp))
+for p in rp:
+    mv=sr("stock.move",[["picking_id","=",p["id"]]],["product_id","quantity"])
+    print("RET",p["name"],p["origin"],p["state"],p["date_done"],[(m["product_id"][1],m["quantity"]) for m in mv])
+# manual discount lines on 12-07 orders
+dl=sr("sale.order.line",[["order_id.date_order",">=","2026-12-07 21:00:00"],["order_id.date_order","<","2026-12-08 21:00:00"],["price_unit","<",0]],["order_id","name","price_unit"])
+print("DISCLINES",[(d["order_id"][1],d["name"][:30],d["price_unit"]) for d in dl])
+# month price writes since 12-03
+ch=sr("product.template",[["deniz_month_price",">",0],["write_date",">=","2026-12-07 21:00:00"]],["catalog_code","write_date"])
+print("TMPLWRITES",len(ch))
+
+print("MP\t"+";".join(f"{code(t)}={int(t['deniz_month_price'])}" for t in T))
+print("H1314",[(code(t),t["deniz_month_price"],t["list_price"]) for t in T if code(t)=="H-1314"])
+print("OLDIMG",len(oldimg),oldimg[:10])
+ch2=sr("product.template",[["deniz_month_price",">",0],["write_date",">=","2026-12-07 21:00:00"]],["catalog_code","name","write_date","write_uid"])
+print("TMPLW",[(code(t),t["write_date"],t["write_uid"]) for t in ch2][:30])
