@@ -73,6 +73,10 @@ jobs:
         continue-on-error: true      # never block the main data commit
         run: node --experimental-strip-types --no-warnings scripts/guardian_run.ts
 
+      - name: Learning journal + decision ledger
+        continue-on-error: true      # never block the main data commit
+        run: node --experimental-strip-types --no-warnings scripts/journal_run.ts
+
       - name: Autopilot clock (10:00 / 16:00 enter, 21:00 night — Baghdad)
         continue-on-error: true
         env:

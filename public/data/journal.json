@@ -1,0 +1,2701 @@
+{
+ "generatedAt": "2026-12-09T07:45:59.342Z",
+ "today": "2026-12-09",
+ "since": "2026-11-26",
+ "lesson": [
+  "Tue 2026-12-08: 28 orders (-14 vs day before, +0 vs last Tue), operating -142k IQD, spend $558.8, chat→order 3.1% (still growing: ~43% of a day's ad orders book in the next 2 days).",
+  "Why: the chat→order rate moved most (chats +3.5 orders, rate -8 orders vs the 7-day base). Carried by H-1978 (+2.9, trial), L-1729 (+2, trial), M-5718 (+1.9, none). Dropped: T-8044 (-2.1, scale), L-1240 (-2.1, none), T-8059 (-1.6, scale).",
+  "Events: Autopilot live (first day): 5 trials opened by the tool in the afternoon · Night run stopped at Meta's call limit after 9 of 15 actions (rest done 03:00)",
+  "Today: 3 model(s) leave the ads tonight, 2 trial(s) ready to open, 7 need a new video first (H-1986, K-6729, T-8053, T-8023, T-8045, L-9803)."
+ ],
+ "pages": [
+  {
+   "day": "2026-12-09",
+   "weekday": "Wed",
+   "complete": false,
+   "orders": 10,
+   "pieces": 12,
+   "spend": 120.5,
+   "chats": 206,
+   "rate": 4.9,
+   "beforeFixed": null,
+   "operating": null,
+   "operatingAvg7": null,
+   "modelsUnderAd": 19,
+   "modelsSelling": 6,
+   "fromChats": -24.3,
+   "fromRate": 1.7,
+   "carriers": [
+    {
+     "model": "L-2507",
+     "group": "trial",
+     "pieces": 7,
+     "delta": 4.6,
+     "spend": 6.6
+    },
+    {
+     "model": "L-1056",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    },
+    {
+     "model": "T-8057",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    }
+   ],
+   "droppers": [
+    {
+     "model": "T-8059",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -3.9,
+     "spend": 13.5
+    },
+    {
+     "model": "H-1976",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -1.9,
+     "spend": 2.8
+    },
+    {
+     "model": "L-3317",
+     "group": "scale",
+     "pieces": 1,
+     "delta": -1.7,
+     "spend": 7.8
+    },
+    {
+     "model": "H-1985",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -1.4,
+     "spend": 3.3
+    },
+    {
+     "model": "T-8039",
+     "group": "trial",
+     "pieces": 0,
+     "delta": -1.4,
+     "spend": 4.4
+    },
+    {
+     "model": "T-8044",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1.4,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "off",
+     "model": "T-8056",
+     "result": "done",
+     "note": "paused TEST T-8056"
+    },
+    {
+     "kind": "retire",
+     "model": "H-1985",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "retire",
+     "model": "H-1987",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "retire",
+     "model": "L-2507",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "scale",
+     "model": "T-8039",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "T-8057",
+     "result": "rejected",
+     "note": "ad set 'TEST T-8057' already exists"
+    },
+    {
+     "kind": "test",
+     "model": "L-3854",
+     "result": "rejected",
+     "note": "no page post found for L-3854"
+    },
+    {
+     "kind": "guard",
+     "model": "H-1974",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "guard",
+     "model": "T-8044",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "off",
+     "model": "T-8073",
+     "result": "done",
+     "note": "paused TEST T-8073"
+    },
+    {
+     "kind": "manual activate",
+     "model": "T-8073",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause_model",
+     "model": "T-8046",
+     "result": "done",
+     "note": "paused TEST T-8046"
+    }
+   ],
+   "events": [
+    "TEST T-8073 switched off a day early by a late run (06:32), back on at 10:20"
+   ],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-12-08",
+   "weekday": "Tue",
+   "complete": true,
+   "orders": 28,
+   "pieces": 33,
+   "spend": 558.8,
+   "chats": 894,
+   "rate": 3.1,
+   "beforeFixed": 157508,
+   "operating": -142074,
+   "operatingAvg7": 229281,
+   "modelsUnderAd": 31,
+   "modelsSelling": 23,
+   "fromChats": 3.5,
+   "fromRate": -8,
+   "carriers": [
+    {
+     "model": "H-1978",
+     "group": "trial",
+     "pieces": 4,
+     "delta": 2.9,
+     "spend": 45.3
+    },
+    {
+     "model": "L-1729",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 13.8
+    },
+    {
+     "model": "M-5718",
+     "group": "none",
+     "pieces": 2,
+     "delta": 1.9,
+     "spend": 0
+    },
+    {
+     "model": "M-5696",
+     "group": "none",
+     "pieces": 2,
+     "delta": 1.7,
+     "spend": 0
+    },
+    {
+     "model": "M-4021",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    },
+    {
+     "model": "M-2817",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    }
+   ],
+   "droppers": [
+    {
+     "model": "T-8044",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -2.1,
+     "spend": 22.9
+    },
+    {
+     "model": "L-1240",
+     "group": "none",
+     "pieces": 0,
+     "delta": -2.1,
+     "spend": 0
+    },
+    {
+     "model": "T-8059",
+     "group": "scale",
+     "pieces": 2,
+     "delta": -1.6,
+     "spend": 64.5
+    },
+    {
+     "model": "T-8039",
+     "group": "trial",
+     "pieces": 0,
+     "delta": -1.4,
+     "spend": 4.4
+    },
+    {
+     "model": "H-1987",
+     "group": "scale",
+     "pieces": 1,
+     "delta": -1.3,
+     "spend": 12.8
+    },
+    {
+     "model": "H-1974",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 12.4
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual pause",
+     "model": "L-2507",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "H-1970",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "L-3854",
+     "result": "rejected",
+     "note": "no page post found for L-3854"
+    },
+    {
+     "kind": "test",
+     "model": "T-8025",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "T-8029",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "H-1951",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "T-8055",
+     "result": "rejected",
+     "note": "ad set 'TEST T-8055' already exists"
+    },
+    {
+     "kind": "test",
+     "model": "L-1648",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual lp_set_filter",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "off",
+     "model": "H-1916",
+     "result": "done",
+     "note": "paused TEST H-1916"
+    },
+    {
+     "kind": "guard",
+     "model": "H-1974",
+     "result": "done",
+     "note": "paused SCALE H-1974"
+    },
+    {
+     "kind": "off",
+     "model": "H-1981",
+     "result": "done",
+     "note": "paused TEST H-1981"
+    },
+    {
+     "kind": "off",
+     "model": "K-6669",
+     "result": "done",
+     "note": "paused TEST K-6669"
+    },
+    {
+     "kind": "off",
+     "model": "L-0666",
+     "result": "done",
+     "note": "paused TEST L-0666"
+    },
+    {
+     "kind": "off",
+     "model": "L-2020",
+     "result": "done",
+     "note": "paused TEST L-2020"
+    },
+    {
+     "kind": "off",
+     "model": "L-8888",
+     "result": "done",
+     "note": "paused TEST L-8888"
+    },
+    {
+     "kind": "off",
+     "model": "T-8043",
+     "result": "done",
+     "note": "paused TEST T-8043"
+    },
+    {
+     "kind": "guard",
+     "model": "T-8044",
+     "result": "done",
+     "note": "paused SCALE V2 T-8044, SCALE T-8044"
+    }
+   ],
+   "events": [
+    "Autopilot live (first day): 5 trials opened by the tool in the afternoon",
+    "Night run stopped at Meta's call limit after 9 of 15 actions (rest done 03:00)"
+   ],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-12-07",
+   "weekday": "Mon",
+   "complete": true,
+   "orders": 42,
+   "pieces": 57,
+   "spend": 505.7,
+   "chats": 662,
+   "rate": 6.3,
+   "beforeFixed": 915610,
+   "operating": 616096,
+   "operatingAvg7": 245600,
+   "modelsUnderAd": 24,
+   "modelsSelling": 33,
+   "fromChats": -6.3,
+   "fromRate": 16.8,
+   "carriers": [
+    {
+     "model": "L-2507",
+     "group": "trial",
+     "pieces": 7,
+     "delta": 5.9,
+     "spend": 9.9
+    },
+    {
+     "model": "T-8039",
+     "group": "trial",
+     "pieces": 5,
+     "delta": 4.3,
+     "spend": 6.3
+    },
+    {
+     "model": "H-1945",
+     "group": "none",
+     "pieces": 4,
+     "delta": 3.6,
+     "spend": 0
+    },
+    {
+     "model": "T-8024",
+     "group": "trial",
+     "pieces": 3,
+     "delta": 2.7,
+     "spend": 5.9
+    },
+    {
+     "model": "H-1970",
+     "group": "none",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 0
+    },
+    {
+     "model": "T-8073",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.9,
+     "spend": 2.9
+    }
+   ],
+   "droppers": [
+    {
+     "model": "L-1240",
+     "group": "none",
+     "pieces": 0,
+     "delta": -2.9,
+     "spend": 0
+    },
+    {
+     "model": "H-1976",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -2.1,
+     "spend": 10.6
+    },
+    {
+     "model": "H-1987",
+     "group": "scale",
+     "pieces": 1,
+     "delta": -1.6,
+     "spend": 29.4
+    },
+    {
+     "model": "T-8044",
+     "group": "scale",
+     "pieces": 1,
+     "delta": -1.1,
+     "spend": 21.7
+    },
+    {
+     "model": "H-1962",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1.1,
+     "spend": 0
+    },
+    {
+     "model": "T-8053",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1.1,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual find_posts",
+     "model": "L-2507",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-2507",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "L-2507",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "T-8059",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "H-1978",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1985",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1987",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual time_new_campaign",
+     "model": "H-1978",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual selvim_top_codes",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1992",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-3854",
+     "result": "rejected",
+     "note": "no page post found for L-3854"
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "T-8063",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1980",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual activate",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-6336",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8063",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-12-06",
+   "weekday": "Sun",
+   "complete": true,
+   "orders": 34,
+   "pieces": 42,
+   "spend": 468.9,
+   "chats": 741,
+   "rate": 4.6,
+   "beforeFixed": 631094,
+   "operating": 331327,
+   "operatingAvg7": 199120,
+   "modelsUnderAd": 23,
+   "modelsSelling": 28,
+   "fromChats": -3.9,
+   "fromRate": 6.2,
+   "carriers": [
+    {
+     "model": "L-2507",
+     "group": "trial",
+     "pieces": 5,
+     "delta": 4.6,
+     "spend": 4.8
+    },
+    {
+     "model": "L-6336",
+     "group": "none",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 0
+    },
+    {
+     "model": "H-1945",
+     "group": "none",
+     "pieces": 2,
+     "delta": 1.9,
+     "spend": 0
+    },
+    {
+     "model": "T-8039",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.6,
+     "spend": 6.3
+    },
+    {
+     "model": "T-8059",
+     "group": "scale",
+     "pieces": 4,
+     "delta": 1.1,
+     "spend": 42.8
+    },
+    {
+     "model": "H-1992",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    }
+   ],
+   "droppers": [
+    {
+     "model": "L-1240",
+     "group": "none",
+     "pieces": 0,
+     "delta": -3.9,
+     "spend": 0
+    },
+    {
+     "model": "H-1974",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -1.4,
+     "spend": 11.5
+    },
+    {
+     "model": "T-8044",
+     "group": "scale",
+     "pieces": 1,
+     "delta": -1.4,
+     "spend": 25.1
+    },
+    {
+     "model": "H-1986",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual create_test",
+     "model": "T-8039",
+     "result": "rejected",
+     "note": "ad set 'TEST T-8039' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8043",
+     "result": "rejected",
+     "note": "ad set 'TEST T-8043' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-2507",
+     "result": "rejected",
+     "note": "ad set 'TEST L-2507' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "K-6669",
+     "result": "rejected",
+     "note": "ad set 'TEST K-6669' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8024",
+     "result": "rejected",
+     "note": "ad set 'TEST T-8024' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-2020",
+     "result": "rejected",
+     "note": "ad set 'TEST L-2020' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8063",
+     "result": "rejected",
+     "note": "ad set 'TEST T-8063' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8056",
+     "result": "rejected",
+     "note": "ad set 'TEST T-8056' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-0666",
+     "result": "rejected",
+     "note": "ad set 'TEST L-0666' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8046",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1981",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1994",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "H-1916",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "L-7072",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "T-8043",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "T-8063",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "L-0666",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-8888",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8043",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-0666",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1916",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_product_set",
+     "model": "M-4043",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "L-2507",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "L-1729",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-1729",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8073",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual product_set_exclude",
+     "model": "T-8024",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-12-05",
+   "weekday": "Sat",
+   "complete": true,
+   "orders": 28,
+   "pieces": 33,
+   "spend": 387.7,
+   "chats": 556,
+   "rate": 5,
+   "beforeFixed": 411001,
+   "operating": 109248,
+   "operatingAvg7": 187618,
+   "modelsUnderAd": 10,
+   "modelsSelling": 15,
+   "fromChats": -11.9,
+   "fromRate": 7.2,
+   "carriers": [
+    {
+     "model": "H-1987",
+     "group": "trial",
+     "pieces": 5,
+     "delta": 3.6,
+     "spend": 10.7
+    },
+    {
+     "model": "L-2507",
+     "group": "none",
+     "pieces": 3,
+     "delta": 3,
+     "spend": 0
+    },
+    {
+     "model": "T-8059",
+     "group": "scale",
+     "pieces": 5,
+     "delta": 2.6,
+     "spend": 34.1
+    },
+    {
+     "model": "T-8039",
+     "group": "none",
+     "pieces": 2,
+     "delta": 1.9,
+     "spend": 0
+    },
+    {
+     "model": "H-1976",
+     "group": "scale",
+     "pieces": 4,
+     "delta": 1.7,
+     "spend": 19.8
+    },
+    {
+     "model": "H-1985",
+     "group": "scale",
+     "pieces": 3,
+     "delta": 1.3,
+     "spend": 24.6
+    }
+   ],
+   "droppers": [
+    {
+     "model": "L-1240",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -4.7,
+     "spend": 24.2
+    },
+    {
+     "model": "L-3317",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -2.4,
+     "spend": 26.7
+    },
+    {
+     "model": "H-1978",
+     "group": "none",
+     "pieces": 0,
+     "delta": -2.1,
+     "spend": 1
+    },
+    {
+     "model": "T-8053",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1.1,
+     "spend": 0
+    },
+    {
+     "model": "H-1916",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual pause",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8044",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual time_new_campaign",
+     "model": "T-8059",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual time_new_campaign",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "L-9803",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual time_new_campaign",
+     "model": "H-1987",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1980",
+     "result": "rejected",
+     "note": "ad set 'TEST H-1980' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1980",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "H-1978",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1978",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual add_ad",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual activate",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1976",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-12-04",
+   "weekday": "Fri",
+   "complete": true,
+   "orders": 23,
+   "pieces": 27,
+   "spend": 450.5,
+   "chats": 850,
+   "rate": 2.7,
+   "beforeFixed": 157085,
+   "operating": -144921,
+   "operatingAvg7": 197577,
+   "modelsUnderAd": 14,
+   "modelsSelling": 18,
+   "fromChats": -0.1,
+   "fromRate": -11.6,
+   "carriers": [
+    {
+     "model": "K-6729",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.3,
+     "spend": 7.9
+    },
+    {
+     "model": "H-1994",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    },
+    {
+     "model": "T-8063",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    }
+   ],
+   "droppers": [
+    {
+     "model": "L-1240",
+     "group": "scale",
+     "pieces": 2,
+     "delta": -3.6,
+     "spend": 54.3
+    },
+    {
+     "model": "H-1962",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -1.7,
+     "spend": 19.8
+    },
+    {
+     "model": "H-1974",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -1.3,
+     "spend": 10.5
+    },
+    {
+     "model": "H-1976",
+     "group": "scale",
+     "pieces": 1,
+     "delta": -1.3,
+     "spend": 46.7
+    },
+    {
+     "model": "T-8053",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1.1,
+     "spend": 0
+    },
+    {
+     "model": "H-1945",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual pause",
+     "model": "H-1986",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "K-6729",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1987",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-5718",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "T-8059",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "H-1985",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1976",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "L-1800",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1962",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual add_ad",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-12-03",
+   "weekday": "Thu",
+   "complete": true,
+   "orders": 41,
+   "pieces": 46,
+   "spend": 408.9,
+   "chats": 869,
+   "rate": 4.7,
+   "beforeFixed": 886491,
+   "operating": 584232,
+   "operatingAvg7": 206077,
+   "modelsUnderAd": 15,
+   "modelsSelling": 28,
+   "fromChats": 2.4,
+   "fromRate": 6,
+   "carriers": [
+    {
+     "model": "H-1987",
+     "group": "trial",
+     "pieces": 4,
+     "delta": 3.3,
+     "spend": 6.8
+    },
+    {
+     "model": "T-8059",
+     "group": "scale",
+     "pieces": 4,
+     "delta": 2.3,
+     "spend": 18.3
+    },
+    {
+     "model": "H-1976",
+     "group": "scale",
+     "pieces": 4,
+     "delta": 2.1,
+     "spend": 49
+    },
+    {
+     "model": "L-3317",
+     "group": "scale",
+     "pieces": 4,
+     "delta": 1.9,
+     "spend": 14.1
+    },
+    {
+     "model": "H-1980",
+     "group": "none",
+     "pieces": 2,
+     "delta": 1.7,
+     "spend": 0
+    },
+    {
+     "model": "H-1986",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.6,
+     "spend": 6.2
+    }
+   ],
+   "droppers": [
+    {
+     "model": "L-1240",
+     "group": "scale",
+     "pieces": 2,
+     "delta": -4.3,
+     "spend": 49.6
+    },
+    {
+     "model": "H-1978",
+     "group": "none",
+     "pieces": 0,
+     "delta": -3,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual find_posts",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual time_new_campaign",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual add_ad",
+     "model": "L-1240",
+     "result": "rejected",
+     "note": "add_ad only for TIME / RETARGETING ad sets"
+    },
+    {
+     "kind": "manual add_ad",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual lp_retext",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1987",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8053",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "T-8059",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual product_set_exclude",
+     "model": "T-8012",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-12-02",
+   "weekday": "Wed",
+   "complete": true,
+   "orders": 32,
+   "pieces": 40,
+   "spend": 461.2,
+   "chats": 1112,
+   "rate": 2.9,
+   "beforeFixed": 543254,
+   "operating": 240741,
+   "operatingAvg7": 131812,
+   "modelsUnderAd": 16,
+   "modelsSelling": 24,
+   "fromChats": 15.2,
+   "fromRate": -15.9,
+   "carriers": [
+    {
+     "model": "T-8059",
+     "group": "scale",
+     "pieces": 4,
+     "delta": 2.7,
+     "spend": 21.3
+    },
+    {
+     "model": "L-3317",
+     "group": "scale",
+     "pieces": 4,
+     "delta": 2.2,
+     "spend": 19
+    },
+    {
+     "model": "H-1962",
+     "group": "scale",
+     "pieces": 3,
+     "delta": 1.7,
+     "spend": 24.9
+    },
+    {
+     "model": "H-1987",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.5,
+     "spend": 5.3
+    },
+    {
+     "model": "H-1916",
+     "group": "none",
+     "pieces": 2,
+     "delta": 1.3,
+     "spend": 0
+    },
+    {
+     "model": "T-8053",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.3,
+     "spend": 4.4
+    }
+   ],
+   "droppers": [
+    {
+     "model": "H-1978",
+     "group": "none",
+     "pieces": 1,
+     "delta": -2.3,
+     "spend": 0
+    },
+    {
+     "model": "T-8044",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -2.3,
+     "spend": 30.2
+    },
+    {
+     "model": "H-1976",
+     "group": "scale",
+     "pieces": 1,
+     "delta": -1,
+     "spend": 36.8
+    },
+    {
+     "model": "M-5718",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 15.7
+    },
+    {
+     "model": "H-1945",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual create_product_set",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual lp_duplicate",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8023",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8048",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual product_set_exclude",
+     "model": "T-8035",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "K-6729",
+     "result": "rejected",
+     "note": "ad set 'TEST K-6729' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-9803",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "T-8044",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "K-6729",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8044",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-12-01",
+   "weekday": "Tue",
+   "complete": true,
+   "orders": 28,
+   "pieces": 40,
+   "spend": 402.5,
+   "chats": 865,
+   "rate": 3.2,
+   "beforeFixed": 271256,
+   "operating": -31510,
+   "operatingAvg7": 181437,
+   "modelsUnderAd": 15,
+   "modelsSelling": 21,
+   "fromChats": 5.8,
+   "fromRate": -11.4,
+   "carriers": [
+    {
+     "model": "T-8044",
+     "group": "trial",
+     "pieces": 5,
+     "delta": 3.2,
+     "spend": 10.5
+    },
+    {
+     "model": "L-3317",
+     "group": "trial",
+     "pieces": 4,
+     "delta": 2.6,
+     "spend": 12.5
+    },
+    {
+     "model": "K-66981",
+     "group": "none",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 0
+    },
+    {
+     "model": "M-2595",
+     "group": "none",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 0
+    },
+    {
+     "model": "H-1974",
+     "group": "scale",
+     "pieces": 3,
+     "delta": 2,
+     "spend": 9.9
+    },
+    {
+     "model": "T-8048",
+     "group": "scale",
+     "pieces": 2,
+     "delta": 1.6,
+     "spend": 11.8
+    }
+   ],
+   "droppers": [
+    {
+     "model": "H-1976",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -2.4,
+     "spend": 24
+    },
+    {
+     "model": "T-8059",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -1.6,
+     "spend": 16.7
+    },
+    {
+     "model": "L-1240",
+     "group": "scale",
+     "pieces": 5,
+     "delta": -1.6,
+     "spend": 46.1
+    },
+    {
+     "model": "M-5718",
+     "group": "trial",
+     "pieces": 0,
+     "delta": -1.2,
+     "spend": 9.3
+    },
+    {
+     "model": "H-1945",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1.2,
+     "spend": 0
+    },
+    {
+     "model": "M-5678",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual find_posts",
+     "model": "L-1800",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1978",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "T-8059",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1985",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-1800",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8053",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1987",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-2242",
+     "result": "rejected",
+     "note": "ad set 'TEST L-2242' already exists"
+    },
+    {
+     "kind": "manual add_ad",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual add_ad",
+     "model": "T-8044",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual add_ad",
+     "model": "H-1976",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_campaign_budget",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual time_new_campaign",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual time_new_campaign",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1985",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual product_set_exclude",
+     "model": "L-0656",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1986",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-11-30",
+   "weekday": "Mon",
+   "complete": true,
+   "orders": 35,
+   "pieces": 37,
+   "spend": 427.2,
+   "chats": 804,
+   "rate": 4.4,
+   "beforeFixed": 592030,
+   "operating": 298843,
+   "operatingAvg7": 226869,
+   "modelsUnderAd": 12,
+   "modelsSelling": 22,
+   "fromChats": 3.8,
+   "fromRate": -2.1,
+   "carriers": [
+    {
+     "model": "H-1987",
+     "group": "none",
+     "pieces": 3,
+     "delta": 3,
+     "spend": 0
+    },
+    {
+     "model": "T-8053",
+     "group": "none",
+     "pieces": 2,
+     "delta": 1.8,
+     "spend": 0
+    },
+    {
+     "model": "T-8059",
+     "group": "scale",
+     "pieces": 3,
+     "delta": 1.8,
+     "spend": 16.5
+    },
+    {
+     "model": "H-1974",
+     "group": "scale",
+     "pieces": 2,
+     "delta": 1.3,
+     "spend": 13.3
+    },
+    {
+     "model": "L-0666",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    },
+    {
+     "model": "M-2865",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    }
+   ],
+   "droppers": [
+    {
+     "model": "L-1240",
+     "group": "scale",
+     "pieces": 5,
+     "delta": -2,
+     "spend": 29.9
+    },
+    {
+     "model": "H-1945",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1.5,
+     "spend": 0
+    },
+    {
+     "model": "T-8044",
+     "group": "trial",
+     "pieces": 1,
+     "delta": -1,
+     "spend": 12.3
+    },
+    {
+     "model": "H-1916",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual find_posts",
+     "model": "H-1976",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "H-1962",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1976",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1962",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8023",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual product_set_exclude",
+     "model": "K-6699",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual product_set_exclude",
+     "model": "M-24063",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual product_set_exclude",
+     "model": "K-6662",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual product_set_exclude",
+     "model": "K-6688",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-11-29",
+   "weekday": "Sun",
+   "complete": true,
+   "orders": 35,
+   "pieces": 46,
+   "spend": 444.6,
+   "chats": 865,
+   "rate": 4,
+   "beforeFixed": 564480,
+   "operating": 311235,
+   "operatingAvg7": 222301,
+   "modelsUnderAd": 22,
+   "modelsSelling": 27,
+   "fromChats": 9.3,
+   "fromRate": -7,
+   "carriers": [
+    {
+     "model": "H-1983",
+     "group": "none",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 0
+    },
+    {
+     "model": "H-1974",
+     "group": "scale",
+     "pieces": 2,
+     "delta": 1.7,
+     "spend": 13.9
+    },
+    {
+     "model": "T-8045",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.7,
+     "spend": 5.7
+    },
+    {
+     "model": "H-1916",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.3,
+     "spend": 5.8
+    },
+    {
+     "model": "H-1985",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.3,
+     "spend": 3.2
+    },
+    {
+     "model": "T-8044",
+     "group": "trial",
+     "pieces": 3,
+     "delta": 1.3,
+     "spend": 13.1
+    }
+   ],
+   "droppers": [
+    {
+     "model": "H-1945",
+     "group": "none",
+     "pieces": 0,
+     "delta": -2,
+     "spend": 0
+    },
+    {
+     "model": "H-1954",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1.3,
+     "spend": 0
+    },
+    {
+     "model": "M-5678",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1.3,
+     "spend": 0
+    },
+    {
+     "model": "T-8023",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    },
+    {
+     "model": "K-6729",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual create_product_set",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual activate",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "T-8048",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8044",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1985",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-1005",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1916",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8045",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "K-6682",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1961",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-4009",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-3354",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-3429",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-267",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-045",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-269",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8044",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-11-28",
+   "weekday": "Sat",
+   "complete": true,
+   "orders": 35,
+   "pieces": 46,
+   "spend": 415.3,
+   "chats": 755,
+   "rate": 4.6,
+   "beforeFixed": 482487,
+   "operating": 226600,
+   "operatingAvg7": 149712,
+   "modelsUnderAd": 26,
+   "modelsSelling": 28,
+   "fromChats": 6.2,
+   "fromRate": -2.7,
+   "carriers": [
+    {
+     "model": "H-1976",
+     "group": "scale",
+     "pieces": 4,
+     "delta": 3,
+     "spend": 10.5
+    },
+    {
+     "model": "T-8044",
+     "group": "trial",
+     "pieces": 3,
+     "delta": 2,
+     "spend": 5.7
+    },
+    {
+     "model": "M-6663",
+     "group": "none",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 0
+    },
+    {
+     "model": "H-1985",
+     "group": "none",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 0
+    },
+    {
+     "model": "H-1916",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 6
+    },
+    {
+     "model": "T-8023",
+     "group": "none",
+     "pieces": 2,
+     "delta": 1.5,
+     "spend": 0
+    }
+   ],
+   "droppers": [
+    {
+     "model": "L-3317",
+     "group": "trial",
+     "pieces": 0,
+     "delta": -2.5,
+     "spend": 11.4
+    },
+    {
+     "model": "H-1978",
+     "group": "scale",
+     "pieces": 2,
+     "delta": -2,
+     "spend": 91.6
+    },
+    {
+     "model": "L-1240",
+     "group": "trial",
+     "pieces": 6,
+     "delta": -1.5,
+     "spend": 10.7
+    },
+    {
+     "model": "H-1945",
+     "group": "none",
+     "pieces": 1,
+     "delta": -1.5,
+     "spend": 0
+    },
+    {
+     "model": "H-1970",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual pause",
+     "model": "L-0665",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-2183",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8003",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-5718",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1980",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "M-5678",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-11-27",
+   "weekday": "Fri",
+   "complete": true,
+   "orders": 37,
+   "pieces": 41,
+   "spend": 465.2,
+   "chats": 695,
+   "rate": 5.3,
+   "beforeFixed": 218359,
+   "operating": -40171,
+   "operatingAvg7": 146785,
+   "modelsUnderAd": 30,
+   "modelsSelling": 20,
+   "fromChats": 5.8,
+   "fromRate": 5.2,
+   "carriers": [
+    {
+     "model": "H-1945",
+     "group": "none",
+     "pieces": 5,
+     "delta": 5,
+     "spend": 0
+    },
+    {
+     "model": "H-1962",
+     "group": "trial",
+     "pieces": 3,
+     "delta": 3,
+     "spend": 14.2
+    },
+    {
+     "model": "H-1970",
+     "group": "scale",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 11.7
+    },
+    {
+     "model": "H-1954",
+     "group": "none",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 0
+    },
+    {
+     "model": "L-1240",
+     "group": "trial",
+     "pieces": 8,
+     "delta": 1,
+     "spend": 14.2
+    },
+    {
+     "model": "T-8036",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    }
+   ],
+   "droppers": [
+    {
+     "model": "M-5678",
+     "group": "scale",
+     "pieces": 0,
+     "delta": -2,
+     "spend": 12.8
+    },
+    {
+     "model": "H-1961",
+     "group": "trial",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 2.9
+    },
+    {
+     "model": "K-6682",
+     "group": "trial",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 3.3
+    },
+    {
+     "model": "H-1951",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    },
+    {
+     "model": "T-8023",
+     "group": "none",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 0
+    },
+    {
+     "model": "H-1974",
+     "group": "trial",
+     "pieces": 0,
+     "delta": -1,
+     "spend": 13.9
+    }
+   ],
+   "executed": [
+    {
+     "kind": "manual pause",
+     "model": "H-1970",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "H-1975",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "L-7072",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8055",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1916",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8045",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "K-6682",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "H-1961",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "M-4009",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "",
+     "result": "rejected",
+     "note": "no page post found for M-PL9260"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "M-3354",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "M-3429",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "M-267",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "M-045",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "M-5718",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  },
+  {
+   "day": "2026-11-26",
+   "weekday": "Thu",
+   "complete": true,
+   "orders": 26,
+   "pieces": 31,
+   "spend": 376,
+   "chats": 568,
+   "rate": 4.6,
+   "beforeFixed": 368408,
+   "operating": 107236,
+   "operatingAvg7": 248711,
+   "modelsUnderAd": 24,
+   "modelsSelling": 20,
+   "fromChats": null,
+   "fromRate": null,
+   "carriers": [
+    {
+     "model": "L-1240",
+     "group": "trial",
+     "pieces": 7,
+     "delta": 7,
+     "spend": 12.6
+    },
+    {
+     "model": "H-1978",
+     "group": "trial",
+     "pieces": 4,
+     "delta": 4,
+     "spend": 51.6
+    },
+    {
+     "model": "L-3317",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 2.4
+    },
+    {
+     "model": "M-5678",
+     "group": "scale",
+     "pieces": 2,
+     "delta": 2,
+     "spend": 9.4
+    },
+    {
+     "model": "H-1961",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    },
+    {
+     "model": "H-1976",
+     "group": "trial",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 10.6
+    }
+   ],
+   "droppers": [],
+   "executed": [
+    {
+     "kind": "manual pause",
+     "model": "H-1906",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual inspect_set",
+     "model": "H-1980",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual find_posts",
+     "model": "M-269",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "",
+     "result": "rejected",
+     "note": "ad set 'TEST M-269' already exists"
+    },
+    {
+     "kind": "manual create_test",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-0665",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8003",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "M-2183",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "M-1005",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8044",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "M-5718",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "L-3317",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual multi_off",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual keep_best",
+     "model": "L-0665",
+     "result": "done",
+     "note": "paused [object Object]"
+    },
+    {
+     "kind": "manual keep_best",
+     "model": "T-8003",
+     "result": "done",
+     "note": "paused [object Object]"
+    },
+    {
+     "kind": "manual keep_best",
+     "model": "T-8044",
+     "result": "done",
+     "note": "paused [object Object]"
+    },
+    {
+     "kind": "manual keep_best",
+     "model": "L-3317",
+     "result": "done",
+     "note": "paused [object Object]"
+    },
+    {
+     "kind": "manual score",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_welcome",
+     "model": "",
+     "result": "done",
+     "note": ""
+    }
+   ],
+   "events": [],
+   "writtenAt": "2026-12-09T07:45:59.342Z"
+  }
+ ]
+}

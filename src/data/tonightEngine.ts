@@ -64,6 +64,8 @@ export interface Tonight {
   tomorrowIfNot: number;
   alert: string | null;
   notes: string[];
+  /** Break-even ad cost per piece (USD) for every model sold recently — frozen into the decision ledger. */
+  breakEven: Record<string, number>;
 }
 
 const MODEL_RE = /^([A-Za-z]{1,4})-(\d{3,6})/;
@@ -320,7 +322,13 @@ export function computeTonight(
   else if (leaving > 0)
     alert = `${leaving} model(s) leave the ads tonight. Open the ${candidates} ready candidate(s) tonight (rules 4 and 10) or the wave shrinks from ${all.size} to ${stays} — the same drop as 30 Nov–5 Dec.`;
 
+  const breakEven: Record<string, number> = {};
+  for (const m of prices.keys()) {
+    const b = be(m);
+    if (b != null && Number.isFinite(b)) breakEven[m] = Math.round(b * 100) / 100;
+  }
   return {
+    breakEven,
     today,
     underAd: all.size,
     actions: [...actions, ...cand],
