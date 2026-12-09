@@ -693,12 +693,19 @@ WRITE_OPS = {"pause_model", "raise_model", "pause", "activate", "set_budget", "c
 OWN_SET_RE = r"^(TEST|SCALE[A-Z0-9 ]*|TIME[^A-Z0-9]*|RT[^A-Z0-9]*|LAB[^A-Z0-9]*)\s*\b{code}\b"
 
 
+_ADSETS = None
+
+
 def model_adsets(code, scope):
     """ACTIVE ad sets that belong to one model. scope 'test' = TEST <code> only;
     'own' = its TEST / SCALE / TIME / RT / LAB sets (never LAST PIECES or catalogs)."""
     import re as _re
     code = code.strip().upper()
-    sets = get_all(f"act_{ACCOUNT}/adsets", {"fields": "id,name,status,effective_status,campaign_id,daily_budget"})
+    # one account-wide read per run (a read per model hit Meta's call limit on 8 Dec)
+    global _ADSETS
+    if _ADSETS is None:
+        _ADSETS = get_all(f"act_{ACCOUNT}/adsets", {"fields": "id,name,status,effective_status,campaign_id,daily_budget"})
+    sets = _ADSETS
     out = []
     for x in sets:
         if x.get("status") != "ACTIVE" or x.get("campaign_id") == LP_CAMPAIGN:
@@ -719,6 +726,7 @@ def pause_model(a, log, cents, today):
     done = []
     for x in sets:
         run_action({"op": "pause", "target": x["id"], "rule": a["rule"]}, log, cents, today)
+        x["status"] = "PAUSED"  # keep the cached list true for later actions this run
         done.append(x.get("name"))
     return {"paused": done}
 
@@ -902,7 +910,9 @@ def run_action(a, log, cents, today):
 def main():
     queue = load(QUEUE, {"actions": []})
     log = load(LOG, [])
-    done_ids = {e.get("id") for e in log}
+    # an action that failed with a transient error (call limit, timeout) is tried again next run;
+    # done and rejected actions never repeat
+    done_ids = {e.get("id") for e in log if e.get("result") != "error"}
     todo = [a for a in queue.get("actions", []) if a.get("id") not in done_ids]
     if not todo:
         print("nothing to do")
