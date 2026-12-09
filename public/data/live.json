@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-09T07:34:17.795870+00:00",
+ "syncedAt": "2026-12-09T07:50:35.848183+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1122,45 +1122,45 @@
    "revenue": 1176000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 17,
+   "unitsBoughtFromSupplier": 20,
    "returnedStock": 0,
    "unitPrice": 49000.0,
    "orderVelocity7d": 3.0,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 96,
-    "lastChecked": "2026-12-08T13:36:58Z",
+    "qty": 82,
+    "lastChecked": "2026-12-09T07:44:32Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
       "color": "فيزون / Vizon",
       "size": "STD",
-      "qty": 13,
+      "qty": 12,
       "product_id": 738213
      },
      {
       "color": "قهوائي غامق / Acı Kahve",
       "size": "STD",
-      "qty": 13,
+      "qty": 11,
       "product_id": 738214
      },
      {
       "color": "أسود / Siyah",
       "size": "STD",
-      "qty": 25,
+      "qty": 19,
       "product_id": 738215
      },
      {
       "color": "رصاصي / Antrasit",
       "size": "STD",
-      "qty": 13,
+      "qty": 11,
       "product_id": 738216
      },
      {
       "color": "عنابي / Murdum",
       "size": "STD",
-      "qty": 14,
+      "qty": 11,
       "product_id": 738217
      },
      {
@@ -5475,9 +5475,9 @@
    "units": 66,
    "revenue": 4026000,
    "delivered": 54,
-   "returned": 7,
+   "returned": 8,
    "unitsBoughtFromSupplier": 64,
-   "returnedStock": 5,
+   "returnedStock": 6,
    "unitPrice": 61000.0,
    "orderVelocity7d": 0.71,
    "daysSinceLastOrder": 5,
@@ -8422,7 +8422,7 @@
    "sku": "M-1005MSA980",
    "category": "All",
    "supplier": null,
-   "stage": "ads-live",
+   "stage": "selling-returns",
    "odooCreatedDate": "2026-11-15",
    "firstOrderDate": "2026-11-17",
    "lastOrderDate": "2026-11-28",
@@ -8430,9 +8430,9 @@
    "units": 4,
    "revenue": 324000,
    "delivered": 4,
-   "returned": 0,
+   "returned": 1,
    "unitsBoughtFromSupplier": 4,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 81000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 11,
@@ -11794,9 +11794,9 @@
    "units": 38,
    "revenue": 3078000,
    "delivered": 37,
-   "returned": 6,
+   "returned": 7,
    "unitsBoughtFromSupplier": 36,
-   "returnedStock": 6,
+   "returnedStock": 7,
    "unitPrice": 81000.0,
    "orderVelocity7d": 0.57,
    "daysSinceLastOrder": 3,
@@ -47952,9 +47952,9 @@
   }
  ],
  "shop": {
-  "stockUnits": 1584,
-  "stockValue": 47928562,
-  "stockVariants": 1199
+  "stockUnits": 1587,
+  "stockValue": 48028102,
+  "stockVariants": 1201
  },
  "daily": {
   "days": 90,
@@ -64707,6 +64707,10 @@
    "2026-12-08": [
     44,
     10
+   ],
+   "2026-12-09": [
+    0,
+    3
    ]
   },
   "orders": {
@@ -72235,8 +72239,10 @@
      "qty": 1,
      "price": 61000,
      "discPct": 0,
-     "del": 1,
-     "var": "خاكي / Haki, 2"
+     "del": 0,
+     "var": "خاكي / Haki, 2",
+     "ret": 1,
+     "rd": "2026-12-09"
     }
    ],
    "src": "Facebook",
@@ -72393,9 +72399,11 @@
      "qty": 1,
      "price": 81000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "فيزون / Vizon, 50"
+     "var": "فيزون / Vizon, 50",
+     "ret": 1,
+     "rd": "2026-12-09"
     }
    ],
    "src": "Instagram",
@@ -77475,9 +77483,11 @@
      "qty": 1,
      "price": 81000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "Vizyon, 40"
+     "var": "Vizyon, 40",
+     "ret": 1,
+     "rd": "2026-12-09"
     }
    ],
    "src": "Facebook",
@@ -216960,7 +216970,7 @@
   {
    "sku": "H-1962",
    "model": "H-1962",
-   "qty": 0,
+   "qty": 1,
    "cost": 40250,
    "created": "2026-11-07"
   },
@@ -235539,7 +235549,7 @@
   {
    "sku": "L-1240",
    "model": "L-1240",
-   "qty": 1,
+   "qty": 2,
    "cost": 19250,
    "created": "2026-11-23"
   },
@@ -242300,7 +242310,7 @@
   {
    "sku": "M-1005MSA980",
    "model": "M-1005MSA980",
-   "qty": 0,
+   "qty": 1,
    "cost": 40040,
    "created": "2026-11-15"
   },
