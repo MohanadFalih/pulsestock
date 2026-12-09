@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-09T10:03:31.939380+00:00",
+ "syncedAt": "2026-12-09T10:33:37.834099+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1117,19 +1117,19 @@
    "odooCreatedDate": "2026-12-05",
    "firstOrderDate": "2026-12-05",
    "lastOrderDate": "2026-12-09",
-   "orders": 23,
-   "units": 26,
-   "revenue": 1274000,
+   "orders": 24,
+   "units": 27,
+   "revenue": 1323000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 26,
+   "unitsBoughtFromSupplier": 27,
    "returnedStock": 0,
    "unitPrice": 49000.0,
-   "orderVelocity7d": 3.29,
+   "orderVelocity7d": 3.43,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 72,
-    "lastChecked": "2026-12-09T09:43:10Z",
+    "qty": 71,
+    "lastChecked": "2026-12-09T10:25:28Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -1160,7 +1160,7 @@
      {
       "color": "عنابي / Murdum",
       "size": "STD",
-      "qty": 9,
+      "qty": 8,
       "product_id": 738217
      },
      {
@@ -43773,17 +43773,17 @@
    "stage": "selling",
    "odooCreatedDate": "2025-10-08",
    "firstOrderDate": "2025-10-16",
-   "lastOrderDate": "2026-12-08",
-   "orders": 704,
-   "units": 740,
-   "revenue": 37120000,
+   "lastOrderDate": "2026-12-09",
+   "orders": 705,
+   "units": 741,
+   "revenue": 37203000,
    "delivered": 737,
    "returned": 130,
    "unitsBoughtFromSupplier": 619,
    "returnedStock": 5,
    "unitPrice": 83000.0,
-   "orderVelocity7d": 0.43,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.57,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 231,
     "lastChecked": "2026-12-08T15:50:17Z",
@@ -44245,15 +44245,15 @@
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
    "lastOrderDate": "2026-12-09",
-   "orders": 992,
-   "units": 1155,
-   "revenue": 39119000,
+   "orders": 991,
+   "units": 1152,
+   "revenue": 39002000,
    "delivered": 1151,
    "returned": 229,
    "unitsBoughtFromSupplier": 936,
    "returnedStock": 15,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 2.0,
+   "orderVelocity7d": 1.86,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 273,
@@ -48002,9 +48002,9 @@
      98000
     ],
     "2026-12-09": [
-     7,
-     9,
-     441000
+     8,
+     10,
+     490000
     ]
    },
    "7755": {
@@ -62818,6 +62818,11 @@
      2,
      2,
      166000
+    ],
+    "2026-12-09": [
+     1,
+     1,
+     83000
     ]
    },
    "5931": {
@@ -63263,9 +63268,9 @@
      117000
     ],
     "2026-12-09": [
-     2,
-     4,
-     156000
+     1,
+     1,
+     39000
     ]
    },
    "5857": {
@@ -64844,10 +64849,50 @@
    "2026-12-06": 45,
    "2026-12-07": 51,
    "2026-12-08": 41,
-   "2026-12-09": 20
+   "2026-12-09": 21
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36040",
+   "d": "2026-12-09",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2507",
+     "pid": 738215,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36039",
+   "d": "2026-12-09",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1729",
+     "pid": 674649,
+     "qty": 1,
+     "price": 83000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أسود / Siyah, 3"
+    }
+   ],
+   "src": "Instagram"
+  },
   {
    "id": "S36038",
    "d": "2026-12-09",
@@ -65001,34 +65046,6 @@
    ],
    "src": "Facebook",
    "ful": "turkey"
-  },
-  {
-   "id": "S36030",
-   "d": "2026-12-09",
-   "st": "sale",
-   "fee": 5000,
-   "disc": 0,
-   "lines": [
-    {
-     "sku": "L-1800",
-     "pid": 672395,
-     "qty": 1,
-     "price": 39000,
-     "discPct": 0,
-     "del": 0,
-     "var": "قهوائي غامق / Acı Kahve"
-    },
-    {
-     "sku": "L-1800",
-     "pid": 715723,
-     "qty": 2,
-     "price": 39000,
-     "discPct": 0,
-     "del": 0,
-     "var": "أسود / Siyah"
-    }
-   ],
-   "src": "Instagram"
   },
   {
    "id": "S36027",
