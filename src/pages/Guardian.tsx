@@ -40,6 +40,7 @@ import { dayWhy, trustChecks } from "@/data/whyEngine";
 import { TrustBar, WhySection } from "@/sections/guardian/WhySection";
 import { computeTonight } from "@/data/tonightEngine";
 import { TonightSection } from "@/sections/guardian/TonightSection";
+import { LearnSection, LessonCard } from "@/sections/guardian/LearnSection";
 import { EmptyState } from "@/components/EmptyState";
 import { cn } from "@/lib/utils";
 
@@ -266,6 +267,8 @@ export default function Guardian() {
 
       <TrustBar checks={checks} />
 
+      <LessonCard />
+
       {/* The goal */}
       <section className={cn("rounded-xl border bg-surface p-5", RING[goal.status])}>
         <p className="text-[11px] font-semibold uppercase tracking-[1.2px] text-text-muted">
@@ -308,6 +311,8 @@ export default function Guardian() {
       </section>
 
       {tonight && <TonightSection t={tonight} />}
+
+      <LearnSection />
 
       {why && <WhySection w={why} day={whyDay} onDay={setWhyDay} maxDay={model.today} />}
 
