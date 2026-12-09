@@ -1,0 +1,48 @@
+name: Daily posting list (Telegram)
+
+# Owner 9 Dec 2026: every morning the posting list (videos + clearance stories)
+# goes to the private Telegram group «نشر دنيز». Started by odoo-sync.yml in the
+# 10:00 Baghdad hour; sends once a day (ops/posting_log.json).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: posting
+  cancel-in-progress: false
+
+jobs:
+  posting:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Page posts index
+        continue-on-error: true
+        env:
+          META_WRITE_TOKEN: ${{ secrets.META_WRITE_TOKEN }}
+          META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
+        run: python3 scripts/posts_index.py
+      - name: Build and send the list
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          POSTING_SEND: "1"
+        run: node --experimental-strip-types --no-warnings scripts/posting_run.ts
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "pulsestock-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add public/data/posted.json public/data/posting.json ops/posting_log.json
+          git diff --cached --quiet && exit 0
+          git commit -m "posting: daily list $(TZ=Asia/Baghdad date +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
