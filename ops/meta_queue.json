@@ -4048,6 +4048,39 @@
    "scope": "test",
    "rule": "1",
    "why": "rule 1: T-8046 day-3 verdict last night was off; the run stopped at Meta's call limit before it. Carried over."
+  },
+  {
+   "id": "2026-12-09-check-new-adsets",
+   "op": "raw",
+   "target": "act_2373500359518271/adsets",
+   "fields": "id,name,status,created_time",
+   "params": {
+    "filtering": "[{\"field\": \"created_time\", \"operator\": \"GREATER_THAN\", \"value\": 1796799600}]",
+    "limit": 50
+   },
+   "why": "read-only: anything created during the cancelled 9 Dec run"
+  },
+  {
+   "id": "2026-12-09-check-new-ads",
+   "op": "raw",
+   "target": "act_2373500359518271/ads",
+   "fields": "id,name,status,created_time",
+   "params": {
+    "filtering": "[{\"field\": \"created_time\", \"operator\": \"GREATER_THAN\", \"value\": 1796799600}]",
+    "limit": 50
+   },
+   "why": "read-only: anything created during the cancelled 9 Dec run"
+  },
+  {
+   "id": "2026-12-09-check-new-campaigns",
+   "op": "raw",
+   "target": "act_2373500359518271/campaigns",
+   "fields": "id,name,status,created_time",
+   "params": {
+    "filtering": "[{\"field\": \"created_time\", \"operator\": \"GREATER_THAN\", \"value\": 1796799600}]",
+    "limit": 50
+   },
+   "why": "read-only: anything created during the cancelled 9 Dec run"
   }
  ]
 }
