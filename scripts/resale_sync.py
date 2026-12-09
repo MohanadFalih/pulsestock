@@ -237,6 +237,8 @@ def main():
             b["price"] += (it["current_price"] or 0) * (it["qty"] or 0)
         item_rows.append({
             "code": it["display_code"], "colour": m2o_name(it.get("color_value_id")),
+            # ids for the story photos (posting_send.py) — Odoo ids, no customer data
+            "tmpl": m2o_id(it.get("product_tmpl_id")), "colourId": m2o_id(it.get("color_value_id")),
             "state": st, "step": it["step_no"], "proposedStep": it["proposed_step_no"],
             "price": it["current_price"], "proposed": it["proposed_price"],
             "full": it["base_price"], "cost": it["cost_price"], "manual": it["manual_price"],

@@ -299,10 +299,13 @@ def create_test(a, cents):
     camp = tpl["campaign_id"]
     existing = get_all(f"{camp}/adsets", {"fields": "id,name,effective_status"})
     if not a.get("reuse_adset") and any(x["name"].strip().upper() == f"{prefix} {code}" for x in existing):
-        raise Reject(f"ad set 'TEST {code}' already exists")
+        raise Reject(f"ad set '{prefix} {code}' already exists")
     posts = a.get("posts")
     if not posts:
-        cands = [p["id"] for p in find_posts(code)][:6]
+        found = find_posts(code)
+        if a.get("posts_after"):  # a lost trial returns only with videos posted after it ended
+            found = [p for p in found if (p.get("at") or "")[:10] > a["posts_after"]]
+        cands = [p["id"] for p in found][:6]
         posts = sorted(cands, key=lambda pid: -post_score(pid))[:MAX_POSTS]
     if not posts:
         raise Reject(f"no page post found for {code}")
@@ -712,7 +715,7 @@ def model_adsets(code, scope):
             continue
         name = (x.get("name") or "").strip().upper()
         if scope == "test":
-            if name == f"TEST {code}":
+            if _re.match(rf"^TEST( V\d+)? {_re.escape(code)}$", name):
                 out.append(x)
         elif _re.match(OWN_SET_RE.format(code=_re.escape(code)), name):
             out.append(x)

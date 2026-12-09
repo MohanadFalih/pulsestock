@@ -86,6 +86,8 @@ jobs:
           case "$H" in 10|16) MODE=enter ;; 21) MODE=night ;; *) echo "not an autopilot hour ($H)"; exit 0 ;; esac
           gh workflow run autopilot.yml --ref main -f mode=$MODE -R "$GITHUB_REPOSITORY"
           echo "autopilot started: $MODE"
+          # the daily posting list goes to the Telegram group in the 10:00 hour (sent once a day)
+          if [ "$H" = "10" ]; then gh workflow run posting.yml --ref main -R "$GITHUB_REPOSITORY"; echo "posting started"; fi
 
       - name: Commit fresh data (if changed)
         run: |

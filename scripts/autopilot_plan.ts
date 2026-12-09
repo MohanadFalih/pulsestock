@@ -34,6 +34,10 @@ const baghdad = new Date(now.getTime() + 3 * 3_600_000);
 // belongs to: on 9 Dec a 06:32 run judged T-8073 on "day 3" one day early.
 const lateNight = MODE === "night" && baghdad.getUTCHours() < 12;
 const today = new Date(baghdad.getTime() - (lateNight ? 86_400_000 : 0)).toISOString().slice(0, 10);
+const posted: { models: Record<string, { last: string; lastVideo: string | null }> } | null = existsSync("public/data/posted.json")
+  ? read("public/data/posted.json")
+  : null;
+const ageOf = (d: string) => Math.round((Date.parse(`${today}T12:00:00Z`) - Date.parse(`${d}T12:00:00Z`)) / 86_400_000);
 const t = computeTonight(live.ordersDetail, live.stockDetail, live.products ?? [], profit, today);
 
 type Q = Record<string, unknown> & { id: string; op: string; rule: string; why: string };
@@ -83,7 +87,28 @@ for (const a of t.actions) {
         )
       )
         break;
-      if (!a.why.includes("ONLY")) creates.push({ id: id("test", a.model), op: "create_test", code: a.model, rule: a.rule, why });
+      {
+        // Owner 9 Dec: a model not posted on the page in 60 days is out of season — no trial.
+        const pm = posted?.models?.[a.model];
+        if (posted && (!pm || ageOf(pm.last) > 60)) break;
+        if (!a.why.includes("ONLY")) {
+          creates.push({ id: id("test", a.model), op: "create_test", code: a.model, rule: a.rule, why });
+          break;
+        }
+        // A lost trial returns only with a new video: once the page has a video newer than the
+        // trial's end, open "TEST V2 <code>" with only the new posts.
+        const end = /trial ended (\d{4}-\d{2}-\d{2})/.exec(a.why)?.[1];
+        if (end && pm?.lastVideo && pm.lastVideo > end)
+          creates.push({
+            id: id("test", a.model),
+            op: "create_test",
+            code: a.model,
+            prefix: "TEST V2",
+            posts_after: end,
+            rule: a.rule,
+            why: `${why} · new video ${pm.lastVideo}`,
+          });
+      }
       break;
     default:
       break; // extend: keep running; cut: per-ad, stays a report line
