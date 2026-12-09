@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write               # needed to push the updated data files
+  actions: write                # starts autopilot.yml in its hours
 
 jobs:
   sync:
@@ -71,6 +72,16 @@ jobs:
       - name: Guardian alerts (same engines as the Guardian page)
         continue-on-error: true      # never block the main data commit
         run: node --experimental-strip-types --no-warnings scripts/guardian_run.ts
+
+      - name: Autopilot clock (10:00 / 16:00 enter, 21:00 night — Baghdad)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(TZ=Asia/Baghdad date +%H)
+          case "$H" in 10|16) MODE=enter ;; 21) MODE=night ;; *) echo "not an autopilot hour ($H)"; exit 0 ;; esac
+          gh workflow run autopilot.yml --ref main -f mode=$MODE -R "$GITHUB_REPOSITORY"
+          echo "autopilot started: $MODE"
 
       - name: Commit fresh data (if changed)
         run: |
