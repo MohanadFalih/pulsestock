@@ -45198,5 +45198,61 @@
   "day": "2026-12-09",
   "result": "rejected",
   "reason": "no page post found for L-3854"
+ },
+ {
+  "id": "ap-2026-12-09-guard-H-1974",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: H-1974 7 days $65.6 for 3 pcs ($21.9/pc) > break-even $17.7 → all ads off, rest 7–10 days",
+  "at": "2026-12-09T06:32+03:00",
+  "day": "2026-12-09",
+  "note": "no active own ad set for H-1974",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-guard-T-8044",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: T-8044 7 days $198.4 for 10 pcs ($19.8/pc) > break-even $17.5 → all ads off, rest 7–10 days",
+  "at": "2026-12-09T06:32+03:00",
+  "day": "2026-12-09",
+  "note": "no active own ad set for T-8044",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-off-T-8073",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: T-8073 day 3: 2 pcs at $4.5/pc → switch off and replace tonight",
+  "at": "2026-12-09T06:32+03:00",
+  "day": "2026-12-09",
+  "paused": [
+   "TEST T-8073"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-retire-H-1987",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE H-1987 spent $62.3 > 2$ → TEST set off",
+  "at": "2026-12-09T06:32+03:00",
+  "day": "2026-12-09",
+  "note": "no active test ad set for H-1987",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-09-retire-L-2507",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE L-2507 spent $33.2 > 2$ → TEST set off",
+  "at": "2026-12-09T06:32+03:00",
+  "day": "2026-12-09",
+  "note": "no active test ad set for L-2507",
+  "paused": [],
+  "result": "done"
  }
 ]
