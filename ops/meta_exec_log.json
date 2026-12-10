@@ -46219,5 +46219,25 @@
   "day": "2026-12-10",
   "result": "error",
   "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
+ },
+ {
+  "id": "ap-2026-12-10-16h-test-H-1997",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1997 1 pc(s) in 7 days with no own ad · supplier 119",
+  "at": "2026-12-10T16:41+03:00",
+  "day": "2026-12-10",
+  "result": "rejected",
+  "reason": "ceiling: 579+6 > 400$"
+ },
+ {
+  "id": "ap-2026-12-10-16h-test-H-1998",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1998 1 pc(s) in 7 days with no own ad · supplier 26 (low — check the video colour ≥ 10)",
+  "at": "2026-12-10T16:41+03:00",
+  "day": "2026-12-10",
+  "result": "rejected",
+  "reason": "ceiling: 579+6 > 400$"
  }
 ]
