@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-10T07:40:32.708Z",
+ "generatedAt": "2026-12-10T13:10:40.448Z",
  "today": "2026-12-10",
  "mode": "enter",
  "summary": {
   "underAd": 27,
-  "leaving": 6,
-  "ready": 3,
+  "leaving": 0,
+  "ready": 5,
   "needVideo": 3
  },
  "actions": [
@@ -348,6 +348,54 @@
    "pct": 20,
    "rule": "6",
    "why": "autopilot rule 6: L-1729 3 days $8.6/pc < half break-even $9.7 with 4 pcs → +20% on the SCALE set"
+  },
+  {
+   "id": "ap-2026-12-10-16h-room",
+   "op": "balance",
+   "rule": "charter",
+   "reserve_usd": 12,
+   "fill": false,
+   "weak": [
+    "L-1800",
+    "M-5718",
+    "L-1240",
+    "H-1976",
+    "T-8044",
+    "H-1962",
+    "H-1985",
+    "H-1974",
+    "H-1978",
+    "L-3317",
+    "T-8059",
+    "H-1987"
+   ],
+   "strong": [
+    "H-1987",
+    "T-8059",
+    "L-3317",
+    "H-1978",
+    "H-1974",
+    "H-1985",
+    "H-1962",
+    "T-8044",
+    "H-1976",
+    "L-1240"
+   ],
+   "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest"
+  },
+  {
+   "id": "ap-2026-12-10-16h-test-H-1997",
+   "op": "create_test",
+   "code": "H-1997",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1997 1 pc(s) in 7 days with no own ad · supplier 119"
+  },
+  {
+   "id": "ap-2026-12-10-16h-test-H-1998",
+   "op": "create_test",
+   "code": "H-1998",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1998 1 pc(s) in 7 days with no own ad · supplier 26 (low — check the video colour ≥ 10)"
   }
  ]
 }
