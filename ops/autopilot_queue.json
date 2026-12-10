@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-09T07:56:50.174Z",
- "today": "2026-12-09",
+ "generatedAt": "2026-12-10T07:40:32.708Z",
+ "today": "2026-12-10",
  "mode": "enter",
  "summary": {
-  "underAd": 31,
-  "leaving": 3,
-  "ready": 2,
-  "needVideo": 7
+  "underAd": 27,
+  "leaving": 6,
+  "ready": 3,
+  "needVideo": 3
  },
  "actions": [
   {
@@ -210,6 +210,76 @@
    "why": "autopilot rule 1: L-3854 1 pc(s) in 7 days with no own ad · supplier 362"
   },
   {
+   "id": "ap-2026-12-09-16h-test-T-8014",
+   "op": "create_test",
+   "code": "T-8014",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8014 1 pc(s) in 7 days with no own ad · supplier 192"
+  },
+  {
+   "id": "ap-2026-12-09-16h-test-H-1986",
+   "op": "create_test",
+   "code": "H-1986",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-04",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1986 6 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 136 · new video 2026-12-09"
+  },
+  {
+   "id": "ap-2026-12-09-16h-test-K-6729",
+   "op": "create_test",
+   "code": "K-6729",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-04",
+   "rule": "1",
+   "why": "autopilot rule 1: K-6729 4 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 116 · new video 2026-12-09"
+  },
+  {
+   "id": "ap-2026-12-09-16h-test-T-8053",
+   "op": "create_test",
+   "code": "T-8053",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-03",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8053 3 pc(s) in 7 days · trial ended 2026-12-03 → enters ONLY with a new video · supplier 132 · new video 2026-12-09"
+  },
+  {
+   "id": "ap-2026-12-09-16h-test-T-8023",
+   "op": "create_test",
+   "code": "T-8023",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-02",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8023 2 pc(s) in 7 days · trial ended 2026-12-02 → enters ONLY with a new video · supplier 96 · new video 2026-12-08"
+  },
+  {
+   "id": "ap-2026-12-09-16h-test-T-8045",
+   "op": "create_test",
+   "code": "T-8045",
+   "prefix": "TEST V2",
+   "posts_after": "2026-11-29",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8045 2 pc(s) in 7 days · trial ended 2026-11-29 → enters ONLY with a new video · supplier 109 · new video 2026-12-08"
+  },
+  {
+   "id": "ap-2026-12-09-16h-test-L-9803",
+   "op": "create_test",
+   "code": "L-9803",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-05",
+   "rule": "1",
+   "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 219 · new video 2026-12-08"
+  },
+  {
+   "id": "ap-2026-12-09-16h-test-L-1800",
+   "op": "create_test",
+   "code": "L-1800",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-04",
+   "rule": "1",
+   "why": "autopilot rule 1: L-1800 1 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 273 · new video 2026-12-07"
+  },
+  {
    "id": "ap-2026-12-09-guard-H-1974",
    "op": "pause_model",
    "code": "H-1974",
@@ -231,7 +301,7 @@
    "code": "T-8073",
    "scope": "test",
    "rule": "1",
-   "why": "autopilot rule 1: T-8073 day 3: 2 pcs at $4.6/pc → switch off and replace tonight"
+   "why": "autopilot rule 1: T-8073 day 3: 2 pcs at $7.1/pc → switch off and replace tonight"
   },
   {
    "id": "ap-2026-12-09-retire-H-1987",
@@ -248,6 +318,36 @@
    "scope": "test",
    "rule": "5",
    "why": "autopilot rule 5: SCALE L-2507 spent $33.2 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-09-scale-T-8039",
+   "op": "create_test",
+   "code": "T-8039",
+   "prefix": "SCALE",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8039 8 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video"
+  },
+  {
+   "id": "ap-2026-12-09-scale2-T-8039",
+   "op": "create_test",
+   "code": "T-8039",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8039 8 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video"
+  },
+  {
+   "id": "ap-2026-12-09-raise-L-1729",
+   "op": "raise_model",
+   "code": "L-1729",
+   "pct": 20,
+   "rule": "6",
+   "why": "autopilot rule 6: L-1729 3 days $8.6/pc < half break-even $9.7 with 4 pcs → +20% on the SCALE set"
   }
  ]
 }

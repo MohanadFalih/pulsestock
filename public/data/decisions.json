@@ -1,24 +1,48 @@
 {
- "generatedAt": "2026-12-09T09:11:32.673Z",
- "today": "2026-12-09",
+ "generatedAt": "2026-12-10T10:40:50.828Z",
+ "today": "2026-12-10",
  "summary": {
   "byKind": {
-   "star": {
+   "off": {
     "right": 0,
     "wrong": 0,
-    "pending": 1,
+    "pending": 15,
+    "info": 0
+   },
+   "extend": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 2,
     "info": 0
    },
    "enter": {
     "right": 0,
     "wrong": 0,
-    "pending": 8,
+    "pending": 13,
     "info": 0
    },
-   "off": {
+   "raise": {
     "right": 0,
     "wrong": 0,
-    "pending": 9,
+    "pending": 1,
+    "info": 0
+   },
+   "star": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 2,
+    "info": 0
+   },
+   "second": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 1,
+    "info": 0
+   },
+   "cut": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 1,
     "info": 0
    },
    "guard": {
@@ -35,32 +59,188 @@
    }
   },
   "trialsBySupplier": {
-   "T": {
-    "won": 1,
-    "lost": 3
-   },
    "H": {
     "won": 0,
-    "lost": 2
+    "lost": 5
+   },
+   "L": {
+    "won": 0,
+    "lost": 4
+   },
+   "T": {
+    "won": 1,
+    "lost": 5
    },
    "K": {
     "won": 0,
     "lost": 1
-   },
-   "L": {
-    "won": 0,
-    "lost": 3
    }
   }
  },
  "decisions": [
+  {
+   "id": "2026-12-10:off:H-1951",
+   "day": "2026-12-10",
+   "model": "H-1951",
+   "kind": "off",
+   "rule": "1",
+   "why": "day 3: 1 pcs at $10.9/pc → switch off and replace tonight",
+   "breakEven": 20.15,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2026-12-17",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-10:off:H-1970",
+   "day": "2026-12-10",
+   "model": "H-1970",
+   "kind": "off",
+   "rule": "1",
+   "why": "day 3: 1 pcs at $9.8/pc → switch off and replace tonight",
+   "breakEven": 18.17,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2026-12-17",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-10:off:H-1992",
+   "day": "2026-12-10",
+   "model": "H-1992",
+   "kind": "off",
+   "rule": "1",
+   "why": "day 3: 1 pcs at $11.9/pc → switch off and replace tonight",
+   "breakEven": 18.35,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2026-12-17",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-10:extend:L-1648",
+   "day": "2026-12-10",
+   "model": "L-1648",
+   "kind": "extend",
+   "rule": "1",
+   "why": "day 3: 4 pcs at $3.2/pc < half break-even $9.7 → 3 more days at 6$",
+   "breakEven": 19.45,
+   "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $19.4",
+   "dueOn": "2026-12-13",
+   "executed": null,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-10:off:L-6336",
+   "day": "2026-12-10",
+   "model": "L-6336",
+   "kind": "off",
+   "rule": "1",
+   "why": "day 3: 2 pcs at $5.9/pc → switch off and replace tonight",
+   "breakEven": 16.68,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2026-12-17",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-10:off:T-8025",
+   "day": "2026-12-10",
+   "model": "T-8025",
+   "kind": "off",
+   "rule": "1",
+   "why": "day 3: 0 pcs → switch off and replace tonight",
+   "breakEven": 15.91,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2026-12-17",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-10:extend:T-8029",
+   "day": "2026-12-10",
+   "model": "T-8029",
+   "kind": "extend",
+   "rule": "1",
+   "why": "day 3: 3 pcs at $3.4/pc < half break-even $7.7 → 3 more days at 6$",
+   "breakEven": 15.5,
+   "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $15.5",
+   "dueOn": "2026-12-13",
+   "executed": null,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-10:off:T-8063",
+   "day": "2026-12-10",
+   "model": "T-8063",
+   "kind": "off",
+   "rule": "1",
+   "why": "day 3: 0 pcs → switch off and replace tonight",
+   "breakEven": 17.33,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2026-12-17",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-09:enter:H-1986",
+   "day": "2026-12-09",
+   "model": "H-1986",
+   "kind": "enter",
+   "rule": "",
+   "why": "H-1986 6 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 136 · new video 2026-12-09",
+   "breakEven": 17.73,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2026-12-16",
+   "executed": true,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-09:enter:K-66501",
+   "day": "2026-12-09",
+   "model": "K-66501",
+   "kind": "enter",
+   "rule": "1",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 100",
+   "breakEven": 16.09,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2026-12-16",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-09:enter:K-6729",
+   "day": "2026-12-09",
+   "model": "K-6729",
+   "kind": "enter",
+   "rule": "",
+   "why": "K-6729 4 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 116 · new video 2026-12-09",
+   "breakEven": 18.7,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2026-12-16",
+   "executed": true,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-09:raise:L-1729",
+   "day": "2026-12-09",
+   "model": "L-1729",
+   "kind": "raise",
+   "rule": "6",
+   "why": "3 days $9.1/pc < half break-even $9.7 with 4 pcs → +20% on the SCALE set",
+   "breakEven": 19.32,
+   "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $19.3",
+   "dueOn": "2026-12-16",
+   "executed": true,
+   "grade": "pending"
+  },
   {
    "id": "2026-12-09:star:L-2507",
    "day": "2026-12-09",
    "model": "L-2507",
    "kind": "star",
    "rule": "1",
-   "why": "22 pcs in 4 day(s) since its ads started (≥ 8): keep SCALE 12$ + second SCALE 12$ with another video",
+   "why": "28 pcs in 4 day(s) since its ads started (≥ 8): keep SCALE 12$ + second SCALE 12$ with another video",
    "breakEven": 10.04,
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $10.0",
    "dueOn": "2026-12-16",
@@ -73,7 +253,7 @@
    "model": "L-3854",
    "kind": "enter",
    "rule": "1",
-   "why": "1 pc(s) in 7 days with no own ad · supplier 362",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 361",
    "breakEven": 8.95,
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-16",
@@ -81,16 +261,68 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-09:enter:T-8014",
+   "id": "2026-12-09:enter:T-8023",
    "day": "2026-12-09",
-   "model": "T-8014",
+   "model": "T-8023",
    "kind": "enter",
-   "rule": "1",
-   "why": "1 pc(s) in 7 days with no own ad · supplier 192",
-   "breakEven": 18.5,
+   "rule": "",
+   "why": "T-8023 2 pc(s) in 7 days · trial ended 2026-12-02 → enters ONLY with a new video · supplier 96 · new video 2026-12-08",
+   "breakEven": 15.12,
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-16",
-   "executed": false,
+   "executed": true,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-09:star:T-8039",
+   "day": "2026-12-09",
+   "model": "T-8039",
+   "kind": "star",
+   "rule": "1",
+   "why": "8 pcs in 4 day(s) since its ads started (≥ 8): keep SCALE 12$ + second SCALE 12$ with another video",
+   "breakEven": 36.42,
+   "prediction": "next 7 days: pieces at cost/pc ≤ break-even $36.4",
+   "dueOn": "2026-12-16",
+   "executed": true,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-09:second:T-8039",
+   "day": "2026-12-09",
+   "model": "T-8039",
+   "kind": "second",
+   "rule": "",
+   "why": "T-8039 8 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+   "breakEven": 36.77,
+   "prediction": "next 7 days: pieces at cost/pc ≤ break-even $36.8",
+   "dueOn": "2026-12-16",
+   "executed": true,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-09:enter:T-8045",
+   "day": "2026-12-09",
+   "model": "T-8045",
+   "kind": "enter",
+   "rule": "",
+   "why": "T-8045 2 pc(s) in 7 days · trial ended 2026-11-29 → enters ONLY with a new video · supplier 109 · new video 2026-12-08",
+   "breakEven": 17.95,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2026-12-16",
+   "executed": true,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-09:enter:T-8053",
+   "day": "2026-12-09",
+   "model": "T-8053",
+   "kind": "enter",
+   "rule": "",
+   "why": "T-8053 3 pc(s) in 7 days · trial ended 2026-12-03 → enters ONLY with a new video · supplier 132 · new video 2026-12-09",
+   "breakEven": 17.84,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2026-12-16",
+   "executed": true,
    "grade": "pending"
   },
   {
@@ -99,10 +331,23 @@
    "model": "T-8057",
    "kind": "enter",
    "rule": "1",
-   "why": "1 pc(s) in 7 days with no own ad · supplier 133",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 132",
    "breakEven": 18.14,
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-16",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-09:cut:T-8059",
+   "day": "2026-12-09",
+   "model": "T-8059",
+   "kind": "cut",
+   "rule": "4",
+   "why": "$52.8 spent since the last booking (2026-12-08) > 1.5 × break-even $27.2 → switch the spending ad off",
+   "breakEven": 18.1,
+   "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
+   "dueOn": "2026-12-12",
    "executed": false,
    "grade": "pending"
   },
@@ -112,7 +357,7 @@
    "model": "T-8073",
    "kind": "off",
    "rule": "1",
-   "why": "day 3: 2 pcs at $5.1/pc → switch off and replace tonight",
+   "why": "day 3: 2 pcs at $7.3/pc → switch off and replace tonight",
    "breakEven": 17.88,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-16",
