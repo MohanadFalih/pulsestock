@@ -1,8 +1,14 @@
 {
- "generatedAt": "2026-12-10T19:11:40.076Z",
+ "generatedAt": "2026-12-10T19:40:10.079Z",
  "today": "2026-12-10",
  "summary": {
   "byKind": {
+   "cut": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 2,
+    "info": 0
+   },
    "raise": {
     "right": 0,
     "wrong": 0,
@@ -28,12 +34,6 @@
     "info": 0
    },
    "second": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 1,
-    "info": 0
-   },
-   "cut": {
     "right": 0,
     "wrong": 0,
     "pending": 1,
@@ -79,12 +79,25 @@
  },
  "decisions": [
   {
+   "id": "2026-12-10:cut:H-1978",
+   "day": "2026-12-10",
+   "model": "H-1978",
+   "kind": "cut",
+   "rule": "4",
+   "why": "$28.6 spent since the last booking (2026-12-09) > 1.5 × break-even $27.5 → switch the spending ad off",
+   "breakEven": 18.35,
+   "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
+   "dueOn": "2026-12-13",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
    "id": "2026-12-10:raise:H-1987",
    "day": "2026-12-10",
    "model": "H-1987",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $8.5/pc < half break-even $8.8 with 4 pcs → +20% on the SCALE set",
+   "why": "3 days $8.6/pc < half break-even $8.8 with 4 pcs → +20% on the SCALE set",
    "breakEven": 17.63,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $17.6",
    "dueOn": "2026-12-17",
@@ -123,7 +136,7 @@
    "model": "T-8073",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 3 pcs at $6.9/pc (3–4) → 3 more days at 6$",
+   "why": "day 4: 3 pcs at $7.0/pc (3–4) → 3 more days at 6$",
    "breakEven": 18.09,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $18.1",
    "dueOn": "2026-12-13",
