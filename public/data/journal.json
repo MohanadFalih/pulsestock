@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-10T17:39:59.283Z",
+ "generatedAt": "2026-12-10T19:11:40.076Z",
  "today": "2026-12-10",
  "since": "2026-11-26",
  "lesson": [
-  "Wed 2026-12-09: 39 orders (+10 vs day before, +7 vs last Wed), operating 187k IQD, spend $475.7, chat→order 5.4% (still growing: ~43% of a day's ad orders book in the next 2 days).",
-  "Why: the chat→order rate moved most (chats -3.7 orders, rate +10.1 orders vs the 7-day base). Carried by L-2507 (+11.6, trial), L-1800 (+2.9, none), T-8029 (+2.9, trial). Dropped: T-8059 (-3.9, scale), H-1976 (-1.9, scale), L-3317 (-1.6, scale).",
+  "Wed 2026-12-09: 40 orders (+11 vs day before, +8 vs last Wed), operating 203k IQD, spend $475.8, chat→order 5.5% (still growing: ~43% of a day's ad orders book in the next 2 days).",
+  "Why: the chat→order rate moved most (chats -3.7 orders, rate +11.1 orders vs the 7-day base). Carried by L-2507 (+11.6, trial), L-1800 (+3.9, none), T-8029 (+2.9, trial). Dropped: T-8059 (-3.9, scale), H-1976 (-1.9, scale), L-3317 (-1.6, scale).",
   "Events: TEST T-8073 switched off a day early by a late run (06:32), back on at 10:20",
   "Today: 0 model(s) leave the ads tonight, 5 trial(s) ready to open, 3 need a new video first (L-1800, H-1980, L-9803)."
  ],
@@ -13,70 +13,63 @@
    "day": "2026-12-10",
    "weekday": "Thu",
    "complete": false,
-   "orders": 28,
-   "pieces": 35,
-   "spend": 376.9,
-   "chats": 537,
-   "rate": 5.2,
+   "orders": 30,
+   "pieces": 37,
+   "spend": 414.5,
+   "chats": 587,
+   "rate": 5.1,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
    "modelsUnderAd": 26,
-   "modelsSelling": 17,
-   "fromChats": -9.7,
-   "fromRate": 4.2,
+   "modelsSelling": 18,
+   "fromChats": -7.5,
+   "fromRate": 3.8,
    "carriers": [
     {
      "model": "L-1648",
      "group": "trial",
      "pieces": 4,
      "delta": 3.7,
-     "spend": 4.7
+     "spend": 5
     },
     {
      "model": "T-8053",
      "group": "trial",
      "pieces": 4,
      "delta": 3.4,
-     "spend": 3.7
+     "spend": 4.4
     },
     {
      "model": "L-2507",
      "group": "trial",
      "pieces": 7,
      "delta": 2.6,
-     "spend": 19.8
+     "spend": 21.2
     },
     {
      "model": "H-1986",
      "group": "trial",
      "pieces": 3,
      "delta": 2.1,
-     "spend": 4.6
+     "spend": 5.2
     },
     {
      "model": "T-8025",
      "group": "trial",
      "pieces": 2,
      "delta": 1.9,
-     "spend": 5
+     "spend": 5.7
     },
     {
      "model": "L-1800",
      "group": "none",
      "pieces": 2,
-     "delta": 1.4,
+     "delta": 1.3,
      "spend": 0
     }
    ],
    "droppers": [
-    {
-     "model": "T-8059",
-     "group": "scale",
-     "pieces": 1,
-     "delta": -2.3,
-     "spend": 30.6
-    },
     {
      "model": "T-8044",
      "group": "none",
@@ -89,14 +82,21 @@
      "group": "trial",
      "pieces": 0,
      "delta": -1.3,
-     "spend": 25.5
+     "spend": 27.5
     },
     {
      "model": "H-1985",
      "group": "scale",
      "pieces": 0,
      "delta": -1.3,
-     "spend": 8.9
+     "spend": 9.5
+    },
+    {
+     "model": "T-8059",
+     "group": "scale",
+     "pieces": 2,
+     "delta": -1.3,
+     "spend": 34.5
     },
     {
      "model": "H-1945",
@@ -193,24 +193,24 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-10T17:39:59.283Z"
+   "writtenAt": "2026-12-10T19:11:40.076Z"
   },
   {
    "day": "2026-12-09",
    "weekday": "Wed",
    "complete": true,
-   "orders": 39,
-   "pieces": 45,
-   "spend": 475.7,
+   "orders": 40,
+   "pieces": 46,
+   "spend": 475.8,
    "chats": 721,
-   "rate": 5.4,
-   "beforeFixed": 484583,
-   "operating": 187285,
-   "operatingAvg7": 226023,
+   "rate": 5.5,
+   "beforeFixed": 500323,
+   "operating": 203025,
+   "operatingAvg7": 228271,
    "modelsUnderAd": 27,
    "modelsSelling": 26,
    "fromChats": -3.7,
-   "fromRate": 10.1,
+   "fromRate": 11.1,
    "carriers": [
     {
      "model": "L-2507",
@@ -222,8 +222,8 @@
     {
      "model": "L-1800",
      "group": "none",
-     "pieces": 3,
-     "delta": 2.9,
+     "pieces": 4,
+     "delta": 3.9,
      "spend": 0
     },
     {
@@ -442,7 +442,7 @@
    "events": [
     "TEST T-8073 switched off a day early by a late run (06:32), back on at 10:20"
    ],
-   "writtenAt": "2026-12-10T17:39:59.283Z"
+   "writtenAt": "2026-12-10T19:11:40.076Z"
   },
   {
    "day": "2026-12-08",
