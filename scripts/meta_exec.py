@@ -298,8 +298,16 @@ def create_test(a, cents):
         raise Reject("template not in our account")
     camp = tpl["campaign_id"]
     existing = get_all(f"{camp}/adsets", {"fields": "id,name,effective_status"})
-    if not a.get("reuse_adset") and any(x["name"].strip().upper() == f"{prefix} {code}" for x in existing):
-        raise Reject(f"ad set '{prefix} {code}' already exists")
+    same = [x for x in existing if x["name"].strip().upper() == f"{prefix} {code}"]
+    if not a.get("reuse_adset") and same:
+        # Owner 10 Dec: an old PAUSED set with the same name blocked T-8057, TEST V2 L-1800 and
+        # TEST V2 L-9803 for days. A running set still refuses (nothing doubles); a paused one is
+        # renamed "<name> OLD <date>" so its history stays and the new trial can open.
+        if any(x.get("effective_status") in ("ACTIVE", "IN_PROCESS", "WITH_ISSUES") for x in same):
+            raise Reject(f"ad set '{prefix} {code}' already exists and is running")
+        stamp = dt.date.today().strftime("%Y%m%d")
+        for x in same:
+            call("POST", x["id"], {"name": f"{prefix} {code} OLD {stamp}"})
     posts = a.get("posts")
     if not posts:
         found = find_posts(code)
@@ -686,7 +694,7 @@ def raised_today(log, target, today):
                and e.get("day") == today for e in log)
 
 
-WRITE_OPS = {"pause_model", "raise_model", "pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
+WRITE_OPS = {"pause_model", "raise_model", "balance", "pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
              "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign", "time_new_campaign", "set_campaign_budget", "lp_retext", "selvim_top_codes", "lp_set_filter"}
 
 
@@ -734,6 +742,128 @@ def pause_model(a, log, cents, today):
     return {"paused": done}
 
 
+def _floor_usd():
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "ops", "limits.json")) as f:
+            j = json.load(f)
+        return float(j.get("floor_usd") or 0), float(j.get("lp_budget_usd") or 0)
+    except Exception:
+        return 0.0, 0.0
+
+
+def balance(a, log, cents, today):
+    """Experiment charter (owner 9 Dec 2026): total daily budget stays 390–400$, LAST PIECES
+    fixed. Money moves inside the 400 from the weakest models to the strongest instead of
+    growing on top of it. Room for tonight's new sets ('reserve_usd') is made by cutting the
+    weakest models' own sets 20% (weak list, worst first); with 'fill', a total under the
+    floor is topped up by +20% on the strongest models' SCALE sets (strong list, best first)."""
+    import re as _re
+    floor, lp_target = _floor_usd()
+    reserve = float(a.get("reserve_usd") or 0)
+    camps = get_all(f"act_{ACCOUNT}/campaigns", {"fields": "id,name,effective_status,daily_budget"})
+    active = {c["id"]: c for c in camps if c.get("effective_status") == "ACTIVE"}
+    sets = [x for x in get_all(f"act_{ACCOUNT}/adsets", {"fields": "id,name,campaign_id,status,daily_budget"})
+            if x.get("status") == "ACTIVE" and x.get("campaign_id") in active
+            and not active[x["campaign_id"]].get("daily_budget") and x.get("daily_budget")]
+    usd = {x["id"]: int(x["daily_budget"]) / cents for x in sets}
+    total = active_daily_total(cents)
+    done = {"total_before": round(total, 2), "cuts": [], "raises": [], "lp": []}
+
+    def recent(x, days=3):
+        # one charter change per ad set every 3 days, so Meta's learning is not reset nightly
+        cut = (dt.date.fromisoformat(today) - dt.timedelta(days=days - 1)).isoformat()
+        return any(e.get("target") == x["id"] and e.get("rule") == "charter" and e.get("result") == "done"
+                   and (e.get("day") or "") >= cut for e in log)
+
+    def setb(x, new, why):
+        nonlocal total
+        new = round(max(new, 1.0), 2)
+        call("POST", x["id"], {"daily_budget": str(int(round(new * cents)))})
+        log.append({"id": f"{a.get('id')}:{x['id']}", "op": "set_budget", "target": x["id"], "name": x.get("name"),
+                    "old_usd": usd[x["id"]], "new_usd": new, "raise": new > usd[x["id"]], "rule": a.get("rule", "charter"),
+                    "why": why, "day": today, "result": "done"})
+        total += new - usd[x["id"]]
+        usd[x["id"]] = new
+        return new
+
+    # A. LAST PIECES to its fixed share (cut only; never above the target).
+    lp = [x for x in sets if x["campaign_id"] == LP_CAMPAIGN]
+    lp_total = sum(usd[x["id"]] for x in lp)
+    if lp_target and lp_total > lp_target + 0.5:
+        k = lp_target / lp_total
+        for x in lp:
+            done["lp"].append({"set": x.get("name"), "to": setb(x, usd[x["id"]] * k, f"charter: LAST PIECES {lp_total:.0f}$ -> {lp_target:.0f}$")})
+
+    own = lambda code: [x for x in sets if x["campaign_id"] != LP_CAMPAIGN and _re.match(
+        r"^(SCALE[A-Z0-9 ]*|TIME[^A-Z0-9]*|RT[^A-Z0-9]*)\s*\b" + _re.escape(code) + r"\b", (x.get("name") or "").strip().upper())]
+    # B. Make room: total + reserve must stay within the ceiling.
+    for code in a.get("weak", []):
+        if total + reserve <= CEILING_USD:
+            break
+        for x in own(code):
+            if total + reserve <= CEILING_USD:
+                break
+            if recent(x):
+                continue
+            done["cuts"].append({"model": code, "set": x.get("name"),
+                                 "to": setb(x, usd[x["id"]] * 0.8, f"charter: make room inside {CEILING_USD:.0f}$ — {code} is among the weakest (cost/pc vs break-even)")})
+    # B2. Owner 10 Dec: "the profit leak is ad spend" — the 400$ ceiling is hard. If cutting the
+    # weakest models was not enough, every other non-trial budget (SCALE / TIME / RT sets and
+    # CBO campaigns such as the catalogs; never LAST PIECES, never TEST trials) is cut by the
+    # same factor, at most 20% per budget per night and once per 3 days.
+    if total + reserve > CEILING_USD + 0.5:
+        cut_ids = {c["set"] for c in done["cuts"]}
+        # Money follows proof: the proven models (cost/pc under break-even) keep their budget.
+        strong_ids = {x["id"] for code in a.get("strong", []) for x in own(code)}
+        pool = [("set", x) for x in sets if x["campaign_id"] != LP_CAMPAIGN and x.get("name") not in cut_ids
+                and x["id"] not in strong_ids
+                and not (x.get("name") or "").strip().upper().startswith("TEST") and not recent(x)]
+        pool += [("camp", c) for c in active.values()
+                 if c.get("daily_budget") and c["id"] != LP_CAMPAIGN and not recent(c)]
+        cur = lambda k, x: usd[x["id"]] if k == "set" else int(x["daily_budget"]) / cents
+        adj = sum(cur(k, x) for k, x in pool)
+        need = total + reserve - CEILING_USD
+        if adj > 0:
+            f = max(1 - MAX_RAISE, 1 - need / adj)
+            done["even_cut_factor"] = round(f, 3)
+            for k, x in pool:
+                old = cur(k, x)
+                new = round(max(old * f, 1.0), 2)
+                if old - new < 0.5:
+                    continue
+                if k == "set":
+                    done["cuts"].append({"set": x.get("name"), "to": setb(x, new, f"charter: hard ceiling {CEILING_USD:.0f}$ — even cut x{f:.2f}")})
+                else:
+                    call("POST", x["id"], {"daily_budget": str(int(round(new * cents)))})
+                    log.append({"id": f"{a.get('id')}:{x['id']}", "op": "set_budget", "target": x["id"], "name": x.get("name"),
+                                "old_usd": old, "new_usd": new, "raise": False, "rule": a.get("rule", "charter"),
+                                "why": f"charter: hard ceiling {CEILING_USD:.0f}$ — even cut x{f:.2f} (campaign budget)",
+                                "day": today, "result": "done"})
+                    total += new - old
+                    done["cuts"].append({"campaign": x.get("name") or x["id"], "to": new})
+    # C. Fill to the floor with the strongest SCALE sets (+20% at most, once a day).
+    if a.get("fill") and floor:
+        for code in a.get("strong", []):
+            if total >= floor:
+                break
+            for x in own(code):
+                if total >= floor or not (x.get("name") or "").upper().startswith("SCALE"):
+                    continue
+                if raised_today(log, x["id"], today) or recent(x):
+                    continue
+                room = min(usd[x["id"]] * MAX_RAISE, CEILING_USD - total)
+                if room < 0.5:
+                    continue
+                done["raises"].append({"model": code, "set": x.get("name"),
+                                       "to": setb(x, usd[x["id"]] + room, f"charter: fill to {floor:.0f}$ — {code} is among the strongest")})
+    done["total_after"] = round(total, 2)
+    if total + reserve > CEILING_USD + 0.5:
+        done["note"] = f"still {total + reserve:.0f}$ with tonight's new sets > {CEILING_USD:.0f}$ — some creates will be refused"
+    if a.get("fill") and floor and total < floor - 0.5:
+        done["note"] = f"under the floor: {total:.0f}$ < {floor:.0f}$ (no strong model left to raise)"
+    return done
+
+
 def raise_model(a, log, cents, today):
     code = a["code"].strip().upper()
     sets = [x for x in model_adsets(code, "own") if (x.get("name") or "").upper().startswith("SCALE") and x.get("daily_budget")]
@@ -755,6 +885,8 @@ def run_action(a, log, cents, today):
         return pause_model(a, log, cents, today)
     if op == "raise_model":
         return raise_model(a, log, cents, today)
+    if op == "balance":
+        return balance(a, log, cents, today)
     if op == "inspect":
         return inspect(target)
     if op == "create_test":
