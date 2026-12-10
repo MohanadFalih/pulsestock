@@ -3,7 +3,7 @@
  * (owner, 8 Dec 2026). Deterministic: the same data always gives the same
  * list; no opinion. Every action names its rule and its numbers.
  *
- * Covered: rule 1 (trial verdict day 3 / day 6, entry candidates),
+ * Covered: rule 1 (trial verdict day 4 / day 7, charter 9 Dec, entry candidates),
  * rule 4 (spend since the last booking), rule 6 (raise, second set, guard),
  * and the balance that breaks the loop: how many models leave the ads
  * tonight vs how many candidates can replace them (rule 4: every switch-off
@@ -192,6 +192,12 @@ export function computeTonight(
     return d;
   };
 
+  /** Holdout draw (charter §د): 1 in 3, fixed by model + run start so reruns agree. */
+  const holdout = (m: string, start: string) => {
+    let h = 0;
+    for (const ch of `${m}|${start}`) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    return h % 3 === 0;
+  };
   const actions: Action[] = [];
   const notes: string[] = [];
   let leaving = 0;
@@ -212,8 +218,8 @@ export function computeTonight(
     };
     // Rule 1 — trial verdicts: a run of 1–6 days with TEST spend and no SCALE / TIME / RT spend.
     // A young run with SCALE spend is a revival or a fresh graduate: judged by rules 4 and 6 instead.
-    const isTrial = day <= 6 && !m.startsWith("M-") && hasTest(m) && !hasNonTest(m);
-    if (day <= 6 && hasTest(m) && runPcs >= 8 && !m.startsWith("M-") && hasNonTest(m)) {
+    const isTrial = day <= 7 && !m.startsWith("M-") && hasTest(m) && !hasNonTest(m);
+    if (day <= 7 && hasTest(m) && runPcs >= 8 && !m.startsWith("M-") && hasNonTest(m)) {
       push("star", "1", `${runPcs} pcs in ${day} day(s) since its ads started (≥ 8): keep SCALE 12$ + second SCALE 12$ with another video`);
       continue;
     }
@@ -223,19 +229,25 @@ export function computeTonight(
         push("star", "1", `${runPcs} pcs in ${day} day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video`);
         continue;
       }
-      if (day === 3) {
-        if (runPcs >= 5) push("graduate", "1", `day 3: ${runPcs} pcs (5–7) → SCALE 12$`);
-        else if (runPcs >= 3 && cpp < 0.5 * b)
-          push("extend", "1", `day 3: ${runPcs} pcs at ${usd(cpp)}/pc < half break-even ${usd(0.5 * b)} → 3 more days at 6$`);
-        else push("off", "1", `day 3: ${runPcs} pcs${runPcs ? ` at ${usd(cpp)}/pc` : ""} → switch off and replace tonight`, true);
+      // Experiment charter §د (owner 9 Dec): judged on the evening of day 4, so the late
+      // bookings of days 1–3 are counted. 5–7 graduate; 3–4 always get 3 more days; 0–2 off,
+      // except the holdout that measures false kills: every 2-piece trial and 1 in 3 of the
+      // 0–1-piece trials (fixed by model + start date) also run 3 more days.
+      if (day === 4) {
+        const at = runPcs ? ` at ${usd(cpp)}/pc` : "";
+        if (runPcs >= 5) push("graduate", "1", `day 4: ${runPcs} pcs (5–7) → SCALE 12$`);
+        else if (runPcs >= 3) push("extend", "1", `day 4: ${runPcs} pcs${at} (3–4) → 3 more days at 6$`);
+        else if (runPcs === 2 || holdout(m, start))
+          push("extend", "1", `day 4: ${runPcs} pcs${at} → HOLDOUT, 3 more days at 6$ to measure false kills`);
+        else push("off", "1", `day 4: ${runPcs} pcs${at} → switch off and replace tonight`, true);
         continue;
       }
-      if (day === 6) {
-        if (runPcs >= 5) push("graduate", "1", `day 6 (extended): ${runPcs} pcs ≥ 5 → SCALE 12$`);
-        else push("off", "1", `day 6 (extended): ${runPcs} pcs < 5 → switch off and replace tonight`, true);
+      if (day === 7) {
+        if (runPcs >= 5) push("graduate", "1", `day 7 (extended): ${runPcs} pcs ≥ 5 → SCALE 12$`);
+        else push("off", "1", `day 7 (extended): ${runPcs} pcs < 5 → switch off and replace tonight`, true);
         continue;
       }
-      continue; // days 1–2, 4–5: no verdict tonight
+      continue; // days 1–3, 5–6: no verdict tonight
     }
     // SCALE: rule 6 guard (from day 7 of the run — a young graduate counts from graduation),
     // rule 4 cut, rule 6 raise / second set.
