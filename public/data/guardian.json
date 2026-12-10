@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-10T13:10:05.234Z",
+ "generatedAt": "2026-12-10T13:40:52.053Z",
  "today": "2026-12-10",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 229346,
+  "operatingPerDay": 229339,
   "operatingPerDayLastMonthSameDays": 234306
  },
  "tonight": {
@@ -17,17 +17,6 @@
  },
  "open": [
   {
-   "id": "grow:2026-12-10",
-   "severity": "amber",
-   "title": "Grow the winners: 4 model(s) earned more budget today",
-   "detail": "H-1987 (raise, rule 6), L-1729 (raise, rule 6), L-2507 (star, rule 1), T-8039 (star, rule 1)",
-   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-10T02:39:17.515Z",
-   "lastSeen": "2026-12-10T13:10:05.234Z"
-  },
-  {
    "id": "refused:2026-12-10",
    "severity": "amber",
    "title": "Autopilot could not open 3 trial(s) — a person is needed",
@@ -36,7 +25,7 @@
    "owner": "Posting (staff)",
    "status": "open",
    "firstSeen": "2026-12-10T07:40:03.123Z",
-   "lastSeen": "2026-12-10T13:10:05.234Z"
+   "lastSeen": "2026-12-10T13:40:52.053Z"
   },
   {
    "id": "driver:margin:ret",
@@ -47,7 +36,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-10T13:10:05.234Z"
+   "lastSeen": "2026-12-10T13:40:52.053Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,10 +47,23 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-10T13:10:05.234Z"
+   "lastSeen": "2026-12-10T13:40:52.053Z"
   }
  ],
  "closed": [
+  {
+   "id": "grow:2026-12-10",
+   "severity": "amber",
+   "title": "Grow the winners: 4 model(s) earned more budget today",
+   "detail": "H-1987 (raise, rule 6), L-1729 (raise, rule 6), L-2507 (star, rule 1), T-8039 (star, rule 1)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "closed",
+   "firstSeen": "2026-12-10T02:39:17.515Z",
+   "lastSeen": "2026-12-10T13:10:05.234Z",
+   "closedAt": "2026-12-10T13:40:52.053Z",
+   "closedWhy": "condition no longer true"
+  },
   {
    "id": "wave:2026-12-10",
    "severity": "red",
