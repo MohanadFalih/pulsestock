@@ -1,30 +1,30 @@
 {
- "generatedAt": "2026-12-10T00:10:23.639Z",
+ "generatedAt": "2026-12-10T00:39:03.921Z",
  "today": "2026-12-10",
  "summary": {
   "byKind": {
    "off": {
     "right": 0,
     "wrong": 0,
-    "pending": 16,
+    "pending": 15,
+    "info": 0
+   },
+   "raise": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 2,
     "info": 0
    },
    "extend": {
     "right": 0,
     "wrong": 0,
-    "pending": 1,
+    "pending": 2,
     "info": 0
    },
    "enter": {
     "right": 0,
     "wrong": 0,
     "pending": 13,
-    "info": 0
-   },
-   "raise": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 1,
     "info": 0
    },
    "star": {
@@ -65,7 +65,7 @@
    },
    "L": {
     "won": 0,
-    "lost": 5
+    "lost": 4
    },
    "T": {
     "won": 1,
@@ -84,7 +84,7 @@
    "model": "H-1951",
    "kind": "off",
    "rule": "1",
-   "why": "day 3: 1 pcs at $8.4/pc → switch off and replace tonight",
+   "why": "day 3: 1 pcs at $8.5/pc → switch off and replace tonight",
    "breakEven": 20.15,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-17",
@@ -105,6 +105,19 @@
    "grade": "pending"
   },
   {
+   "id": "2026-12-10:raise:H-1987",
+   "day": "2026-12-10",
+   "model": "H-1987",
+   "kind": "raise",
+   "rule": "6",
+   "why": "3 days $8.4/pc < half break-even $8.8 with 3 pcs → +20% on the SCALE set",
+   "breakEven": 17.63,
+   "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $17.6",
+   "dueOn": "2026-12-17",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
    "id": "2026-12-10:off:H-1992",
    "day": "2026-12-10",
    "model": "H-1992",
@@ -118,16 +131,16 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-10:off:L-1648",
+   "id": "2026-12-10:extend:L-1648",
    "day": "2026-12-10",
    "model": "L-1648",
-   "kind": "off",
+   "kind": "extend",
    "rule": "1",
-   "why": "day 3: 2 pcs at $5.4/pc → switch off and replace tonight",
+   "why": "day 3: 3 pcs at $3.6/pc < half break-even $9.7 → 3 more days at 6$",
    "breakEven": 19.45,
-   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
-   "dueOn": "2026-12-17",
-   "executed": false,
+   "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $19.4",
+   "dueOn": "2026-12-13",
+   "executed": null,
    "grade": "pending"
   },
   {
