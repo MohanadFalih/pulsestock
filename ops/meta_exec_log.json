@@ -45514,5 +45514,35 @@
   "new_usd": 14.4,
   "raise": true,
   "result": "done"
+ },
+ {
+  "id": "ap-2026-12-10-10h-test-T-8057",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8057 1 pc(s) in 7 days with no own ad · supplier 132",
+  "at": "2026-12-10T10:10+03:00",
+  "day": "2026-12-10",
+  "result": "rejected",
+  "reason": "ad set 'TEST T-8057' already exists"
+ },
+ {
+  "id": "ap-2026-12-10-10h-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 6 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 267 · new video 2026-12-07",
+  "at": "2026-12-10T10:10+03:00",
+  "day": "2026-12-10",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 L-1800' already exists"
+ },
+ {
+  "id": "ap-2026-12-10-10h-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 218 · new video 2026-12-09",
+  "at": "2026-12-10T10:10+03:00",
+  "day": "2026-12-10",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 L-9803' already exists"
  }
 ]
