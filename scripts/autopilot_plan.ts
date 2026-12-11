@@ -152,8 +152,30 @@ const ranked = Object.keys(camp)
   .filter((m) => onScale(m) && t.breakEven[m] && spend7(m) >= 20) // enough spend to judge
   .map((m) => ({ m, ratio: (pcs7.get(m) ? spend7(m) / pcs7.get(m)! : Infinity) / t.breakEven[m] }))
   .sort((a, b) => b.ratio - a.ratio);
-const weak = ranked.map((r) => r.m);
-const strong = ranked.filter((r) => r.ratio < 1).map((r) => r.m).reverse();
+// Owner 11 Dec: a new star (e.g. L-2507, 14 pcs in a day) has no 3 complete SCALE days yet, so the
+// ranking above missed it and the even cut took 20% off it. Protect any model whose last 7 days
+// INCLUDING the recent ones already beat break-even (late bookings only make it look worse).
+const pcsRecent = new Map<string, number>();
+const fromR = dayN(6);
+for (const o of live.ordersDetail as { d: string; st: string; lines: { sku: string; qty: number; route?: string; discPct?: number }[] }[]) {
+  if (o.st === "cancel" || o.d < fromR || o.d > today) continue;
+  for (const l of o.lines) {
+    if (l.route !== "turkey" || (l.discPct ?? 0) >= 100 || !(l.qty > 0)) continue;
+    const m = MODEL_RE.exec((l.sku ?? "").trim());
+    if (m) pcsRecent.set(`${m[1].toUpperCase()}-${m[2]}`, (pcsRecent.get(`${m[1].toUpperCase()}-${m[2]}`) ?? 0) + l.qty);
+  }
+}
+const spendRecent = (m: string) => {
+  let s = 0;
+  for (let i = 0; i <= 6; i++) s += sdAll[dayN(i)]?.[m] ?? 0;
+  return s;
+};
+const provenRecent = Object.keys(camp).filter((m) => {
+  const p = pcsRecent.get(m) ?? 0;
+  return onScale(m) && t.breakEven[m] && p >= 3 && spendRecent(m) / p < t.breakEven[m];
+});
+const weak = ranked.map((r) => r.m).filter((m) => !provenRecent.includes(m));
+const strong = [...new Set([...ranked.filter((r) => r.ratio < 1).map((r) => r.m).reverse(), ...provenRecent])];
 const budgetOf = (a: Q) => Number((a as { budget?: number }).budget ?? 6);
 const room = (list: Q[], fill: boolean, tag: string): Q => ({
   id: `ap-${today}-${MODE === "enter" ? slot : ""}${tag}`,

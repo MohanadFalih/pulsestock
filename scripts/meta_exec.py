@@ -320,8 +320,11 @@ def create_test(a, cents):
     global _run_total, _tpl_ad
     if _run_total is None:
         _run_total = active_daily_total(cents)
+    # Owner 11 Dec: trials are the account's weapon — a new trial opens even while the total is
+    # still above the ceiling; the nightly balance keeps cutting the other budgets down to it.
     if _run_total + budget > CEILING_USD:
-        raise Reject(f"ceiling: {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$")
+        log_note = f"over ceiling {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — trial opens anyway (owner 11 Dec)"
+        print(log_note, flush=True)
 
     if tpl_ad not in _tpl_ad:
         _tpl_ad[tpl_ad] = call("GET", tpl_ad, {"fields": "tracking_specs,creative{asset_feed_spec,degrees_of_freedom_spec}"})
