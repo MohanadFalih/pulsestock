@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T09:03:44.519593+00:00",
+ "syncedAt": "2026-12-11T09:33:20.073545+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -36541,20 +36541,20 @@
    "sku": "L-2909",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-05-13",
    "firstOrderDate": "2026-05-13",
-   "lastOrderDate": "2026-10-17",
-   "orders": 94,
-   "units": 104,
-   "revenue": 5830000,
+   "lastOrderDate": "2026-12-11",
+   "orders": 95,
+   "units": 105,
+   "revenue": 5855000,
    "delivered": 104,
    "returned": 14,
    "unitsBoughtFromSupplier": 91,
    "returnedStock": 1,
    "unitPrice": 62000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 55,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 165,
     "lastChecked": "2026-11-18T15:04:31Z",
@@ -59202,6 +59202,11 @@
      1,
      1,
      62000
+    ],
+    "2026-12-11": [
+     1,
+     1,
+     25000
     ]
    },
    "7045": {
@@ -64343,10 +64348,29 @@
    "2026-12-08": 41,
    "2026-12-09": 46,
    "2026-12-10": 42,
-   "2026-12-11": 8
+   "2026-12-11": 9
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36119",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2909-قهواييغامق-std",
+     "pid": 724731,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "قهوائي غامق / Acı Kahve"
+    }
+   ],
+   "src": "Instagram"
+  },
   {
    "id": "S36118",
    "d": "2026-12-11",
@@ -218871,14 +218895,6 @@
    "sku": "H-1986",
    "model": "H-1986",
    "qty": 0,
-   "cost": 44271,
-   "created": "2026-11-28",
-   "costSrc": "vendor"
-  },
-  {
-   "sku": "H-1986",
-   "model": "H-1986",
-   "qty": 0,
    "cost": 43750,
    "created": "2026-11-28"
   },
@@ -218893,9 +218909,15 @@
    "sku": "H-1986",
    "model": "H-1986",
    "qty": 0,
-   "cost": 44271,
-   "created": "2026-11-28",
-   "costSrc": "vendor"
+   "cost": 43750,
+   "created": "2026-11-28"
+  },
+  {
+   "sku": "H-1986",
+   "model": "H-1986",
+   "qty": 0,
+   "cost": 43750,
+   "created": "2026-11-28"
   },
   {
    "sku": "H-1988",
@@ -219319,9 +219341,8 @@
    "sku": "H-1997",
    "model": "H-1997",
    "qty": 0,
-   "cost": 42500,
-   "created": "2026-12-06",
-   "costSrc": "vendor"
+   "cost": 42000,
+   "created": "2026-12-06"
   },
   {
    "sku": "H-1997",
@@ -288343,9 +288364,8 @@
    "sku": "T-8024",
    "model": "T-8024",
    "qty": 0,
-   "cost": 61979,
-   "created": "2026-10-08",
-   "costSrc": "vendor"
+   "cost": 61250,
+   "created": "2026-10-08"
   },
   {
    "sku": "T-8025",
@@ -290127,9 +290147,8 @@
    "sku": "T-8045",
    "model": "T-8045",
    "qty": 0,
-   "cost": 56667,
-   "created": "2026-11-25",
-   "costSrc": "vendor"
+   "cost": 56000,
+   "created": "2026-11-25"
   },
   {
    "sku": "T-8046",
@@ -290962,31 +290981,8 @@
    "sku": "T-8053",
    "model": "T-8053",
    "qty": 0,
-   "cost": 53125,
-   "created": "2026-11-28",
-   "costSrc": "vendor"
-  },
-  {
-   "sku": "T-8053",
-   "model": "T-8053",
-   "qty": 0,
    "cost": 52500,
    "created": "2026-11-28"
-  },
-  {
-   "sku": "T-8053",
-   "model": "T-8053",
-   "qty": 0,
-   "cost": 52500,
-   "created": "2026-11-28"
-  },
-  {
-   "sku": "T-8053",
-   "model": "T-8053",
-   "qty": 0,
-   "cost": 53125,
-   "created": "2026-11-28",
-   "costSrc": "vendor"
   },
   {
    "sku": "T-8053",
@@ -291021,6 +291017,28 @@
    "sku": "T-8053",
    "model": "T-8053",
    "qty": 0,
+   "cost": 52500,
+   "created": "2026-11-28"
+  },
+  {
+   "sku": "T-8053",
+   "model": "T-8053",
+   "qty": 0,
+   "cost": 53125,
+   "created": "2026-11-28",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "T-8053",
+   "model": "T-8053",
+   "qty": 0,
+   "cost": 52500,
+   "created": "2026-11-28"
+  },
+  {
+   "sku": "T-8053",
+   "model": "T-8053",
+   "qty": 0,
    "cost": 53125,
    "created": "2026-11-28",
    "costSrc": "vendor"
@@ -291076,9 +291094,8 @@
    "sku": "T-8053",
    "model": "T-8053",
    "qty": 0,
-   "cost": 53125,
-   "created": "2026-11-28",
-   "costSrc": "vendor"
+   "cost": 52500,
+   "created": "2026-11-28"
   },
   {
    "sku": "T-8054",
