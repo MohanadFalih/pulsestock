@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T16:34:12.929402+00:00",
+ "syncedAt": "2026-12-11T17:03:26.658776+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1352,33 +1352,45 @@
    "revenue": 2156000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 42,
+   "unitsBoughtFromSupplier": 45,
    "returnedStock": 0,
    "unitPrice": 49000.0,
    "orderVelocity7d": 5.86,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 32,
-    "lastChecked": "2026-12-11T16:28:10Z",
+    "qty": 164,
+    "lastChecked": "2026-12-11T16:53:50Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
+      "color": "فيزون / Vizon",
+      "size": "STD",
+      "qty": 30,
+      "product_id": 738213
+     },
+     {
       "color": "قهوائي غامق / Acı Kahve",
       "size": "STD",
-      "qty": 6,
+      "qty": 30,
       "product_id": 738214
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "STD",
+      "qty": 27,
+      "product_id": 738215
      },
      {
       "color": "رصاصي / Antrasit",
       "size": "STD",
-      "qty": 3,
+      "qty": 30,
       "product_id": 738216
      },
      {
       "color": "عنابي / Murdum",
       "size": "STD",
-      "qty": 6,
+      "qty": 30,
       "product_id": 738217
      },
      {
@@ -39184,7 +39196,7 @@
    "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": 70,
-    "lastChecked": "2026-12-11T16:13:19Z",
+    "lastChecked": "2026-12-11T16:45:32Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -64519,12 +64531,22 @@
     {
      "sku": "L-2507",
      "pid": 738216,
-     "qty": 1,
+     "qty": 0,
      "price": 49000,
      "discPct": 0,
      "del": 0,
      "route": "turkey",
      "var": "رصاصي / Antrasit"
+    },
+    {
+     "sku": "L-2507",
+     "pid": 738215,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
     }
    ],
    "src": "Facebook",
@@ -72409,6 +72431,7 @@
      "var": "قهوائي / Kahve, 52"
     }
    ],
+   "pd": "2026-12-11",
    "src": "Instagram",
    "ful": "محمود"
   },
