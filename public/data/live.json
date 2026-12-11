@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T11:34:03.656417+00:00",
+ "syncedAt": "2026-12-11T12:04:11.519574+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1297,7 +1297,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 35,
-    "lastChecked": "2026-12-11T11:15:52Z",
+    "lastChecked": "2026-12-11T11:46:47Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -7050,20 +7050,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-11-19",
    "firstOrderDate": "2026-11-20",
-   "lastOrderDate": "2026-12-10",
-   "orders": 54,
-   "units": 58,
-   "revenue": 4640000,
+   "lastOrderDate": "2026-12-11",
+   "orders": 55,
+   "units": 59,
+   "revenue": 4720000,
    "delivered": 48,
    "returned": 8,
-   "unitsBoughtFromSupplier": 53,
+   "unitsBoughtFromSupplier": 54,
    "returnedStock": 4,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 1.71,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.86,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 114,
-    "lastChecked": "2026-12-10T20:34:50Z",
+    "qty": 113,
+    "lastChecked": "2026-12-11T11:50:17Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -7184,7 +7184,7 @@
      {
       "color": "عنابي / Murdum",
       "size": "46",
-      "qty": 3,
+      "qty": 2,
       "product_id": 735452
      },
      {
@@ -19775,17 +19775,17 @@
    "stage": "selling",
    "odooCreatedDate": "2026-10-12",
    "firstOrderDate": "2026-10-13",
-   "lastOrderDate": "2026-12-10",
+   "lastOrderDate": "2026-12-11",
    "orders": 23,
    "units": 24,
    "revenue": 2349000,
    "delivered": 21,
    "returned": 2,
-   "unitsBoughtFromSupplier": 22,
+   "unitsBoughtFromSupplier": 23,
    "returnedStock": 2,
    "unitPrice": 99000.0,
-   "orderVelocity7d": 0.57,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.71,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 59,
     "lastChecked": "2026-12-11T11:19:36Z",
@@ -24542,17 +24542,17 @@
    "stage": "selling",
    "odooCreatedDate": "2026-09-28",
    "firstOrderDate": "2026-09-29",
-   "lastOrderDate": "2026-12-09",
-   "orders": 23,
-   "units": 26,
-   "revenue": 2076000,
+   "lastOrderDate": "2026-12-11",
+   "orders": 24,
+   "units": 27,
+   "revenue": 2156000,
    "delivered": 25,
    "returned": 7,
    "unitsBoughtFromSupplier": 22,
    "returnedStock": 3,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 176,
     "lastChecked": "2026-12-10T15:04:35Z",
@@ -39194,7 +39194,7 @@
    "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": 71,
-    "lastChecked": "2026-12-11T11:15:52Z",
+    "lastChecked": "2026-12-11T11:46:47Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -48632,6 +48632,11 @@
      1,
      1,
      80000
+    ],
+    "2026-12-11": [
+     1,
+     1,
+     80000
     ]
    },
    "7626": {
@@ -52344,8 +52349,13 @@
     ],
     "2026-12-10": [
      2,
-     2,
-     198000
+     1,
+     99000
+    ],
+    "2026-12-11": [
+     1,
+     1,
+     99000
     ]
    },
    "7411": {
@@ -54162,6 +54172,11 @@
      80000
     ],
     "2026-12-09": [
+     1,
+     1,
+     80000
+    ],
+    "2026-12-11": [
      1,
      1,
      80000
@@ -64398,10 +64413,50 @@
    "2026-12-08": 41,
    "2026-12-09": 46,
    "2026-12-10": 42,
-   "2026-12-11": 16
+   "2026-12-11": 18
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36130",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8014",
+     "pid": 730444,
+     "qty": 1,
+     "price": 80000,
+     "discPct": 0,
+     "del": 0,
+     "var": "قهوائي / Kahve, 4"
+    }
+   ],
+   "src": "Facebook"
+  },
+  {
+   "id": "S36129",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1978",
+     "pid": 735434,
+     "qty": 1,
+     "price": 80000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 46"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36126",
    "d": "2026-12-11",
@@ -65022,12 +65077,22 @@
     {
      "sku": "T-8025",
      "pid": 731310,
-     "qty": 1,
+     "qty": 0,
      "price": 99000,
      "discPct": 0,
      "del": 0,
      "route": "turkey",
      "var": "نيلي / Laci, 3"
+    },
+    {
+     "sku": "T-8025",
+     "pid": 731318,
+     "qty": 1,
+     "price": 99000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 3"
     }
    ],
    "src": "Facebook",
