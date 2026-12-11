@@ -46409,5 +46409,195 @@
   "day": "2026-12-11",
   "result": "rejected",
   "reason": "ceiling: 579+6 > 400$"
+ },
+ {
+  "id": "ap-2026-12-11-guard-H-1985",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: H-1985 7 days $139.0 for 6 pcs ($23.2/pc) > break-even $18.0 → all ads off, rest 7–10 days",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "paused": [
+   "SCALE H-1985"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-11-off-H-1992",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: H-1992 day 4: 1 pcs at $23.1/pc → switch off and replace tonight",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "paused": [
+   "TEST H-1992"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-11-off-T-8063",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: T-8063 day 4: 0 pcs → switch off and replace tonight",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "paused": [
+   "TEST T-8063"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-11-retire-H-1987",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE H-1987 spent $83.4 > 2$ → TEST set off",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "note": "no active test ad set for H-1987",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-11-retire-L-2507",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE L-2507 spent $82.0 > 2$ → TEST set off",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "note": "no active test ad set for L-2507",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-11-retire-T-8039",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE T-8039 spent $30.8 > 2$ → TEST set off",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "paused": [
+   "TEST T-8039"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-11-room",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "total_before": 549.36,
+  "cuts": [],
+  "raises": [],
+  "lp": [],
+  "total_after": 549.36,
+  "note": "still 609$ with tonight's new sets > 400$ — some creates will be refused",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-11-scale-L-1648",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1648 day 4: 6 pcs (5–7) → SCALE 12$",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "result": "rejected",
+  "reason": "ceiling: 549+12 > 400$"
+ },
+ {
+  "id": "ap-2026-12-11-test-H-1983",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1983 1 pc(s) in 7 days with no own ad · supplier 60",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "result": "rejected",
+  "reason": "ceiling: 549+6 > 400$"
+ },
+ {
+  "id": "ap-2026-12-11-test-H-1997",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1997 1 pc(s) in 7 days with no own ad · supplier 118",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "result": "rejected",
+  "reason": "ceiling: 549+6 > 400$"
+ },
+ {
+  "id": "ap-2026-12-11-test-H-1998",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1998 1 pc(s) in 7 days with no own ad · supplier 23 (low — check the video colour ≥ 10)",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "result": "rejected",
+  "reason": "ceiling: 549+6 > 400$"
+ },
+ {
+  "id": "ap-2026-12-11-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 8 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 294 · new video 2026-12-07",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "result": "rejected",
+  "reason": "ceiling: 549+6 > 400$"
+ },
+ {
+  "id": "ap-2026-12-11-test-H-1981",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1981 4 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 63 · new video 2026-12-10",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "result": "rejected",
+  "reason": "ceiling: 549+6 > 400$"
+ },
+ {
+  "id": "ap-2026-12-11-test-L-8888",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-8888 3 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 357 · new video 2026-12-10",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "result": "rejected",
+  "reason": "ceiling: 549+6 > 400$"
+ },
+ {
+  "id": "ap-2026-12-11-test-H-1980",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1980 2 pc(s) in 7 days · trial ended 2026-12-07 → enters ONLY with a new video · supplier 86 · new video 2026-12-11",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "result": "rejected",
+  "reason": "ceiling: 549+6 > 400$"
+ },
+ {
+  "id": "ap-2026-12-11-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "result": "rejected",
+  "reason": "ceiling: 549+6 > 400$"
+ },
+ {
+  "id": "ap-2026-12-11-fill",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — fill to the floor with the strongest",
+  "at": "2026-12-11T21:10+03:00",
+  "day": "2026-12-11",
+  "total_before": 549.36,
+  "cuts": [],
+  "raises": [],
+  "lp": [],
+  "total_after": 549.36,
+  "note": "still 549$ with tonight's new sets > 400$ — some creates will be refused",
+  "result": "done"
  }
 ]
