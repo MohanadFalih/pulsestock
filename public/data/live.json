@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T18:03:17.424372+00:00",
+ "syncedAt": "2026-12-11T18:33:26.967152+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -2172,19 +2172,19 @@
    "odooCreatedDate": "2026-12-03",
    "firstOrderDate": "2026-12-04",
    "lastOrderDate": "2026-12-11",
-   "orders": 7,
-   "units": 7,
-   "revenue": 595000,
+   "orders": 8,
+   "units": 8,
+   "revenue": 680000,
    "delivered": 1,
    "returned": 0,
-   "unitsBoughtFromSupplier": 7,
+   "unitsBoughtFromSupplier": 8,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 0.86,
+   "orderVelocity7d": 1.0,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 59,
-    "lastChecked": "2026-12-11T09:40:05Z",
+    "qty": 56,
+    "lastChecked": "2026-12-11T18:11:38Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -2209,7 +2209,7 @@
      {
       "color": "نيلي / Laci",
       "size": "3",
-      "qty": 3,
+      "qty": 2,
       "product_id": 737926
      },
      {
@@ -2251,7 +2251,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "2",
-      "qty": 5,
+      "qty": 4,
       "product_id": 737933
      },
      {
@@ -2269,7 +2269,7 @@
      {
       "color": "رصاصي فاتح / Gri",
       "size": "1",
-      "qty": 4,
+      "qty": 3,
       "product_id": 737936
      },
      {
@@ -17972,15 +17972,15 @@
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
    "lastOrderDate": "2026-12-11",
-   "orders": 148,
-   "units": 148,
-   "revenue": -1150751,
+   "orders": 149,
+   "units": 149,
+   "revenue": -1160751,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 3.57,
+   "orderVelocity7d": 3.71,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
@@ -39196,7 +39196,7 @@
    "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": 70,
-    "lastChecked": "2026-12-11T17:47:28Z",
+    "lastChecked": "2026-12-11T18:18:58Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -43779,19 +43779,19 @@
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
    "lastOrderDate": "2026-12-11",
-   "orders": 1000,
-   "units": 1163,
-   "revenue": 39431000,
+   "orders": 1001,
+   "units": 1164,
+   "revenue": 39470000,
    "delivered": 1155,
    "returned": 230,
-   "unitsBoughtFromSupplier": 943,
+   "unitsBoughtFromSupplier": 944,
    "returnedStock": 12,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 2.29,
+   "orderVelocity7d": 2.43,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 294,
-    "lastChecked": "2026-12-11T16:18:20Z",
+    "qty": 291,
+    "lastChecked": "2026-12-11T18:25:09Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -43804,7 +43804,7 @@
      {
       "color": "قهوائي غامق / Acı Kahve",
       "size": "STD",
-      "qty": 37,
+      "qty": 36,
       "product_id": 672395
      },
      {
@@ -43828,7 +43828,7 @@
      {
       "color": "عنابي / Murdum",
       "size": "STD",
-      "qty": 29,
+      "qty": 28,
       "product_id": 675802
      },
      {
@@ -43852,7 +43852,7 @@
      {
       "color": "أسود / Siyah",
       "size": "STD",
-      "qty": 29,
+      "qty": 28,
       "product_id": 715723
      },
      {
@@ -47754,9 +47754,9 @@
      85000
     ],
     "2026-12-11": [
-     1,
-     1,
-     85000
+     2,
+     2,
+     170000
     ]
    },
    "7739": {
@@ -51975,9 +51975,9 @@
      -20000
     ],
     "2026-12-11": [
-     1,
-     1,
-     -5000
+     2,
+     2,
+     -15000
     ]
    },
    "7436": {
@@ -62899,9 +62899,9 @@
      78000
     ],
     "2026-12-11": [
-     2,
-     2,
-     78000
+     3,
+     3,
+     117000
     ]
    },
    "5857": {
@@ -64493,10 +64493,60 @@
    "2026-12-08": 41,
    "2026-12-09": 46,
    "2026-12-10": 41,
-   "2026-12-11": 36
+   "2026-12-11": 38
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36150",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1800",
+     "pid": 715723,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36149",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1994",
+     "pid": 737935,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي فاتح / Gri, 4"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -10000,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36148",
    "d": "2026-12-11",
@@ -72422,7 +72472,9 @@
      "price": 19000,
      "discPct": 0,
      "del": 1,
-     "var": "أسود / Siyah, 50"
+     "var": "أسود / Siyah, 50",
+     "ret": 1,
+     "rd": "2026-12-11"
     }
    ],
    "src": "Instagram",
@@ -252774,7 +252826,7 @@
   {
    "sku": "M-2705SL432",
    "model": "M-2705SL432",
-   "qty": 0,
+   "qty": 1,
    "cost": 23059,
    "created": "2025-09-16"
   },
