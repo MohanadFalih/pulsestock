@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T14:33:29.761628+00:00",
+ "syncedAt": "2026-12-11T15:03:33.687866+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1297,7 +1297,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 34,
-    "lastChecked": "2026-12-11T14:24:43Z",
+    "lastChecked": "2026-12-11T14:54:56Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -1539,20 +1539,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-12-05",
    "firstOrderDate": "2026-12-06",
-   "lastOrderDate": "2026-12-10",
-   "orders": 5,
-   "units": 4,
-   "revenue": 340000,
+   "lastOrderDate": "2026-12-11",
+   "orders": 6,
+   "units": 5,
+   "revenue": 425000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 4,
+   "unitsBoughtFromSupplier": 5,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 0.71,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.86,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 252,
-    "lastChecked": "2026-12-10T15:24:13Z",
+    "qty": 248,
+    "lastChecked": "2026-12-11T14:50:21Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -1589,7 +1589,7 @@
      {
       "color": "أسود / Siyah",
       "size": "1",
-      "qty": 18,
+      "qty": 17,
       "product_id": 738173
      },
      {
@@ -1607,7 +1607,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "4",
-      "qty": 16,
+      "qty": 15,
       "product_id": 738176
      },
      {
@@ -1619,7 +1619,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "2",
-      "qty": 14,
+      "qty": 13,
       "product_id": 738178
      },
      {
@@ -1637,7 +1637,7 @@
      {
       "color": "رصاصي / Antrasit",
       "size": "1",
-      "qty": 15,
+      "qty": 14,
       "product_id": 738181
      },
      {
@@ -39187,8 +39187,8 @@
    "orderVelocity7d": 0.86,
    "daysSinceLastOrder": 1,
    "supplierStock": {
-    "qty": 71,
-    "lastChecked": "2026-12-11T14:21:28Z",
+    "qty": 70,
+    "lastChecked": "2026-12-11T14:36:50Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -39207,7 +39207,7 @@
      {
       "color": "نيلي / Laci",
       "size": "2",
-      "qty": 6,
+      "qty": 5,
       "product_id": 689442
      },
      {
@@ -47628,6 +47628,11 @@
      0
     ],
     "2026-12-10": [
+     1,
+     1,
+     85000
+    ],
+    "2026-12-11": [
      1,
      1,
      85000
@@ -64458,10 +64463,31 @@
    "2026-12-08": 41,
    "2026-12-09": 46,
    "2026-12-10": 42,
-   "2026-12-11": 27
+   "2026-12-11": 28
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36140",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8073",
+     "pid": 738182,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي / Antrasit, 2"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36139",
    "d": "2026-12-11",
