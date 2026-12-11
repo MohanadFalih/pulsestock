@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T10:04:06.487506+00:00",
+ "syncedAt": "2026-12-11T10:33:19.006445+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1297,7 +1297,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 35,
-    "lastChecked": "2026-12-11T09:43:25Z",
+    "lastChecked": "2026-12-11T10:14:57Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -16160,20 +16160,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-10-24",
    "firstOrderDate": "2026-10-25",
-   "lastOrderDate": "2026-12-08",
-   "orders": 172,
-   "units": 189,
-   "revenue": 15120000,
+   "lastOrderDate": "2026-12-11",
+   "orders": 173,
+   "units": 190,
+   "revenue": 15200000,
    "delivered": 182,
    "returned": 49,
-   "unitsBoughtFromSupplier": 157,
+   "unitsBoughtFromSupplier": 158,
    "returnedStock": 21,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 1.14,
-   "daysSinceLastOrder": 3,
+   "orderVelocity7d": 1.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 126,
-    "lastChecked": "2026-12-10T15:14:58Z",
+    "qty": 124,
+    "lastChecked": "2026-12-11T10:25:07Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -16228,7 +16228,7 @@
      {
       "color": "أسود / Siyah",
       "size": "2",
-      "qty": 4,
+      "qty": 3,
       "product_id": 731945
      },
      {
@@ -16282,7 +16282,7 @@
      {
       "color": "أحمر / Bordo",
       "size": "1",
-      "qty": 7,
+      "qty": 6,
       "product_id": 731959
      },
      {
@@ -39194,7 +39194,7 @@
    "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": 71,
-    "lastChecked": "2026-12-11T09:40:07Z",
+    "lastChecked": "2026-12-11T10:12:06Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -51363,6 +51363,11 @@
      480000
     ],
     "2026-12-08": [
+     1,
+     1,
+     80000
+    ],
+    "2026-12-11": [
      1,
      1,
      80000
@@ -64348,10 +64353,31 @@
    "2026-12-08": 41,
    "2026-12-09": 46,
    "2026-12-10": 42,
-   "2026-12-11": 9
+   "2026-12-11": 10
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36120",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 0,
+   "disc": -80000,
+   "lines": [
+    {
+     "sku": "H-1945",
+     "pid": 731948,
+     "qty": 1,
+     "price": 80000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 5"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36119",
    "d": "2026-12-11",
