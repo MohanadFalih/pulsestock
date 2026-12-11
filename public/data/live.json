@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T16:03:27.936325+00:00",
+ "syncedAt": "2026-12-11T16:34:12.929402+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1348,31 +1348,31 @@
    "firstOrderDate": "2026-12-05",
    "lastOrderDate": "2026-12-11",
    "orders": 41,
-   "units": 43,
-   "revenue": 2107000,
+   "units": 44,
+   "revenue": 2156000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 40,
+   "unitsBoughtFromSupplier": 42,
    "returnedStock": 0,
    "unitPrice": 49000.0,
    "orderVelocity7d": 5.86,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 34,
-    "lastChecked": "2026-12-11T15:57:38Z",
+    "qty": 32,
+    "lastChecked": "2026-12-11T16:28:10Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
       "color": "قهوائي غامق / Acı Kahve",
       "size": "STD",
-      "qty": 7,
+      "qty": 6,
       "product_id": 738214
      },
      {
       "color": "رصاصي / Antrasit",
       "size": "STD",
-      "qty": 4,
+      "qty": 3,
       "product_id": 738216
      },
      {
@@ -6220,17 +6220,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-11-22",
    "firstOrderDate": "2026-12-01",
-   "lastOrderDate": "2026-12-01",
-   "orders": 1,
-   "units": 1,
-   "revenue": 87000,
+   "lastOrderDate": "2026-12-11",
+   "orders": 2,
+   "units": 2,
+   "revenue": 174000,
    "delivered": 1,
    "returned": 0,
    "unitsBoughtFromSupplier": 1,
    "returnedStock": 0,
    "unitPrice": 87000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 10,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -14674,15 +14674,15 @@
    "odooCreatedDate": "2026-10-29",
    "firstOrderDate": "2026-10-30",
    "lastOrderDate": "2026-12-11",
-   "orders": 54,
-   "units": 57,
-   "revenue": 4731000,
+   "orders": 53,
+   "units": 56,
+   "revenue": 4648000,
    "delivered": 40,
    "returned": 2,
    "unitsBoughtFromSupplier": 56,
    "returnedStock": 1,
    "unitPrice": 83000.0,
-   "orderVelocity7d": 2.43,
+   "orderVelocity7d": 2.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 299,
@@ -39184,7 +39184,7 @@
    "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": 70,
-    "lastChecked": "2026-12-11T15:42:13Z",
+    "lastChecked": "2026-12-11T16:13:19Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -43767,19 +43767,19 @@
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
    "lastOrderDate": "2026-12-11",
-   "orders": 999,
-   "units": 1162,
-   "revenue": 39392000,
+   "orders": 1000,
+   "units": 1163,
+   "revenue": 39431000,
    "delivered": 1155,
    "returned": 230,
-   "unitsBoughtFromSupplier": 942,
+   "unitsBoughtFromSupplier": 943,
    "returnedStock": 12,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 2.14,
+   "orderVelocity7d": 2.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 294,
-    "lastChecked": "2026-12-11T15:01:49Z",
+    "lastChecked": "2026-12-11T16:18:20Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -47591,8 +47591,8 @@
     ],
     "2026-12-11": [
      5,
-     5,
-     245000
+     6,
+     294000
     ]
    },
    "7755": {
@@ -48438,6 +48438,11 @@
    },
    "7648": {
     "2026-12-01": [
+     1,
+     1,
+     87000
+    ],
+    "2026-12-11": [
      1,
      1,
      87000
@@ -50862,9 +50867,9 @@
      166000
     ],
     "2026-12-10": [
-     2,
-     2,
-     166000
+     1,
+     1,
+     83000
     ],
     "2026-12-11": [
      1,
@@ -62875,9 +62880,9 @@
      78000
     ],
     "2026-12-11": [
-     1,
-     1,
-     39000
+     2,
+     2,
+     78000
     ]
    },
    "5857": {
@@ -64468,11 +64473,84 @@
    "2026-12-07": 51,
    "2026-12-08": 41,
    "2026-12-09": 46,
-   "2026-12-10": 42,
-   "2026-12-11": 30
+   "2026-12-10": 41,
+   "2026-12-11": 32
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36145",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-202634TEG847",
+     "pid": 735970,
+     "qty": 1,
+     "price": 87000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "Açik Kot, XL"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36144",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2507",
+     "pid": 738214,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي غامق / Acı Kahve"
+    },
+    {
+     "sku": "L-2507",
+     "pid": 738216,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي / Antrasit"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36143",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1800",
+     "pid": 715723,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36142",
    "d": "2026-12-11",
@@ -65060,27 +65138,6 @@
    "ful": "turkey"
   },
   {
-   "id": "S36114",
-   "d": "2026-12-11",
-   "st": "sale",
-   "fee": 5000,
-   "disc": 0,
-   "lines": [
-    {
-     "sku": "L-2507",
-     "pid": 738213,
-     "qty": 1,
-     "price": 49000,
-     "discPct": 0,
-     "del": 0,
-     "route": "turkey",
-     "var": "فيزون / Vizon"
-    }
-   ],
-   "src": "Facebook",
-   "ful": "turkey"
-  },
-  {
    "id": "S36113",
    "d": "2026-12-11",
    "st": "sale",
@@ -65297,27 +65354,6 @@
     }
    ],
    "src": "Facebook"
-  },
-  {
-   "id": "S36102",
-   "d": "2026-12-10",
-   "st": "sale",
-   "fee": 5000,
-   "disc": 0,
-   "lines": [
-    {
-     "sku": "T-8059",
-     "pid": 732237,
-     "qty": 1,
-     "price": 83000,
-     "discPct": 0,
-     "del": 0,
-     "route": "turkey",
-     "var": "نيلي / Laci, 3"
-    }
-   ],
-   "src": "Instagram",
-   "ful": "turkey"
   },
   {
    "id": "S36101",
