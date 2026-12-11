@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-11T19:39:40.936Z",
+ "generatedAt": "2026-12-11T20:11:35.781Z",
  "today": "2026-12-11",
  "summary": {
   "byKind": {
+   "enter": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 17,
+    "info": 0
+   },
    "extend": {
     "right": 0,
     "wrong": 0,
     "pending": 6,
-    "info": 0
-   },
-   "enter": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 16,
     "info": 0
    },
    "guard": {
@@ -79,12 +79,25 @@
  },
  "decisions": [
   {
+   "id": "2026-12-11:enter:H-1908",
+   "day": "2026-12-11",
+   "model": "H-1908",
+   "kind": "enter",
+   "rule": "1",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 132",
+   "breakEven": 17.91,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2026-12-18",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
    "id": "2026-12-11:extend:H-1951",
    "day": "2026-12-11",
    "model": "H-1951",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 2 pcs at $10.6/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 2 pcs at $10.7/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 20.15,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $20.1",
    "dueOn": "2026-12-14",
@@ -97,7 +110,7 @@
    "model": "H-1970",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 2 pcs at $10.3/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 2 pcs at $10.4/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 18.15,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $18.1",
    "dueOn": "2026-12-14",
@@ -123,7 +136,7 @@
    "model": "H-1985",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $139.0 for 6 pcs ($23.2/pc) > break-even $18.0 → all ads off, rest 7–10 days",
+   "why": "7 days $139.1 for 6 pcs ($23.2/pc) > break-even $18.0 → all ads off, rest 7–10 days",
    "breakEven": 17.99,
    "prediction": "resting 7 days saves the spend above break-even $18.0; pieces without ads recorded",
    "dueOn": "2026-12-18",
@@ -162,7 +175,7 @@
    "model": "L-6336",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 2 pcs at $11.3/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 3 pcs at $7.7/pc (3–4) → 3 more days at 6$",
    "breakEven": 16.63,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $16.6",
    "dueOn": "2026-12-14",
@@ -175,7 +188,7 @@
    "model": "T-8025",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 2 pcs at $10.3/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 2 pcs at $10.5/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 15.97,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $16.0",
    "dueOn": "2026-12-14",
@@ -188,7 +201,7 @@
    "model": "T-8029",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 3 pcs at $6.4/pc (3–4) → 3 more days at 6$",
+   "why": "day 4: 3 pcs at $6.5/pc (3–4) → 3 more days at 6$",
    "breakEven": 15.56,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $15.6",
    "dueOn": "2026-12-14",
