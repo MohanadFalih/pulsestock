@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-12T09:33:12.618993+00:00",
+ "syncedAt": "2026-12-12T10:03:23.492302+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -3932,7 +3932,7 @@
    "revenue": 1275000,
    "delivered": 1,
    "returned": 0,
-   "unitsBoughtFromSupplier": 14,
+   "unitsBoughtFromSupplier": 15,
    "returnedStock": 0,
    "unitPrice": 85000.0,
    "orderVelocity7d": 1.29,
@@ -8420,10 +8420,10 @@
    "orders": 39,
    "units": 39,
    "revenue": 3120000,
-   "delivered": 20,
+   "delivered": 21,
    "returned": 1,
    "unitsBoughtFromSupplier": 38,
-   "returnedStock": 1,
+   "returnedStock": 0,
    "unitPrice": 80000.0,
    "orderVelocity7d": 0.71,
    "daysSinceLastOrder": 1,
@@ -19967,10 +19967,10 @@
    "orders": 26,
    "units": 27,
    "revenue": 2646000,
-   "delivered": 21,
+   "delivered": 22,
    "returned": 2,
    "unitsBoughtFromSupplier": 25,
-   "returnedStock": 2,
+   "returnedStock": 1,
    "unitPrice": 99000.0,
    "orderVelocity7d": 1.0,
    "daysSinceLastOrder": 0,
@@ -21505,10 +21505,10 @@
    "orders": 42,
    "units": 41,
    "revenue": 4058000,
-   "delivered": 35,
+   "delivered": 36,
    "returned": 6,
    "unitsBoughtFromSupplier": 34,
-   "returnedStock": 3,
+   "returnedStock": 2,
    "unitPrice": 99000.0,
    "orderVelocity7d": 0.86,
    "daysSinceLastOrder": 0,
@@ -47592,9 +47592,9 @@
   }
  ],
  "shop": {
-  "stockUnits": 1594,
-  "stockValue": 48434737,
-  "stockVariants": 1212
+  "stockUnits": 1591,
+  "stockValue": 48255179,
+  "stockVariants": 1208
  },
  "daily": {
   "days": 90,
@@ -64415,6 +64415,10 @@
    "2026-12-11": [
     0,
     13
+   ],
+   "2026-12-12": [
+    3,
+    0
    ]
   },
   "orders": {
@@ -64564,10 +64568,12 @@
      "price": 39000,
      "discPct": 0,
      "del": 0,
+     "route": "turkey",
      "var": "عنابي / Murdum"
     }
    ],
-   "src": "Instagram"
+   "src": "Instagram",
+   "ful": "turkey"
   },
   {
    "id": "S36166",
@@ -64586,7 +64592,8 @@
      "var": "نيلي / Laci, 1"
     }
    ],
-   "src": "Instagram"
+   "src": "Instagram",
+   "ful": "مدن"
   },
   {
    "id": "S36165",
@@ -64672,11 +64679,12 @@
      "qty": 1,
      "price": 99000,
      "discPct": 0,
-     "del": 0,
+     "del": 1,
      "var": "عنابي / Murdum, 2"
     }
    ],
-   "src": "Instagram"
+   "src": "Instagram",
+   "ful": "محمود"
   },
   {
    "id": "S36161",
@@ -64897,11 +64905,12 @@
      "qty": 1,
      "price": 80000,
      "discPct": 0,
-     "del": 0,
+     "del": 1,
      "var": "أسود / Siyah, 52"
     }
    ],
-   "src": "Instagram"
+   "src": "Instagram",
+   "ful": "محمود"
   },
   {
    "id": "S36152",
@@ -64941,7 +64950,8 @@
      "var": "خاكي / Haki, 52"
     }
    ],
-   "src": "Facebook"
+   "src": "Facebook",
+   "ful": "مدن"
   },
   {
    "id": "S36150",
@@ -65187,7 +65197,8 @@
      "var": "أسود / Siyah, 42"
     }
    ],
-   "src": "Instagram"
+   "src": "Instagram",
+   "ful": "مدن"
   },
   {
    "id": "S36139",
@@ -65202,7 +65213,7 @@
      "qty": 1,
      "price": 99000,
      "discPct": 0,
-     "del": 0,
+     "del": 1,
      "var": "أسود / Siyah, 2"
     },
     {
@@ -65214,7 +65225,8 @@
      "del": 0
     }
    ],
-   "src": "Facebook"
+   "src": "Facebook",
+   "ful": "محمود"
   },
   {
    "id": "S36138",
@@ -65275,7 +65287,8 @@
      "var": "فيزون / Vizon"
     }
    ],
-   "src": "Facebook"
+   "src": "Facebook",
+   "ful": "مدن"
   },
   {
    "id": "S36134",
@@ -65294,7 +65307,8 @@
      "var": "أحمر / Bordo, 1"
     }
    ],
-   "src": "Facebook"
+   "src": "Facebook",
+   "ful": "مدن"
   },
   {
    "id": "S36133",
@@ -65416,7 +65430,8 @@
      "var": "قهوائي / Kahve, 4"
     }
    ],
-   "src": "Facebook"
+   "src": "Facebook",
+   "ful": "مدن"
   },
   {
    "id": "S36129",
@@ -65540,7 +65555,8 @@
      "var": "أسود / Siyah, 50"
     }
    ],
-   "src": "Facebook"
+   "src": "Facebook",
+   "ful": "مدن"
   },
   {
    "id": "S36121",
@@ -65559,7 +65575,8 @@
      "var": "عنابي / Murdum, 3"
     }
    ],
-   "src": "Instagram"
+   "src": "Instagram",
+   "ful": "مدن"
   },
   {
    "id": "S36120",
@@ -65599,7 +65616,8 @@
      "var": "قهوائي غامق / Acı Kahve"
     }
    ],
-   "src": "Instagram"
+   "src": "Instagram",
+   "ful": "مدن"
   },
   {
    "id": "S36118",
@@ -65932,7 +65950,8 @@
      "var": "أسود / Siyah, 46"
     }
    ],
-   "src": "Facebook"
+   "src": "Facebook",
+   "ful": "مدن"
   },
   {
    "id": "S36101",
@@ -66105,7 +66124,8 @@
      "del": 0
     }
    ],
-   "src": "Instagram"
+   "src": "Instagram",
+   "ful": "مدن"
   },
   {
    "id": "S36094",
@@ -66287,7 +66307,8 @@
      "var": "كريمي / Krem, 46"
     }
    ],
-   "src": "Facebook"
+   "src": "Facebook",
+   "ful": "مدن"
   },
   {
    "id": "S36088",
@@ -66369,7 +66390,8 @@
      "var": "أسود / Siyah, 54"
     }
    ],
-   "src": "Facebook"
+   "src": "Facebook",
+   "ful": "مدن"
   },
   {
    "id": "S36084",
@@ -66696,7 +66718,8 @@
      "var": "جملي / Camel, 44"
     }
    ],
-   "src": "Facebook"
+   "src": "Facebook",
+   "ful": "مدن"
   },
   {
    "id": "S36072",
@@ -184628,7 +184651,7 @@
   {
    "sku": "L-1800",
    "model": "L-1800",
-   "qty": 1,
+   "qty": 0,
    "cost": 18559,
    "created": "2025-10-19"
   },
@@ -216649,7 +216672,7 @@
   {
    "sku": "H-1976",
    "model": "H-1976",
-   "qty": 1,
+   "qty": 0,
    "cost": 38500,
    "created": "2026-11-17"
   },
@@ -288315,7 +288338,7 @@
   {
    "sku": "T-8024",
    "model": "T-8024",
-   "qty": 1,
+   "qty": 0,
    "cost": 61250,
    "created": "2026-10-08"
   },
@@ -288373,7 +288396,7 @@
   {
    "sku": "T-8025",
    "model": "T-8025",
-   "qty": 1,
+   "qty": 0,
    "cost": 61250,
    "created": "2026-10-12"
   },
