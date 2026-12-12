@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -41,12 +42,53 @@ def phones_in(text):
     return out
 
 
+_TOK = None
+
+
+def _raw(url):
+    try:
+        with urllib.request.urlopen(url, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:  # surface Meta's error (code + message, digits masked)
+        try:
+            err = json.load(e).get("error", {})
+            msg = re.sub(r"\d{5,}", "#", str(err.get("message", "")))[:200]
+            raise RuntimeError(f"HTTP {e.code} meta code={err.get('code')} sub={err.get('error_subcode')}: {msg}") from None
+        except (ValueError, AttributeError):
+            raise RuntimeError(f"HTTP {e.code}") from None
+
+
+def token():
+    """Page token. If META_PAGE_MSG_TOKEN is a user token, exchange it for the page's token."""
+    global _TOK
+    if _TOK:
+        return _TOK
+    t = os.environ.get("META_PAGE_MSG_TOKEN", "").strip()
+    if not t:
+        _TOK = mx.page_token()
+        return _TOK
+    try:
+        me = _raw(f"{mx.BASE}/me?" + urllib.parse.urlencode({"fields": "id", "access_token": t}))
+        if me.get("id") == mx.PAGE_ID:
+            print("token: page token")
+            _TOK = t
+            return _TOK
+        pg = _raw(f"{mx.BASE}/{mx.PAGE_ID}?" + urllib.parse.urlencode({"fields": "access_token", "access_token": t}))
+        if pg.get("access_token"):
+            print("token: user token -> exchanged for page token")
+            _TOK = pg["access_token"]
+            return _TOK
+        print("token: user token, page token NOT returned")
+    except Exception as e:  # noqa: BLE001
+        print(f"token check: {e}")
+    _TOK = t
+    return _TOK
+
+
 def get(path, params):
-    tok = os.environ.get("META_PAGE_MSG_TOKEN", "").strip() or mx.page_token()
-    params = dict(params, access_token=tok)
+    params = dict(params, access_token=token())
     url = path if path.startswith("http") else f"{mx.BASE}/{path}?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(url, timeout=60) as r:
-        return json.load(r)
+    return _raw(url)
 
 
 def conversations(platform, since):
@@ -108,7 +150,7 @@ def main():
                   f"{len(found)} distinct phones written by customers")
         except Exception as e:  # noqa: BLE001
             res[platform] = {}
-            print(f"{platform}: ERROR {type(e).__name__}: {str(e)[:160]}")
+            print(f"{platform}: ERROR {type(e).__name__}: {str(e)[:260]}")
 
     m = sum(1 for k in keys if k and k in res["messenger"])
     i = sum(1 for k in keys if k and k in res["instagram"] and k not in res["messenger"])
