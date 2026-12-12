@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T23:33:13.034392+00:00",
+ "syncedAt": "2026-12-12T00:04:10.655757+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -3926,20 +3926,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-11-28",
    "firstOrderDate": "2026-11-29",
-   "lastOrderDate": "2026-12-10",
-   "orders": 13,
-   "units": 13,
-   "revenue": 1105000,
+   "lastOrderDate": "2026-12-12",
+   "orders": 14,
+   "units": 14,
+   "revenue": 1190000,
    "delivered": 1,
    "returned": 0,
-   "unitsBoughtFromSupplier": 13,
+   "unitsBoughtFromSupplier": 14,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 1.0,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 1.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 115,
-    "lastChecked": "2026-12-11T15:27:42Z",
+    "qty": 114,
+    "lastChecked": "2026-12-11T23:51:36Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -3970,7 +3970,7 @@
      {
       "color": "نيلي / Laci",
       "size": "4",
-      "qty": 8,
+      "qty": 7,
       "product_id": 736951
      },
      {
@@ -18139,17 +18139,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
-   "lastOrderDate": "2026-12-11",
-   "orders": 150,
-   "units": 150,
-   "revenue": -1170751,
+   "lastOrderDate": "2026-12-12",
+   "orders": 151,
+   "units": 151,
+   "revenue": -1190751,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 3.0,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 3.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -48139,6 +48139,11 @@
      5,
      5,
      425000
+    ],
+    "2026-12-12": [
+     1,
+     1,
+     85000
     ]
    },
    "7700": {
@@ -52100,6 +52105,11 @@
      3,
      3,
      -25000
+    ],
+    "2026-12-12": [
+     1,
+     1,
+     -20000
     ]
    },
    "7436": {
@@ -64481,10 +64491,39 @@
    "2026-12-09": 46,
    "2026-12-10": 41,
    "2026-12-11": 45,
-   "2026-12-12": 5
+   "2026-12-12": 6
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36165",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1986",
+     "pid": 736955,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 4"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -20000,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "WhatsApp",
+   "ful": "turkey"
+  },
   {
    "id": "S36164",
    "d": "2026-12-12",
