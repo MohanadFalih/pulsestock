@@ -46599,5 +46599,130 @@
   "total_after": 549.36,
   "note": "still 549$ with tonight's new sets > 400$ — some creates will be refused",
   "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-10h-room",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "total_before": 597.36,
+  "cuts": [],
+  "raises": [],
+  "lp": [],
+  "total_after": 597.36,
+  "note": "still 663$ with tonight's new sets > 400$ — some creates will be refused",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-H-1908",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1908 1 pc(s) in 7 days with no own ad · supplier 132",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "rejected",
+  "reason": "ad set 'TEST H-1908' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-H-1983",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1983 1 pc(s) in 7 days with no own ad · supplier 60",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "rejected",
+  "reason": "ad set 'TEST H-1983' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-H-1997",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1997 1 pc(s) in 7 days with no own ad · supplier 118",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "rejected",
+  "reason": "ad set 'TEST H-1997' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-H-1998",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1998 1 pc(s) in 7 days with no own ad · supplier 23 (low — check the video colour ≥ 10)",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "rejected",
+  "reason": "ad set 'TEST H-1998' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-H-1954",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1954 1 pc(s) in 7 days with no own ad · supplier 246",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "rejected",
+  "reason": "ad set 'TEST H-1954' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 9 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 291 · new video 2026-12-07",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "{\"adset\": \"120253885307260723\", \"ads\": [], \"error_after_copy\": \"creative 1: Invalid parameter | 1772101 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0627\\u0644\\u0645\\u0646\\u0634\\u0648\\u0631 \\u0639\\u0644\\u0649 \\u0648\\u0633\\u0627\\u0626\\u0637 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0645\\u0646\\u0634\\u0648\\u0631\\u0643 \\u0639\\u0644\\u0649 \\u0635\\u0648\\u0631\\u0629 \\u0623\\u0648 \\u0641\\u064a\\u062f\\u064a\\u0648. \\u062a\\u062f\\u0639\\u0645 \\u0625\\u0639\\u0644\\u0627\\u0646\\u0627\\u062a Instagram \\u0641\\u0642\\u0637 \\u0645\\u0646\\u0634\\u0648\\u0631\\u0627\\u062a \\u0627\\u0644\\u0631\\u0648\\u0627\\u0628\\u0637 \\u"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-H-1981",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1981 4 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 63 · new video 2026-12-10",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 H-1981' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-L-8888",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-8888 2 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 357 · new video 2026-12-10",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "{\"adset\": \"120253885342560723\", \"ads\": [], \"error_after_copy\": \"creative 1: Invalid parameter | 1772101 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0627\\u0644\\u0645\\u0646\\u0634\\u0648\\u0631 \\u0639\\u0644\\u0649 \\u0648\\u0633\\u0627\\u0626\\u0637 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0645\\u0646\\u0634\\u0648\\u0631\\u0643 \\u0639\\u0644\\u0649 \\u0635\\u0648\\u0631\\u0629 \\u0623\\u0648 \\u0641\\u064a\\u062f\\u064a\\u0648. \\u062a\\u062f\\u0639\\u0645 \\u0625\\u0639\\u0644\\u0627\\u0646\\u0627\\u062a Instagram \\u0641\\u0642\\u0637 \\u0645\\u0646\\u0634\\u0648\\u0631\\u0627\\u062a \\u0627\\u0644\\u0631\\u0648\\u0627\\u0628\\u0637 \\u"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-T-8046",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8046 2 pc(s) in 7 days · trial ended 2026-12-09 → enters ONLY with a new video · supplier 55 · new video 2026-12-10",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 T-8046' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "{\"adset\": \"120253885397600723\", \"ads\": [], \"error_after_copy\": \"creative 1: Invalid parameter | 1772101 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0627\\u0644\\u0645\\u0646\\u0634\\u0648\\u0631 \\u0639\\u0644\\u0649 \\u0648\\u0633\\u0627\\u0626\\u0637 | \\u0644\\u0627 \\u064a\\u062d\\u062a\\u0648\\u064a \\u0645\\u0646\\u0634\\u0648\\u0631\\u0643 \\u0639\\u0644\\u0649 \\u0635\\u0648\\u0631\\u0629 \\u0623\\u0648 \\u0641\\u064a\\u062f\\u064a\\u0648. \\u062a\\u062f\\u0639\\u0645 \\u0625\\u0639\\u0644\\u0627\\u0646\\u0627\\u062a Instagram \\u0641\\u0642\\u0637 \\u0645\\u0646\\u0634\\u0648\\u0631\\u0627\\u062a \\u0627\\u0644\\u0631\\u0648\\u0627\\u0628\\u0637 \\u"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-H-1980",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1980 1 pc(s) in 7 days · trial ended 2026-12-07 → enters ONLY with a new video · supplier 86 · new video 2026-12-11",
+  "at": "2026-12-12T10:56+03:00",
+  "day": "2026-12-12",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 H-1980' already exists and is running"
  }
 ]
