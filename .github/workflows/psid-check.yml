@@ -1,0 +1,27 @@
+name: PSID match check (read-only)
+
+# Owner 12 Dec 2026: can confirmed Odoo orders be tied to their Messenger/Instagram
+# conversation by phone? Reads Odoo + page conversations, prints counts only.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Match orders to conversations (counts only)
+        env:
+          META_WRITE_TOKEN: ${{ secrets.META_WRITE_TOKEN }}
+          META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
+          ODOO_URL: ${{ secrets.ODOO_URL }}
+          ODOO_DB: ${{ secrets.ODOO_DB }}
+          ODOO_USER: ${{ secrets.ODOO_USER }}
+          ODOO_API_KEY: ${{ secrets.ODOO_API_KEY }}
+        run: python3 scripts/psid_match_check.py
