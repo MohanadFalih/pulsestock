@@ -133,12 +133,17 @@ def main():
     lim = int(os.environ.get("ORDER_LIMIT", "0") or 0)
     if lim and MODE == "test":
         todo = todo[:lim]   # quick test: newest orders only
-    print(f"orders confirmed: {len(orders)}  already sent: {len(orders) - len(todo)}  to send: {len(todo)}", flush=True)
+    print(f"orders confirmed: {len(orders)}  to send: {len(todo)}", flush=True)
     if not todo:
         return
 
     chats = {}
+    plats = [x.strip() for x in os.environ.get("CHECK_PLATFORMS", "messenger,instagram").split(",") if x.strip()]
     for platform in ("messenger", "instagram"):
+        if platform not in plats:
+            chats[platform] = {}
+            print(f"{platform}: skipped")
+            continue
         try:
             days = IG_CHAT_DAYS if platform == "instagram" else CHAT_DAYS
             found, convs, _ = pm.conversations(platform, (now - dt.timedelta(days=days)).date().isoformat())

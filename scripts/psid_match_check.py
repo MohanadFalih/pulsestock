@@ -112,6 +112,28 @@ def _get_adaptive(url):
     return _raw(url)
 
 
+def _ig_fetch(pending, ml, take):
+    """Fetch Instagram messages for many conversations at once (8 in parallel)."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(item):
+        cid, uid = item
+        try:
+            return _get_adaptive(f"{mx.BASE}/{cid}?" + urllib.parse.urlencode(
+                {"fields": f"messages.limit({ml}){{message,from}}", "access_token": token()})
+            ).get("messages", {}).get("data", []), uid
+        except Exception:  # noqa: BLE001
+            return None, uid
+    errs = 0
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for msgs, uid in ex.map(one, pending):
+            if msgs is None:
+                errs += 1
+            else:
+                take(msgs, uid)
+    return errs
+
+
 def conversations(platform, since):
     """phone(last10) -> PSID/IGSID, from customer messages in conversations updated since `since`."""
     found, convs, pages = {}, 0, 0
@@ -129,6 +151,13 @@ def conversations(platform, since):
     fields = "updated_time,participants" if ig else f"updated_time,participants,messages.limit({ml}){{message,from}}"
     q = {"platform": platform, "limit": 50 if ig else 25, "fields": fields, "access_token": token()}
     errs, older = 0, 0
+    pending = []
+
+    def take(msgs, uid):
+        for m in msgs:
+            if (m.get("from") or {}).get("id") == uid:
+                for k in phones_in(m.get("message")):
+                    found.setdefault(k, uid)
     ig_id = next((x for x in own if x and x != mx.PAGE_ID), None)
     data = None
     for owner in ([mx.PAGE_ID, ig_id] if ig and ig_id else [mx.PAGE_ID]):
@@ -146,6 +175,8 @@ def conversations(platform, since):
             if (c.get("updated_time") or "")[:10] < since:
                 older += 1
                 if older >= 25:   # 25 old chats in a row: we are past the window (tolerates unsorted lists)
+                    if pending:
+                        errs += _ig_fetch(pending, ml, take)
                     if errs:
                         print(f"{platform}: {errs} conversations skipped on error", flush=True)
                     return found, convs, pages
@@ -153,25 +184,21 @@ def conversations(platform, since):
             older = 0
             convs += 1
             if ig and convs > IG_MAX:
+                if pending:
+                    errs += _ig_fetch(pending, ml, take)
                 print(f"{platform}: stopped at cap of {IG_MAX} conversations", flush=True)
                 return found, convs - 1, pages
             cust = [p for p in c.get("participants", {}).get("data", []) if p.get("id") not in own]
             if not cust:
                 continue
             uid = cust[0]["id"]
-            msgs = c.get("messages", {}).get("data", [])
             if ig:
-                try:
-                    msgs = _get_adaptive(f"{mx.BASE}/{c['id']}?" + urllib.parse.urlencode(
-                        {"fields": f"messages.limit({ml}){{message,from}}", "access_token": token()})
-                    ).get("messages", {}).get("data", [])
-                except Exception:  # noqa: BLE001
-                    errs += 1
-                    continue
-            for m in msgs:
-                if (m.get("from") or {}).get("id") == uid:
-                    for k in phones_in(m.get("message")):
-                        found.setdefault(k, uid)
+                pending.append((c["id"], uid))   # messages fetched in parallel below
+                continue
+            take(c.get("messages", {}).get("data", []), uid)
+        if ig and pending:
+            errs += _ig_fetch(pending, ml, take)
+            pending = []
         nxt = data.get("paging", {}).get("next")
         if not nxt or pages >= 1500:
             if errs:
