@@ -94,9 +94,10 @@ def get(path, params):
 def conversations(platform, since):
     """phone(last10) -> PSID/IGSID, from customer messages in conversations updated since `since`."""
     found, convs, pages = {}, 0, 0
+    ml = int(os.environ.get("CHECK_MSG_LIMIT", "100"))
     data = get(f"{mx.PAGE_ID}/conversations", {
-        "platform": platform, "limit": 50,
-        "fields": "updated_time,participants,messages.limit(25){message,from}"})
+        "platform": platform, "limit": 25,
+        "fields": f"updated_time,participants,messages.limit({ml}){{message,from}}"})
     while True:
         pages += 1
         for c in data.get("data", []):
@@ -112,12 +113,13 @@ def conversations(platform, since):
                     for k in phones_in(m.get("message")):
                         found.setdefault(k, uid)
         nxt = data.get("paging", {}).get("next")
-        if not nxt or pages >= 200:
+        if not nxt or pages >= 600:
             return found, convs, pages
         data = get(nxt, {})
 
 
 def main():
+    print(f"message limit per conversation: {os.environ.get('CHECK_MSG_LIMIT', '100')}", flush=True)
     today = dt.date.today()
     since_o = (today - dt.timedelta(days=DAYS_ORDERS)).isoformat()
     since_c = (today - dt.timedelta(days=DAYS_CHATS)).isoformat()
