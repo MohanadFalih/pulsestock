@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:12:37.599Z",
+ "generatedAt": "2026-12-12T18:41:14.175Z",
  "today": "2026-12-12",
  "mode": "night",
  "summary": {
@@ -991,7 +991,7 @@
    "code": "H-1976",
    "scope": "own",
    "rule": "6",
-   "why": "autopilot rule 6: H-1976 7 days $76.3 for 4 pcs ($19.1/pc) > break-even $18.4 → all ads off, rest 7–10 days"
+   "why": "autopilot rule 6: H-1976 7 days $76.5 for 4 pcs ($19.1/pc) > break-even $18.4 → all ads off, rest 7–10 days"
   },
   {
    "id": "ap-2026-12-12-guard-H-1978",
@@ -999,7 +999,7 @@
    "code": "H-1978",
    "scope": "own",
    "rule": "6",
-   "why": "autopilot rule 6: H-1978 7 days $191.2 for 11 pcs ($17.4/pc) > break-even $16.7 → all ads off, rest 7–10 days"
+   "why": "autopilot rule 6: H-1978 7 days $191.7 for 11 pcs ($17.4/pc) > break-even $16.7 → all ads off, rest 7–10 days"
   },
   {
    "id": "ap-2026-12-12-guard-H-1985",
@@ -1015,7 +1015,7 @@
    "code": "T-8014",
    "scope": "test",
    "rule": "1",
-   "why": "autopilot rule 1: T-8014 day 4: 1 pcs at $19.3/pc → switch off and replace tonight"
+   "why": "autopilot rule 1: T-8014 day 4: 1 pcs at $19.4/pc → switch off and replace tonight"
   },
   {
    "id": "ap-2026-12-12-guard-T-8059",
@@ -1045,7 +1045,7 @@
    "id": "ap-2026-12-12-room",
    "op": "balance",
    "rule": "charter",
-   "reserve_usd": 132,
+   "reserve_usd": 144,
    "fill": false,
    "weak": [
     "L-1240",
@@ -1090,6 +1090,17 @@
    "template_ad": "120253585987280723",
    "rule": "1",
    "why": "autopilot rule 1: H-1986 9 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video"
+  },
+  {
+   "id": "ap-2026-12-12-scale2-H-1987",
+   "op": "create_test",
+   "code": "H-1987",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "6",
+   "why": "autopilot rule 6: H-1987 3 days $5.6/pc < a third of break-even $5.9 with 5 pcs → second SCALE set 12$, another video"
   },
   {
    "id": "ap-2026-12-12-scale-H-1994",
@@ -1201,14 +1212,6 @@
    "posts_after": "2026-12-05",
    "rule": "1",
    "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09"
-  },
-  {
-   "id": "ap-2026-12-12-raise-H-1987",
-   "op": "raise_model",
-   "code": "H-1987",
-   "pct": 20,
-   "rule": "6",
-   "why": "autopilot rule 6: H-1987 3 days $7.0/pc < half break-even $8.9 with 4 pcs → +20% on the SCALE set"
   },
   {
    "id": "ap-2026-12-12-raise-H-2002",
