@@ -4081,6 +4081,27 @@
     "limit": 50
    },
    "why": "read-only: anything created during the cancelled 9 Dec run"
+  },
+  {
+   "id": "2026-12-12-17h-read-adsets",
+   "op": "raw",
+   "target": "act_2373500359518271/adsets",
+   "fields": "id,name,status,effective_status,campaign_id,daily_budget",
+   "params": {
+    "filtering": "[{\"field\":\"effective_status\",\"operator\":\"IN\",\"value\":[\"ACTIVE\"]}]",
+    "limit": 200
+   },
+   "why": "read-only: active ad sets and budgets before tonight's owner-approved cuts (12 Dec 17:03)"
+  },
+  {
+   "id": "2026-12-12-17h-read-camps",
+   "op": "raw",
+   "target": "act_2373500359518271/campaigns",
+   "fields": "id,name,effective_status,daily_budget",
+   "params": {
+    "limit": 100
+   },
+   "why": "read-only: campaign budgets (CBO) before tonight's cuts"
   }
  ]
 }
