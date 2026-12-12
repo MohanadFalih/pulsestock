@@ -23,6 +23,7 @@ from profit_sync import Odoo  # noqa: E402
 
 DAYS_ORDERS = int(os.environ.get("CHECK_ORDER_DAYS", "2"))    # orders confirmed in the last N days
 DAYS_CHATS = int(os.environ.get("CHECK_CHAT_DAYS", "7"))      # look back N days of conversations
+IG_MAX = int(os.environ.get("IG_MAX_CONVS", "800") or 800)
 AR = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
 
 
@@ -127,7 +128,7 @@ def conversations(platform, since):
     ig = platform == "instagram"
     fields = "updated_time,participants" if ig else f"updated_time,participants,messages.limit({ml}){{message,from}}"
     q = {"platform": platform, "limit": 50 if ig else 25, "fields": fields, "access_token": token()}
-    errs = 0
+    errs, older = 0, 0
     ig_id = next((x for x in own if x and x != mx.PAGE_ID), None)
     data = None
     for owner in ([mx.PAGE_ID, ig_id] if ig and ig_id else [mx.PAGE_ID]):
@@ -143,10 +144,17 @@ def conversations(platform, since):
         pages += 1
         for c in data.get("data", []):
             if (c.get("updated_time") or "")[:10] < since:
-                if errs:
-                    print(f"{platform}: {errs} conversations skipped on error", flush=True)
-                return found, convs, pages
+                older += 1
+                if older >= 25:   # 25 old chats in a row: we are past the window (tolerates unsorted lists)
+                    if errs:
+                        print(f"{platform}: {errs} conversations skipped on error", flush=True)
+                    return found, convs, pages
+                continue
+            older = 0
             convs += 1
+            if ig and convs > IG_MAX:
+                print(f"{platform}: stopped at cap of {IG_MAX} conversations", flush=True)
+                return found, convs - 1, pages
             cust = [p for p in c.get("participants", {}).get("data", []) if p.get("id") not in own]
             if not cust:
                 continue
