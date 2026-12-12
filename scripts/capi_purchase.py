@@ -129,12 +129,24 @@ def main():
         "res.partner", "read", [pids], {"fields": ["name", "phone", "mobile", "city", "state_id"]})} if pids else {}
 
     sent = load_sent() if MODE == "live" else {}
+    if MODE == "live":
+        if "_since" not in sent:
+            if os.environ.get("SCHEDULED") == "1":
+                print("live not started yet (no ops/capi_sent.json _since): run it once by hand after Zapier is off")
+                return
+            sent["_since"] = since_o   # first live run: nothing older than this window is ever sent
+        print(f"live since {sent['_since']} UTC (orders before that were Zapier's)", flush=True)
+        orders = [o for o in orders if o["date_order"] >= sent["_since"]]
     todo = sorted((o for o in orders if o["name"] not in sent), key=lambda o: o["date_order"], reverse=True)
     lim = int(os.environ.get("ORDER_LIMIT", "0") or 0)
     if lim and MODE == "test":
         todo = todo[:lim]   # quick test: newest orders only
     print(f"orders confirmed: {len(orders)}  to send: {len(todo)}", flush=True)
     if not todo:
+        if MODE == "live" and not os.path.exists(SENT_FILE):
+            os.makedirs(os.path.dirname(SENT_FILE), exist_ok=True)
+            with open(SENT_FILE, "w") as f:
+                json.dump(sent, f, indent=0)
         return
 
     chats = {}
@@ -216,7 +228,7 @@ def main():
         stamp = now.strftime("%Y-%m-%dT%H:%MZ")
         sent.update({name: stamp for name in ok_names})
         cutoff = (now - dt.timedelta(days=10)).strftime("%Y-%m-%dT%H:%MZ")
-        sent = {a: b for a, b in sent.items() if b >= cutoff}
+        sent = {a: b for a, b in sent.items() if a == "_since" or b >= cutoff}
         os.makedirs(os.path.dirname(SENT_FILE), exist_ok=True)
         with open(SENT_FILE, "w") as f:
             json.dump(dict(sorted(sent.items())), f, indent=0)
