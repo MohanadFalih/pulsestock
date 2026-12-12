@@ -89,6 +89,19 @@ jobs:
           # the daily posting list goes to the Telegram group in the 10:00 hour (sent once a day)
           if [ "$H" = "10" ]; then gh workflow run posting.yml --ref main -R "$GITHUB_REPOSITORY"; echo "posting started"; fi
 
+      - name: Purchase sender clock (hourly — GitHub's own cron for it did not fire on 12 Dec)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          M=$(date -u +%M)
+          if [ "$M" -lt 20 ]; then
+            gh workflow run capi-purchase.yml --ref main -f mode=live -R "$GITHUB_REPOSITORY"
+            echo "purchase sender started"
+          else
+            echo "purchase sender runs once an hour (first sync of the hour)"
+          fi
+
       - name: Commit fresh data (if changed)
         run: |
           git config user.name "MohanadFalih"
