@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-12T07:03:19.461795+00:00",
+ "syncedAt": "2026-12-12T07:33:14.388146+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -42025,20 +42025,20 @@
    "sku": "L-1055",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2025-11-01",
    "firstOrderDate": "2025-11-01",
-   "lastOrderDate": "2026-11-23",
-   "orders": 14,
-   "units": 14,
-   "revenue": 695000,
+   "lastOrderDate": "2026-12-12",
+   "orders": 15,
+   "units": 15,
+   "revenue": 714000,
    "delivered": 14,
    "returned": 4,
    "unitsBoughtFromSupplier": 11,
    "returnedStock": 1,
    "unitPrice": 73000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 19,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -43884,17 +43884,17 @@
    "stage": "selling",
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
-   "lastOrderDate": "2026-12-11",
-   "orders": 1001,
-   "units": 1164,
-   "revenue": 39470000,
+   "lastOrderDate": "2026-12-12",
+   "orders": 1002,
+   "units": 1166,
+   "revenue": 39548000,
    "delivered": 1155,
    "returned": 230,
    "unitsBoughtFromSupplier": 944,
    "returnedStock": 12,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 2.0,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 2.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 291,
     "lastChecked": "2026-12-11T18:25:09Z",
@@ -61798,6 +61798,11 @@
      1,
      1,
      30000
+    ],
+    "2026-12-12": [
+     1,
+     1,
+     19000
     ]
    },
    "6160": {
@@ -62907,6 +62912,11 @@
      3,
      3,
      117000
+    ],
+    "2026-12-12": [
+     1,
+     2,
+     78000
     ]
    },
    "5857": {
@@ -64491,10 +64501,57 @@
    "2026-12-09": 46,
    "2026-12-10": 41,
    "2026-12-11": 45,
-   "2026-12-12": 6
+   "2026-12-12": 8
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36167",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1800",
+     "pid": 672395,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "var": "قهوائي غامق / Acı Kahve"
+    },
+    {
+     "sku": "L-1800",
+     "pid": 675802,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "var": "عنابي / Murdum"
+    }
+   ],
+   "src": "Instagram"
+  },
+  {
+   "id": "S36166",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1055",
+     "pid": 677975,
+     "qty": 1,
+     "price": 19000,
+     "discPct": 0,
+     "del": 0,
+     "var": "نيلي / Laci, 1"
+    }
+   ],
+   "src": "Instagram"
+  },
   {
    "id": "S36165",
    "d": "2026-12-12",
