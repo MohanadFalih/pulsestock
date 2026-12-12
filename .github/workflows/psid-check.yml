@@ -17,6 +17,9 @@ on:
       test_event_code:
         description: "send+test: Events Manager › Test events code"
         default: ""
+      quick:
+        description: "send+test quick: N newest orders, 1 day of chats (0 = full)"
+        default: "0"
 
 permissions:
   contents: read
@@ -42,5 +45,8 @@ jobs:
           PYTHONUNBUFFERED: "1"
           MODE: ${{ inputs.mode == 'test' && 'test' || 'dry' }}
           TEST_EVENT_CODE: ${{ inputs.test_event_code }}
+          ORDER_LIMIT: ${{ inputs.quick }}
+          CHAT_DAYS: ${{ inputs.quick != '0' && '1' || '7' }}
+          IG_CHAT_DAYS: ${{ inputs.quick != '0' && '1' || '3' }}
         run: |
           if [ "${{ inputs.task }}" = "send" ]; then python3 scripts/capi_purchase.py; else python3 scripts/psid_match_check.py; fi

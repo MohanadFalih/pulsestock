@@ -129,7 +129,10 @@ def main():
         "res.partner", "read", [pids], {"fields": ["name", "phone", "mobile", "city", "state_id"]})} if pids else {}
 
     sent = load_sent() if MODE == "live" else {}
-    todo = [o for o in orders if o["name"] not in sent]
+    todo = sorted((o for o in orders if o["name"] not in sent), key=lambda o: o["date_order"], reverse=True)
+    lim = int(os.environ.get("ORDER_LIMIT", "0") or 0)
+    if lim and MODE == "test":
+        todo = todo[:lim]   # quick test: newest orders only
     print(f"orders confirmed: {len(orders)}  already sent: {len(orders) - len(todo)}  to send: {len(todo)}", flush=True)
     if not todo:
         return
