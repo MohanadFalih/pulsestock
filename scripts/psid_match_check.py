@@ -42,7 +42,8 @@ def phones_in(text):
 
 
 def get(path, params):
-    params = dict(params, access_token=mx.page_token())
+    tok = os.environ.get("META_PAGE_MSG_TOKEN", "").strip() or mx.page_token()
+    params = dict(params, access_token=tok)
     url = path if path.startswith("http") else f"{mx.BASE}/{path}?" + urllib.parse.urlencode(params)
     with urllib.request.urlopen(url, timeout=60) as r:
         return json.load(r)

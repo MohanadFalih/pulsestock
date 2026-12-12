@@ -19,6 +19,7 @@ jobs:
       - name: Match orders to conversations (counts only)
         env:
           META_WRITE_TOKEN: ${{ secrets.META_WRITE_TOKEN }}
+          META_PAGE_MSG_TOKEN: ${{ secrets.META_PAGE_MSG_TOKEN }}
           META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
           ODOO_URL: ${{ secrets.ODOO_URL }}
           ODOO_DB: ${{ secrets.ODOO_DB }}
