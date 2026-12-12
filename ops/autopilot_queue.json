@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-12T07:56:17.349Z",
+ "generatedAt": "2026-12-12T13:11:25.567Z",
  "today": "2026-12-12",
  "mode": "enter",
  "summary": {
-  "underAd": 26,
-  "leaving": 4,
-  "ready": 7,
-  "needVideo": 8
+  "underAd": 34,
+  "leaving": 5,
+  "ready": 4,
+  "needVideo": 6
  },
  "actions": [
   {
@@ -897,6 +897,93 @@
    "posts_after": "2026-12-07",
    "rule": "1",
    "why": "autopilot rule 1: H-1980 1 pc(s) in 7 days · trial ended 2026-12-07 → enters ONLY with a new video · supplier 86 · new video 2026-12-11"
+  },
+  {
+   "id": "ap-2026-12-12-16h-room",
+   "op": "balance",
+   "rule": "charter",
+   "reserve_usd": 42,
+   "fill": false,
+   "weak": [
+    "L-1240",
+    "H-1974",
+    "T-8044",
+    "H-1985",
+    "H-1976",
+    "H-1978",
+    "T-8059"
+   ],
+   "strong": [
+    "T-8039",
+    "L-2507",
+    "H-1987",
+    "L-1729",
+    "T-8059",
+    "L-3317",
+    "H-1978",
+    "H-1976",
+    "H-1985"
+   ],
+   "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest"
+  },
+  {
+   "id": "ap-2026-12-12-16h-test-H-2002",
+   "op": "create_test",
+   "code": "H-2002",
+   "rule": "1",
+   "why": "autopilot rule 1: H-2002 2 pc(s) in 7 days with no own ad · supplier 87"
+  },
+  {
+   "id": "ap-2026-12-12-16h-test-T-8017",
+   "op": "create_test",
+   "code": "T-8017",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 171"
+  },
+  {
+   "id": "ap-2026-12-12-16h-test-L-1800",
+   "op": "create_test",
+   "code": "L-1800",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-04",
+   "rule": "1",
+   "why": "autopilot rule 1: L-1800 10 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 289 · new video 2026-12-07"
+  },
+  {
+   "id": "ap-2026-12-12-16h-test-H-1916",
+   "op": "create_test",
+   "code": "H-1916",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-08",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1916 3 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 168 · new video 2026-12-12"
+  },
+  {
+   "id": "ap-2026-12-12-16h-test-L-8888",
+   "op": "create_test",
+   "code": "L-8888",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-08",
+   "rule": "1",
+   "why": "autopilot rule 1: L-8888 2 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 357 · new video 2026-12-10"
+  },
+  {
+   "id": "ap-2026-12-12-16h-test-T-8043",
+   "op": "create_test",
+   "code": "T-8043",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-08",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8043 1 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 134 · new video 2026-12-11"
+  },
+  {
+   "id": "ap-2026-12-12-16h-test-L-9803",
+   "op": "create_test",
+   "code": "L-9803",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-05",
+   "rule": "1",
+   "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09"
   }
  ]
 }
