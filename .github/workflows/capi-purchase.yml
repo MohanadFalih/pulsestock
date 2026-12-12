@@ -1,0 +1,60 @@
+name: Purchase sender (CAPI)
+
+# Owner 12 Dec 2026: PulseStock sends Purchase itself (Messenger/Instagram chats as
+# business_messaging, the rest as chat) and Zapier gets switched off afterwards.
+# Live starts with ONE manual run (mode=live, order_hours=1) right after Zapier is off;
+# after that the 2-hourly schedule keeps sending. Orders before that start stay Zapier's.
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # every 2 hours; does nothing until the first manual live run
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry | test | live"
+        default: "dry"
+      test_event_code:
+        description: "Events Manager › Test events code (mode=test only)"
+        default: ""
+      order_hours:
+        description: "confirmed orders from the last N hours"
+        default: "26"   # first live run: 1 (right after Zapier is switched off)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: capi-purchase
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build and send Purchase events (counts only in logs)
+        env:
+          MODE: ${{ inputs.mode || 'live' }}
+          SCHEDULED: ${{ github.event_name == 'schedule' && '1' || '0' }}
+          TEST_EVENT_CODE: ${{ inputs.test_event_code }}
+          ORDER_HOURS: ${{ inputs.order_hours || '26' }}
+          CHAT_DAYS: "4"
+          IG_CHAT_DAYS: "3"
+          META_WRITE_TOKEN: ${{ secrets.META_WRITE_TOKEN }}
+          META_PAGE_MSG_TOKEN: ${{ secrets.META_PAGE_MSG_TOKEN }}
+          META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
+          ODOO_URL: ${{ secrets.ODOO_URL }}
+          ODOO_DB: ${{ secrets.ODOO_DB }}
+          ODOO_USER: ${{ secrets.ODOO_USER }}
+          ODOO_API_KEY: ${{ secrets.ODOO_API_KEY }}
+          PYTHONUNBUFFERED: "1"
+        run: python3 scripts/capi_purchase.py
+      - name: Remember sent orders (live only)
+        if: ${{ github.event_name == 'schedule' || inputs.mode == 'live' }}
+        run: |
+          git config user.name "pulsestock-bot"
+          git config user.email "pulsestock-bot@users.noreply.github.com"
+          git add ops/capi_sent.json || true
+          git diff --cached --quiet || (git commit -m "capi: sent orders $(date -u +%F' '%H:%M)" && git pull --rebase -q && git push)
