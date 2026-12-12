@@ -8,6 +8,15 @@ on:
       platforms:
         description: "messenger,instagram | instagram | messenger"
         default: "messenger,instagram"
+      task:
+        description: "check | send (Purchase sender, dry/test only from this workflow)"
+        default: "check"
+      mode:
+        description: "send: dry | test"
+        default: "dry"
+      test_event_code:
+        description: "send+test: Events Manager › Test events code"
+        default: ""
 
 permissions:
   contents: read
@@ -31,4 +40,7 @@ jobs:
           ODOO_API_KEY: ${{ secrets.ODOO_API_KEY }}
           CHECK_PLATFORMS: ${{ inputs.platforms }}
           PYTHONUNBUFFERED: "1"
-        run: python3 scripts/psid_match_check.py
+          MODE: ${{ inputs.mode == 'test' && 'test' || 'dry' }}
+          TEST_EVENT_CODE: ${{ inputs.test_event_code }}
+        run: |
+          if [ "${{ inputs.task }}" = "send" ]; then python3 scripts/capi_purchase.py; else python3 scripts/psid_match_check.py; fi

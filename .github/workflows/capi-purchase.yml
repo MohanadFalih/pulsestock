@@ -1,0 +1,54 @@
+name: Purchase sender (CAPI, manual)
+
+# Owner 12 Dec 2026: PulseStock sends Purchase itself (Messenger/Instagram chats as
+# business_messaging, the rest as chat) and Zapier gets switched off afterwards.
+# Manual only for now: dry → test (Test events) → live once the owner approves.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry | test | live"
+        default: "dry"
+      test_event_code:
+        description: "Events Manager › Test events code (mode=test only)"
+        default: ""
+      order_hours:
+        description: "confirmed orders from the last N hours"
+        default: "26"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: capi-purchase
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build and send Purchase events (counts only in logs)
+        env:
+          MODE: ${{ inputs.mode }}
+          TEST_EVENT_CODE: ${{ inputs.test_event_code }}
+          ORDER_HOURS: ${{ inputs.order_hours }}
+          META_WRITE_TOKEN: ${{ secrets.META_WRITE_TOKEN }}
+          META_PAGE_MSG_TOKEN: ${{ secrets.META_PAGE_MSG_TOKEN }}
+          META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
+          ODOO_URL: ${{ secrets.ODOO_URL }}
+          ODOO_DB: ${{ secrets.ODOO_DB }}
+          ODOO_USER: ${{ secrets.ODOO_USER }}
+          ODOO_API_KEY: ${{ secrets.ODOO_API_KEY }}
+          PYTHONUNBUFFERED: "1"
+        run: python3 scripts/capi_purchase.py
+      - name: Remember sent orders (live only)
+        if: ${{ inputs.mode == 'live' }}
+        run: |
+          git config user.name "pulsestock-bot"
+          git config user.email "pulsestock-bot@users.noreply.github.com"
+          git add ops/capi_sent.json || true
+          git diff --cached --quiet || (git commit -m "capi: sent orders $(date -u +%F' '%H:%M)" && git push)
