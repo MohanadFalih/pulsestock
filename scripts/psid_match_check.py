@@ -128,7 +128,17 @@ def conversations(platform, since):
     fields = "updated_time,participants" if ig else f"updated_time,participants,messages.limit({ml}){{message,from}}"
     q = {"platform": platform, "limit": 50 if ig else 25, "fields": fields, "access_token": token()}
     errs = 0
-    data = _get_adaptive(f"{mx.BASE}/{mx.PAGE_ID}/conversations?" + urllib.parse.urlencode(q))
+    ig_id = next((x for x in own if x and x != mx.PAGE_ID), None)
+    data = None
+    for owner in ([mx.PAGE_ID, ig_id] if ig and ig_id else [mx.PAGE_ID]):
+        try:
+            data = _get_adaptive(f"{mx.BASE}/{owner}/conversations?" + urllib.parse.urlencode(q))
+            print(f"{platform}: listing via {'page' if owner == mx.PAGE_ID else 'ig account'} ok", flush=True)
+            break
+        except RuntimeError as e:
+            print(f"{platform}: listing via {'page' if owner == mx.PAGE_ID else 'ig account'} failed: {str(e)[:120]}", flush=True)
+    if data is None:
+        raise RuntimeError("no listing endpoint worked")
     while True:
         pages += 1
         for c in data.get("data", []):
@@ -159,7 +169,11 @@ def conversations(platform, since):
             if errs:
                 print(f"{platform}: {errs} conversations skipped on error", flush=True)
             return found, convs, pages
-        data = _get_adaptive(nxt)
+        try:
+            data = _get_adaptive(nxt)
+        except RuntimeError as e:
+            print(f"{platform}: paging stopped after {pages} pages ({convs} convs): {str(e)[:120]}", flush=True)
+            return found, convs, pages
 
 
 def main():
