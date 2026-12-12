@@ -111,7 +111,7 @@ def main():
         sys.exit(f"MODE must be dry|test|live, got {MODE!r}")
     if MODE == "test" and not TEST_CODE:
         sys.exit("MODE=test needs TEST_EVENT_CODE (Events Manager › Test events)")
-    now = dt.datetime.utcnow()
+    now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     since_o = (now - dt.timedelta(hours=ORDER_HOURS)).strftime("%Y-%m-%d %H:%M:%S")
     since_c = (now - dt.timedelta(days=CHAT_DAYS)).date().isoformat()
     print(f"mode={MODE}  orders since {since_o} UTC  chats since {since_c}", flush=True)
