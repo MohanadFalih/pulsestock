@@ -314,7 +314,10 @@ def create_test(a, cents):
         if a.get("posts_after"):  # a lost trial returns only with videos posted after it ended
             found = [p for p in found if (p.get("at") or "")[:10] > a["posts_after"]]
         cands = [p["id"] for p in found][:6]
-        posts = sorted(cands, key=lambda pid: -post_score(pid))[:MAX_POSTS]
+        # all candidates, best first: a post Meta refuses as a creative (e.g. a shared post with
+        # no photo/video, error 1772101 — L-1800/L-8888/L-9803/T-8017 on 12 Dec) is skipped and
+        # the next one tried, until MAX_POSTS ads exist
+        posts = sorted(cands, key=lambda pid: -post_score(pid))
     if not posts:
         raise Reject(f"no page post found for {code}")
     global _run_total, _tpl_ad
@@ -351,7 +354,11 @@ def create_test(a, cents):
         if cur != int(budget * cents):
             time.sleep(35)
             call("POST", new_set, {"daily_budget": str(int(budget * cents))})
-        for i, post in enumerate(posts, 1):
+        skipped = []
+        for post in posts:
+            if len(out["ads"]) >= MAX_POSTS:
+                break
+            i = len(out["ads"]) + 1
             cp = {"name": f"{code} {i}", "object_story_id": post, "asset_feed_spec": json.dumps(afs),
                   "contextual_multi_ads": json.dumps({"enroll_status": "OPT_OUT"})}
             if welcome_message():
@@ -359,13 +366,23 @@ def create_test(a, cents):
             if dof:
                 cp["degrees_of_freedom_spec"] = json.dumps(dof)
             step = f"creative {i}"
-            cr = call("POST", f"act_{ACCOUNT}/adcreatives", cp)["id"]
+            try:
+                cr = call("POST", f"act_{ACCOUNT}/adcreatives", cp)["id"]
+            except Exception as cx:
+                if "1772101" in str(cx) or "Invalid parameter" in str(cx):
+                    skipped.append(post)   # this post has no usable media; try the next one
+                    continue
+                raise
             step = f"ad {i}"
             ad = call("POST", f"act_{ACCOUNT}/ads", {
                 "name": code if len(posts) == 1 else f"{code} {i}", "adset_id": new_set,
                 "creative": json.dumps({"creative_id": cr}), "status": "ACTIVE",
                 "tracking_specs": json.dumps(tracking)})["id"]
             out["ads"].append({"ad": ad, "post": post})
+        if skipped:
+            out["skipped_posts"] = skipped
+        if not out["ads"]:
+            raise RuntimeError(f"no usable post with a photo/video among {len(posts)} candidates")
         step = "activate"
         call("POST", new_set, {"status": "ACTIVE"})
     except Exception as x:
@@ -461,6 +478,10 @@ def lp_duplicate(a, cents):
             out["ads"].append({"ad": ad, "creative": new_cr, "old_product_set": cr.get("product_set_id")})
         if not out["ads"]:
             raise RuntimeError("copy has no ads")
+        if skipped:
+            out["skipped_posts"] = skipped
+        if not out["ads"]:
+            raise RuntimeError(f"no usable post with a photo/video among {len(posts)} candidates")
         step = "activate"
         call("POST", new_set, {"status": "ACTIVE"})
     except Exception as x:
