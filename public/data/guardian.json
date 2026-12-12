@@ -1,31 +1,42 @@
 {
- "generatedAt": "2026-12-12T14:39:20.500Z",
+ "generatedAt": "2026-12-12T15:11:43.834Z",
  "today": "2026-12-12",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 217772,
+  "operatingPerDay": 217769,
   "operatingPerDayLastMonthSameDays": 273528
  },
  "tonight": {
-  "underAd": 0,
-  "leaving": 0,
-  "ready": 46,
-  "needVideo": 0,
-  "tomorrowIfReplaced": 46,
-  "offDone": 0,
-  "enterDone": 3
+  "underAd": 34,
+  "leaving": 5,
+  "ready": 3,
+  "needVideo": 6,
+  "tomorrowIfReplaced": 32,
+  "offDone": 1,
+  "enterDone": 0
  },
  "open": [
   {
-   "id": "trust:spendMatch",
+   "id": "wave:2026-12-12",
    "severity": "red",
-   "title": "Data: Spend by model adds up to the account — failing",
-   "detail": "2026-12-11: no spend by model — per-model numbers are blind today",
-   "fix": "Do not act on the affected numbers until fixed. Check the sync in GitHub Actions or the cost in Odoo.",
-   "owner": "Dashboard chat / owner",
+   "title": "Wave: 5 leave the ads tonight, 3 ready to replace (34 → 32 tomorrow)",
+   "detail": "Switch off (1/5 done): H-1976, H-1978, H-1985, T-8014, T-8059. Enter a trial (0/3 done): T-8017, K-66501, L-3854. Need a new video first: L-1800, H-1916, L-8888, T-8043, L-9803, L-2020.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
    "status": "open",
-   "firstSeen": "2026-12-12T14:39:20.500Z",
-   "lastSeen": "2026-12-12T14:39:20.500Z"
+   "firstSeen": "2026-12-12T15:11:43.834Z",
+   "lastSeen": "2026-12-12T15:11:43.834Z"
+  },
+  {
+   "id": "grow:2026-12-12",
+   "severity": "amber",
+   "title": "Grow the winners: 7 model(s) earned more budget today",
+   "detail": "H-1986 (star, rule 1), H-1994 (star, rule 1), L-1648 (star, rule 1), L-2507 (star, rule 1), T-8024 (graduate, rule 1), T-8039 (star, rule 1), T-8053 (star, rule 1)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-12T15:11:43.834Z",
+   "lastSeen": "2026-12-12T15:11:43.834Z"
   },
   {
    "id": "refused:2026-12-12",
@@ -36,7 +47,7 @@
    "owner": "Posting (staff)",
    "status": "open",
    "firstSeen": "2026-12-12T09:10:50.308Z",
-   "lastSeen": "2026-12-12T14:39:20.500Z"
+   "lastSeen": "2026-12-12T15:11:43.834Z"
   },
   {
    "id": "driver:demand:rate",
@@ -47,7 +58,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-11T00:10:02.196Z",
-   "lastSeen": "2026-12-12T14:39:20.500Z"
+   "lastSeen": "2026-12-12T15:11:43.834Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,10 +69,34 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-12T14:39:20.500Z"
+   "lastSeen": "2026-12-12T15:11:43.834Z"
+  },
+  {
+   "id": "driver:supply:low",
+   "severity": "amber",
+   "title": "Supplier stock: Advertised models under 30 at the supplier = 2 of 32 (target 0)",
+   "detail": "An ad on a colour about to run out books orders we cannot ship. Under 30 = new video in a stocked colour now (rule 8). · H-1976: 2 · H-1998: 23",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-12T15:11:43.834Z",
+   "lastSeen": "2026-12-12T15:11:43.834Z"
   }
  ],
  "closed": [
+  {
+   "id": "trust:spendMatch",
+   "severity": "red",
+   "title": "Data: Spend by model adds up to the account — failing",
+   "detail": "2026-12-11: no spend by model — per-model numbers are blind today",
+   "fix": "Do not act on the affected numbers until fixed. Check the sync in GitHub Actions or the cost in Odoo.",
+   "owner": "Dashboard chat / owner",
+   "status": "closed",
+   "firstSeen": "2026-12-12T14:39:20.500Z",
+   "lastSeen": "2026-12-12T14:39:20.500Z",
+   "closedAt": "2026-12-12T15:11:43.834Z",
+   "closedWhy": "condition no longer true"
+  },
   {
    "id": "wave:2026-12-12",
    "severity": "red",
