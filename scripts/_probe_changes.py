@@ -1,4 +1,4 @@
-# READ-ONLY probe: month plan daily log (2026-12-11, row 12-10)
+# READ-ONLY probe: month plan daily log (2026-12-12, row 12-11)
 import os,sys,json,collections as C
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from odoo_sync import Odoo,load_env,ENV_PATH
@@ -45,33 +45,32 @@ odd=[(code(t),t["deniz_month_price"],t["deniz_month_full"]) for t in T if t["den
 print("ODDPRICE",len(odd),odd[:15])
 oldimg=[(l["feed_code"],l["current_price"]) for l in lines if l["state"]=="active" and l["cdn_url"] and f"-{int(l['current_price'])}.jpg" not in l["cdn_url"]]
 # cancels / returns for 12-09 Baghdad
-so=sr("sale.order",[["state","=","cancel"],["date_order",">=","2026-12-09 21:00:00"],["date_order","<","2026-12-10 21:00:00"]],["name","date_order","write_date","amount_total"])
+so=sr("sale.order",[["state","=","cancel"],["date_order",">=","2026-12-10 21:00:00"],["date_order","<","2026-12-11 21:00:00"]],["name","date_order","write_date","amount_total"])
 print("CANCEL",len(so))
 for s in so:
     ls=sr("sale.order.line",[["order_id","=",s["id"]]],["product_id","product_uom_qty","price_unit"])
     print("CXL",s["name"],s["date_order"],s["write_date"],s["amount_total"],[(l["product_id"] and l["product_id"][1],l["price_unit"]) for l in ls])
-rp=sr("stock.picking",[["picking_type_code","=","incoming"],["origin","ilike","Return"],["write_date",">=","2026-12-09 21:00:00"]],["name","origin","state","date_done","write_date"])
+rp=sr("stock.picking",[["picking_type_code","=","incoming"],["origin","ilike","Return"],["write_date",">=","2026-12-11 21:00:00"]],["name","origin","state","date_done","write_date"])
 print("RETPICK",len(rp))
 for p in rp:
     mv=sr("stock.move",[["picking_id","=",p["id"]]],["product_id","quantity"])
     print("RET",p["name"],p["origin"],p["state"],p["date_done"],[(m["product_id"][1],m["quantity"]) for m in mv])
 # manual discount lines on 12-07 orders
-dl=sr("sale.order.line",[["order_id.date_order",">=","2026-12-09 21:00:00"],["order_id.date_order","<","2026-12-10 21:00:00"],["price_unit","<",0]],["order_id","name","price_unit"])
+dl=sr("sale.order.line",[["order_id.date_order",">=","2026-12-10 21:00:00"],["order_id.date_order","<","2026-12-10 21:00:00"],["price_unit","<",0]],["order_id","name","price_unit"])
 print("DISCLINES",[(d["order_id"][1],d["name"][:30],d["price_unit"]) for d in dl])
 # month price writes since 12-03
-ch=sr("product.template",[["deniz_month_price",">",0],["write_date",">=","2026-12-09 21:00:00"]],["catalog_code","write_date"])
+ch=sr("product.template",[["deniz_month_price",">",0],["write_date",">=","2026-12-11 21:00:00"]],["catalog_code","write_date"])
 print("TMPLWRITES",len(ch))
 
 print("MP\t"+";".join(f"{code(t)}={int(t['deniz_month_price'])}" for t in T))
 print("H1314",[(code(t),t["deniz_month_price"],t["list_price"]) for t in T if code(t)=="H-1314"])
 print("OLDIMG",len(oldimg),oldimg[:10])
-ch2=sr("product.template",[["deniz_month_price",">",0],["write_date",">=","2026-12-09 21:00:00"]],["catalog_code","name","write_date","write_uid"])
+ch2=sr("product.template",[["deniz_month_price",">",0],["write_date",">=","2026-12-11 21:00:00"]],["catalog_code","name","write_date","write_uid"])
 print("TMPLW",[(code(t),t["write_date"],t["write_uid"]) for t in ch2][:30])
 
-# full prices of non-plan warehouse skus sold 12-10
-FP=sr("product.template",[["catalog_code","in",["M-2769SL432","H-1975","L-1320"]]],["catalog_code","list_price","deniz_month_price"])
-print("FULLP",[(t["catalog_code"],t["list_price"],t["deniz_month_price"]) for t in FP])
-# LP adsets (Meta GET only)
+# full prices of non-plan warehouse skus sold 12-11
+FP=sr("product.template",[["catalog_code","in",["H-1976","H-1978","T-8025","L-1800","L-1240","T-8014","T-8020","L-2909","H-1910","L-5016"]]],["catalog_code","list_price","deniz_month_price","deniz_month_full"])
+print("FULLP",[(t["catalog_code"],t["list_price"],t["deniz_month_price"],t["deniz_month_full"]) for t in FP])
 import urllib.request,urllib.parse
 tok=os.environ.get("META_ACCESS_TOKEN")
 def g(path,**q):
@@ -80,19 +79,15 @@ def g(path,**q):
 try:
     r=g("120252218976640723/adsets",fields="name,status,effective_status,daily_budget,updated_time",limit=50)
     for a in r.get("data",[]): print("ADSET",a.get("name"),a.get("effective_status"),a.get("daily_budget"),a.get("updated_time"))
-    r=g("120252218976640723/insights",level="adset",fields="adset_name,spend,impressions",time_range=json.dumps({"since":"2026-12-09","until":"2026-12-10"}),time_increment=1,limit=50)
+    r=g("120252218976640723/insights",level="adset",fields="adset_name,spend,impressions",time_range=json.dumps({"since":"2026-12-10","until":"2026-12-11"}),time_increment=1,limit=50)
     for a in r.get("data",[]): print("ADSETINS",a.get("date_start"),a.get("adset_name"),a.get("spend"),a.get("impressions"))
     r=g("120252218976640723/ads",fields="name,effective_status,updated_time",limit=50)
     for a in r.get("data",[]): print("AD",a.get("name"),a.get("effective_status"),a.get("updated_time"))
 except Exception as e: print("METAERR",str(e)[:300])
-# variant-level full price for L-1320 navy & order discount check
-for nm in ["S36077","S36103","S36095"]:
-    s=sr("sale.order",[["name","=",nm]],["id","amount_total","state"])
+for nm in ["S36141","S36122","S36139","S36121","S36119"]:
+    s=sr("sale.order",[["name","=",nm]],["id","amount_total","state","note","origin","client_order_ref","partner_id"])
     for x in s:
-        ls=sr("sale.order.line",[["order_id","=",x["id"]]],["product_id","price_unit","discount","product_template_id"])
-        print("ORD",nm,x["state"],x["amount_total"],[(l["product_id"] and l["product_id"][1],l["price_unit"],l["discount"]) for l in ls])
-try:
-    r=g("120252218976640723/adsets",fields="name,effective_status,daily_budget,updated_time",limit=50)
-    r=g("120252218976640723/insights",level="adset",fields="adset_name,spend,impressions",time_range=json.dumps({"since":"2026-12-10","until":"2026-12-11"}),time_increment=1,limit=50)
-    for a in r.get("data",[]): print("ADSETINS2",a.get("date_start"),a.get("adset_name"),a.get("spend"),a.get("impressions"))
-except Exception as e: print("METAERR2",str(e)[:300])
+        ls=sr("sale.order.line",[["order_id","=",x["id"]]],["name","product_id","price_unit","discount","product_uom_qty"])
+        print("ORD",nm,x["state"],x["amount_total"],x.get("origin"),x.get("client_order_ref"),str(x.get("note"))[:120],[(l["name"][:40],l["price_unit"],l["discount"],l["product_uom_qty"]) for l in ls])
+        msgs=sr("mail.message",[["model","=","sale.order"],["res_id","=",x["id"]]],["date","body","author_id"],limit=8)
+        for m in msgs: print("  MSG",m["date"],m["author_id"] and m["author_id"][1],(m["body"] or "")[:160])
