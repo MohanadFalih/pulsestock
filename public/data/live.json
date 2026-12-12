@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-12T09:04:08.433925+00:00",
+ "syncedAt": "2026-12-12T09:33:12.618993+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -865,20 +865,20 @@
    "sku": "M-3019SLK540",
    "category": "All",
    "supplier": null,
-   "stage": "created",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-12-07",
-   "firstOrderDate": null,
-   "lastOrderDate": null,
-   "orders": 0,
-   "units": 0,
-   "revenue": 0,
+   "firstOrderDate": "2026-12-12",
+   "lastOrderDate": "2026-12-12",
+   "orders": 1,
+   "units": 1,
+   "revenue": 83000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": 83000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": null,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -3927,19 +3927,19 @@
    "odooCreatedDate": "2026-11-28",
    "firstOrderDate": "2026-11-29",
    "lastOrderDate": "2026-12-12",
-   "orders": 14,
-   "units": 14,
-   "revenue": 1190000,
+   "orders": 15,
+   "units": 15,
+   "revenue": 1275000,
    "delivered": 1,
    "returned": 0,
    "unitsBoughtFromSupplier": 14,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 1.14,
+   "orderVelocity7d": 1.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 114,
-    "lastChecked": "2026-12-11T23:51:36Z",
+    "qty": 110,
+    "lastChecked": "2026-12-12T09:30:22Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -3958,7 +3958,7 @@
      {
       "color": "فيزون / Vizon",
       "size": "2",
-      "qty": 6,
+      "qty": 4,
       "product_id": 736949
      },
      {
@@ -3994,7 +3994,7 @@
      {
       "color": "أسود / Siyah",
       "size": "4",
-      "qty": 5,
+      "qty": 4,
       "product_id": 736955
      },
      {
@@ -4006,7 +4006,7 @@
      {
       "color": "أسود / Siyah",
       "size": "2",
-      "qty": 4,
+      "qty": 3,
       "product_id": 736957
      },
      {
@@ -18140,15 +18140,15 @@
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
    "lastOrderDate": "2026-12-12",
-   "orders": 151,
-   "units": 151,
-   "revenue": -1190751,
+   "orders": 152,
+   "units": 152,
+   "revenue": -1200751,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 3.14,
+   "orderVelocity7d": 3.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
@@ -47636,6 +47636,13 @@
      107000
     ]
    },
+   "7773": {
+    "2026-12-12": [
+     1,
+     1,
+     83000
+    ]
+   },
    "7772": {
     "2026-12-10": [
      1,
@@ -48141,9 +48148,9 @@
      425000
     ],
     "2026-12-12": [
-     1,
-     1,
-     85000
+     2,
+     2,
+     170000
     ]
    },
    "7700": {
@@ -52107,9 +52114,9 @@
      -25000
     ],
     "2026-12-12": [
-     1,
-     1,
-     -20000
+     2,
+     2,
+     -30000
     ]
    },
    "7436": {
@@ -64501,10 +64508,39 @@
    "2026-12-09": 46,
    "2026-12-10": 41,
    "2026-12-11": 45,
-   "2026-12-12": 8
+   "2026-12-12": 9
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36168",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-3019SLK540",
+     "pid": 738565,
+     "qty": 1,
+     "price": 83000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أحمر / Bordo, 48"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -10000,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36167",
    "d": "2026-12-12",
@@ -66874,6 +66910,16 @@
      "price": -10000,
      "discPct": 0,
      "del": 0
+    },
+    {
+     "sku": "H-1986",
+     "pid": 736959,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي فاتح / Gri, 4"
     }
    ],
    "src": "Facebook",

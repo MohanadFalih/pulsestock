@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T09:10:50.610Z",
+ "generatedAt": "2026-12-12T09:39:21.778Z",
  "today": "2026-12-12",
  "summary": {
   "byKind": {
@@ -9,10 +9,16 @@
     "pending": 5,
     "info": 0
    },
+   "star": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 3,
+    "info": 0
+   },
    "graduate": {
     "right": 0,
     "wrong": 0,
-    "pending": 6,
+    "pending": 5,
     "info": 0
    },
    "extend": {
@@ -39,12 +45,6 @@
     "pending": 17,
     "info": 0
    },
-   "star": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 2,
-    "info": 0
-   },
    "second": {
     "right": 0,
     "wrong": 0,
@@ -59,13 +59,13 @@
    }
   },
   "trialsBySupplier": {
+   "H": {
+    "won": 1,
+    "lost": 2
+   },
    "T": {
     "won": 1,
     "lost": 3
-   },
-   "H": {
-    "won": 0,
-    "lost": 2
    },
    "K": {
     "won": 0,
@@ -84,7 +84,7 @@
    "model": "H-1978",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $179.2 for 10 pcs ($17.9/pc) > break-even $16.7 → all ads off, rest 7–10 days",
+   "why": "7 days $179.8 for 10 pcs ($18.0/pc) > break-even $16.7 → all ads off, rest 7–10 days",
    "breakEven": 16.74,
    "prediction": "resting 7 days saves the spend above break-even $16.7; pieces without ads recorded",
    "dueOn": "2026-12-19",
@@ -92,14 +92,14 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-12:graduate:H-1986",
+   "id": "2026-12-12:star:H-1986",
    "day": "2026-12-12",
    "model": "H-1986",
-   "kind": "graduate",
+   "kind": "star",
    "rule": "1",
-   "why": "day 4: 7 pcs (5–7) → SCALE 12$",
+   "why": "8 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
    "breakEven": 18.09,
-   "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $18.1",
+   "prediction": "next 7 days: pieces at cost/pc ≤ break-even $18.1",
    "dueOn": "2026-12-19",
    "executed": false,
    "grade": "pending"
@@ -123,7 +123,7 @@
    "model": "K-6729",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 2 pcs at $7.8/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 2 pcs at $7.9/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 18.8,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $18.8",
    "dueOn": "2026-12-15",
@@ -149,7 +149,7 @@
    "model": "T-8014",
    "kind": "off",
    "rule": "1",
-   "why": "day 4: 1 pcs at $16.0/pc → switch off and replace tonight",
+   "why": "day 4: 1 pcs at $16.2/pc → switch off and replace tonight",
    "breakEven": 18.8,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-19",
@@ -162,7 +162,7 @@
    "model": "T-8023",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 1 pcs at $15.6/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 1 pcs at $15.7/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 15.23,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $15.2",
    "dueOn": "2026-12-15",
@@ -214,7 +214,7 @@
    "model": "T-8059",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $308.3 for 14 pcs ($22.0/pc) > break-even $18.4 → all ads off, rest 7–10 days",
+   "why": "7 days $309.3 for 14 pcs ($22.1/pc) > break-even $18.4 → all ads off, rest 7–10 days",
    "breakEven": 18.41,
    "prediction": "resting 7 days saves the spend above break-even $18.4; pieces without ads recorded",
    "dueOn": "2026-12-19",
