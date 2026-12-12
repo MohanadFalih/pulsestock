@@ -91,20 +91,50 @@ def get(path, params):
     return _raw(url)
 
 
+def _shrink(url):
+    """Halve conversation page size and nested message limit in a Graph URL."""
+    def half(m):
+        return f"{m.group(1)}{max(5, int(m.group(2)) // 2)}"
+    url = re.sub(r"([?&]limit=)(\d+)", half, url)
+    url = re.sub(r"(messages\.limit%28)(\d+)", half, url, flags=re.I)
+    return re.sub(r"(messages\.limit\()(\d+)", half, url)
+
+
+def _get_adaptive(url):
+    for _ in range(4):
+        try:
+            return _raw(url)
+        except RuntimeError as e:
+            if "reduce the amount" not in str(e):
+                raise
+            url = _shrink(url)
+    return _raw(url)
+
+
 def conversations(platform, since):
     """phone(last10) -> PSID/IGSID, from customer messages in conversations updated since `since`."""
     found, convs, pages = {}, 0, 0
+    own = {mx.PAGE_ID}
+    try:
+        ig = _raw(f"{mx.BASE}/{mx.PAGE_ID}?" + urllib.parse.urlencode(
+            {"fields": "instagram_business_account", "access_token": token()}))
+        own.add((ig.get("instagram_business_account") or {}).get("id"))
+    except Exception:  # noqa: BLE001
+        pass
     ml = int(os.environ.get("CHECK_MSG_LIMIT", "100"))
-    data = get(f"{mx.PAGE_ID}/conversations", {
-        "platform": platform, "limit": 25,
-        "fields": f"updated_time,participants,messages.limit({ml}){{message,from}}"})
+    if platform == "instagram":
+        ml = min(ml, 50)
+    q = {"platform": platform, "limit": 25 if platform == "messenger" else 10,
+         "fields": f"updated_time,participants,messages.limit({ml}){{message,from}}",
+         "access_token": token()}
+    data = _get_adaptive(f"{mx.BASE}/{mx.PAGE_ID}/conversations?" + urllib.parse.urlencode(q))
     while True:
         pages += 1
         for c in data.get("data", []):
             if (c.get("updated_time") or "")[:10] < since:
                 return found, convs, pages
             convs += 1
-            cust = [p for p in c.get("participants", {}).get("data", []) if p.get("id") != mx.PAGE_ID]
+            cust = [p for p in c.get("participants", {}).get("data", []) if p.get("id") not in own]
             if not cust:
                 continue
             uid = cust[0]["id"]
@@ -113,9 +143,9 @@ def conversations(platform, since):
                     for k in phones_in(m.get("message")):
                         found.setdefault(k, uid)
         nxt = data.get("paging", {}).get("next")
-        if not nxt or pages >= 600:
+        if not nxt or pages >= 1500:
             return found, convs, pages
-        data = get(nxt, {})
+        data = _get_adaptive(nxt)
 
 
 def main():
