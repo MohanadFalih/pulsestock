@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-12T16:04:16.727765+00:00",
+ "syncedAt": "2026-12-12T16:33:57.660814+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1721,15 +1721,15 @@
    "odooCreatedDate": "2026-12-05",
    "firstOrderDate": "2026-12-05",
    "lastOrderDate": "2026-12-12",
-   "orders": 51,
-   "units": 55,
-   "revenue": 2695000,
+   "orders": 52,
+   "units": 56,
+   "revenue": 2744000,
    "delivered": 2,
    "returned": 0,
    "unitsBoughtFromSupplier": 56,
    "returnedStock": 19,
    "unitPrice": 49000.0,
-   "orderVelocity7d": 6.86,
+   "orderVelocity7d": 7.0,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 149,
@@ -7420,20 +7420,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-11-19",
    "firstOrderDate": "2026-11-20",
-   "lastOrderDate": "2026-12-11",
-   "orders": 55,
-   "units": 59,
-   "revenue": 4720000,
+   "lastOrderDate": "2026-12-12",
+   "orders": 56,
+   "units": 61,
+   "revenue": 4880000,
    "delivered": 50,
    "returned": 8,
-   "unitsBoughtFromSupplier": 53,
+   "unitsBoughtFromSupplier": 55,
    "returnedStock": 9,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 2.14,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 2.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 107,
-    "lastChecked": "2026-12-12T15:29:49Z",
+    "lastChecked": "2026-12-12T16:10:30Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -39467,14 +39467,14 @@
    "revenue": 3424000,
    "delivered": 57,
    "returned": 12,
-   "unitsBoughtFromSupplier": 56,
+   "unitsBoughtFromSupplier": 57,
    "returnedStock": 3,
    "unitPrice": 83000.0,
    "orderVelocity7d": 1.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 67,
-    "lastChecked": "2026-12-12T11:14:05Z",
+    "qty": 66,
+    "lastChecked": "2026-12-12T16:02:49Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -39493,7 +39493,7 @@
      {
       "color": "نيلي / Laci",
       "size": "2",
-      "qty": 5,
+      "qty": 4,
       "product_id": 689442
      },
      {
@@ -44057,19 +44057,19 @@
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
    "lastOrderDate": "2026-12-12",
-   "orders": 1002,
-   "units": 1166,
-   "revenue": 39548000,
+   "orders": 1003,
+   "units": 1167,
+   "revenue": 39587000,
    "delivered": 1155,
    "returned": 230,
-   "unitsBoughtFromSupplier": 945,
+   "unitsBoughtFromSupplier": 946,
    "returnedStock": 12,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 2.14,
+   "orderVelocity7d": 2.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 289,
-    "lastChecked": "2026-12-12T10:15:58Z",
+    "qty": 288,
+    "lastChecked": "2026-12-12T16:10:30Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -44106,7 +44106,7 @@
      {
       "color": "عنابي / Murdum",
       "size": "STD",
-      "qty": 28,
+      "qty": 27,
       "product_id": 675802
      },
      {
@@ -47892,9 +47892,9 @@
      441000
     ],
     "2026-12-12": [
-     7,
      8,
-     392000
+     9,
+     441000
     ]
    },
    "7755": {
@@ -49010,6 +49010,11 @@
     ],
     "2026-12-11": [
      3,
+     2,
+     160000
+    ],
+    "2026-12-12": [
+     1,
      2,
      160000
     ]
@@ -63157,9 +63162,9 @@
      117000
     ],
     "2026-12-12": [
-     1,
      2,
-     78000
+     3,
+     117000
     ]
    },
    "5857": {
@@ -64748,10 +64753,52 @@
    "2026-12-09": 46,
    "2026-12-10": 41,
    "2026-12-11": 46,
-   "2026-12-12": 35
+   "2026-12-12": 38
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36202",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2507",
+     "pid": 738213,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "فيزون / Vizon"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36201",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1800",
+     "pid": 715723,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36200",
    "d": "2026-12-12",
@@ -72112,6 +72159,7 @@
      "var": "عنابي / Murdum, 42"
     }
    ],
+   "pd": "2026-12-12",
    "src": "Instagram",
    "ful": "محمود"
   },
