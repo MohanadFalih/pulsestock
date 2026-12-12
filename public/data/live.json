@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-12T11:02:10.086950+00:00",
+ "syncedAt": "2026-12-12T11:34:01.364357+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -150,26 +150,135 @@
    "sku": "H-2002",
    "category": "All",
    "supplier": null,
-   "stage": "created",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-12-11",
-   "firstOrderDate": null,
-   "lastOrderDate": null,
-   "orders": 0,
-   "units": 0,
-   "revenue": 0,
+   "firstOrderDate": "2026-12-12",
+   "lastOrderDate": "2026-12-12",
+   "orders": 1,
+   "units": 1,
+   "revenue": 90000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 0,
+   "unitsBoughtFromSupplier": 1,
    "returnedStock": 0,
    "unitPrice": 90000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": null,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
+    "qty": 88,
+    "lastChecked": "2026-12-12T11:18:38Z",
+    "source": "api",
+    "status": "available",
+    "variants": [
+     {
+      "color": "نيلي / Laci",
+      "size": "42",
+      "qty": 5,
+      "product_id": 739097
+     },
+     {
+      "color": "نيلي / Laci",
+      "size": "44",
+      "qty": 5,
+      "product_id": 739098
+     },
+     {
+      "color": "نيلي / Laci",
+      "size": "46",
+      "qty": 5,
+      "product_id": 739099
+     },
+     {
+      "color": "نيلي / Laci",
+      "size": "48",
+      "qty": 5,
+      "product_id": 739100
+     },
+     {
+      "color": "نيلي / Laci",
+      "size": "52",
+      "qty": 5,
+      "product_id": 739101
+     },
+     {
+      "color": "نيلي / Laci",
+      "size": "50",
+      "qty": 5,
+      "product_id": 739102
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "42",
+      "qty": 5,
+      "product_id": 739103
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "44",
+      "qty": 5,
+      "product_id": 739104
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "46",
+      "qty": 5,
+      "product_id": 739105
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "48",
+      "qty": 4,
+      "product_id": 739106
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "52",
+      "qty": 5,
+      "product_id": 739107
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "50",
+      "qty": 5,
+      "product_id": 739108
+     },
+     {
+      "color": "قهوائي / Kahve",
+      "size": "42",
+      "qty": 5,
+      "product_id": 739109
+     },
+     {
+      "color": "قهوائي / Kahve",
+      "size": "44",
+      "qty": 5,
+      "product_id": 739110
+     },
+     {
+      "color": "قهوائي / Kahve",
+      "size": "46",
+      "qty": 5,
+      "product_id": 739111
+     },
+     {
+      "color": "قهوائي / Kahve",
+      "size": "48",
+      "qty": 4,
+      "product_id": 739112
+     },
+     {
+      "color": "قهوائي / Kahve",
+      "size": "52",
+      "qty": 5,
+      "product_id": 739113
+     },
+     {
+      "color": "قهوائي / Kahve",
+      "size": "50",
+      "qty": 5,
+      "product_id": 739114
+     }
+    ]
    }
   },
   {
@@ -1515,38 +1624,38 @@
    "odooCreatedDate": "2026-12-05",
    "firstOrderDate": "2026-12-05",
    "lastOrderDate": "2026-12-12",
-   "orders": 45,
-   "units": 48,
-   "revenue": 2352000,
-   "delivered": 1,
+   "orders": 46,
+   "units": 49,
+   "revenue": 2401000,
+   "delivered": 2,
    "returned": 0,
-   "unitsBoughtFromSupplier": 49,
-   "returnedStock": 12,
+   "unitsBoughtFromSupplier": 50,
+   "returnedStock": 19,
    "unitPrice": 49000.0,
-   "orderVelocity7d": 6.0,
+   "orderVelocity7d": 6.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 158,
-    "lastChecked": "2026-12-11T21:45:48Z",
+    "qty": 156,
+    "lastChecked": "2026-12-12T11:17:36Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
       "color": "فيزون / Vizon",
       "size": "STD",
-      "qty": 29,
+      "qty": 30,
       "product_id": 738213
      },
      {
       "color": "قهوائي غامق / Acı Kahve",
       "size": "STD",
-      "qty": 30,
+      "qty": 29,
       "product_id": 738214
      },
      {
       "color": "أسود / Siyah",
       "size": "STD",
-      "qty": 23,
+      "qty": 21,
       "product_id": 738215
      },
      {
@@ -2164,17 +2273,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-12-04",
    "firstOrderDate": "2026-12-08",
-   "lastOrderDate": "2026-12-08",
-   "orders": 1,
-   "units": 1,
-   "revenue": 84000,
+   "lastOrderDate": "2026-12-12",
+   "orders": 2,
+   "units": 2,
+   "revenue": 168000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 1,
    "returnedStock": 0,
    "unitPrice": 84000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 4,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -2339,20 +2448,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-12-03",
    "firstOrderDate": "2026-12-04",
-   "lastOrderDate": "2026-12-11",
-   "orders": 8,
-   "units": 8,
-   "revenue": 680000,
+   "lastOrderDate": "2026-12-12",
+   "orders": 9,
+   "units": 9,
+   "revenue": 765000,
    "delivered": 1,
    "returned": 0,
-   "unitsBoughtFromSupplier": 8,
-   "returnedStock": 0,
+   "unitsBoughtFromSupplier": 9,
+   "returnedStock": 3,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 1.0,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 56,
-    "lastChecked": "2026-12-11T18:11:38Z",
+    "qty": 55,
+    "lastChecked": "2026-12-12T11:25:14Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -2431,7 +2540,7 @@
      {
       "color": "رصاصي فاتح / Gri",
       "size": "4",
-      "qty": 2,
+      "qty": 1,
       "product_id": 737935
      },
      {
@@ -2461,20 +2570,20 @@
    "sku": "M-2411FON792",
    "category": "All",
    "supplier": null,
-   "stage": "created",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-12-03",
-   "firstOrderDate": null,
-   "lastOrderDate": null,
-   "orders": 0,
-   "units": 0,
-   "revenue": 0,
+   "firstOrderDate": "2026-12-12",
+   "lastOrderDate": "2026-12-12",
+   "orders": 1,
+   "units": 1,
+   "revenue": 84000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": 84000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": null,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -3245,39 +3354,27 @@
    "stage": "selling",
    "odooCreatedDate": "2026-11-29",
    "firstOrderDate": "2026-11-30",
-   "lastOrderDate": "2026-12-11",
-   "orders": 23,
-   "units": 24,
-   "revenue": 1944000,
+   "lastOrderDate": "2026-12-12",
+   "orders": 24,
+   "units": 25,
+   "revenue": 2025000,
    "delivered": 16,
    "returned": 2,
-   "unitsBoughtFromSupplier": 23,
-   "returnedStock": 4,
+   "unitsBoughtFromSupplier": 24,
+   "returnedStock": 6,
    "unitPrice": 81000.0,
-   "orderVelocity7d": 1.29,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.43,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 244,
-    "lastChecked": "2026-12-11T18:47:28Z",
+    "qty": 188,
+    "lastChecked": "2026-12-12T11:24:08Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
-      "color": "نيلي / Laci",
-      "size": "46",
-      "qty": 1,
-      "product_id": 737177
-     },
-     {
-      "color": "نيلي / Laci",
-      "size": "48",
-      "qty": 1,
-      "product_id": 737178
-     },
-     {
       "color": "أسود / Siyah",
       "size": "42",
-      "qty": 8,
+      "qty": 7,
       "product_id": 737181
      },
      {
@@ -3289,7 +3386,7 @@
      {
       "color": "أسود / Siyah",
       "size": "46",
-      "qty": 9,
+      "qty": 8,
       "product_id": 737183
      },
      {
@@ -3345,42 +3442,6 @@
       "size": "50",
       "qty": 8,
       "product_id": 737192
-     },
-     {
-      "color": "عنابي / Murdum",
-      "size": "42",
-      "qty": 8,
-      "product_id": 737193
-     },
-     {
-      "color": "عنابي / Murdum",
-      "size": "44",
-      "qty": 9,
-      "product_id": 737194
-     },
-     {
-      "color": "عنابي / Murdum",
-      "size": "46",
-      "qty": 8,
-      "product_id": 737195
-     },
-     {
-      "color": "عنابي / Murdum",
-      "size": "48",
-      "qty": 9,
-      "product_id": 737196
-     },
-     {
-      "color": "عنابي / Murdum",
-      "size": "52",
-      "qty": 8,
-      "product_id": 737197
-     },
-     {
-      "color": "عنابي / Murdum",
-      "size": "50",
-      "qty": 10,
-      "product_id": 737198
      },
      {
       "color": "جملي / Camel",
@@ -5122,7 +5183,7 @@
    "delivered": 4,
    "returned": 1,
    "unitsBoughtFromSupplier": 9,
-   "returnedStock": 1,
+   "returnedStock": 2,
    "unitPrice": 98000.0,
    "orderVelocity7d": 0.57,
    "daysSinceLastOrder": 1,
@@ -5259,7 +5320,7 @@
    "delivered": 19,
    "returned": 1,
    "unitsBoughtFromSupplier": 25,
-   "returnedStock": 3,
+   "returnedStock": 5,
    "unitPrice": 112000.0,
    "orderVelocity7d": 0.29,
    "daysSinceLastOrder": 5,
@@ -7275,7 +7336,7 @@
    "delivered": 49,
    "returned": 8,
    "unitsBoughtFromSupplier": 53,
-   "returnedStock": 6,
+   "returnedStock": 9,
    "unitPrice": 80000.0,
    "orderVelocity7d": 2.29,
    "daysSinceLastOrder": 0,
@@ -8420,10 +8481,10 @@
    "orders": 39,
    "units": 39,
    "revenue": 3120000,
-   "delivered": 21,
+   "delivered": 22,
    "returned": 1,
    "unitsBoughtFromSupplier": 38,
-   "returnedStock": 0,
+   "returnedStock": 5,
    "unitPrice": 80000.0,
    "orderVelocity7d": 0.71,
    "daysSinceLastOrder": 1,
@@ -10148,7 +10209,7 @@
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 4,
-   "returnedStock": 0,
+   "returnedStock": 2,
    "unitPrice": 99000.0,
    "orderVelocity7d": 0.57,
    "daysSinceLastOrder": 3,
@@ -11949,26 +12010,26 @@
    "odooCreatedDate": "2026-11-07",
    "firstOrderDate": "2026-11-12",
    "lastOrderDate": "2026-12-12",
-   "orders": 18,
-   "units": 19,
-   "revenue": 2147000,
+   "orders": 19,
+   "units": 20,
+   "revenue": 2260000,
    "delivered": 6,
    "returned": 0,
-   "unitsBoughtFromSupplier": 19,
-   "returnedStock": 4,
+   "unitsBoughtFromSupplier": 20,
+   "returnedStock": 5,
    "unitPrice": 113000.0,
-   "orderVelocity7d": 1.86,
+   "orderVelocity7d": 2.0,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 121,
-    "lastChecked": "2026-12-11T21:25:07Z",
+    "qty": 119,
+    "lastChecked": "2026-12-12T11:14:05Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
       "color": "نيلي / Laci",
       "size": "4",
-      "qty": 12,
+      "qty": 11,
       "product_id": 733181
      },
      {
@@ -12016,7 +12077,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "4",
-      "qty": 5,
+      "qty": 4,
       "product_id": 733189
      },
      {
@@ -12398,7 +12459,7 @@
    "sku": "H-1961",
    "category": "All",
    "supplier": null,
-   "stage": "ads-live",
+   "stage": "selling-returns",
    "odooCreatedDate": "2026-11-06",
    "firstOrderDate": "2026-11-08",
    "lastOrderDate": "2026-11-29",
@@ -12408,7 +12469,7 @@
    "delivered": 3,
    "returned": 0,
    "unitsBoughtFromSupplier": 4,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 83000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 13,
@@ -13903,7 +13964,7 @@
    "delivered": 24,
    "returned": 5,
    "unitsBoughtFromSupplier": 22,
-   "returnedStock": 4,
+   "returnedStock": 5,
    "unitPrice": 80000.0,
    "orderVelocity7d": 0.43,
    "daysSinceLastOrder": 3,
@@ -14857,10 +14918,10 @@
    "orders": 54,
    "units": 57,
    "revenue": 4731000,
-   "delivered": 41,
+   "delivered": 42,
    "returned": 2,
    "unitsBoughtFromSupplier": 57,
-   "returnedStock": 8,
+   "returnedStock": 13,
    "unitPrice": 83000.0,
    "orderVelocity7d": 1.71,
    "daysSinceLastOrder": 0,
@@ -16385,7 +16446,7 @@
    "delivered": 182,
    "returned": 49,
    "unitsBoughtFromSupplier": 159,
-   "returnedStock": 22,
+   "returnedStock": 23,
    "unitPrice": 80000.0,
    "orderVelocity7d": 1.43,
    "daysSinceLastOrder": 1,
@@ -16659,7 +16720,7 @@
    "delivered": 9,
    "returned": 2,
    "unitsBoughtFromSupplier": 12,
-   "returnedStock": 2,
+   "returnedStock": 3,
    "unitPrice": 125000.0,
    "orderVelocity7d": 0.29,
    "daysSinceLastOrder": 1,
@@ -19405,7 +19466,7 @@
    "orders": 25,
    "units": 27,
    "revenue": 1653000,
-   "delivered": 26,
+   "delivered": 27,
    "returned": 8,
    "unitsBoughtFromSupplier": 22,
    "returnedStock": 3,
@@ -24725,7 +24786,7 @@
    "delivered": 25,
    "returned": 7,
    "unitsBoughtFromSupplier": 22,
-   "returnedStock": 3,
+   "returnedStock": 4,
    "unitPrice": 80000.0,
    "orderVelocity7d": 0.29,
    "daysSinceLastOrder": 1,
@@ -38222,20 +38283,20 @@
    "sku": "T-6978",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-03-28",
    "firstOrderDate": "2026-03-28",
-   "lastOrderDate": "2026-11-02",
-   "orders": 158,
-   "units": 163,
-   "revenue": 14278100,
+   "lastOrderDate": "2026-12-11",
+   "orders": 159,
+   "units": 164,
+   "revenue": 14297100,
    "delivered": 164,
    "returned": 41,
    "unitsBoughtFromSupplier": 123,
    "returnedStock": 1,
    "unitPrice": 69000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 40,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -39290,19 +39351,19 @@
    "odooCreatedDate": "2026-01-24",
    "firstOrderDate": "2026-01-24",
    "lastOrderDate": "2026-12-12",
-   "orders": 57,
-   "units": 62,
-   "revenue": 3258000,
-   "delivered": 56,
+   "orders": 58,
+   "units": 63,
+   "revenue": 3341000,
+   "delivered": 57,
    "returned": 12,
-   "unitsBoughtFromSupplier": 55,
-   "returnedStock": 2,
+   "unitsBoughtFromSupplier": 56,
+   "returnedStock": 3,
    "unitPrice": 83000.0,
-   "orderVelocity7d": 1.0,
+   "orderVelocity7d": 1.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 68,
-    "lastChecked": "2026-12-11T21:12:58Z",
+    "qty": 67,
+    "lastChecked": "2026-12-12T11:14:05Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -39315,7 +39376,7 @@
      {
       "color": "نيلي / Laci",
       "size": "1",
-      "qty": 2,
+      "qty": 1,
       "product_id": 689441
      },
      {
@@ -40983,7 +41044,7 @@
    "delivered": 47,
    "returned": 7,
    "unitsBoughtFromSupplier": 43,
-   "returnedStock": 3,
+   "returnedStock": 4,
    "unitPrice": 81000.0,
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 4,
@@ -43417,10 +43478,10 @@
    "orders": 708,
    "units": 744,
    "revenue": 37452000,
-   "delivered": 738,
+   "delivered": 739,
    "returned": 130,
    "unitsBoughtFromSupplier": 622,
-   "returnedStock": 4,
+   "returnedStock": 6,
    "unitPrice": 83000.0,
    "orderVelocity7d": 1.0,
    "daysSinceLastOrder": 2,
@@ -43657,20 +43718,20 @@
    "sku": "M-460DVL817",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2025-10-04",
    "firstOrderDate": "2025-10-05",
-   "lastOrderDate": "2026-11-18",
-   "orders": 28,
-   "units": 27,
-   "revenue": 1168000,
+   "lastOrderDate": "2026-12-11",
+   "orders": 29,
+   "units": 28,
+   "revenue": 1193000,
    "delivered": 26,
    "returned": 8,
    "unitsBoughtFromSupplier": 18,
    "returnedStock": 1,
    "unitPrice": 79000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 24,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -43891,7 +43952,7 @@
    "delivered": 1155,
    "returned": 230,
    "unitsBoughtFromSupplier": 945,
-   "returnedStock": 11,
+   "returnedStock": 12,
    "unitPrice": 39000.0,
    "orderVelocity7d": 2.14,
    "daysSinceLastOrder": 0,
@@ -44042,7 +44103,7 @@
    "delivered": 1,
    "returned": 0,
    "unitsBoughtFromSupplier": 2,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 39000.0,
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 4,
@@ -45895,19 +45956,19 @@
    "odooCreatedDate": "2025-05-20",
    "firstOrderDate": "2025-09-17",
    "lastOrderDate": "2026-12-12",
-   "orders": 47,
-   "units": 50,
-   "revenue": 3284000,
-   "delivered": 34,
+   "orders": 48,
+   "units": 51,
+   "revenue": 3359000,
+   "delivered": 35,
    "returned": 1,
-   "unitsBoughtFromSupplier": 49,
-   "returnedStock": 4,
+   "unitsBoughtFromSupplier": 50,
+   "returnedStock": 6,
    "unitPrice": 75000.0,
-   "orderVelocity7d": 2.0,
+   "orderVelocity7d": 2.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 111,
-    "lastChecked": "2026-12-11T22:07:30Z",
+    "qty": 110,
+    "lastChecked": "2026-12-12T11:19:27Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -45944,7 +46005,7 @@
      {
       "color": "أسود / Siyah",
       "size": "STD",
-      "qty": 21,
+      "qty": 20,
       "product_id": 717319
      },
      {
@@ -47592,15 +47653,22 @@
   }
  ],
  "shop": {
-  "stockUnits": 1673,
-  "stockValue": 51457315,
-  "stockVariants": 1267
+  "stockUnits": 1716,
+  "stockValue": 53082228,
+  "stockVariants": 1294
  },
  "daily": {
   "days": 90,
   "from": "2026-09-13",
   "to": "2026-12-12",
   "byProduct": {
+   "7796": {
+    "2026-12-12": [
+     1,
+     1,
+     90000
+    ]
+   },
    "7789": {
     "2026-12-11": [
      1,
@@ -47713,9 +47781,9 @@
      441000
     ],
     "2026-12-12": [
-     1,
-     1,
-     49000
+     2,
+     2,
+     98000
     ]
    },
    "7755": {
@@ -47798,6 +47866,11 @@
      1,
      1,
      84000
+    ],
+    "2026-12-12": [
+     1,
+     1,
+     84000
     ]
    },
    "7747": {
@@ -47861,6 +47934,18 @@
      2,
      2,
      170000
+    ],
+    "2026-12-12": [
+     1,
+     1,
+     85000
+    ]
+   },
+   "7741": {
+    "2026-12-12": [
+     1,
+     1,
+     84000
     ]
    },
    "7739": {
@@ -48023,6 +48108,11 @@
      162000
     ],
     "2026-12-11": [
+     1,
+     1,
+     81000
+    ],
+    "2026-12-12": [
      1,
      1,
      81000
@@ -50088,9 +50178,9 @@
      339000
     ],
     "2026-12-12": [
-     1,
      2,
-     226000
+     3,
+     339000
     ]
    },
    "7522": {
@@ -60156,6 +60246,11 @@
      1,
      1,
      29000
+    ],
+    "2026-12-11": [
+     1,
+     1,
+     19000
     ]
    },
    "6866": {
@@ -60649,9 +60744,9 @@
      83000
     ],
     "2026-12-12": [
-     1,
-     1,
-     83000
+     2,
+     2,
+     166000
     ]
    },
    "6674": {
@@ -62528,6 +62623,11 @@
      1,
      1,
      39000
+    ],
+    "2026-12-11": [
+     1,
+     1,
+     25000
     ]
    },
    "5904": {
@@ -63537,9 +63637,9 @@
      150000
     ],
     "2026-12-12": [
-     1,
-     1,
-     75000
+     2,
+     2,
+     150000
     ]
    },
    "4595": {
@@ -64417,7 +64517,7 @@
     13
    ],
    "2026-12-12": [
-    24,
+    31,
     0
    ]
   },
@@ -64511,11 +64611,241 @@
    "2026-12-08": 41,
    "2026-12-09": 46,
    "2026-12-10": 41,
-   "2026-12-11": 45,
-   "2026-12-12": 9
+   "2026-12-11": 46,
+   "2026-12-12": 19
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36180",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8023",
+     "pid": 731059,
+     "qty": 1,
+     "price": 99000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 3"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36179",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8024",
+     "pid": 730997,
+     "qty": 1,
+     "price": 99000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 4"
+    },
+    {
+     "sku": "H-2002",
+     "pid": 739107,
+     "qty": 1,
+     "price": 90000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 52"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36178",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1994",
+     "pid": 737938,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي فاتح / Gri, 3"
+    }
+   ],
+   "src": "WhatsApp",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36177",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1987",
+     "pid": 737206,
+     "qty": 1,
+     "price": 81000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "YESILI, 44"
+    }
+   ],
+   "src": "WhatsApp",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36176",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-3317",
+     "pid": 717319,
+     "qty": 1,
+     "price": 75000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36175",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-2002",
+     "pid": 739107,
+     "qty": 1,
+     "price": 90000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 52"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36174",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2507",
+     "pid": 738213,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "فيزون / Vizon"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36172",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1648",
+     "pid": 689442,
+     "qty": 1,
+     "price": 83000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "نيلي / Laci, 2"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36171",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8039",
+     "pid": 733191,
+     "qty": 1,
+     "price": 113000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 2"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36170",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-2411FON792",
+     "pid": 737900,
+     "qty": 1,
+     "price": 84000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 42"
+    },
+    {
+     "sku": "M-103NVX1208",
+     "pid": 738062,
+     "qty": 1,
+     "price": 84000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36168",
    "d": "2026-12-12",
@@ -65452,7 +65782,35 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
+  },
+  {
+   "id": "S36127",
+   "d": "2026-12-11",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-460DVL817",
+     "pid": 673383,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "نيلي / Laci, 50"
+    },
+    {
+     "sku": "T-6978",
+     "pid": 722185,
+     "qty": 1,
+     "price": 19000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أسود / Siyah, 3"
+    }
+   ],
+   "src": "Facebook"
   },
   {
    "id": "S36126",
@@ -67369,13 +67727,13 @@
      "qty": 1,
      "price": 83000,
      "discPct": 0,
-     "del": 0,
+     "del": 1,
      "route": "turkey",
      "var": "قهوائي / Kahve, 2"
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "محمود"
   },
   {
    "id": "S36044",
@@ -67455,7 +67813,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36040",
@@ -67476,7 +67834,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36039",
@@ -67639,7 +67997,7 @@
     }
    ],
    "src": "Website",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36031",
@@ -67654,13 +68012,13 @@
      "qty": 1,
      "price": 49000,
      "discPct": 0,
-     "del": 0,
+     "del": 1,
      "route": "turkey",
      "var": "أسود / Siyah"
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "محمود"
   },
   {
    "id": "S36030",
@@ -67705,13 +68063,13 @@
      "qty": 1,
      "price": 83000,
      "discPct": 0,
-     "del": 0,
+     "del": 1,
      "route": "turkey",
      "var": "قهوائي / Kahve, 3"
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "محمود"
   },
   {
    "id": "S36026",
@@ -67763,7 +68121,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36024",
@@ -67784,7 +68142,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36023",
@@ -67836,7 +68194,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36021",
@@ -67857,7 +68215,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36020",
@@ -67878,7 +68236,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36019",
@@ -67899,7 +68257,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36018",
@@ -67934,13 +68292,13 @@
      "qty": 1,
      "price": 62000,
      "discPct": 0,
-     "del": 0,
+     "del": 1,
      "route": "turkey",
      "var": "أسود / Siyah, 3"
     }
    ],
    "src": "WhatsApp",
-   "ful": "turkey"
+   "ful": "محمود"
   },
   {
    "id": "S36014",
@@ -67961,7 +68319,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36013",
@@ -68041,7 +68399,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36010",
@@ -68113,7 +68471,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36007",
@@ -68164,7 +68522,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36005",
@@ -68214,7 +68572,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36003",
@@ -68235,7 +68593,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S36002",
@@ -68305,7 +68663,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35997",
@@ -68326,7 +68684,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35996",
@@ -68399,7 +68757,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35993",
@@ -68420,7 +68778,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35992",
@@ -68511,7 +68869,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35988",
@@ -68594,7 +68952,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35985",
@@ -68677,7 +69035,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35980",
@@ -68698,7 +69056,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35979",
@@ -68762,13 +69120,13 @@
      "qty": 1,
      "price": 75000,
      "discPct": 0,
-     "del": 0,
+     "del": 1,
      "route": "turkey",
      "var": "خاكي / Haki"
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "محمود"
   },
   {
    "id": "S35977",
@@ -68789,7 +69147,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35975",
@@ -69336,7 +69694,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35952",
@@ -70066,7 +70424,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35922",
@@ -70137,7 +70495,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35919",
@@ -70405,7 +70763,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35907",
@@ -70776,7 +71134,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35891",
@@ -70818,7 +71176,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35889",
@@ -71345,7 +71703,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35867",
@@ -71366,7 +71724,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35865",
@@ -71473,13 +71831,13 @@
      "qty": 1,
      "price": 83000,
      "discPct": 0,
-     "del": 0,
+     "del": 1,
      "route": "turkey",
      "var": "أسود / Siyah, 1"
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "محمود"
   },
   {
    "id": "S35860",
@@ -71823,13 +72181,13 @@
      "qty": 1,
      "price": 80000,
      "discPct": 0,
-     "del": 0,
+     "del": 1,
      "route": "turkey",
      "var": "نيلي / Laci, 50"
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "محمود"
   },
   {
    "id": "S35844",
@@ -71871,7 +72229,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35842",
@@ -72243,7 +72601,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35828",
@@ -74128,7 +74486,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35746",
@@ -78099,7 +78457,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35574",
@@ -79551,7 +79909,7 @@
     }
    ],
    "src": "Facebook",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35513",
@@ -79834,7 +80192,7 @@
     }
    ],
    "src": "Instagram",
-   "ful": "turkey"
+   "ful": "مدن"
   },
   {
    "id": "S35505",
@@ -184250,7 +184608,7 @@
   {
    "sku": "H-1987",
    "model": "H-1987",
-   "qty": 0,
+   "qty": 1,
    "cost": 40250,
    "created": "2026-11-29"
   },
@@ -184295,7 +184653,7 @@
   {
    "sku": "H-1987",
    "model": "H-1987",
-   "qty": 0,
+   "qty": 1,
    "cost": 40250,
    "created": "2026-11-29"
   },
@@ -184674,7 +185032,7 @@
   {
    "sku": "L-1800",
    "model": "L-1800",
-   "qty": 0,
+   "qty": 1,
    "cost": 18553,
    "created": "2026-01-10"
   },
@@ -184695,7 +185053,7 @@
   {
    "sku": "L-2020",
    "model": "L-2020",
-   "qty": 0,
+   "qty": 1,
    "cost": 18550,
    "created": "2026-10-18"
   },
@@ -212840,7 +213198,7 @@
   {
    "sku": "H-1945",
    "model": "H-1945",
-   "qty": 0,
+   "qty": 1,
    "cost": 38500,
    "created": "2026-10-24"
   },
@@ -214991,7 +215349,7 @@
   {
    "sku": "H-1961",
    "model": "H-1961",
-   "qty": 0,
+   "qty": 1,
    "cost": 42000,
    "created": "2026-11-06"
   },
@@ -216631,7 +216989,7 @@
   {
    "sku": "H-1976",
    "model": "H-1976",
-   "qty": 0,
+   "qty": 2,
    "cost": 38500,
    "created": "2026-11-17"
   },
@@ -216667,7 +217025,7 @@
   {
    "sku": "H-1976",
    "model": "H-1976",
-   "qty": 0,
+   "qty": 2,
    "cost": 38500,
    "created": "2026-11-17"
   },
@@ -216681,7 +217039,7 @@
   {
    "sku": "H-1976",
    "model": "H-1976",
-   "qty": 0,
+   "qty": 1,
    "cost": 38500,
    "created": "2026-11-17"
   },
@@ -217185,7 +217543,7 @@
   {
    "sku": "H-1978",
    "model": "H-1978",
-   "qty": 1,
+   "qty": 2,
    "cost": 38500,
    "created": "2026-11-19"
   },
@@ -217228,7 +217586,7 @@
   {
    "sku": "H-1978",
    "model": "H-1978",
-   "qty": 0,
+   "qty": 1,
    "cost": 38500,
    "created": "2026-11-19"
   },
@@ -217271,7 +217629,7 @@
   {
    "sku": "H-1978",
    "model": "H-1978",
-   "qty": 0,
+   "qty": 1,
    "cost": 38500,
    "created": "2026-11-19"
   },
@@ -218314,7 +218672,7 @@
   {
    "sku": "H-1994",
    "model": "H-1994",
-   "qty": 0,
+   "qty": 1,
    "cost": 43750,
    "created": "2026-12-03"
   },
@@ -218337,14 +218695,14 @@
   {
    "sku": "H-1994",
    "model": "H-1994",
-   "qty": 0,
+   "qty": 1,
    "cost": 43750,
    "created": "2026-12-03"
   },
   {
    "sku": "H-1994",
    "model": "H-1994",
-   "qty": 0,
+   "qty": 1,
    "cost": 43750,
    "created": "2026-12-03"
   },
@@ -230504,7 +230862,7 @@
   {
    "sku": "K-6729",
    "model": "K-6729",
-   "qty": 0,
+   "qty": 1,
    "cost": 78960,
    "created": "2026-10-23"
   },
@@ -234960,7 +235318,7 @@
   {
    "sku": "L-1648",
    "model": "L-1648",
-   "qty": 0,
+   "qty": 1,
    "cost": 42000,
    "created": "2026-01-24"
   },
@@ -235109,7 +235467,7 @@
   {
    "sku": "L-1729",
    "model": "L-1729",
-   "qty": 0,
+   "qty": 2,
    "cost": 42000,
    "created": "2026-12-04"
   },
@@ -235876,21 +236234,21 @@
   {
    "sku": "L-2507",
    "model": "L-2507",
-   "qty": 4,
-   "cost": 26250,
-   "created": "2026-12-05"
-  },
-  {
-   "sku": "L-2507",
-   "model": "L-2507",
-   "qty": 1,
-   "cost": 26250,
-   "created": "2026-12-05"
-  },
-  {
-   "sku": "L-2507",
-   "model": "L-2507",
    "qty": 6,
+   "cost": 26250,
+   "created": "2026-12-05"
+  },
+  {
+   "sku": "L-2507",
+   "model": "L-2507",
+   "qty": 2,
+   "cost": 26250,
+   "created": "2026-12-05"
+  },
+  {
+   "sku": "L-2507",
+   "model": "L-2507",
+   "qty": 10,
    "cost": 26250,
    "created": "2026-12-05"
   },
@@ -236265,7 +236623,7 @@
   {
    "sku": "L-3317",
    "model": "L-3317",
-   "qty": 0,
+   "qty": 1,
    "cost": 34300,
    "created": "2025-05-20"
   },
@@ -236309,7 +236667,7 @@
   {
    "sku": "L-3317",
    "model": "L-3317",
-   "qty": 1,
+   "qty": 2,
    "cost": 34300,
    "created": "2026-11-23"
   },
@@ -237928,7 +238286,7 @@
   {
    "sku": "L-8888",
    "model": "L-8888",
-   "qty": 0,
+   "qty": 1,
    "cost": 68250,
    "created": "2026-12-04"
   },
@@ -238137,7 +238495,7 @@
   {
    "sku": "L-9803",
    "model": "L-9803",
-   "qty": 0,
+   "qty": 1,
    "cost": 40250,
    "created": "2026-02-23"
   },
@@ -287304,7 +287662,7 @@
   {
    "sku": "T-8014",
    "model": "T-8014",
-   "qty": 0,
+   "qty": 1,
    "cost": 38500,
    "created": "2026-09-28"
   },
@@ -288725,7 +289083,7 @@
   {
    "sku": "T-8029",
    "model": "T-8029",
-   "qty": 0,
+   "qty": 1,
    "cost": 61250,
    "created": "2026-11-12"
   },
@@ -288764,7 +289122,7 @@
   {
    "sku": "T-8029",
    "model": "T-8029",
-   "qty": 0,
+   "qty": 1,
    "cost": 61250,
    "created": "2026-11-12"
   },
@@ -289453,7 +289811,7 @@
   {
    "sku": "T-8039",
    "model": "T-8039",
-   "qty": 0,
+   "qty": 1,
    "cost": 36750,
    "created": "2026-11-07"
   },
@@ -290009,7 +290367,7 @@
   {
    "sku": "T-8045",
    "model": "T-8045",
-   "qty": 0,
+   "qty": 1,
    "cost": 56000,
    "created": "2026-11-25"
   },
@@ -291857,7 +292215,7 @@
   {
    "sku": "T-8059",
    "model": "T-8059",
-   "qty": 0,
+   "qty": 2,
    "cost": 42000,
    "created": "2026-10-29"
   },
@@ -291908,14 +292266,14 @@
   {
    "sku": "T-8059",
    "model": "T-8059",
-   "qty": 1,
+   "qty": 2,
    "cost": 42000,
    "created": "2026-10-29"
   },
   {
    "sku": "T-8059",
    "model": "T-8059",
-   "qty": 0,
+   "qty": 1,
    "cost": 42000,
    "created": "2026-10-29"
   },
