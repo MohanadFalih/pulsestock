@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T17:40:54.616Z",
+ "generatedAt": "2026-12-12T18:11:57.484Z",
  "today": "2026-12-12",
  "summary": {
   "byKind": {
@@ -15,16 +15,16 @@
     "pending": 6,
     "info": 0
    },
+   "raise": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 4,
+    "info": 0
+   },
    "extend": {
     "right": 0,
     "wrong": 0,
     "pending": 9,
-    "info": 0
-   },
-   "raise": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 3,
     "info": 0
    },
    "off": {
@@ -84,7 +84,7 @@
    "model": "H-1976",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $76.2 for 4 pcs ($19.0/pc) > break-even $18.4 → all ads off, rest 7–10 days",
+   "why": "7 days $76.3 for 4 pcs ($19.1/pc) > break-even $18.4 → all ads off, rest 7–10 days",
    "breakEven": 18.43,
    "prediction": "resting 7 days saves the spend above break-even $18.4; pieces without ads recorded",
    "dueOn": "2026-12-19",
@@ -97,7 +97,7 @@
    "model": "H-1978",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $190.6 for 11 pcs ($17.3/pc) > break-even $16.7 → all ads off, rest 7–10 days",
+   "why": "7 days $191.2 for 11 pcs ($17.4/pc) > break-even $16.7 → all ads off, rest 7–10 days",
    "breakEven": 16.74,
    "prediction": "resting 7 days saves the spend above break-even $16.7; pieces without ads recorded",
    "dueOn": "2026-12-19",
@@ -131,12 +131,25 @@
    "grade": "pending"
   },
   {
+   "id": "2026-12-12:raise:H-2002",
+   "day": "2026-12-12",
+   "model": "H-2002",
+   "kind": "raise",
+   "rule": "6",
+   "why": "3 days $0.3/pc < half break-even $8.7 with 4 pcs → +20% on the SCALE set",
+   "breakEven": 17.44,
+   "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $17.4",
+   "dueOn": "2026-12-19",
+   "executed": true,
+   "grade": "pending"
+  },
+  {
    "id": "2026-12-12:extend:K-6729",
    "day": "2026-12-12",
    "model": "K-6729",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 2 pcs at $9.2/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 2 pcs at $9.4/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 18.8,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $18.8",
    "dueOn": "2026-12-15",
@@ -162,7 +175,7 @@
    "model": "L-3317",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $9.2/pc < half break-even $9.8 with 7 pcs → +20% on the SCALE set",
+   "why": "3 days $9.3/pc < half break-even $9.8 with 7 pcs → +20% on the SCALE set",
    "breakEven": 19.51,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $19.5",
    "dueOn": "2026-12-19",
@@ -201,7 +214,7 @@
    "model": "T-8023",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 2 pcs at $9.4/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 2 pcs at $9.5/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 15.23,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $15.2",
    "dueOn": "2026-12-15",
@@ -253,7 +266,7 @@
    "model": "T-8059",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $318.6 for 14 pcs ($22.8/pc) > break-even $18.4 → all ads off, rest 7–10 days",
+   "why": "7 days $318.7 for 14 pcs ($22.8/pc) > break-even $18.4 → all ads off, rest 7–10 days",
    "breakEven": 18.41,
    "prediction": "resting 7 days saves the spend above break-even $18.4; pieces without ads recorded",
    "dueOn": "2026-12-19",
