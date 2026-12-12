@@ -124,26 +124,40 @@ def conversations(platform, since):
     ml = int(os.environ.get("CHECK_MSG_LIMIT", "100"))
     if platform == "instagram":
         ml = min(ml, 50)
-    q = {"platform": platform, "limit": 25 if platform == "messenger" else 10,
-         "fields": f"updated_time,participants,messages.limit({ml}){{message,from}}",
-         "access_token": token()}
+    ig = platform == "instagram"
+    fields = "updated_time,participants" if ig else f"updated_time,participants,messages.limit({ml}){{message,from}}"
+    q = {"platform": platform, "limit": 50 if ig else 25, "fields": fields, "access_token": token()}
+    errs = 0
     data = _get_adaptive(f"{mx.BASE}/{mx.PAGE_ID}/conversations?" + urllib.parse.urlencode(q))
     while True:
         pages += 1
         for c in data.get("data", []):
             if (c.get("updated_time") or "")[:10] < since:
+                if errs:
+                    print(f"{platform}: {errs} conversations skipped on error", flush=True)
                 return found, convs, pages
             convs += 1
             cust = [p for p in c.get("participants", {}).get("data", []) if p.get("id") not in own]
             if not cust:
                 continue
             uid = cust[0]["id"]
-            for m in c.get("messages", {}).get("data", []):
+            msgs = c.get("messages", {}).get("data", [])
+            if ig:
+                try:
+                    msgs = _get_adaptive(f"{mx.BASE}/{c['id']}?" + urllib.parse.urlencode(
+                        {"fields": f"messages.limit({ml}){{message,from}}", "access_token": token()})
+                    ).get("messages", {}).get("data", [])
+                except Exception:  # noqa: BLE001
+                    errs += 1
+                    continue
+            for m in msgs:
                 if (m.get("from") or {}).get("id") == uid:
                     for k in phones_in(m.get("message")):
                         found.setdefault(k, uid)
         nxt = data.get("paging", {}).get("next")
         if not nxt or pages >= 1500:
+            if errs:
+                print(f"{platform}: {errs} conversations skipped on error", flush=True)
             return found, convs, pages
         data = _get_adaptive(nxt)
 
@@ -174,7 +188,12 @@ def main():
     print(f"phone fields on sale.order: {len(phone_fields)}")
 
     res = {}
+    plats = [x.strip() for x in os.environ.get("CHECK_PLATFORMS", "messenger,instagram").split(",") if x.strip()]
     for platform in ("messenger", "instagram"):
+        if platform not in plats:
+            res[platform] = {}
+            print(f"{platform}: skipped")
+            continue
         try:
             found, convs, pages = conversations(platform, since_c)
             res[platform] = found

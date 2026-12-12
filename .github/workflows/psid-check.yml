@@ -4,6 +4,10 @@ name: PSID match check (read-only)
 # conversation by phone? Reads Odoo + page conversations, prints counts only.
 on:
   workflow_dispatch:
+    inputs:
+      platforms:
+        description: "messenger,instagram | instagram | messenger"
+        default: "messenger,instagram"
 
 permissions:
   contents: read
@@ -25,4 +29,6 @@ jobs:
           ODOO_DB: ${{ secrets.ODOO_DB }}
           ODOO_USER: ${{ secrets.ODOO_USER }}
           ODOO_API_KEY: ${{ secrets.ODOO_API_KEY }}
+          CHECK_PLATFORMS: ${{ inputs.platforms }}
+          PYTHONUNBUFFERED: "1"
         run: python3 scripts/psid_match_check.py
