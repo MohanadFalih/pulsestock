@@ -37,7 +37,7 @@ from profit_sync import Odoo  # noqa: E402
 DATASET_ID = "950131427639553"
 MODE = os.environ.get("MODE", "dry").strip() or "dry"
 TEST_CODE = os.environ.get("TEST_EVENT_CODE", "").strip()
-ORDER_HOURS = int(os.environ.get("ORDER_HOURS", "26") or 26)
+ORDER_HOURS = float(os.environ.get("ORDER_HOURS") or 26)   # may be fractional (first live run: minutes since Zapier went off)
 CHAT_DAYS = int(os.environ.get("CHAT_DAYS", "7") or 7)
 IG_CHAT_DAYS = int(os.environ.get("IG_CHAT_DAYS", "3") or 3)   # IG messages are fetched one chat at a time (slow)
 SENT_FILE = os.path.join(os.path.dirname(__file__), "..", "ops", "capi_sent.json")
