@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-12T13:03:20.735493+00:00",
+ "syncedAt": "2026-12-12T13:33:27.366354+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1624,19 +1624,19 @@
    "odooCreatedDate": "2026-12-05",
    "firstOrderDate": "2026-12-05",
    "lastOrderDate": "2026-12-12",
-   "orders": 48,
-   "units": 52,
-   "revenue": 2548000,
+   "orders": 49,
+   "units": 53,
+   "revenue": 2597000,
    "delivered": 2,
    "returned": 0,
-   "unitsBoughtFromSupplier": 53,
+   "unitsBoughtFromSupplier": 54,
    "returnedStock": 19,
    "unitPrice": 49000.0,
-   "orderVelocity7d": 6.43,
+   "orderVelocity7d": 6.57,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 153,
-    "lastChecked": "2026-12-12T12:22:01Z",
+    "qty": 152,
+    "lastChecked": "2026-12-12T13:16:08Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -1655,7 +1655,7 @@
      {
       "color": "أسود / Siyah",
       "size": "STD",
-      "qty": 20,
+      "qty": 19,
       "product_id": 738215
      },
      {
@@ -12010,19 +12010,19 @@
    "odooCreatedDate": "2026-11-07",
    "firstOrderDate": "2026-11-12",
    "lastOrderDate": "2026-12-12",
-   "orders": 19,
-   "units": 20,
-   "revenue": 2260000,
+   "orders": 20,
+   "units": 21,
+   "revenue": 2373000,
    "delivered": 7,
    "returned": 0,
-   "unitsBoughtFromSupplier": 20,
+   "unitsBoughtFromSupplier": 21,
    "returnedStock": 5,
    "unitPrice": 113000.0,
-   "orderVelocity7d": 2.0,
+   "orderVelocity7d": 2.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 119,
-    "lastChecked": "2026-12-12T11:14:05Z",
+    "qty": 118,
+    "lastChecked": "2026-12-12T13:13:10Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -12089,7 +12089,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "2",
-      "qty": 2,
+      "qty": 1,
       "product_id": 733191
      },
      {
@@ -17080,15 +17080,15 @@
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 171,
-    "lastChecked": "2026-12-11T15:09:28Z",
+    "qty": 168,
+    "lastChecked": "2026-12-12T13:01:06Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
       "color": "نيلي / Laci",
       "size": "4",
-      "qty": 7,
+      "qty": 5,
       "product_id": 731815
      },
      {
@@ -17124,13 +17124,13 @@
      {
       "color": "قهوائي / Kahve",
       "size": "4",
-      "qty": 9,
+      "qty": 10,
       "product_id": 731823
      },
      {
       "color": "قهوائي / Kahve",
       "size": "1",
-      "qty": 9,
+      "qty": 8,
       "product_id": 731824
      },
      {
@@ -17142,7 +17142,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "3",
-      "qty": 11,
+      "qty": 10,
       "product_id": 731826
      },
      {
@@ -47781,9 +47781,9 @@
      441000
     ],
     "2026-12-12": [
-     4,
      5,
-     245000
+     6,
+     294000
     ]
    },
    "7755": {
@@ -50178,9 +50178,9 @@
      339000
     ],
     "2026-12-12": [
-     2,
      3,
-     339000
+     4,
+     452000
     ]
    },
    "7522": {
@@ -64627,10 +64627,31 @@
    "2026-12-09": 46,
    "2026-12-10": 41,
    "2026-12-11": 46,
-   "2026-12-12": 23
+   "2026-12-12": 25
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36187",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2507",
+     "pid": 738215,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36185",
    "d": "2026-12-12",
@@ -64650,6 +64671,27 @@
     }
    ],
    "src": "Website",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36184",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8039",
+     "pid": 733196,
+     "qty": 1,
+     "price": 113000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "عنابي / Murdum, 3"
+    }
+   ],
+   "src": "Facebook",
    "ful": "turkey"
   },
   {
@@ -67340,6 +67382,7 @@
      "var": "فيزون / Vizon"
     }
    ],
+   "pd": "2026-12-12",
    "src": "Facebook",
    "ful": "محمود"
   },
