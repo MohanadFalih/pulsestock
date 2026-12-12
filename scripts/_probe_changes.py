@@ -50,22 +50,22 @@ print("CANCEL",len(so))
 for s in so:
     ls=sr("sale.order.line",[["order_id","=",s["id"]]],["product_id","product_uom_qty","price_unit"])
     print("CXL",s["name"],s["date_order"],s["write_date"],s["amount_total"],[(l["product_id"] and l["product_id"][1],l["price_unit"]) for l in ls])
-rp=sr("stock.picking",[["picking_type_code","=","incoming"],["origin","ilike","Return"],["write_date",">=","2026-12-11 21:00:00"]],["name","origin","state","date_done","write_date"])
+rp=sr("stock.picking",[["picking_type_code","=","incoming"],["origin","ilike","Return"],["write_date",">=","2026-12-10 21:00:00"]],["name","origin","state","date_done","write_date"])
 print("RETPICK",len(rp))
 for p in rp:
     mv=sr("stock.move",[["picking_id","=",p["id"]]],["product_id","quantity"])
     print("RET",p["name"],p["origin"],p["state"],p["date_done"],[(m["product_id"][1],m["quantity"]) for m in mv])
 # manual discount lines on 12-07 orders
-dl=sr("sale.order.line",[["order_id.date_order",">=","2026-12-10 21:00:00"],["order_id.date_order","<","2026-12-10 21:00:00"],["price_unit","<",0]],["order_id","name","price_unit"])
+dl=sr("sale.order.line",[["order_id.date_order",">=","2026-12-10 21:00:00"],["order_id.date_order","<","2026-12-11 21:00:00"],["price_unit","<",0]],["order_id","name","price_unit"])
 print("DISCLINES",[(d["order_id"][1],d["name"][:30],d["price_unit"]) for d in dl])
 # month price writes since 12-03
-ch=sr("product.template",[["deniz_month_price",">",0],["write_date",">=","2026-12-11 21:00:00"]],["catalog_code","write_date"])
+ch=sr("product.template",[["deniz_month_price",">",0],["write_date",">=","2026-12-10 21:00:00"]],["catalog_code","write_date"])
 print("TMPLWRITES",len(ch))
 
 print("MP\t"+";".join(f"{code(t)}={int(t['deniz_month_price'])}" for t in T))
 print("H1314",[(code(t),t["deniz_month_price"],t["list_price"]) for t in T if code(t)=="H-1314"])
 print("OLDIMG",len(oldimg),oldimg[:10])
-ch2=sr("product.template",[["deniz_month_price",">",0],["write_date",">=","2026-12-11 21:00:00"]],["catalog_code","name","write_date","write_uid"])
+ch2=sr("product.template",[["deniz_month_price",">",0],["write_date",">=","2026-12-10 21:00:00"]],["catalog_code","name","write_date","write_uid"])
 print("TMPLW",[(code(t),t["write_date"],t["write_uid"]) for t in ch2][:30])
 
 # full prices of non-plan warehouse skus sold 12-11
