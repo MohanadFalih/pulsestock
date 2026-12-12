@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-12T18:03:39.235614+00:00",
+ "syncedAt": "2026-12-12T18:33:25.918276+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -3480,15 +3480,15 @@
    "odooCreatedDate": "2026-11-29",
    "firstOrderDate": "2026-11-30",
    "lastOrderDate": "2026-12-12",
-   "orders": 24,
-   "units": 25,
-   "revenue": 2025000,
+   "orders": 25,
+   "units": 26,
+   "revenue": 2106000,
    "delivered": 21,
    "returned": 2,
    "unitsBoughtFromSupplier": 24,
    "returnedStock": 1,
    "unitPrice": 81000.0,
-   "orderVelocity7d": 1.43,
+   "orderVelocity7d": 1.57,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 188,
@@ -14975,17 +14975,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-10-29",
    "firstOrderDate": "2026-12-03",
-   "lastOrderDate": "2026-12-07",
-   "orders": 3,
-   "units": 3,
-   "revenue": 282000,
+   "lastOrderDate": "2026-12-12",
+   "orders": 4,
+   "units": 4,
+   "revenue": 376000,
    "delivered": 3,
    "returned": 0,
    "unitsBoughtFromSupplier": 3,
    "returnedStock": 0,
    "unitPrice": 94000.0,
-   "orderVelocity7d": 0.29,
-   "daysSinceLastOrder": 5,
+   "orderVelocity7d": 0.43,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 51,
     "lastChecked": "2026-12-12T15:14:32Z",
@@ -48252,9 +48252,9 @@
      81000
     ],
     "2026-12-12": [
-     1,
-     1,
-     81000
+     2,
+     2,
+     162000
     ]
    },
    "7710": {
@@ -51135,6 +51135,11 @@
      2,
      2,
      188000
+    ],
+    "2026-12-12": [
+     1,
+     1,
+     94000
     ]
    },
    "7479": {
@@ -64801,10 +64806,52 @@
    "2026-12-09": 46,
    "2026-12-10": 41,
    "2026-12-11": 46,
-   "2026-12-12": 42
+   "2026-12-12": 44
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36209",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1987",
+     "pid": 737185,
+     "qty": 1,
+     "price": 81000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 52"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36208",
+   "d": "2026-12-12",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8046",
+     "pid": 732261,
+     "qty": 1,
+     "price": 94000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي / Antrasit, 2"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36207",
    "d": "2026-12-12",
@@ -65718,6 +65765,7 @@
      "var": "عنابي / Murdum, 2"
     }
    ],
+   "pd": "2026-12-12",
    "src": "Instagram",
    "ful": "محمود"
   },
@@ -66240,6 +66288,7 @@
      "del": 0
     }
    ],
+   "pd": "2026-12-12",
    "src": "Facebook",
    "ful": "محمود"
   },
@@ -71908,6 +71957,7 @@
      "var": "قهوائي غامق / Acı Kahve"
     }
    ],
+   "pd": "2026-12-12",
    "src": "Instagram",
    "ful": "محمود"
   },

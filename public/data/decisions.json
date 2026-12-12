@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:11:57.484Z",
+ "generatedAt": "2026-12-12T18:40:09.029Z",
  "today": "2026-12-12",
  "summary": {
   "byKind": {
@@ -13,6 +13,12 @@
     "right": 0,
     "wrong": 0,
     "pending": 6,
+    "info": 0
+   },
+   "second": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 2,
     "info": 0
    },
    "raise": {
@@ -43,12 +49,6 @@
     "right": 0,
     "wrong": 0,
     "pending": 3,
-    "info": 0
-   },
-   "second": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 1,
     "info": 0
    },
    "cut": {
@@ -84,7 +84,7 @@
    "model": "H-1976",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $76.3 for 4 pcs ($19.1/pc) > break-even $18.4 → all ads off, rest 7–10 days",
+   "why": "7 days $76.5 for 4 pcs ($19.1/pc) > break-even $18.4 → all ads off, rest 7–10 days",
    "breakEven": 18.43,
    "prediction": "resting 7 days saves the spend above break-even $18.4; pieces without ads recorded",
    "dueOn": "2026-12-19",
@@ -97,7 +97,7 @@
    "model": "H-1978",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $191.2 for 11 pcs ($17.4/pc) > break-even $16.7 → all ads off, rest 7–10 days",
+   "why": "7 days $191.7 for 11 pcs ($17.4/pc) > break-even $16.7 → all ads off, rest 7–10 days",
    "breakEven": 16.74,
    "prediction": "resting 7 days saves the spend above break-even $16.7; pieces without ads recorded",
    "dueOn": "2026-12-19",
@@ -113,6 +113,19 @@
    "why": "9 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
    "breakEven": 18.1,
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $18.1",
+   "dueOn": "2026-12-19",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-12:second:H-1987",
+   "day": "2026-12-12",
+   "model": "H-1987",
+   "kind": "second",
+   "rule": "6",
+   "why": "3 days $5.6/pc < a third of break-even $5.9 with 5 pcs → second SCALE set 12$, another video",
+   "breakEven": 17.71,
+   "prediction": "next 7 days: pieces at cost/pc ≤ break-even $17.7",
    "dueOn": "2026-12-19",
    "executed": false,
    "grade": "pending"
@@ -188,7 +201,7 @@
    "model": "T-8014",
    "kind": "off",
    "rule": "1",
-   "why": "day 4: 1 pcs at $19.3/pc → switch off and replace tonight",
+   "why": "day 4: 1 pcs at $19.4/pc → switch off and replace tonight",
    "breakEven": 18.8,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-19",
