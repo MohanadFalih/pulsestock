@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:40:09.029Z",
+ "generatedAt": "2026-12-12T19:10:33.885Z",
  "today": "2026-12-12",
  "summary": {
   "byKind": {
@@ -33,16 +33,16 @@
     "pending": 9,
     "info": 0
    },
+   "enter": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 19,
+    "info": 0
+   },
    "off": {
     "right": 0,
     "wrong": 0,
     "pending": 12,
-    "info": 0
-   },
-   "enter": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 18,
     "info": 0
    },
    "graduate": {
@@ -88,7 +88,7 @@
    "breakEven": 18.43,
    "prediction": "resting 7 days saves the spend above break-even $18.4; pieces without ads recorded",
    "dueOn": "2026-12-19",
-   "executed": false,
+   "executed": true,
    "grade": "pending"
   },
   {
@@ -97,11 +97,11 @@
    "model": "H-1978",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $191.7 for 11 pcs ($17.4/pc) > break-even $16.7 → all ads off, rest 7–10 days",
+   "why": "7 days $191.8 for 11 pcs ($17.4/pc) > break-even $16.7 → all ads off, rest 7–10 days",
    "breakEven": 16.74,
    "prediction": "resting 7 days saves the spend above break-even $16.7; pieces without ads recorded",
    "dueOn": "2026-12-19",
-   "executed": false,
+   "executed": true,
    "grade": "pending"
   },
   {
@@ -123,7 +123,7 @@
    "model": "H-1987",
    "kind": "second",
    "rule": "6",
-   "why": "3 days $5.6/pc < a third of break-even $5.9 with 5 pcs → second SCALE set 12$, another video",
+   "why": "3 days $5.7/pc < a third of break-even $5.9 with 5 pcs → second SCALE set 12$, another video",
    "breakEven": 17.71,
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $17.7",
    "dueOn": "2026-12-19",
@@ -149,7 +149,7 @@
    "model": "H-2002",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $0.3/pc < half break-even $8.7 with 4 pcs → +20% on the SCALE set",
+   "why": "3 days $0.4/pc < half break-even $8.7 with 4 pcs → +20% on the SCALE set",
    "breakEven": 17.44,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $17.4",
    "dueOn": "2026-12-19",
@@ -162,11 +162,24 @@
    "model": "K-6729",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 2 pcs at $9.4/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 2 pcs at $9.5/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 18.8,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $18.8",
    "dueOn": "2026-12-15",
    "executed": null,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-12:enter:L-1181",
+   "day": "2026-12-12",
+   "model": "L-1181",
+   "kind": "enter",
+   "rule": "1",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 319",
+   "breakEven": 18.81,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2026-12-19",
+   "executed": false,
    "grade": "pending"
   },
   {
@@ -188,7 +201,7 @@
    "model": "L-3317",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $9.3/pc < half break-even $9.8 with 7 pcs → +20% on the SCALE set",
+   "why": "3 days $9.4/pc < half break-even $9.8 with 7 pcs → +20% on the SCALE set",
    "breakEven": 19.51,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $19.5",
    "dueOn": "2026-12-19",
@@ -205,7 +218,7 @@
    "breakEven": 18.8,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-19",
-   "executed": false,
+   "executed": true,
    "grade": "pending"
   },
   {
@@ -227,7 +240,7 @@
    "model": "T-8023",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 2 pcs at $9.5/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 2 pcs at $9.6/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 15.23,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $15.2",
    "dueOn": "2026-12-15",
@@ -283,7 +296,7 @@
    "breakEven": 18.41,
    "prediction": "resting 7 days saves the spend above break-even $18.4; pieces without ads recorded",
    "dueOn": "2026-12-19",
-   "executed": false,
+   "executed": true,
    "grade": "pending"
   },
   {
