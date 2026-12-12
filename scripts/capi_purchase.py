@@ -39,6 +39,7 @@ MODE = os.environ.get("MODE", "dry").strip() or "dry"
 TEST_CODE = os.environ.get("TEST_EVENT_CODE", "").strip()
 ORDER_HOURS = int(os.environ.get("ORDER_HOURS", "26") or 26)
 CHAT_DAYS = int(os.environ.get("CHAT_DAYS", "7") or 7)
+IG_CHAT_DAYS = int(os.environ.get("IG_CHAT_DAYS", "3") or 3)   # IG messages are fetched one chat at a time (slow)
 SENT_FILE = os.path.join(os.path.dirname(__file__), "..", "ops", "capi_sent.json")
 
 # Iraqi governorates as Odoo may hold them (Arabic or English) -> Meta city value.
@@ -136,7 +137,8 @@ def main():
     chats = {}
     for platform in ("messenger", "instagram"):
         try:
-            found, convs, _ = pm.conversations(platform, since_c)
+            days = IG_CHAT_DAYS if platform == "instagram" else CHAT_DAYS
+            found, convs, _ = pm.conversations(platform, (now - dt.timedelta(days=days)).date().isoformat())
             chats[platform] = found
             print(f"{platform}: {convs} conversations, {len(found)} phones", flush=True)
         except Exception as e:  # noqa: BLE001
