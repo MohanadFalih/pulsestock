@@ -47936,5 +47936,169 @@
   "old_usd": 48.0,
   "new_usd": 38.4,
   "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 9 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 291 · new video 2026-12-07",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "{\"adset\": \"120253892925030723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1648154817347638\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 1 candidates\"}"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-L-8888",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-8888 2 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 357 · new video 2026-12-10",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "{\"adset\": \"120253892953780723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1651921433637643\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 1 candidates\"}"
+ },
+ {
+  "id": "ap-2026-12-12-10h-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "{\"adset\": \"120253892977930723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1650607213769065\", \"115435042437123_1649173827245737\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 2 candidates\"}"
+ },
+ {
+  "id": "ap-2026-12-12-16h-test-T-8017",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 168",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "{\"adset\": \"120253892991760723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1616401100523010\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 1 candidates\"}"
+ },
+ {
+  "id": "ap-2026-12-12-16h-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 10 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 289 · new video 2026-12-07",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "{\"adset\": \"120253893033200723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1648154817347638\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 1 candidates\"}"
+ },
+ {
+  "id": "ap-2026-12-12-16h-test-L-8888",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-8888 2 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 357 · new video 2026-12-10",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "{\"adset\": \"120253893050780723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1651921433637643\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 1 candidates\"}"
+ },
+ {
+  "id": "ap-2026-12-12-16h-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "{\"adset\": \"120253893080970723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1650607213769065\", \"115435042437123_1649173827245737\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 2 candidates\"}"
+ },
+ {
+  "id": "ap-2026-12-12-guard-H-1976",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: H-1976 7 days $76.3 for 4 pcs ($19.1/pc) > break-even $18.4 → all ads off, rest 7–10 days",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "paused": [
+   "SCALE H-1976"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-guard-H-1978",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: H-1978 7 days $191.2 for 11 pcs ($17.4/pc) > break-even $16.7 → all ads off, rest 7–10 days",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "paused": [
+   "RT | H-1978",
+   "TIME | H-1978",
+   "SCALE R H-1978",
+   "SCALE H-1978 V2",
+   "SCALE H-1978"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-guard-H-1985",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: H-1985 7 days $114.5 for 3 pcs ($38.2/pc) > break-even $18.1 → all ads off, rest 7–10 days",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "note": "no active own ad set for H-1985",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-off-T-8014",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 1: T-8014 day 4: 1 pcs at $19.3/pc → switch off and replace tonight",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "paused": [
+   "TEST T-8014"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-guard-T-8059",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: T-8059 7 days $318.7 for 14 pcs ($22.8/pc) > break-even $18.4 → all ads off, rest 7–10 days",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "note": "no active own ad set for T-8059",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-retire-L-2507",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE L-2507 spent $101.5 > 2$ → TEST set off",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "note": "no active test ad set for L-2507",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-retire-T-8039",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE T-8039 spent $51.6 > 2$ → TEST set off",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "note": "no active test ad set for T-8039",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-room",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest",
+  "at": "2026-12-12T21:12+03:00",
+  "day": "2026-12-12",
+  "result": "error",
+  "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
  }
 ]
