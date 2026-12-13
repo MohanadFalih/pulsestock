@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-13T14:11:31.729Z",
+ "generatedAt": "2026-12-13T14:43:35.105Z",
  "today": "2026-12-13",
  "summary": {
   "byKind": {
    "raise": {
     "right": 0,
     "wrong": 0,
-    "pending": 6,
+    "pending": 7,
     "info": 0
    },
    "enter": {
     "right": 0,
     "wrong": 0,
-    "pending": 24,
+    "pending": 23,
     "info": 0
    },
    "guard": {
@@ -84,7 +84,7 @@
    "model": "H-1994",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $4.3/pc < half break-even $8.9 with 4 pcs → +20% on the SCALE set",
+   "why": "3 days $4.4/pc < half break-even $8.9 with 4 pcs → +20% on the SCALE set",
    "breakEven": 17.86,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $17.9",
    "dueOn": "2026-12-20",
@@ -110,7 +110,7 @@
    "model": "L-2507",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $2.1/pc < half break-even $5.0 with 22 pcs → +20% on the SCALE set",
+   "why": "3 days $1.9/pc < half break-even $5.0 with 25 pcs → +20% on the SCALE set",
    "breakEven": 10.02,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $10.0",
    "dueOn": "2026-12-20",
@@ -118,16 +118,16 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-13:enter:T-8003",
+   "id": "2026-12-13:raise:T-8024",
    "day": "2026-12-13",
-   "model": "T-8003",
-   "kind": "enter",
-   "rule": "1",
-   "why": "1 pc(s) in 7 days with no own ad · supplier 109",
-   "breakEven": 14.47,
-   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "model": "T-8024",
+   "kind": "raise",
+   "rule": "6",
+   "why": "3 days $5.5/pc < half break-even $7.9 with 3 pcs → +20% on the SCALE set",
+   "breakEven": 15.88,
+   "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $15.9",
    "dueOn": "2026-12-20",
-   "executed": false,
+   "executed": true,
    "grade": "pending"
   },
   {
