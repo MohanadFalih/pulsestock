@@ -4338,6 +4338,13 @@
    "target": "120253327710670723/adsets",
    "fields": "id,name,effective_status,daily_budget,promoted_object,targeting{product_audience_specs}",
    "why": "read-only: which product set CATALOG | SELVIM uses, before removing MSA980 (owner 13 Dec)"
+  },
+  {
+   "id": "2026-12-13-12h-read-selvim-ad",
+   "op": "raw",
+   "target": "120253327710690723",
+   "fields": "id,name,creative{product_set_id,object_story_spec}",
+   "why": "read-only: product set of CATALOG | SELVIM ad, before removing MSA980 (owner 13 Dec); retry after rate limit"
   }
  ]
 }
