@@ -4564,6 +4564,36 @@
    },
    "fields": "retailer_id,sale_price,image_url",
    "why": "read-only: season-end images before launch"
+  },
+  {
+   "id": "2026-12-13-20h-read-test-adsets",
+   "op": "raw",
+   "target": "120253253012680723/adsets",
+   "params": {
+    "limit": "100"
+   },
+   "fields": "id,name,effective_status,daily_budget,created_time",
+   "why": "read-only: which TEST ad sets the cancelled 16:10 autopilot created"
+  },
+  {
+   "id": "2026-12-13-20h-read-season-A",
+   "op": "raw",
+   "target": "2948233985538916/products",
+   "params": {
+    "limit": "60"
+   },
+   "fields": "retailer_id,sale_price,image_url",
+   "why": "read-only: season-end images"
+  },
+  {
+   "id": "2026-12-13-20h-read-season-B",
+   "op": "raw",
+   "target": "1026099956602899/products",
+   "params": {
+    "limit": "60"
+   },
+   "fields": "retailer_id,sale_price,image_url",
+   "why": "read-only: season-end images"
   }
  ]
 }
