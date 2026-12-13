@@ -4345,6 +4345,14 @@
    "target": "120253327710690723",
    "fields": "id,name,creative{product_set_id,object_story_spec}",
    "why": "read-only: product set of CATALOG | SELVIM ad, before removing MSA980 (owner 13 Dec); retry after rate limit"
+  },
+  {
+   "id": "2026-12-13-12h-selvim-excl-msa980",
+   "op": "product_set_exclude",
+   "target": "1547043557182218",
+   "code": "MSA980",
+   "rule": "owner",
+   "why": "owner 13 Dec: Selvim factory MSA980 returns ~42% (2 months) — out of CATALOG | SELVIM; stock pieces still sell"
   }
  ]
 }
