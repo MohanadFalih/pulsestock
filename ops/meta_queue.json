@@ -4353,6 +4353,24 @@
    "code": "MSA980",
    "rule": "owner",
    "why": "owner 13 Dec: Selvim factory MSA980 returns ~42% (2 months) — out of CATALOG | SELVIM; stock pieces still sell"
+  },
+  {
+   "id": "2026-12-13-12h-read-selvim-set2",
+   "op": "raw",
+   "target": "1547043557182218",
+   "fields": "id,name,filter,product_count,products.limit(5){name,retailer_id}",
+   "why": "read-only: check MSA980 exclusion took effect (count unchanged)"
+  },
+  {
+   "id": "2026-12-13-12h-read-msa-products",
+   "op": "raw",
+   "target": "1547043557182218/products",
+   "params": {
+    "filter": "{\"retailer_id\":{\"i_contains\":\"MSA980\"}}",
+    "limit": "5"
+   },
+   "fields": "name,retailer_id",
+   "why": "read-only: are MSA980 products still in the Selvim set?"
   }
  ]
 }
