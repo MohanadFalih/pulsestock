@@ -285,6 +285,19 @@ def keep_best(adset_id):
             "paused": [{"ad": x["name"], "score": x["score"]} for x in ads[1:]]}
 
 
+_BAD_POSTS = None
+
+
+def bad_posts(log):
+    """Post ids Meta already refused as creatives (no photo/video) — from earlier create_test errors."""
+    import re
+    out = set()
+    for e in log:
+        if e.get("op") == "create_test" and "skipped_posts" in str(e.get("reason", "")):
+            out.update(re.findall(r"\d+_\d+", str(e["reason"]).split("skipped_posts", 1)[1].split("]", 1)[0]))
+    return out
+
+
 def create_test(a, cents):
     tpl_set = a.get("template_adset", TEST_TEMPLATE_ADSET)
     tpl_ad = a.get("template_ad", TEST_TEMPLATE_AD)
@@ -320,6 +333,12 @@ def create_test(a, cents):
         posts = sorted(cands, key=lambda pid: -post_score(pid))
     if not posts:
         raise Reject(f"no page post found for {code}")
+    usable = [p for p in posts if p not in (_BAD_POSTS or set())]
+    if not usable:
+        # 12 Dec: L-1800/L-8888/L-9803/T-8017 were retried every run, each retry copied an empty
+        # ad set and the API calls hit Meta's rate limit. Refuse before copying anything.
+        raise Reject(f"{code}: every page post found has no photo/video for ads — needs a new video post")
+    posts = usable
     global _run_total, _tpl_ad
     if _run_total is None:
         _run_total = active_daily_total(cents)
@@ -914,6 +933,9 @@ def run_action(a, log, cents, today):
     if op == "inspect":
         return inspect(target)
     if op == "create_test":
+        global _BAD_POSTS
+        if _BAD_POSTS is None:
+            _BAD_POSTS = bad_posts(log)
         return create_test(a, cents)
     if op == "add_ad":
         return add_ad(a)
