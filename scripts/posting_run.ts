@@ -12,7 +12,7 @@
  *  3. New sellers (first order ≤ 7 days, ≥ 2 pcs) — two videos (Selvim one).
  *  Fill to 7 with revivals (≥ 5 pcs in 30 days, none in the last 5, no ad).
  * Supplier: K/T/L/H available and ≥ 40; video colour ≥ 10 at the supplier.
- * Excluded: returns > 25% (≥ 8 settled), posted by us in the last 5 days (except ad videos),
+ * Excluded: returns > 25% (≥ 8 settled), Selvim factory MSA980 (13 Dec), posted by us in the last 5 days (except ad videos),
  * and (owner 9 Dec) models not posted on the page in 60 days.
  * Stories: 10 clearance pieces a day, in season, freshest price drop first, not repeated within 7 days.
  *
@@ -113,7 +113,12 @@ const supOk = (m: string, min = 40) => {
   const s = product.get(m)?.sup;
   return !!s && s.status !== "out" && s.status !== "not_found" && (s.qty ?? 0) >= min;
 };
+// Selvim factories not posted (Amna + owner 13 Dec 2026: MSA980 returns ~40% in two months).
+// Pieces already in stock still sell, just no new videos.
+const BLOCKED_FACTORIES = ["MSA980"];
+const blockedFactory = (m: string) => m.startsWith("M-") && BLOCKED_FACTORIES.some((f) => m.toUpperCase().endsWith(f));
 const returnsHigh = (m: string) => {
+  if (blockedFactory(m)) return true;
   const f = F.get(m);
   return !!f && f.del + f.ret >= 8 && f.ret / (f.del + f.ret) > 0.25;
 };
