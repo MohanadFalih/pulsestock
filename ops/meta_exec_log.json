@@ -48827,5 +48827,67 @@
   "product_count_before": 4523,
   "product_count_after": 4523,
   "result": "done"
+ },
+ {
+  "id": "2026-12-13-12h-read-selvim-set2",
+  "op": "raw",
+  "target": "1547043557182218",
+  "why": "read-only: check MSA980 exclusion took effect (count unchanged)",
+  "at": "2026-12-13T12:08+03:00",
+  "day": "2026-12-13",
+  "raw": {
+   "id": "1547043557182218",
+   "name": "ADS | SELVIM NEW",
+   "filter": "{\"and\":[{\"brand\":{\"eq\":\"modaselvim\"}},{\"name\":{\"i_not_contains\":\"M-4043HBSK1217\"}},{\"name\":{\"i_not_contains\":\"M-2991SL432\"}},{\"name\":{\"i_not_contains\":\"M-24063UKB139\"}},{\"name\":{\"i_not_contains\":\"MSA980\"}}]}",
+   "product_count": 4523,
+   "products": {
+    "data": [
+     {
+      "id": "26831099903253760",
+      "name": "كاب انيق وعصري يجمع بين الاناقة والراحة M-0259NZRK1200",
+      "retailer_id": "52536055202087"
+     },
+     {
+      "id": "26862047166825910",
+      "name": "طقم انيق وراقي M-257NZRK1200",
+      "retailer_id": "52523056529703"
+     },
+     {
+      "id": "26874241878939590",
+      "name": "ترانشكوت انيق بتصميم راقي : M-2639MSA980",
+      "retailer_id": "52513966326055"
+     },
+     {
+      "id": "26876690755361879",
+      "name": "قميص كاروهات انيق M-237NZRK1200",
+      "retailer_id": "52513901019431"
+     },
+     {
+      "id": "26880481378315562",
+      "name": "ترانشكوت انيق بتصميم راقي : M-2639MSA980",
+      "retailer_id": "52513965605159"
+     }
+    ],
+    "paging": {
+     "cursors": {
+      "before": "eyJvZAmZAzZAXQiOjAsInBhZA2VfY3Vyc29yIjoiNDYxMTYyMDIzMjM1NzYwOTQxOToyNjg4MDQ4MTM3ODMxNTU2MiJ9",
+      "after": "eyJvZAmZAzZAXQiOjQsInBhZA2VfY3Vyc29yIjoiNDYxMTYyMDIzMjM1NzYwOTQxOToyNjg4MDQ4MTM3ODMxNTU2MiJ9"
+     }
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-13-12h-read-msa-products",
+  "op": "raw",
+  "target": "1547043557182218/products",
+  "why": "read-only: are MSA980 products still in the Selvim set?",
+  "at": "2026-12-13T12:08+03:00",
+  "day": "2026-12-13",
+  "raw": {
+   "data": []
+  },
+  "result": "done"
  }
 ]
