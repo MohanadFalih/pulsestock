@@ -15,6 +15,7 @@ const TITLES: Record<string, string> = {
   "/": "Guardian",
   "/profit": "Real Profit",
   "/resale": "Resale ladder",
+  "/clearance": "Clearance",
   "/archive": "Archive",
 };
 
