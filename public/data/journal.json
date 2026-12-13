@@ -1,37 +1,45 @@
 {
- "generatedAt": "2026-12-13T13:10:26.180Z",
+ "generatedAt": "2026-12-13T13:40:55.834Z",
  "today": "2026-12-13",
  "since": "2026-11-26",
  "lesson": [
-  "Sat 2026-12-12: 46 orders (+11 vs day before, +18 vs last Sat), operating 741k IQD, spend $0, chat→order 7.6% (still growing: ~43% of a day's ad orders book in the next 2 days).",
-  "Why: the chat→order rate moved most (chats -5.3 orders, rate +16.5 orders vs the 7-day base). Carried by H-2002 (+4, none), L-2507 (+2.9, none), T-8053 (+2, none). Dropped: T-8059 (-2.7, none), H-1945 (-1.3, none), H-1976 (-1.1, none).",
-  "Today: 0 model(s) leave the ads tonight, 46 trial(s) ready to open."
+  "Sat 2026-12-12: 46 orders (+11 vs day before, +18 vs last Sat), operating 741k IQD, spend $345.2, chat→order 7.6% (still growing: ~43% of a day's ad orders book in the next 2 days).",
+  "Why: the chat→order rate moved most (chats -5.3 orders, rate +16.5 orders vs the 7-day base). Carried by H-2002 (+4, trial), L-2507 (+2.9, scale), T-8053 (+2, trial). Dropped: T-8059 (-2.7, scale), H-1945 (-1.3, none), H-1976 (-1.1, scale).",
+  "Today: 4 model(s) leave the ads tonight, 6 trial(s) ready to open, 5 need a new video first (L-1800, L-8888, K-6669, L-9803, L-2020)."
  ],
  "pages": [
   {
    "day": "2026-12-13",
    "weekday": "Sun",
    "complete": false,
-   "orders": 17,
-   "pieces": 17,
-   "spend": 0,
-   "chats": 352,
+   "orders": 18,
+   "pieces": 19,
+   "spend": 231.7,
+   "chats": 372,
    "rate": 4.8,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
-   "modelsUnderAd": 0,
-   "modelsSelling": 14,
-   "fromChats": -19,
+   "modelsUnderAd": 30,
+   "modelsSelling": 15,
+   "fromChats": -18,
    "fromRate": -1.3,
-   "carriers": [],
+   "carriers": [
+    {
+     "model": "K-3539",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    }
+   ],
    "droppers": [
     {
      "model": "L-2507",
-     "group": "none",
+     "group": "scale",
      "pieces": 3,
      "delta": -5.1,
-     "spend": 0
+     "spend": 11
     },
     {
      "model": "T-8059",
@@ -49,10 +57,10 @@
     },
     {
      "model": "H-1987",
-     "group": "none",
+     "group": "scale",
      "pieces": 0,
      "delta": -1.6,
-     "spend": 0
+     "spend": 6.6
     },
     {
      "model": "H-1978",
@@ -63,10 +71,10 @@
     },
     {
      "model": "H-1986",
-     "group": "none",
+     "group": "trial",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 0
+     "spend": 5.3
     }
    ],
    "executed": [
@@ -204,7 +212,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-13T13:10:26.180Z"
+   "writtenAt": "2026-12-13T13:40:55.834Z"
   },
   {
    "day": "2026-12-12",
@@ -212,67 +220,67 @@
    "complete": true,
    "orders": 46,
    "pieces": 51,
-   "spend": 0,
+   "spend": 345.2,
    "chats": 604,
    "rate": 7.6,
    "beforeFixed": 1034405,
    "operating": 741017,
    "operatingAvg7": 320687,
-   "modelsUnderAd": 0,
+   "modelsUnderAd": 34,
    "modelsSelling": 26,
    "fromChats": -5.3,
    "fromRate": 16.5,
    "carriers": [
     {
      "model": "H-2002",
-     "group": "none",
+     "group": "trial",
      "pieces": 4,
      "delta": 4,
-     "spend": 0
+     "spend": 1.8
     },
     {
      "model": "L-2507",
-     "group": "none",
+     "group": "scale",
      "pieces": 10,
      "delta": 2.9,
-     "spend": 0
+     "spend": 16.5
     },
     {
      "model": "T-8053",
-     "group": "none",
+     "group": "trial",
      "pieces": 3,
      "delta": 2,
-     "spend": 0
+     "spend": 6.4
     },
     {
      "model": "T-8039",
-     "group": "none",
+     "group": "scale",
      "pieces": 4,
      "delta": 2,
-     "spend": 0
+     "spend": 16.6
     },
     {
      "model": "H-1983",
-     "group": "none",
+     "group": "trial",
      "pieces": 2,
      "delta": 1.9,
-     "spend": 0
+     "spend": 3.4
     },
     {
      "model": "T-8025",
-     "group": "none",
+     "group": "trial",
      "pieces": 2,
      "delta": 1.4,
-     "spend": 0
+     "spend": 4.8
     }
    ],
    "droppers": [
     {
      "model": "T-8059",
-     "group": "none",
+     "group": "scale",
      "pieces": 0,
      "delta": -2.7,
-     "spend": 0
+     "spend": 25.5
     },
     {
      "model": "H-1945",
@@ -283,10 +291,10 @@
     },
     {
      "model": "H-1976",
-     "group": "none",
+     "group": "scale",
      "pieces": 0,
      "delta": -1.1,
-     "spend": 0
+     "spend": 7
     }
    ],
    "executed": [
@@ -508,7 +516,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-13T13:10:26.180Z"
+   "writtenAt": "2026-12-13T13:40:55.834Z"
   },
   {
    "day": "2026-12-11",
