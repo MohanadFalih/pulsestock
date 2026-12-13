@@ -4524,6 +4524,26 @@
    },
    "rule": "owner",
    "why": "owner 13 Dec: season-end test pieces only in their own A/B sets"
+  },
+  {
+   "id": "2026-12-13-15h-read-season-A",
+   "op": "raw",
+   "target": "2948233985538916/products",
+   "params": {
+    "limit": "60"
+   },
+   "fields": "retailer_id,sale_price,image_url",
+   "why": "read-only: season-end images/prices as Meta sees them before launch"
+  },
+  {
+   "id": "2026-12-13-15h-read-season-B",
+   "op": "raw",
+   "target": "1026099956602899/products",
+   "params": {
+    "limit": "60"
+   },
+   "fields": "retailer_id,sale_price,image_url",
+   "why": "read-only: season-end images/prices as Meta sees them before launch"
   }
  ]
 }
