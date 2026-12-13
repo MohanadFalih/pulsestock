@@ -4,9 +4,8 @@ name: Purchase sender (CAPI)
 # business_messaging, the rest as chat) and Zapier gets switched off afterwards.
 # Live starts with ONE manual run (mode=live, order_hours=1) right after Zapier is off;
 # after that the 2-hourly schedule keeps sending. Orders before that start stay Zapier's.
+# Started every hour by odoo-sync (GitHub's own cron for this file never fired reliably).
 on:
-  schedule:
-    - cron: "17 */2 * * *"   # every 2 hours; does nothing until the first manual live run
   workflow_dispatch:
     inputs:
       mode:
@@ -31,6 +30,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest ops/capi_sent.json — a queued run must not start from the state it was dispatched with (12 Dec 17:17 resent run #4's orders)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

@@ -95,7 +95,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           M=$(date -u +%M)
-          if [ "$M" -lt 20 ]; then
+          BUSY=$(gh run list -w capi-purchase.yml -R "$GITHUB_REPOSITORY" --limit 5 --json status -q '[.[] | select(.status != "completed")] | length')
+          if [ "${BUSY:-0}" != "0" ]; then
+            echo "purchase sender already running or queued — not starting another"
+          elif [ "$M" -lt 20 ]; then
             gh workflow run capi-purchase.yml --ref main -f mode=live -R "$GITHUB_REPOSITORY"
             echo "purchase sender started"
           else
