@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-13T13:11:01.096Z",
+ "generatedAt": "2026-12-13T15:12:05.630Z",
  "today": "2026-12-13",
  "mode": "enter",
  "summary": {
-  "underAd": 0,
-  "leaving": 0,
-  "ready": 46,
-  "needVideo": 0
+  "underAd": 34,
+  "leaving": 4,
+  "ready": 4,
+  "needVideo": 4
  },
  "actions": [
   {
@@ -1649,6 +1649,74 @@
    "code": "H-1954",
    "rule": "1",
    "why": "autopilot rule 1: H-1954 1 pc(s) in 7 days with no own ad · supplier 244"
+  },
+  {
+   "id": "ap-2026-12-13-18h-room",
+   "op": "balance",
+   "rule": "charter",
+   "reserve_usd": 30,
+   "fill": false,
+   "weak": [
+    "H-1974",
+    "T-8044",
+    "H-1985",
+    "T-8059",
+    "H-1978",
+    "H-1976"
+   ],
+   "strong": [
+    "T-8039",
+    "L-2507",
+    "H-1987",
+    "L-1729",
+    "H-1976",
+    "L-3317",
+    "H-1978",
+    "T-8059",
+    "H-1985"
+   ],
+   "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest"
+  },
+  {
+   "id": "ap-2026-12-13-18h-test-K-3539",
+   "op": "create_test",
+   "code": "K-3539",
+   "rule": "1",
+   "why": "autopilot rule 1: K-3539 1 pc(s) in 7 days with no own ad · supplier 12 (low — check the video colour ≥ 10)"
+  },
+  {
+   "id": "ap-2026-12-13-18h-test-T-8017",
+   "op": "create_test",
+   "code": "T-8017",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 167"
+  },
+  {
+   "id": "ap-2026-12-13-18h-test-L-8888",
+   "op": "create_test",
+   "code": "L-8888",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-08",
+   "rule": "1",
+   "why": "autopilot rule 1: L-8888 2 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 357 · new video 2026-12-10"
+  },
+  {
+   "id": "ap-2026-12-13-18h-test-K-6669",
+   "op": "create_test",
+   "code": "K-6669",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-08",
+   "rule": "1",
+   "why": "autopilot rule 1: K-6669 1 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 73 · new video 2026-12-13"
+  },
+  {
+   "id": "ap-2026-12-13-18h-test-L-9803",
+   "op": "create_test",
+   "code": "L-9803",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-05",
+   "rule": "1",
+   "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09"
   }
  ]
 }
