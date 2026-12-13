@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T16:11:28.213Z",
+ "generatedAt": "2026-12-13T16:41:50.488Z",
  "today": "2026-12-13",
  "summary": {
   "byKind": {
@@ -13,6 +13,12 @@
     "right": 0,
     "wrong": 0,
     "pending": 23,
+    "info": 0
+   },
+   "graduate": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 4,
     "info": 0
    },
    "guard": {
@@ -43,12 +49,6 @@
     "right": 0,
     "wrong": 0,
     "pending": 12,
-    "info": 0
-   },
-   "graduate": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 3,
     "info": 0
    },
    "cut": {
@@ -84,7 +84,7 @@
    "model": "H-1994",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $4.6/pc < half break-even $8.9 with 4 pcs → +20% on the SCALE set",
+   "why": "3 days $4.7/pc < half break-even $8.9 with 4 pcs → +20% on the SCALE set",
    "breakEven": 17.86,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $17.9",
    "dueOn": "2026-12-20",
@@ -123,7 +123,7 @@
    "model": "T-8024",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $5.9/pc < half break-even $7.9 with 3 pcs → +20% on the SCALE set",
+   "why": "3 days $6.0/pc < half break-even $7.9 with 3 pcs → +20% on the SCALE set",
    "breakEven": 15.88,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $15.9",
    "dueOn": "2026-12-20",
@@ -136,9 +136,22 @@
    "model": "T-8039",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $5.8/pc < half break-even $18.4 with 10 pcs → +20% on the SCALE set",
+   "why": "3 days $5.9/pc < half break-even $18.4 with 10 pcs → +20% on the SCALE set",
    "breakEven": 36.84,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $36.8",
+   "dueOn": "2026-12-20",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-13:graduate:T-8073",
+   "day": "2026-12-13",
+   "model": "T-8073",
+   "kind": "graduate",
+   "rule": "1",
+   "why": "day 7 (extended): 5 pcs ≥ 5 → SCALE 12$",
+   "breakEven": 18.06,
+   "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $18.1",
    "dueOn": "2026-12-20",
    "executed": false,
    "grade": "pending"
