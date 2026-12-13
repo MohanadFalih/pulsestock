@@ -464,8 +464,15 @@ def lp_duplicate(a, cents):
         new_set = call("POST", f"act_{ACCOUNT}/adsets", body)["id"]
     out = {"adset": new_set, "ads": []}
     step = "rename"
+    # 13 Dec: a copy that failed after its ad was made (SEASON A) is finished by re-running with
+    # reuse_adset — its existing ad is kept instead of adding a second identical one.
+    reused = []
+    if a.get("reuse_adset"):
+        reused = [x for x in get_all(f"{new_set}/ads", {"fields": "id,creative{id,product_set_id}"})
+                  if x.get("creative", {}).get("product_set_id") == ps]
+        out["ads"] = [{"ad": x["id"], "creative": x["creative"]["id"], "reused": True} for x in reused]
     try:
-        for sad in src_ads:
+        for sad in ([] if reused else src_ads):
             if sad["id"] in (a.get("skip_ads") or []):
                 continue
             step = f"read creative {sad['id']}"
@@ -497,10 +504,6 @@ def lp_duplicate(a, cents):
             out["ads"].append({"ad": ad, "creative": new_cr, "old_product_set": cr.get("product_set_id")})
         if not out["ads"]:
             raise RuntimeError("copy has no ads")
-        if skipped:
-            out["skipped_posts"] = skipped
-        if not out["ads"]:
-            raise RuntimeError(f"no usable post with a photo/video among {len(posts)} candidates")
         step = "activate"
         call("POST", new_set, {"status": "ACTIVE"})
     except Exception as x:
