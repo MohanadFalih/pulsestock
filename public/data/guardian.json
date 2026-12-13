@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T18:40:21.907Z",
+ "generatedAt": "2026-12-13T19:10:30.607Z",
  "today": "2026-12-13",
  "goal": {
   "month": "2026-12",
@@ -13,41 +13,41 @@
   "needVideo": 4,
   "tomorrowIfReplaced": 38,
   "offDone": 2,
-  "enterDone": 0
+  "enterDone": 1
  },
  "open": [
   {
    "id": "wave:2026-12-13",
-   "severity": "amber",
+   "severity": "red",
    "title": "Wave: 3 leave the ads tonight, 5 ready to replace (36 → 38 tomorrow)",
-   "detail": "Switch off (2/3 done): H-1976, H-1978, T-8059. Enter a trial (0/5 done): K-66981, K-3539, T-8017, K-66501, L-3854. Need a new video first: L-8888, K-6669, L-9803, L-2020.",
+   "detail": "Switch off (2/3 done): H-1976, H-1978, T-8059. Enter a trial (1/5 done): K-66981, K-3539, T-8017, K-66501, L-3854. Need a new video first: L-8888, K-6669, L-9803, L-2020.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-13T13:40:55.615Z",
-   "lastSeen": "2026-12-13T18:40:21.907Z"
+   "lastSeen": "2026-12-13T19:10:30.607Z"
   },
   {
    "id": "grow:2026-12-13",
    "severity": "amber",
-   "title": "Grow the winners: 4 model(s) earned more budget today",
-   "detail": "H-1987 (raise, rule 6), L-2507 (raise, rule 6), T-8039 (raise, rule 6), T-8073 (graduate, rule 1)",
+   "title": "Grow the winners: 3 model(s) earned more budget today",
+   "detail": "H-1987 (raise, rule 6), L-2507 (raise, rule 6), T-8039 (raise, rule 6)",
    "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-13T13:40:55.615Z",
-   "lastSeen": "2026-12-13T18:40:21.907Z"
+   "lastSeen": "2026-12-13T19:10:30.607Z"
   },
   {
    "id": "refused:2026-12-13",
    "severity": "amber",
-   "title": "Autopilot could not open 9 trial(s) — a person is needed",
-   "detail": "H-1986: tried before (old TEST set) — needs a new video · H-1987: tried before (old TEST set) — needs a new video · H-1994: tried before (old TEST set) — needs a new video · L-1648: tried before (old TEST set) — needs a new video · T-8017: T-8017: every page post found has no photo/video for ads — needs a new video pos · L-1800: L-1800: every page post found has no photo/video for ads — needs a new video pos · L-8888: L-8888: every page post found has no photo/video for ads — needs a new video pos · L-9803: L-9803: every page post found has no photo/video for ads — needs a new video pos · H-2002: no active SCALE ad set with its own budget for H-2002",
+   "title": "Autopilot could not open 11 trial(s) — a person is needed",
+   "detail": "H-1986: tried before (old TEST set) — needs a new video · H-1987: tried before (old TEST set) — needs a new video · H-1994: tried before (old TEST set) — needs a new video · L-1648: tried before (old TEST set) — needs a new video · T-8017: cap: 8 creates per run · L-1800: L-1800: every page post found has no photo/video for ads — needs a new video pos · L-8888: cap: 8 creates per run · L-9803: cap: 8 creates per run · H-2002: no active SCALE ad set with its own budget for H-2002 · K-3539: cap: 8 creates per run · K-6669: cap: 8 creates per run",
    "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
    "owner": "Posting (staff)",
    "status": "open",
    "firstSeen": "2026-12-13T09:10:38.974Z",
-   "lastSeen": "2026-12-13T18:40:21.907Z"
+   "lastSeen": "2026-12-13T19:10:30.607Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,7 +58,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-13T18:40:21.907Z"
+   "lastSeen": "2026-12-13T19:10:30.607Z"
   }
  ],
  "closed": [

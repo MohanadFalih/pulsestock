@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-13T18:33:36.869255+00:00",
+ "syncedAt": "2026-12-13T19:03:47.593094+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -278,7 +278,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 11,
-    "lastChecked": "2026-12-13T18:17:50Z",
+    "lastChecked": "2026-12-13T18:48:41Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -25093,17 +25093,17 @@
    "stage": "selling",
    "odooCreatedDate": "2026-09-28",
    "firstOrderDate": "2026-09-29",
-   "lastOrderDate": "2026-12-11",
-   "orders": 101,
-   "units": 103,
-   "revenue": 7948000,
+   "lastOrderDate": "2026-12-13",
+   "orders": 102,
+   "units": 104,
+   "revenue": 8026000,
    "delivered": 102,
    "returned": 13,
    "unitsBoughtFromSupplier": 98,
    "returnedStock": 10,
    "unitPrice": 78000.0,
-   "orderVelocity7d": 0.57,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 0.71,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 167,
     "lastChecked": "2026-12-13T15:06:25Z",
@@ -54681,6 +54681,11 @@
      1,
      1,
      78000
+    ],
+    "2026-12-13": [
+     1,
+     1,
+     78000
     ]
    },
    "7362": {
@@ -64790,10 +64795,29 @@
    "2026-12-10": 41,
    "2026-12-11": 46,
    "2026-12-12": 52,
-   "2026-12-13": 45
+   "2026-12-13": 46
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36272",
+   "d": "2026-12-13",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1916",
+     "pid": 730470,
+     "qty": 1,
+     "price": 78000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أسود / Siyah, 48"
+    }
+   ],
+   "src": "Instagram"
+  },
   {
    "id": "S36271",
    "d": "2026-12-13",
@@ -69072,6 +69096,7 @@
      "var": "أسود / Siyah, 46"
     }
    ],
+   "pd": "2026-12-13",
    "src": "Instagram",
    "ful": "محمود"
   },

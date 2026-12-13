@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T18:40:22.105Z",
+ "generatedAt": "2026-12-13T19:10:31.068Z",
  "today": "2026-12-13",
  "since": "2026-11-26",
  "lesson": [
@@ -14,16 +14,16 @@
    "complete": false,
    "orders": 38,
    "pieces": 40,
-   "spend": 344.4,
-   "chats": 565,
-   "rate": 6.7,
+   "spend": 355,
+   "chats": 589,
+   "rate": 6.5,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
    "modelsUnderAd": 32,
    "modelsSelling": 22,
-   "fromChats": -8,
-   "fromRate": 8.7,
+   "fromChats": -6.7,
+   "fromRate": 7.4,
    "carriers": [
     {
      "model": "H-1983",
@@ -37,14 +37,14 @@
      "group": "trial",
      "pieces": 3,
      "delta": 2.4,
-     "spend": 9.3
+     "spend": 9.4
     },
     {
      "model": "T-8039",
      "group": "scale",
      "pieces": 4,
      "delta": 1.7,
-     "spend": 18
+     "spend": 18.4
     },
     {
      "model": "T-8044",
@@ -65,7 +65,7 @@
      "group": "scale",
      "pieces": 2,
      "delta": 1.1,
-     "spend": 7.9
+     "spend": 8.3
     }
    ],
    "droppers": [
@@ -102,14 +102,14 @@
      "group": "scale",
      "pieces": 1,
      "delta": -1.3,
-     "spend": 17.9
+     "spend": 18.2
     },
     {
      "model": "L-2507",
      "group": "scale",
      "pieces": 7,
      "delta": -1.1,
-     "spend": 15.6
+     "spend": 15.9
     }
    ],
    "executed": [
@@ -328,10 +328,82 @@
      "model": "L-2507",
      "result": "done",
      "note": ""
+    },
+    {
+     "kind": "10h",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "guard",
+     "model": "H-1976",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "guard",
+     "model": "H-1978",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "guard",
+     "model": "T-8059",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "retire",
+     "model": "L-2507",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "retire",
+     "model": "T-8039",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "scale",
+     "model": "T-8053",
+     "result": "rejected",
+     "note": "ad set 'SCALE T-8053' already exists and is running"
+    },
+    {
+     "kind": "scale2",
+     "model": "T-8053",
+     "result": "rejected",
+     "note": "ad set 'SCALE V2 T-8053' already exists and is running"
+    },
+    {
+     "kind": "scale",
+     "model": "T-8073",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "K-66981",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "K-3539",
+     "result": "rejected",
+     "note": "cap: 8 creates per run"
+    },
+    {
+     "kind": "test",
+     "model": "K-6669",
+     "result": "rejected",
+     "note": "cap: 8 creates per run"
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-13T18:40:22.105Z"
+   "writtenAt": "2026-12-13T19:10:31.068Z"
   },
   {
    "day": "2026-12-12",
@@ -635,7 +707,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-13T18:40:22.105Z"
+   "writtenAt": "2026-12-13T19:10:31.068Z"
   },
   {
    "day": "2026-12-11",
