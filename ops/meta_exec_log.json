@@ -49163,5 +49163,29 @@
    "id": "120253676530730723"
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-13-13h-chat-ex-season",
+  "op": "lp_set_filter",
+  "target": "1558331459665173",
+  "why": "owner 13 Dec: season-end test pieces only in their own A/B sets",
+  "at": "2026-12-13T13:23+03:00",
+  "day": "2026-12-13",
+  "old_filter": "{\"and\":[{\"availability\":{\"eq\":\"in stock\"}},{\"custom_label_2\":{\"neq\":\"FULL\"}}]}",
+  "product_count_before": 831,
+  "product_count_after": 831,
+  "result": "done"
+ },
+ {
+  "id": "2026-12-13-13h-unseen-ex-season",
+  "op": "lp_set_filter",
+  "target": "1127081566859636",
+  "why": "owner 13 Dec: season-end test pieces only in their own A/B sets",
+  "at": "2026-12-13T13:23+03:00",
+  "day": "2026-12-13",
+  "old_filter": "{\"and\":[{\"custom_label_1\":{\"eq\":\"UNSEEN\"}},{\"availability\":{\"eq\":\"in stock\"}},{\"custom_label_2\":{\"neq\":\"FULL\"}}]}",
+  "product_count_before": 123,
+  "product_count_after": 123,
+  "result": "done"
  }
 ]
