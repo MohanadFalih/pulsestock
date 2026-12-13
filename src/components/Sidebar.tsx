@@ -31,7 +31,7 @@ function navItems(): NavItem[] {
   return [
     { label: "Guardian", to: "/", icon: ShieldCheck },
     { label: "Real Profit", to: "/profit", icon: TrendingUp },
-    { label: "Resale ladder", to: "/resale", icon: Tags },
+    { label: "Clearance", to: "/clearance", icon: Tags },
     { label: "Archive", to: "/archive", icon: Archive },
   ];
 }

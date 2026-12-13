@@ -15,6 +15,7 @@ const PAGES: { to: string; name: string; why: string }[] = [
   { to: "/inventory", name: "Inventory", why: "archived age-discount rule (80% / 60%)" },
   { to: "/products", name: "Products", why: "old lifecycle stages; model page comes back inside Guardian" },
   { to: "/profit#models", name: "Real Profit › Ad models", why: "one break-even (18.75$ at 1,600) for every model" },
+  { to: "/resale", name: "Resale ladder", why: "ladder replaced by two prices (normal / season-end), owner 13 Dec" },
   { to: "/profit#experiment", name: "Real Profit › Budget experiment", why: "300 ↔ 400 test, cancelled 8 Nov" },
 ];
 
