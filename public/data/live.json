@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-13T19:03:47.593094+00:00",
+ "syncedAt": "2026-12-13T19:33:55.197932+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -278,7 +278,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 11,
-    "lastChecked": "2026-12-13T18:48:41Z",
+    "lastChecked": "2026-12-13T19:19:35Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -5561,19 +5561,19 @@
    "odooCreatedDate": "2026-11-25",
    "firstOrderDate": "2026-11-29",
    "lastOrderDate": "2026-12-13",
-   "orders": 8,
-   "units": 9,
-   "revenue": 441000,
+   "orders": 9,
+   "units": 10,
+   "revenue": 490000,
    "delivered": 2,
    "returned": 1,
-   "unitsBoughtFromSupplier": 9,
+   "unitsBoughtFromSupplier": 10,
    "returnedStock": 1,
    "unitPrice": 49000.0,
-   "orderVelocity7d": 0.86,
+   "orderVelocity7d": 1.0,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 49,
-    "lastChecked": "2026-12-13T16:42:33Z",
+    "qty": 48,
+    "lastChecked": "2026-12-13T19:13:37Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -5586,7 +5586,7 @@
      {
       "color": "أسود / Siyah",
       "size": "STD",
-      "qty": 10,
+      "qty": 9,
       "product_id": 736468
      },
      {
@@ -48582,9 +48582,9 @@
      98000
     ],
     "2026-12-13": [
-     3,
      4,
-     196000
+     5,
+     245000
     ]
    },
    "7670": {
@@ -64795,10 +64795,31 @@
    "2026-12-10": 41,
    "2026-12-11": 46,
    "2026-12-12": 52,
-   "2026-12-13": 46
+   "2026-12-13": 47
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36273",
+   "d": "2026-12-13",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1983",
+     "pid": 736468,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36272",
    "d": "2026-12-13",
@@ -72811,6 +72832,7 @@
      "var": "رصاصي / Antrasit, 1"
     }
    ],
+   "pd": "2026-12-13",
    "src": "Instagram",
    "ful": "محمود"
   },
