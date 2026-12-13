@@ -4331,6 +4331,13 @@
    "usd": 38.4,
    "rule": "charter",
    "why": "owner 12 Dec: hard ceiling 400$ — even −20% tonight (3-day lock lifted by owner) · CATALOG | TURKEY ACTIVE 48.0$→38.4$"
+  },
+  {
+   "id": "2026-12-13-11h-read-selvim-set",
+   "op": "raw",
+   "target": "120253327710670723/adsets",
+   "fields": "id,name,effective_status,daily_budget,promoted_object,targeting{product_audience_specs}",
+   "why": "read-only: which product set CATALOG | SELVIM uses, before removing MSA980 (owner 13 Dec)"
   }
  ]
 }
