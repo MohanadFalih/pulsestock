@@ -40,6 +40,16 @@ const posted: { models: Record<string, { last: string; lastVideo: string | null 
 const ageOf = (d: string) => Math.round((Date.parse(`${today}T12:00:00Z`) - Date.parse(`${d}T12:00:00Z`)) / 86_400_000);
 const t = computeTonight(live.ordersDetail, live.stockDetail, live.products ?? [], profit, today);
 
+// 13 Dec: the 16:10 run planned 50 trials because profit.json had NO per-model spend (the Meta
+// fetch failed that sync) — every selling model looked "without an own ad". With spend data
+// missing or thin the planner decides nothing: one missed run is cheap, a wrong one is not.
+const skuDaily: Record<string, Record<string, number>> = profit?.meta?.skuDaily ?? {};
+const yday = new Date(Date.parse(`${today}T12:00:00Z`) - 86_400_000).toISOString().slice(0, 10);
+const ydaySpend = Object.values(skuDaily[yday] ?? {}).reduce((s, v) => s + (v || 0), 0);
+const SPEND_MIN = Number(process.env.AUTOPILOT_MIN_SPEND ?? 150);
+const dataOk = ydaySpend >= SPEND_MIN;
+if (!dataOk) console.log(`autopilot: per-model spend for ${yday} is ${ydaySpend.toFixed(0)}$ (< ${SPEND_MIN}$) — Meta data missing, nothing planned`);
+
 type Q = Record<string, unknown> & { id: string; op: string; rule: string; why: string };
 const camp: Record<string, { campaign: string; spend: number }[]> = profit?.meta?.skuCampaigns7d ?? {};
 /** Already graduated: spend in MESSAGES within 7 days (its SCALE sets exist). */
@@ -188,14 +198,19 @@ const room = (list: Q[], fill: boolean, tag: string): Q => ({
   why: `charter: total 390–400$ — ${fill ? "fill to the floor with the strongest" : "make room for tonight's new sets from the weakest"}`,
 });
 const dayCreates = creates.filter((a) => a.id.includes("-test-"));
-const plan =
-  MODE === "enter"
+const plan = !dataOk
+  ? []
+  : MODE === "enter"
     ? dayCreates.length ? [room(dayCreates, false, "room"), ...dayCreates] : []
     : [...pauses, room(creates, false, "room"), ...creates, ...raises, room([], true, "fill")];
 const prev: { actions?: Q[] } = existsSync(OUT) ? read(OUT) : {};
 // Keep earlier runs (their ids are in the log); replace only this run's own slot.
 const mine = (a: Q) => (MODE === "enter" ? a.id.startsWith(`ap-${today}-${slot}`) : a.id.startsWith(`ap-${today}-`) && !/-\d\dh-/.test(a.id));
-const keep = (prev.actions ?? []).filter((a) => !mine(a)).slice(-300);
+// 13 Dec: an earlier run's plan that never reached the log (run cancelled at the timeout) is
+// dropped, not carried — every run plans fresh from fresh data, and the executor would otherwise
+// replay a stale plan (14 trials for models that already had ads).
+const logged = new Set(execLog.map((e) => e.id));
+const keep = (prev.actions ?? []).filter((a) => !mine(a) && logged.has(a.id)).slice(-300);
 writeFileSync(
   OUT,
   JSON.stringify({ generatedAt: now.toISOString(), today, mode: MODE, summary: { underAd: t.underAd, leaving: t.leaving, ready: t.candidates, needVideo: t.needVideo }, actions: [...keep, ...plan] }, null, 1) + "\n"
