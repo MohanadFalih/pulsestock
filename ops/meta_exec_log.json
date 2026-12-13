@@ -48889,5 +48889,117 @@
    "data": []
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-13-13h-season-set-A",
+  "op": "create_product_set",
+  "target": "1416863337009116",
+  "why": "owner 13 Dec: summer season-end test, arm A (19k)",
+  "at": "2026-12-13T13:19+03:00",
+  "day": "2026-12-13",
+  "product_set": {
+   "id": "2948233985538916",
+   "name": "LAST PIECES | SEASON A",
+   "filter": "{\"and\":[{\"custom_label_2\":{\"eq\":\"SEASON_A\"}},{\"availability\":{\"eq\":\"in stock\"}}]}",
+   "product_count": 27
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-13-13h-season-set-B",
+  "op": "create_product_set",
+  "target": "1416863337009116",
+  "why": "owner 13 Dec: summer season-end test, arm B (25k)",
+  "at": "2026-12-13T13:19+03:00",
+  "day": "2026-12-13",
+  "product_set": {
+   "id": "1026099956602899",
+   "name": "LAST PIECES | SEASON B",
+   "filter": "{\"and\":[{\"custom_label_2\":{\"eq\":\"SEASON_B\"}},{\"availability\":{\"eq\":\"in stock\"}}]}",
+   "product_count": 27
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-13-13h-read-CHAT",
+  "op": "raw",
+  "target": "1558331459665173",
+  "why": "read-only: current LP filter before excluding SEASON_A/B",
+  "at": "2026-12-13T13:19+03:00",
+  "day": "2026-12-13",
+  "raw": {
+   "id": "1558331459665173",
+   "name": "قطعة أخيرة | متوفر",
+   "filter": "{\"and\":[{\"availability\":{\"eq\":\"in stock\"}},{\"custom_label_2\":{\"neq\":\"FULL\"}}]}",
+   "product_count": 831
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-13-13h-read-UNSEEN",
+  "op": "raw",
+  "target": "1127081566859636",
+  "why": "read-only: current LP filter before excluding SEASON_A/B",
+  "at": "2026-12-13T13:19+03:00",
+  "day": "2026-12-13",
+  "raw": {
+   "id": "1127081566859636",
+   "name": "LAST PIECES | UNSEEN",
+   "filter": "{\"and\":[{\"custom_label_1\":{\"eq\":\"UNSEEN\"}},{\"availability\":{\"eq\":\"in stock\"}},{\"custom_label_2\":{\"neq\":\"FULL\"}}]}",
+   "product_count": 123
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-13-13h-read-TODAY",
+  "op": "raw",
+  "target": "1471567095121966",
+  "why": "read-only: current LP filter before excluding SEASON_A/B",
+  "at": "2026-12-13T13:19+03:00",
+  "day": "2026-12-13",
+  "raw": {
+   "id": "1471567095121966",
+   "name": "LAST PIECES | TODAY",
+   "filter": "{\"and\":[{\"custom_label_2\":{\"eq\":\"TODAY\"}},{\"availability\":{\"eq\":\"in stock\"}}]}",
+   "product_count": 39
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-13-13h-read-lp-adsets",
+  "op": "raw",
+  "target": "120252218976640723/adsets",
+  "why": "read-only: LP ad sets + budgets before season-end split",
+  "at": "2026-12-13T13:19+03:00",
+  "day": "2026-12-13",
+  "raw": {
+   "data": [
+    {
+     "id": "120253728516410723",
+     "name": "DENIZ | LAST PIECES | TODAY",
+     "effective_status": "ACTIVE",
+     "daily_budget": "1570"
+    },
+    {
+     "id": "120253676530730723",
+     "name": "DENIZ | LAST PIECES | UNSEEN",
+     "effective_status": "ACTIVE",
+     "daily_budget": "1357"
+    },
+    {
+     "id": "120252218976630723",
+     "name": "DENIZ | LAST PIECES | CHAT",
+     "effective_status": "ACTIVE",
+     "daily_budget": "2073"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVFIzSEI4ZAkFKLTZAyY1dQWUxwamFZAMnE1c252MmI3dTNzLXJwMlFpWi1UT2NPWHNGbWF3eVBxQUZA2WTNWNUgwamFhZA3ZAWR3lGejVpSjI2T0Fpa2VCcXdB",
+     "after": "QVFIVFVJeFFGU19FV2haX0x2YTlWb3VUUkhWYXloZAXhJV0tJUTMyV1lkYnJ1YVlEV3p2OEZAZAUl8yaEFLY2l0ek1sRjZA6THAyUG9GcUhkS0x5Vlo5dzRXS3NB"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
