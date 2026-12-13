@@ -11,6 +11,7 @@ import Finance from "@/pages/Finance";
 import Profit from "@/pages/Profit";
 import Inventory from "@/pages/Inventory";
 import Resale from "@/pages/Resale";
+import Clearance from "@/pages/Clearance";
 import Guardian from "@/pages/Guardian";
 import Archive from "@/pages/Archive";
 
@@ -31,6 +32,7 @@ export default function App() {
           <Route path="/profit" element={<Profit />} />
           <Route path="/inventory" element={<Inventory />} />
           <Route path="/resale" element={<Resale />} />
+          <Route path="/clearance" element={<Clearance />} />
           <Route path="*" element={<Guardian />} />
         </Routes>
       </Layout>
