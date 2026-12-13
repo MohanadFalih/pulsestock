@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-13T08:40:27.828Z",
+ "generatedAt": "2026-12-13T09:10:39.191Z",
  "today": "2026-12-13",
  "since": "2026-11-26",
  "lesson": [
-  "Sat 2026-12-12: 46 orders (+11 vs day before, +18 vs last Sat), operating 741k IQD, spend $345.1, chat→order 7.6% (still growing: ~43% of a day's ad orders book in the next 2 days).",
+  "Sat 2026-12-12: 46 orders (+11 vs day before, +18 vs last Sat), operating 741k IQD, spend $345.2, chat→order 7.6% (still growing: ~43% of a day's ad orders book in the next 2 days).",
   "Why: the chat→order rate moved most (chats -5.3 orders, rate +16.5 orders vs the 7-day base). Carried by H-2002 (+4, trial), L-2507 (+2.9, scale), T-8053 (+2, trial). Dropped: T-8059 (-2.7, scale), H-1945 (-1.3, none), H-1976 (-1.1, scale).",
   "Today: 4 model(s) leave the ads tonight, 5 trial(s) ready to open, 5 need a new video first (L-1800, L-8888, K-6669, L-9803, L-2020)."
  ],
@@ -12,18 +12,18 @@
    "day": "2026-12-13",
    "weekday": "Sun",
    "complete": false,
-   "orders": 10,
-   "pieces": 10,
-   "spend": 138.2,
-   "chats": 247,
-   "rate": 4,
+   "orders": 11,
+   "pieces": 11,
+   "spend": 148.6,
+   "chats": 257,
+   "rate": 4.3,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
    "modelsUnderAd": 30,
-   "modelsSelling": 8,
-   "fromChats": -24.5,
-   "fromRate": -2.8,
+   "modelsSelling": 9,
+   "fromChats": -24,
+   "fromRate": -2.3,
    "carriers": [],
    "droppers": [
     {
@@ -31,14 +31,14 @@
      "group": "scale",
      "pieces": 2,
      "delta": -6.1,
-     "spend": 6.6
+     "spend": 7.1
     },
     {
      "model": "L-3317",
      "group": "scale",
      "pieces": 0,
      "delta": -2.3,
-     "spend": 8.3
+     "spend": 9
     },
     {
      "model": "T-8059",
@@ -52,7 +52,7 @@
      "group": "scale",
      "pieces": 0,
      "delta": -1.6,
-     "spend": 3.6
+     "spend": 3.7
     },
     {
      "model": "L-1800",
@@ -69,9 +69,124 @@
      "spend": 0
     }
    ],
-   "executed": [],
+   "executed": [
+    {
+     "kind": "scale",
+     "model": "H-1986",
+     "result": "rejected",
+     "note": "ad set 'SCALE H-1986' already exists and is running"
+    },
+    {
+     "kind": "scale2",
+     "model": "H-1986",
+     "result": "rejected",
+     "note": "ad set 'SCALE V2 H-1986' already exists and is running"
+    },
+    {
+     "kind": "scale2",
+     "model": "H-1987",
+     "result": "rejected",
+     "note": "ad set 'SCALE V2 H-1987' already exists and is running"
+    },
+    {
+     "kind": "scale",
+     "model": "H-1994",
+     "result": "rejected",
+     "note": "ad set 'SCALE H-1994' already exists and is running"
+    },
+    {
+     "kind": "scale2",
+     "model": "H-1994",
+     "result": "rejected",
+     "note": "ad set 'SCALE V2 H-1994' already exists and is running"
+    },
+    {
+     "kind": "scale",
+     "model": "L-1648",
+     "result": "rejected",
+     "note": "ad set 'SCALE L-1648' already exists and is running"
+    },
+    {
+     "kind": "scale2",
+     "model": "L-1648",
+     "result": "rejected",
+     "note": "ad set 'SCALE V2 L-1648' already exists and is running"
+    },
+    {
+     "kind": "scale",
+     "model": "T-8024",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "scale",
+     "model": "T-8053",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "scale2",
+     "model": "T-8053",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "T-8017",
+     "result": "rejected",
+     "note": "T-8017: every page post found has no photo/video for ads — needs a new video post"
+    },
+    {
+     "kind": "test",
+     "model": "L-1800",
+     "result": "rejected",
+     "note": "L-1800: every page post found has no photo/video for ads — needs a new video post"
+    },
+    {
+     "kind": "test",
+     "model": "L-8888",
+     "result": "rejected",
+     "note": "L-8888: every page post found has no photo/video for ads — needs a new video post"
+    },
+    {
+     "kind": "test",
+     "model": "L-9803",
+     "result": "rejected",
+     "note": "L-9803: every page post found has no photo/video for ads — needs a new video post"
+    },
+    {
+     "kind": "raise",
+     "model": "H-2002",
+     "result": "rejected",
+     "note": "no active SCALE ad set with its own budget for H-2002"
+    },
+    {
+     "kind": "raise",
+     "model": "L-3317",
+     "result": "rejected",
+     "note": "ceiling: 575 > 400$"
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "L-1240",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual set_budget",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual balance",
+     "model": "",
+     "result": "done",
+     "note": ""
+    }
+   ],
    "events": [],
-   "writtenAt": "2026-12-13T08:40:27.828Z"
+   "writtenAt": "2026-12-13T09:10:39.191Z"
   },
   {
    "day": "2026-12-12",
@@ -79,12 +194,12 @@
    "complete": true,
    "orders": 46,
    "pieces": 51,
-   "spend": 345.1,
+   "spend": 345.2,
    "chats": 604,
    "rate": 7.6,
-   "beforeFixed": 1034575,
-   "operating": 741188,
-   "operatingAvg7": 323059,
+   "beforeFixed": 1034544,
+   "operating": 741157,
+   "operatingAvg7": 323054,
    "modelsUnderAd": 34,
    "modelsSelling": 26,
    "fromChats": -5.3,
@@ -375,7 +490,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-13T08:40:27.828Z"
+   "writtenAt": "2026-12-13T09:10:39.191Z"
   },
   {
    "day": "2026-12-11",

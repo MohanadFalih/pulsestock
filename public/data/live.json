@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-13T08:33:53.739928+00:00",
+ "syncedAt": "2026-12-13T09:03:47.204258+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -43394,17 +43394,17 @@
    "stage": "selling",
    "odooCreatedDate": "2025-10-08",
    "firstOrderDate": "2025-10-16",
-   "lastOrderDate": "2026-12-12",
-   "orders": 709,
-   "units": 745,
-   "revenue": 37535000,
+   "lastOrderDate": "2026-12-13",
+   "orders": 710,
+   "units": 746,
+   "revenue": 37618000,
    "delivered": 741,
    "returned": 130,
    "unitsBoughtFromSupplier": 623,
    "returnedStock": 4,
    "unitPrice": 83000.0,
-   "orderVelocity7d": 1.14,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 219,
     "lastChecked": "2026-12-12T18:35:25Z",
@@ -47549,20 +47549,20 @@
    "sku": "H-1438",
    "category": "Takim (Tunik & Pantolon)",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2025-05-20",
    "firstOrderDate": "2025-07-08",
-   "lastOrderDate": "2026-11-21",
-   "orders": 123,
-   "units": 129,
-   "revenue": 4478000,
+   "lastOrderDate": "2026-12-13",
+   "orders": 124,
+   "units": 130,
+   "revenue": 4503000,
    "delivered": 127,
    "returned": 27,
    "unitsBoughtFromSupplier": 95,
    "returnedStock": 3,
    "unitPrice": 61000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 22,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": "2026-12-01T07:57:29Z",
@@ -62455,6 +62455,11 @@
      1,
      1,
      83000
+    ],
+    "2026-12-13": [
+     1,
+     1,
+     83000
     ]
    },
    "5931": {
@@ -64050,6 +64055,11 @@
      1,
      1,
      25000
+    ],
+    "2026-12-13": [
+     1,
+     1,
+     25000
     ]
    }
   },
@@ -64482,10 +64492,29 @@
    "2026-12-10": 41,
    "2026-12-11": 46,
    "2026-12-12": 52,
-   "2026-12-13": 10
+   "2026-12-13": 12
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36229",
+   "d": "2026-12-13",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1438",
+     "pid": 638900,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "رصاصي فاتح / Gri, 52"
+    }
+   ],
+   "src": "Facebook"
+  },
   {
    "id": "S36228",
    "d": "2026-12-13",
@@ -64526,6 +64555,27 @@
     }
    ],
    "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36226",
+   "d": "2026-12-13",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1729",
+     "pid": 674649,
+     "qty": 1,
+     "price": 83000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 3"
+    }
+   ],
+   "src": "Instagram",
    "ful": "turkey"
   },
   {

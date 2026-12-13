@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T08:40:27.828Z",
+ "generatedAt": "2026-12-13T09:10:39.191Z",
  "today": "2026-12-13",
  "summary": {
   "byKind": {
@@ -30,7 +30,7 @@
    "second": {
     "right": 0,
     "wrong": 0,
-    "pending": 2,
+    "pending": 3,
     "info": 0
    },
    "extend": {
@@ -84,7 +84,7 @@
    "model": "H-1994",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $3.4/pc < half break-even $8.9 with 4 pcs → +20% on the SCALE set",
+   "why": "3 days $3.5/pc < half break-even $8.9 with 4 pcs → +20% on the SCALE set",
    "breakEven": 17.86,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $17.9",
    "dueOn": "2026-12-20",
@@ -123,7 +123,7 @@
    "model": "T-8039",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $5.7/pc < half break-even $18.4 with 9 pcs → +20% on the SCALE set",
+   "why": "3 days $5.8/pc < half break-even $18.4 with 9 pcs → +20% on the SCALE set",
    "breakEven": 36.84,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $36.8",
    "dueOn": "2026-12-20",
@@ -362,6 +362,19 @@
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $18.3",
    "dueOn": "2026-12-19",
    "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-12:second:T-8053",
+   "day": "2026-12-12",
+   "model": "T-8053",
+   "kind": "second",
+   "rule": "",
+   "why": "T-8053 9 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+   "breakEven": 18.15,
+   "prediction": "next 7 days: pieces at cost/pc ≤ break-even $18.1",
+   "dueOn": "2026-12-19",
+   "executed": true,
    "grade": "pending"
   },
   {
