@@ -4371,6 +4371,78 @@
    },
    "fields": "name,retailer_id",
    "why": "read-only: are MSA980 products still in the Selvim set?"
+  },
+  {
+   "id": "2026-12-13-13h-season-set-A",
+   "op": "create_product_set",
+   "target": "1416863337009116",
+   "name": "LAST PIECES | SEASON A",
+   "filter": {
+    "and": [
+     {
+      "custom_label_2": {
+       "eq": "SEASON_A"
+      }
+     },
+     {
+      "availability": {
+       "eq": "in stock"
+      }
+     }
+    ]
+   },
+   "rule": "owner",
+   "why": "owner 13 Dec: summer season-end test, arm A (19k)"
+  },
+  {
+   "id": "2026-12-13-13h-season-set-B",
+   "op": "create_product_set",
+   "target": "1416863337009116",
+   "name": "LAST PIECES | SEASON B",
+   "filter": {
+    "and": [
+     {
+      "custom_label_2": {
+       "eq": "SEASON_B"
+      }
+     },
+     {
+      "availability": {
+       "eq": "in stock"
+      }
+     }
+    ]
+   },
+   "rule": "owner",
+   "why": "owner 13 Dec: summer season-end test, arm B (25k)"
+  },
+  {
+   "id": "2026-12-13-13h-read-CHAT",
+   "op": "raw",
+   "target": "1558331459665173",
+   "fields": "id,name,filter,product_count",
+   "why": "read-only: current LP filter before excluding SEASON_A/B"
+  },
+  {
+   "id": "2026-12-13-13h-read-UNSEEN",
+   "op": "raw",
+   "target": "1127081566859636",
+   "fields": "id,name,filter,product_count",
+   "why": "read-only: current LP filter before excluding SEASON_A/B"
+  },
+  {
+   "id": "2026-12-13-13h-read-TODAY",
+   "op": "raw",
+   "target": "1471567095121966",
+   "fields": "id,name,filter,product_count",
+   "why": "read-only: current LP filter before excluding SEASON_A/B"
+  },
+  {
+   "id": "2026-12-13-13h-read-lp-adsets",
+   "op": "raw",
+   "target": "120252218976640723/adsets",
+   "fields": "id,name,effective_status,daily_budget",
+   "why": "read-only: LP ad sets + budgets before season-end split"
   }
  ]
 }
