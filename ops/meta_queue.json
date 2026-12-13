@@ -4443,6 +4443,20 @@
    "target": "120252218976640723/adsets",
    "fields": "id,name,effective_status,daily_budget",
    "why": "read-only: LP ad sets + budgets before season-end split"
+  },
+  {
+   "id": "2026-12-13-13h-read-src-TODAY",
+   "op": "raw",
+   "target": "120253728516410723",
+   "fields": "name,targeting,optimization_goal,promoted_object,ads{name,status,creative{body,object_story_spec{template_data{message,name,description}}}}",
+   "why": "read-only: compare LP sources before season-end copies"
+  },
+  {
+   "id": "2026-12-13-13h-read-src-UNSEEN",
+   "op": "raw",
+   "target": "120253676530730723",
+   "fields": "name,targeting,optimization_goal,promoted_object,ads{name,status,creative{body,object_story_spec{template_data{message,name,description}}}}",
+   "why": "read-only: compare LP sources before season-end copies"
   }
  ]
 }
