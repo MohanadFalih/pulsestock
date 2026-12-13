@@ -48110,5 +48110,626 @@
   "day": "2026-12-12",
   "result": "error",
   "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
+ },
+ {
+  "id": "ap-2026-12-12-scale-H-1986",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1986 9 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "ad set 'SCALE H-1986' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-scale2-H-1986",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1986 9 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "ad set 'SCALE V2 H-1986' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-scale2-H-1987",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 6: H-1987 3 days $5.6/pc < a third of break-even $5.9 with 5 pcs → second SCALE set 12$, another video",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "ad set 'SCALE V2 H-1987' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-scale-H-1994",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1994 8 pcs in 7 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "ad set 'SCALE H-1994' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-scale2-H-1994",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1994 8 pcs in 7 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "ad set 'SCALE V2 H-1994' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-scale-L-1648",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1648 9 pcs in 5 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "ad set 'SCALE L-1648' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-scale2-L-1648",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1648 9 pcs in 5 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "ad set 'SCALE V2 L-1648' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-12-scale-T-8024",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8024 day 7 (extended): 6 pcs ≥ 5 → SCALE 12$",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "adset": "120253897574810723",
+  "ads": [
+   {
+    "ad": "120253897583130723",
+    "post": "115435042437123_1651866786976441"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-scale-T-8053",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8053 9 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "adset": "120253897658930723",
+  "ads": [
+   {
+    "ad": "120253897668230723",
+    "post": "115435042437123_1650476607115459"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-scale2-T-8053",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8053 9 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "adset": "120253898018870723",
+  "ads": [
+   {
+    "ad": "120253898046990723",
+    "post": "115435042437123_1650476607115459"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-test-T-8017",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 168",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "T-8017: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-12-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 11 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 288 · new video 2026-12-07",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "L-1800: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-12-test-L-8888",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-8888 2 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 357 · new video 2026-12-10",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "L-8888: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-12-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 1 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "L-9803: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-12-raise-H-2002",
+  "op": "raise_model",
+  "target": "",
+  "why": "autopilot rule 6: H-2002 3 days $0.3/pc < half break-even $8.7 with 4 pcs → +20% on the SCALE set",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "no active SCALE ad set with its own budget for H-2002"
+ },
+ {
+  "id": "ap-2026-12-12-raise-L-3317",
+  "op": "raise_model",
+  "target": "",
+  "why": "autopilot rule 6: L-3317 3 days $9.3/pc < half break-even $9.8 with 7 pcs → +20% on the SCALE set",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "rejected",
+  "reason": "ceiling: 575 > 400$"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253677216550723",
+  "op": "set_budget",
+  "target": "120253677216550723",
+  "name": "SCALE V2 L-1240",
+  "old_usd": 7.68,
+  "new_usd": 6.14,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: make room inside 400$ — L-1240 is among the weakest (cost/pc vs break-even)",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253635497260723",
+  "op": "set_budget",
+  "target": "120253635497260723",
+  "name": "SCALE L-1240",
+  "old_usd": 11.06,
+  "new_usd": 8.85,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: make room inside 400$ — L-1240 is among the weakest (cost/pc vs break-even)",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253898018870723",
+  "op": "set_budget",
+  "target": "120253898018870723",
+  "name": "SCALE V2 T-8053",
+  "old_usd": 12.0,
+  "new_usd": 9.6,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253897658930723",
+  "op": "set_budget",
+  "target": "120253897658930723",
+  "name": "SCALE T-8053",
+  "old_usd": 12.0,
+  "new_usd": 9.6,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253897574810723",
+  "op": "set_budget",
+  "target": "120253897574810723",
+  "name": "SCALE T-8024",
+  "old_usd": 12.0,
+  "new_usd": 9.6,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253897302460723",
+  "op": "set_budget",
+  "target": "120253897302460723",
+  "name": "SCALE V2 L-1648",
+  "old_usd": 12.0,
+  "new_usd": 9.6,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253897256650723",
+  "op": "set_budget",
+  "target": "120253897256650723",
+  "name": "SCALE L-1648",
+  "old_usd": 12.0,
+  "new_usd": 9.6,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253897200910723",
+  "op": "set_budget",
+  "target": "120253897200910723",
+  "name": "SCALE V2 H-1994",
+  "old_usd": 12.0,
+  "new_usd": 9.6,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253897148230723",
+  "op": "set_budget",
+  "target": "120253897148230723",
+  "name": "SCALE H-1994",
+  "old_usd": 12.0,
+  "new_usd": 9.6,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253897056520723",
+  "op": "set_budget",
+  "target": "120253897056520723",
+  "name": "SCALE V2 H-1986",
+  "old_usd": 12.0,
+  "new_usd": 9.6,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253897013290723",
+  "op": "set_budget",
+  "target": "120253897013290723",
+  "name": "SCALE H-1986",
+  "old_usd": 12.0,
+  "new_usd": 9.6,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253797602680723",
+  "op": "set_budget",
+  "target": "120253797602680723",
+  "name": "DENIZ | SELVIM TOP",
+  "old_usd": 9.6,
+  "new_usd": 7.68,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253687925120723",
+  "op": "set_budget",
+  "target": "120253687925120723",
+  "name": "SCALE V2 H-1962",
+  "old_usd": 7.68,
+  "new_usd": 6.14,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253635555980723",
+  "op": "set_budget",
+  "target": "120253635555980723",
+  "name": "SCALE T-8048",
+  "old_usd": 9.22,
+  "new_usd": 7.38,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253630865620723",
+  "op": "set_budget",
+  "target": "120253630865620723",
+  "name": "SCALE H-1980",
+  "old_usd": 7.68,
+  "new_usd": 6.14,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253615384970723",
+  "op": "set_budget",
+  "target": "120253615384970723",
+  "name": "SCALE M-5678",
+  "old_usd": 7.68,
+  "new_usd": 6.14,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253615302630723",
+  "op": "set_budget",
+  "target": "120253615302630723",
+  "name": "SCALE L-7072",
+  "old_usd": 7.68,
+  "new_usd": 6.14,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253597553120723",
+  "op": "set_budget",
+  "target": "120253597553120723",
+  "name": "SCALE H-1962",
+  "old_usd": 7.68,
+  "new_usd": 6.14,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253597510810723",
+  "op": "set_budget",
+  "target": "120253597510810723",
+  "name": "SCALE H-1975",
+  "old_usd": 7.68,
+  "new_usd": 6.14,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253538834890723",
+  "op": "set_budget",
+  "target": "120253538834890723",
+  "name": "SCALE H-1951",
+  "old_usd": 7.68,
+  "new_usd": 6.14,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253462493750723",
+  "op": "set_budget",
+  "target": "120253462493750723",
+  "name": "SCALE H-1970",
+  "old_usd": 8.96,
+  "new_usd": 7.17,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253367019330723",
+  "op": "set_budget",
+  "target": "120253367019330723",
+  "name": "SCALE M-4043",
+  "old_usd": 8.96,
+  "new_usd": 7.17,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253327710680723",
+  "op": "set_budget",
+  "target": "120253327710680723",
+  "name": "CATALOG | SELVIM",
+  "old_usd": 23.04,
+  "new_usd": 18.43,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill:120253169085020723",
+  "op": "set_budget",
+  "target": "120253169085020723",
+  "name": "CATALOG | TURKEY ACTIVE",
+  "old_usd": 38.4,
+  "new_usd": 30.72,
+  "raise": false,
+  "rule": "charter",
+  "why": "charter: hard ceiling 400$ — even cut x0.80",
+  "day": "2026-12-13",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-12-fill",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — fill to the floor with the strongest",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "total_before": 573.64,
+  "cuts": [
+   {
+    "model": "L-1240",
+    "set": "SCALE V2 L-1240",
+    "to": 6.14
+   },
+   {
+    "model": "L-1240",
+    "set": "SCALE L-1240",
+    "to": 8.85
+   },
+   {
+    "set": "SCALE V2 T-8053",
+    "to": 9.6
+   },
+   {
+    "set": "SCALE T-8053",
+    "to": 9.6
+   },
+   {
+    "set": "SCALE T-8024",
+    "to": 9.6
+   },
+   {
+    "set": "SCALE V2 L-1648",
+    "to": 9.6
+   },
+   {
+    "set": "SCALE L-1648",
+    "to": 9.6
+   },
+   {
+    "set": "SCALE V2 H-1994",
+    "to": 9.6
+   },
+   {
+    "set": "SCALE H-1994",
+    "to": 9.6
+   },
+   {
+    "set": "SCALE V2 H-1986",
+    "to": 9.6
+   },
+   {
+    "set": "SCALE H-1986",
+    "to": 9.6
+   },
+   {
+    "set": "DENIZ | SELVIM TOP",
+    "to": 7.68
+   },
+   {
+    "set": "SCALE V2 H-1962",
+    "to": 6.14
+   },
+   {
+    "set": "SCALE T-8048",
+    "to": 7.38
+   },
+   {
+    "set": "SCALE H-1980",
+    "to": 6.14
+   },
+   {
+    "set": "SCALE M-5678",
+    "to": 6.14
+   },
+   {
+    "set": "SCALE L-7072",
+    "to": 6.14
+   },
+   {
+    "set": "SCALE H-1962",
+    "to": 6.14
+   },
+   {
+    "set": "SCALE H-1975",
+    "to": 6.14
+   },
+   {
+    "set": "SCALE H-1951",
+    "to": 6.14
+   },
+   {
+    "set": "SCALE H-1970",
+    "to": 7.17
+   },
+   {
+    "set": "SCALE M-4043",
+    "to": 7.17
+   },
+   {
+    "set": "CATALOG | SELVIM",
+    "to": 18.43
+   },
+   {
+    "set": "CATALOG | TURKEY ACTIVE",
+    "to": 30.72
+   }
+  ],
+  "raises": [],
+  "lp": [],
+  "even_cut_factor": 0.8,
+  "total_after": 517.88,
+  "note": "still 518$ with tonight's new sets > 400$ — some creates will be refused",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-13-10h-room",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest",
+  "at": "2026-12-13T10:46+03:00",
+  "day": "2026-12-13",
+  "result": "error",
+  "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
  }
 ]
