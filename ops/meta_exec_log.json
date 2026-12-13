@@ -48741,5 +48741,78 @@
   "day": "2026-12-13",
   "result": "error",
   "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
+ },
+ {
+  "id": "2026-12-13-11h-read-selvim-set",
+  "op": "raw",
+  "target": "120253327710670723/adsets",
+  "why": "read-only: which product set CATALOG | SELVIM uses, before removing MSA980 (owner 13 Dec)",
+  "at": "2026-12-13T12:06+03:00",
+  "day": "2026-12-13",
+  "raw": {
+   "data": [
+    {
+     "id": "120253797602680723",
+     "name": "DENIZ | SELVIM TOP",
+     "effective_status": "ACTIVE",
+     "daily_budget": "768",
+     "promoted_object": {
+      "pixel_id": "950131427639553",
+      "custom_event_type": "PURCHASE",
+      "smart_pse_enabled": false
+     }
+    },
+    {
+     "id": "120253327710680723",
+     "name": "CATALOG | SELVIM",
+     "effective_status": "ACTIVE",
+     "daily_budget": "1843",
+     "promoted_object": {
+      "pixel_id": "950131427639553",
+      "custom_event_type": "PURCHASE",
+      "smart_pse_enabled": false
+     }
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVGJIbmg5SzNNOXFNQm9IbThXcE9FVGNhcnVEbm1RZAzJQelZA5R0lWX2wzZAG40dG02b3lKVEVNeDZAnMHFLNGktQUZAuZA24xaVBNWXBBZAGo2dzJTa0l1NjNR",
+     "after": "QVFIVFVpUHhoNWpaNnVQOUtmc1ZA2Q1lHeW0xVEZAxZAVRBS0lSYWV6dUVfLUotcG9GWjFQQkhWYmdjZA3ZALQ1htMlhJWFRqQmlpQk0tLXV1X2pSZAWRMSmxpaUp3"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-13-12h-read-selvim-ad",
+  "op": "raw",
+  "target": "120253327710690723",
+  "why": "read-only: product set of CATALOG | SELVIM ad, before removing MSA980 (owner 13 Dec); retry after rate limit",
+  "at": "2026-12-13T12:06+03:00",
+  "day": "2026-12-13",
+  "raw": {
+   "id": "120253327710690723",
+   "name": "CATALOG SELVIM",
+   "creative": {
+    "product_set_id": "1547043557182218",
+    "object_story_spec": {
+     "page_id": "115435042437123",
+     "instagram_user_id": "17841405579399190",
+     "template_data": {
+      "link": "http://denizmodaiq.com/",
+      "message": "تشكيلة دنيز الجديدة 🌸 اختاري موديلج واكتبي مقاسج ونأكدلج التوفر. توصيل لكل المحافظات والدفع عند الاستلام.",
+      "name": "{{product.name}}",
+      "call_to_action": {
+       "type": "SHOP_NOW"
+      },
+      "multi_share_end_card": false,
+      "format_option": "carousel_images_multi_items",
+      "page_welcome_message": "{\"type\":\"VISUAL_EDITOR\",\"version\":2,\"landing_screen_type\":\"welcome_message\",\"media_type\":\"text\",\"text_format\":{\"customer_action_type\":\"ice_breakers\",\"message\":{\"ice_breakers\":[{\"title\":\"Can I learn more about your business?\"},{\"title\":\"Can you tell me more about your ad?\"},{\"title\":\"Is anyone available to chat?\"}],\"quick_replies\":[],\"text\":\"Hi, {{user_first_name}}! Please let us know how we can help you.\"}},\"image_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"template\",\"payload\":{\"template_type\":\"generic\",\"elements\":[{\"title\":\"\",\"buttons\":[],\"image_hash\":\"\"}]}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\",\"response_type\":null}],\"text\":\"Hi, {{user_first_name}}! Please let us know how we can help you.\"}},\"video_format\":{\"customer_action_type\":\"quick_replies\",\"message\":{\"attachment\":{\"type\":\"video\",\"payload\":{\"attachment_id\":\"\"}},\"quick_replies\":[{\"title\":\"I'd like to learn more\",\"content_type\":\"text\",\"response_type\":null}],\"text\":\"Hi, {{user_first_name}}! Please let us know how we can help you.\"}},\"user_edit\":false,\"surface\":\"visual_editor_new\",\"ai_generated_icebreaker_toggle_enabled\":false,\"ai_gen_welcome_message_model_version\":null,\"ai_gen_nudge_model_version\":null,\"is_eligible_for_customized_greeting\":false,\"is_user_editing\":false,\"is_eligible_for_leveraging_inbox_faqs\":false}"
+     }
+    },
+    "id": "1625760309247750"
+   }
+  },
+  "result": "done"
  }
 ]
