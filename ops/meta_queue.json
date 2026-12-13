@@ -4457,6 +4457,73 @@
    "target": "120253676530730723",
    "fields": "name,targeting,optimization_goal,promoted_object,ads{name,status,creative{body,object_story_spec{template_data{message,name,description}}}}",
    "why": "read-only: compare LP sources before season-end copies"
+  },
+  {
+   "id": "2026-12-13-13h-chat-ex-season",
+   "op": "lp_set_filter",
+   "target": "1558331459665173",
+   "filter": {
+    "and": [
+     {
+      "availability": {
+       "eq": "in stock"
+      }
+     },
+     {
+      "custom_label_2": {
+       "neq": "FULL"
+      }
+     },
+     {
+      "custom_label_2": {
+       "neq": "SEASON_A"
+      }
+     },
+     {
+      "custom_label_2": {
+       "neq": "SEASON_B"
+      }
+     }
+    ]
+   },
+   "rule": "owner",
+   "why": "owner 13 Dec: season-end test pieces only in their own A/B sets"
+  },
+  {
+   "id": "2026-12-13-13h-unseen-ex-season",
+   "op": "lp_set_filter",
+   "target": "1127081566859636",
+   "filter": {
+    "and": [
+     {
+      "custom_label_1": {
+       "eq": "UNSEEN"
+      }
+     },
+     {
+      "availability": {
+       "eq": "in stock"
+      }
+     },
+     {
+      "custom_label_2": {
+       "neq": "FULL"
+      }
+     },
+     {
+      "custom_label_2": {
+       "neq": "SEASON_A"
+      }
+     },
+     {
+      "custom_label_2": {
+       "neq": "SEASON_B"
+      }
+     }
+    ]
+   },
+   "rule": "owner",
+   "why": "owner 13 Dec: season-end test pieces only in their own A/B sets"
   }
  ]
 }
