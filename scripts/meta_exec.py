@@ -1109,8 +1109,16 @@ def main():
     now = dt.datetime.now(BAGHDAD)
     today = now.date().isoformat()
     created = 0
+    max_creates = int(os.environ.get("META_EXEC_MAX_CREATES", "8"))
     for a in todo:
         if a.get("op") in ("create_test", "multi_off", "set_welcome"):
+            # 13 Dec: 50 planned creates × 4-minute pace outran the 2-hour job and nothing was
+            # logged; a run creates at most 8 sets, the rest wait for a fresh plan.
+            if a.get("op") == "create_test" and created >= max_creates:
+                log.append({"id": a.get("id"), "op": a.get("op"), "target": str(a.get("target", "")),
+                            "why": a.get("why", ""), "at": now.isoformat(timespec="minutes"), "day": today,
+                            "result": "rejected", "reason": f"cap: {max_creates} creates per run"})
+                continue
             if created:
                 time.sleep(int(os.environ.get("META_EXEC_PACE", "240")))
             created += 1
