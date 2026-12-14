@@ -243,12 +243,18 @@ interface Story {
   colourId: number | null;
 }
 const storyLog = log.filter((x) => x.kind === "story" && ageOf(x.day) <= 7).map((x) => x.model);
-const stories: Story[] = ((resale?.items ?? []) as { code: string; state: string; price: number; full: number; qty: number; offSeason?: boolean; stageStart?: string; tmpl?: number; colourId?: number }[])
+type ResaleItem = { code: string; state: string; price: number; full: number; qty: number; offSeason?: boolean; stageStart?: string; idle?: number; tmpl?: number; colourId?: number };
+const baseModel = (c: string) => c.split("/")[0].trim();
+const storyPool = ((resale?.items ?? []) as ResaleItem[])
   .filter((x) => x.state === "active" && !x.offSeason && x.qty > 0 && x.price > 0 && x.full > x.price && !storyLog.includes(x.code))
-  .sort((a, b) => (b.stageStart ?? "").localeCompare(a.stageStart ?? "") || b.full - b.price - (a.full - a.price))
-  .filter((x, i, arr) => arr.findIndex((y) => y.code.split("/")[0] === x.code.split("/")[0]) === i) // one colour per model a day
-  .slice(0, 10)
-  .map((x) => ({ code: x.code, price: x.price, full: x.full, tmpl: x.tmpl ?? null, colourId: x.colourId ?? null }));
+  // owner 13 Dec: factory MSA980 (high returns) is not posted anywhere, clearance stories included
+  .filter((x) => !blockedFactory(baseModel(x.code).toUpperCase()));
+const oneColour = (arr: ResaleItem[]) => arr.filter((x, i) => arr.findIndex((y) => baseModel(y.code) === baseModel(x.code)) === i);
+// Owner 14 Dec: the stories were almost all fresh returns — mix half newest, half oldest (longest without a sale).
+const newest = oneColour([...storyPool].sort((a, b) => (b.stageStart ?? "").localeCompare(a.stageStart ?? "") || b.full - b.price - (a.full - a.price))).slice(0, 5);
+const taken = new Set(newest.map((x) => baseModel(x.code)));
+const oldest = oneColour([...storyPool].filter((x) => !taken.has(baseModel(x.code))).sort((a, b) => (b.idle ?? 0) - (a.idle ?? 0) || (a.stageStart ?? "").localeCompare(b.stageStart ?? ""))).slice(0, 10 - newest.length);
+const stories: Story[] = [...newest, ...oldest].map((x) => ({ code: x.code, price: x.price, full: x.full, tmpl: x.tmpl ?? null, colourId: x.colourId ?? null }));
 
 // ─── Output ──────────────────────────────────────────────────────────────────
 const dm = (d: string) => `${Number(d.slice(8, 10))}/${Number(d.slice(5, 7))}`;
