@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T10:42:25.122Z",
+ "generatedAt": "2026-12-14T11:03:54.440Z",
  "today": "2026-12-14",
  "goal": {
   "month": "2026-12",
@@ -7,36 +7,25 @@
   "operatingPerDayLastMonthSameDays": 276467
  },
  "tonight": {
-  "underAd": 32,
-  "leaving": 4,
-  "ready": 5,
-  "needVideo": 5,
-  "tomorrowIfReplaced": 33,
+  "underAd": 0,
+  "leaving": 0,
+  "ready": 47,
+  "needVideo": 0,
+  "tomorrowIfReplaced": 47,
   "offDone": 0,
   "enterDone": 0
  },
  "open": [
   {
-   "id": "wave:2026-12-14",
-   "severity": "amber",
-   "title": "Wave: 4 leave the ads tonight, 5 ready to replace (32 → 33 tomorrow)",
-   "detail": "Switch off (0/4 done): H-1951, H-1970, L-6336, T-8029. Enter a trial (0/5 done): K-6720, K-66981, K-3539, T-8017, K-66501. Need a new video first: L-9803, H-1992, K-6669, L-8888, L-2020.",
-   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
-   "owner": "Ads chat + posting chat",
+   "id": "trust:spendMatch",
+   "severity": "red",
+   "title": "Data: Spend by model adds up to the account — failing",
+   "detail": "2026-12-13: no spend by model — per-model numbers are blind today",
+   "fix": "Do not act on the affected numbers until fixed. Check the sync in GitHub Actions or the cost in Odoo.",
+   "owner": "Dashboard chat / owner",
    "status": "open",
-   "firstSeen": "2026-12-14T10:42:25.122Z",
-   "lastSeen": "2026-12-14T10:42:25.122Z"
-  },
-  {
-   "id": "grow:2026-12-14",
-   "severity": "amber",
-   "title": "Grow the winners: 10 model(s) earned more budget today",
-   "detail": "H-1986 (star, rule 1), H-1987 (raise, rule 6), H-1994 (second, rule 6), H-2002 (star, rule 1), L-1648 (star, rule 1), L-2507 (second, rule 6), T-8024 (raise, rule 6), T-8025 (graduate, rule 1), T-8039 (second, rule 6), T-8053 (star, rule 1)",
-   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-14T10:42:25.122Z",
-   "lastSeen": "2026-12-14T10:42:25.122Z"
+   "firstSeen": "2026-12-14T11:03:54.440Z",
+   "lastSeen": "2026-12-14T11:03:54.440Z"
   },
   {
    "id": "refused:2026-12-14",
@@ -47,7 +36,7 @@
    "owner": "Posting (staff)",
    "status": "open",
    "firstSeen": "2026-12-14T08:35:16.491Z",
-   "lastSeen": "2026-12-14T10:42:25.122Z"
+   "lastSeen": "2026-12-14T11:03:54.440Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,10 +47,36 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-14T10:42:25.122Z"
+   "lastSeen": "2026-12-14T11:03:54.440Z"
   }
  ],
  "closed": [
+  {
+   "id": "wave:2026-12-14",
+   "severity": "amber",
+   "title": "Wave: 4 leave the ads tonight, 5 ready to replace (32 → 33 tomorrow)",
+   "detail": "Switch off (0/4 done): H-1951, H-1970, L-6336, T-8029. Enter a trial (0/5 done): K-6720, K-66981, K-3539, T-8017, K-66501. Need a new video first: L-9803, H-1992, K-6669, L-8888, L-2020.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
+   "status": "closed",
+   "firstSeen": "2026-12-14T10:42:25.122Z",
+   "lastSeen": "2026-12-14T10:42:25.122Z",
+   "closedAt": "2026-12-14T11:03:54.440Z",
+   "closedWhy": "executed: switch-offs and trials done"
+  },
+  {
+   "id": "grow:2026-12-14",
+   "severity": "amber",
+   "title": "Grow the winners: 10 model(s) earned more budget today",
+   "detail": "H-1986 (star, rule 1), H-1987 (raise, rule 6), H-1994 (second, rule 6), H-2002 (star, rule 1), L-1648 (star, rule 1), L-2507 (second, rule 6), T-8024 (raise, rule 6), T-8025 (graduate, rule 1), T-8039 (second, rule 6), T-8053 (star, rule 1)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "closed",
+   "firstSeen": "2026-12-14T10:42:25.122Z",
+   "lastSeen": "2026-12-14T10:42:25.122Z",
+   "closedAt": "2026-12-14T11:03:54.440Z",
+   "closedWhy": "condition no longer true"
+  },
   {
    "id": "trust:spendMatch",
    "severity": "red",
