@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-13T18:44:27.435Z",
- "today": "2026-12-13",
- "mode": "night",
+ "generatedAt": "2026-12-14T08:12:54.352Z",
+ "today": "2026-12-14",
+ "mode": "enter",
  "summary": {
-  "underAd": 36,
-  "leaving": 3,
+  "underAd": 32,
+  "leaving": 4,
   "ready": 5,
-  "needVideo": 4
+  "needVideo": 5
  },
  "actions": [
   {
@@ -1485,63 +1485,99 @@
    "why": "autopilot rule 6: H-1987 3 days $7.0/pc < half break-even $8.9 with 4 pcs → +20% on the SCALE set"
   },
   {
-   "id": "ap-2026-12-13-raise-H-1994",
-   "op": "raise_model",
-   "code": "H-1994",
-   "pct": 20,
-   "rule": "6",
-   "why": "autopilot rule 6: H-1994 3 days $4.3/pc < half break-even $8.9 with 5 pcs → +20% on the SCALE set"
-  },
-  {
-   "id": "ap-2026-12-13-raise-L-2507",
-   "op": "raise_model",
-   "code": "L-2507",
-   "pct": 20,
-   "rule": "6",
-   "why": "autopilot rule 6: L-2507 3 days $2.0/pc < half break-even $5.0 with 26 pcs → +20% on the SCALE set"
-  },
-  {
-   "id": "ap-2026-12-13-raise-T-8024",
-   "op": "raise_model",
-   "code": "T-8024",
-   "pct": 20,
-   "rule": "6",
-   "why": "autopilot rule 6: T-8024 3 days $6.5/pc < half break-even $7.9 with 3 pcs → +20% on the SCALE set"
-  },
-  {
-   "id": "ap-2026-12-13-raise-T-8039",
-   "op": "raise_model",
-   "code": "T-8039",
-   "pct": 20,
-   "rule": "6",
-   "why": "autopilot rule 6: T-8039 3 days $5.5/pc < half break-even $18.4 with 11 pcs → +20% on the SCALE set"
-  },
-  {
-   "id": "ap-2026-12-13-fill",
+   "id": "ap-2026-12-14-11h-room",
    "op": "balance",
    "rule": "charter",
-   "reserve_usd": 0,
-   "fill": true,
+   "reserve_usd": 48,
+   "fill": false,
    "weak": [
-    "H-1974",
     "H-1985",
-    "T-8059",
+    "H-1974",
+    "T-8044",
     "H-1978",
+    "T-8059",
     "H-1976"
    ],
    "strong": [
+    "L-1648",
     "T-8039",
     "L-2507",
+    "H-1994",
+    "T-8073",
+    "T-8024",
     "H-1987",
-    "L-1729",
     "H-1976",
+    "L-1729",
     "L-3317",
-    "H-1978",
     "T-8059",
-    "H-1985",
-    "T-8044"
+    "H-1986",
+    "T-8053"
    ],
-   "why": "charter: total 390–400$ — fill to the floor with the strongest"
+   "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest"
+  },
+  {
+   "id": "ap-2026-12-14-11h-test-K-6720",
+   "op": "create_test",
+   "code": "K-6720",
+   "rule": "1",
+   "why": "autopilot rule 1: K-6720 1 pc(s) in 7 days with no own ad · supplier 41"
+  },
+  {
+   "id": "ap-2026-12-14-11h-test-K-66981",
+   "op": "create_test",
+   "code": "K-66981",
+   "rule": "1",
+   "why": "autopilot rule 1: K-66981 1 pc(s) in 7 days with no own ad · supplier 92"
+  },
+  {
+   "id": "ap-2026-12-14-11h-test-K-3539",
+   "op": "create_test",
+   "code": "K-3539",
+   "rule": "1",
+   "why": "autopilot rule 1: K-3539 1 pc(s) in 7 days with no own ad · supplier 11 (low — check the video colour ≥ 10)"
+  },
+  {
+   "id": "ap-2026-12-14-11h-test-T-8017",
+   "op": "create_test",
+   "code": "T-8017",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 165"
+  },
+  {
+   "id": "ap-2026-12-14-11h-test-L-9803",
+   "op": "create_test",
+   "code": "L-9803",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-05",
+   "rule": "1",
+   "why": "autopilot rule 1: L-9803 4 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09"
+  },
+  {
+   "id": "ap-2026-12-14-11h-test-H-1992",
+   "op": "create_test",
+   "code": "H-1992",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-11",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1992 2 pc(s) in 7 days · trial ended 2026-12-11 → enters ONLY with a new video · supplier 184 · new video 2026-12-13"
+  },
+  {
+   "id": "ap-2026-12-14-11h-test-K-6669",
+   "op": "create_test",
+   "code": "K-6669",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-08",
+   "rule": "1",
+   "why": "autopilot rule 1: K-6669 1 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 72 · new video 2026-12-13"
+  },
+  {
+   "id": "ap-2026-12-14-11h-test-L-8888",
+   "op": "create_test",
+   "code": "L-8888",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-08",
+   "rule": "1",
+   "why": "autopilot rule 1: L-8888 1 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 357 · new video 2026-12-10"
   }
  ]
 }

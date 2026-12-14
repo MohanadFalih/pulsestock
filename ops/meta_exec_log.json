@@ -51539,5 +51539,100 @@
    "source_budget": "357"
   },
   "result": "done"
+ },
+ {
+  "id": "ap-2026-12-14-11h-room",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest",
+  "at": "2026-12-14T11:12+03:00",
+  "day": "2026-12-14",
+  "total_before": 531.67,
+  "cuts": [],
+  "raises": [],
+  "lp": [],
+  "total_after": 531.67,
+  "note": "still 580$ with tonight's new sets > 400$ — some creates will be refused",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-14-11h-test-K-6720",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: K-6720 1 pc(s) in 7 days with no own ad · supplier 41",
+  "at": "2026-12-14T11:12+03:00",
+  "day": "2026-12-14",
+  "result": "rejected",
+  "reason": "no page post found for K-6720"
+ },
+ {
+  "id": "ap-2026-12-14-11h-test-K-66981",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: K-66981 1 pc(s) in 7 days with no own ad · supplier 92",
+  "at": "2026-12-14T11:12+03:00",
+  "day": "2026-12-14",
+  "result": "rejected",
+  "reason": "ad set 'TEST K-66981' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-14-11h-test-K-3539",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: K-3539 1 pc(s) in 7 days with no own ad · supplier 11 (low — check the video colour ≥ 10)",
+  "at": "2026-12-14T11:12+03:00",
+  "day": "2026-12-14",
+  "result": "rejected",
+  "reason": "ad set 'TEST K-3539' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-14-11h-test-T-8017",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 165",
+  "at": "2026-12-14T11:12+03:00",
+  "day": "2026-12-14",
+  "result": "error",
+  "reason": "{\"adset\": \"120253908519070723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1655280693301717\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 1 candidates\"}"
+ },
+ {
+  "id": "ap-2026-12-14-11h-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 4 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09",
+  "at": "2026-12-14T11:12+03:00",
+  "day": "2026-12-14",
+  "result": "rejected",
+  "reason": "L-9803: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-14-11h-test-H-1992",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1992 2 pc(s) in 7 days · trial ended 2026-12-11 → enters ONLY with a new video · supplier 184 · new video 2026-12-13",
+  "at": "2026-12-14T11:12+03:00",
+  "day": "2026-12-14",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 H-1992' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-14-11h-test-K-6669",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: K-6669 1 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 72 · new video 2026-12-13",
+  "at": "2026-12-14T11:12+03:00",
+  "day": "2026-12-14",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 K-6669' already exists and is running"
+ },
+ {
+  "id": "ap-2026-12-14-11h-test-L-8888",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-8888 1 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 357 · new video 2026-12-10",
+  "at": "2026-12-14T11:12+03:00",
+  "day": "2026-12-14",
+  "result": "rejected",
+  "reason": "L-8888: every page post found has no photo/video for ads — needs a new video post"
  }
 ]
