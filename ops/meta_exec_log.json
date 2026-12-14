@@ -51456,5 +51456,35 @@
   "day": "2026-12-14",
   "result": "error",
   "reason": "An unexpected error has occurred. Please retry your request later."
+ },
+ {
+  "id": "2026-12-14-season-B",
+  "op": "lp_duplicate",
+  "target": "",
+  "why": "owner 13 Dec: summer season-end arm B (25k); 10$ split from UNSEEN, LP total stays 50$",
+  "at": "2026-12-14T09:08+03:00",
+  "day": "2026-12-14",
+  "result": "error",
+  "reason": "An unexpected error has occurred. Please retry your request later."
+ },
+ {
+  "id": "2026-12-14-season-B-retry",
+  "op": "lp_duplicate",
+  "target": "",
+  "why": "owner 13 Dec: summer season-end arm B (25k) — retry after Meta 'unexpected error'; 10$ split from UNSEEN",
+  "at": "2026-12-14T09:08+03:00",
+  "day": "2026-12-14",
+  "result": "error",
+  "reason": "An unexpected error has occurred. Please retry your request later."
+ },
+ {
+  "id": "2026-12-14-season-B-copies",
+  "op": "lp_duplicate",
+  "target": "",
+  "why": "owner 13 Dec: season-end arm B (25k) — rebuild failed twice with Meta 'unexpected error'; try the /copies path",
+  "at": "2026-12-14T09:08+03:00",
+  "day": "2026-12-14",
+  "result": "error",
+  "reason": "{\"adset\": \"120253907262820723\", \"ads\": [], \"error_after_copy\": \"ad 120253676540500723: The read operation timed out\"}"
  }
 ]
