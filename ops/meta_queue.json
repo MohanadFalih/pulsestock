@@ -4798,6 +4798,27 @@
    },
    "fields": "spend,impressions,inline_link_clicks,actions",
    "why": "read-only: same without reach"
+  },
+  {
+   "id": "2026-12-14-12h-acct-status",
+   "op": "raw",
+   "target": "act_2373500359518271",
+   "params": {},
+   "fields": "account_status,disable_reason,spend_cap,amount_spent,balance,is_prepay_account,funding_source_details",
+   "why": "read-only: why today's spend stopped at 35$"
+  },
+  {
+   "id": "2026-12-14-12h-today-hourly",
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "params": {
+    "level": "account",
+    "date_preset": "today",
+    "breakdowns": "hourly_stats_aggregated_by_advertiser_time_zone",
+    "limit": "30"
+   },
+   "fields": "spend,impressions",
+   "why": "read-only: hourly spend today"
   }
  ]
 }
