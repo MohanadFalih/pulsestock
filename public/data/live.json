@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T13:03:55.582560+00:00",
+ "syncedAt": "2026-12-14T13:33:31.076061+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -545,14 +545,14 @@
    "revenue": 352000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 2,
+   "unitsBoughtFromSupplier": 4,
    "returnedStock": 0,
    "unitPrice": 88000.0,
    "orderVelocity7d": 0.43,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 317,
-    "lastChecked": "2026-12-14T11:48:27Z",
+    "qty": 316,
+    "lastChecked": "2026-12-14T13:03:36Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -643,7 +643,7 @@
      {
       "color": "أسود / Siyah",
       "size": "3",
-      "qty": 20,
+      "qty": 19,
       "product_id": 739130
      },
      {
@@ -2147,7 +2147,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 110,
-    "lastChecked": "2026-12-14T12:54:34Z",
+    "lastChecked": "2026-12-14T13:25:25Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -2959,14 +2959,14 @@
    "revenue": 1105000,
    "delivered": 5,
    "returned": 0,
-   "unitsBoughtFromSupplier": 12,
+   "unitsBoughtFromSupplier": 13,
    "returnedStock": 0,
    "unitPrice": 85000.0,
    "orderVelocity7d": 1.43,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 50,
-    "lastChecked": "2026-12-14T10:22:40Z",
+    "qty": 48,
+    "lastChecked": "2026-12-14T13:02:41Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -2997,7 +2997,7 @@
      {
       "color": "أسود / Siyah",
       "size": "4",
-      "qty": 4,
+      "qty": 3,
       "product_id": 737927
      },
      {
@@ -3005,12 +3005,6 @@
       "size": "1",
       "qty": 5,
       "product_id": 737928
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "2",
-      "qty": 1,
-      "product_id": 737929
      },
      {
       "color": "أسود / Siyah",
@@ -4486,27 +4480,27 @@
    "stage": "selling",
    "odooCreatedDate": "2026-11-28",
    "firstOrderDate": "2026-11-29",
-   "lastOrderDate": "2026-12-13",
-   "orders": 17,
-   "units": 17,
-   "revenue": 1445000,
+   "lastOrderDate": "2026-12-14",
+   "orders": 18,
+   "units": 18,
+   "revenue": 1530000,
    "delivered": 12,
    "returned": 0,
-   "unitsBoughtFromSupplier": 17,
+   "unitsBoughtFromSupplier": 18,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 1.43,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.57,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 99,
-    "lastChecked": "2026-12-13T14:28:16Z",
+    "qty": 90,
+    "lastChecked": "2026-12-14T13:23:54Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
       "color": "فيزون / Vizon",
       "size": "4",
-      "qty": 8,
+      "qty": 7,
       "product_id": 736947
      },
      {
@@ -4548,13 +4542,13 @@
      {
       "color": "نيلي / Laci",
       "size": "3",
-      "qty": 7,
+      "qty": 6,
       "product_id": 736954
      },
      {
       "color": "أسود / Siyah",
       "size": "4",
-      "qty": 3,
+      "qty": 2,
       "product_id": 736955
      },
      {
@@ -4572,31 +4566,31 @@
      {
       "color": "أسود / Siyah",
       "size": "3",
-      "qty": 8,
+      "qty": 6,
       "product_id": 736958
      },
      {
       "color": "رصاصي فاتح / Gri",
       "size": "4",
-      "qty": 8,
+      "qty": 7,
       "product_id": 736959
      },
      {
       "color": "رصاصي فاتح / Gri",
       "size": "1",
-      "qty": 10,
+      "qty": 9,
       "product_id": 736960
      },
      {
       "color": "رصاصي فاتح / Gri",
       "size": "2",
-      "qty": 6,
+      "qty": 5,
       "product_id": 736961
      },
      {
       "color": "رصاصي فاتح / Gri",
       "size": "3",
-      "qty": 6,
+      "qty": 5,
       "product_id": 736962
      }
     ]
@@ -48435,6 +48429,11 @@
      1,
      1,
      85000
+    ],
+    "2026-12-14": [
+     1,
+     1,
+     85000
     ]
    },
    "7700": {
@@ -64718,10 +64717,31 @@
    "2026-12-11": 46,
    "2026-12-12": 52,
    "2026-12-13": 54,
-   "2026-12-14": 18
+   "2026-12-14": 19
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36300",
+   "d": "2026-12-14",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1986",
+     "pid": 736957,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 2"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36299",
    "d": "2026-12-14",
