@@ -1,51 +1,58 @@
 {
- "generatedAt": "2026-12-14T18:11:33.248Z",
+ "generatedAt": "2026-12-14T18:40:40.804Z",
  "today": "2026-12-14",
  "since": "2026-11-26",
  "lesson": [
-  "Sun 2026-12-13: 44 orders (-2 vs day before, +10 vs last Sun), operating 298k IQD, spend $403.1, chat→order 6.6% (still growing: ~43% of a day's ad orders book in the next 2 days).",
+  "Sun 2026-12-13: 44 orders (-2 vs day before, +10 vs last Sun), operating 297k IQD, spend $403.7, chat→order 6.6% (still growing: ~43% of a day's ad orders book in the next 2 days).",
   "Why: the chat→order rate moved most (chats -2.6 orders, rate +9.3 orders vs the 7-day base). Carried by H-1983 (+4.6, trial), L-9803 (+2.9, none), H-2002 (+2.4, trial). Dropped: T-8059 (-2, none), H-1987 (-1.6, scale), H-1978 (-1.6, none).",
   "Decisions graded today: 1 right, 0 wrong",
-  "Today: 4 model(s) leave the ads tonight, 3 trial(s) ready to open, 4 need a new video first (L-9803, K-6669, L-8888, L-2020)."
+  "Today: 4 model(s) leave the ads tonight, 4 trial(s) ready to open, 3 need a new video first (L-9803, L-8888, L-2020)."
  ],
  "pages": [
   {
    "day": "2026-12-14",
    "weekday": "Mon",
    "complete": false,
-   "orders": 23,
-   "pieces": 25,
-   "spend": 56,
-   "chats": 261,
+   "orders": 24,
+   "pieces": 26,
+   "spend": 107.7,
+   "chats": 274,
    "rate": 8.8,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
-   "modelsUnderAd": 9,
-   "modelsSelling": 15,
-   "fromChats": -24.4,
-   "fromRate": 8.7,
+   "modelsUnderAd": 28,
+   "modelsSelling": 16,
+   "fromChats": -23.7,
+   "fromRate": 9,
    "carriers": [
     {
      "model": "T-8073",
      "group": "scale",
      "pieces": 4,
      "delta": 3.3,
-     "spend": 1.3
+     "spend": 3.1
     },
     {
      "model": "L-1181",
-     "group": "none",
+     "group": "trial",
      "pieces": 3,
      "delta": 2.9,
-     "spend": 0.6
+     "spend": 1.2
     },
     {
      "model": "H-1994",
      "group": "scale",
      "pieces": 3,
      "delta": 1.7,
-     "spend": 1.1
+     "spend": 3.5
+    },
+    {
+     "model": "L-1606",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
     },
     {
      "model": "M-1347",
@@ -68,28 +75,28 @@
      "group": "scale",
      "pieces": 2,
      "delta": -6.6,
-     "spend": 1.4
+     "spend": 2.9
     },
     {
      "model": "T-8039",
      "group": "scale",
      "pieces": 0,
      "delta": -2.6,
-     "spend": 1.7
+     "spend": 3
     },
     {
      "model": "L-1648",
      "group": "scale",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 3
+     "spend": 5.9
     },
     {
      "model": "T-8053",
      "group": "trial",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 2.3
+     "spend": 4.3
     },
     {
      "model": "H-1978",
@@ -169,7 +176,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-14T18:11:33.248Z"
+   "writtenAt": "2026-12-14T18:40:40.804Z"
   },
   {
    "day": "2026-12-13",
@@ -177,12 +184,12 @@
    "complete": true,
    "orders": 44,
    "pieces": 48,
-   "spend": 403.1,
+   "spend": 403.7,
    "chats": 668,
    "rate": 6.6,
-   "beforeFixed": 591320,
-   "operating": 297864,
-   "operatingAvg7": 278448,
+   "beforeFixed": 590762,
+   "operating": 297306,
+   "operatingAvg7": 278369,
    "modelsUnderAd": 32,
    "modelsSelling": 25,
    "fromChats": -2.6,
@@ -228,7 +235,7 @@
      "group": "scale",
      "pieces": 2,
      "delta": 1.4,
-     "spend": 6.6
+     "spend": 6.7
     }
    ],
    "droppers": [
@@ -244,7 +251,7 @@
      "group": "scale",
      "pieces": 0,
      "delta": -1.6,
-     "spend": 11.1
+     "spend": 11.2
     },
     {
      "model": "H-1978",
@@ -552,7 +559,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-14T18:11:33.248Z"
+   "writtenAt": "2026-12-14T18:40:40.804Z"
   },
   {
    "day": "2026-12-12",
