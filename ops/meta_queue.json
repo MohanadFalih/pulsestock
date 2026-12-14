@@ -4819,6 +4819,25 @@
    },
    "fields": "spend,impressions",
    "why": "read-only: hourly spend today"
+  },
+  {
+   "id": "2026-12-14-12h-camp-issues",
+   "op": "raw",
+   "target": "act_2373500359518271/campaigns",
+   "params": {
+    "effective_status": "[\"ACTIVE\",\"WITH_ISSUES\",\"CAMPAIGN_PAUSED\",\"PENDING_BILLING_INFO\",\"IN_PROCESS\"]",
+    "limit": "50"
+   },
+   "fields": "name,effective_status,issues_info,daily_budget",
+   "why": "read-only: delivery status of campaigns"
+  },
+  {
+   "id": "2026-12-14-12h-acct-more",
+   "op": "raw",
+   "target": "act_2373500359518271",
+   "params": {},
+   "fields": "timezone_name,adtrust_dsl,min_daily_budget,has_page_authorized_adaccount,capabilities",
+   "why": "read-only: tz and daily spend limit"
   }
  ]
 }
