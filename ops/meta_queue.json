@@ -4838,6 +4838,19 @@
    "params": {},
    "fields": "timezone_name,adtrust_dsl,min_daily_budget,has_page_authorized_adaccount,capabilities",
    "why": "read-only: tz and daily spend limit"
+  },
+  {
+   "id": "2026-12-14-12h45-today-hourly",
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "params": {
+    "level": "account",
+    "date_preset": "today",
+    "breakdowns": "hourly_stats_aggregated_by_advertiser_time_zone",
+    "limit": "30"
+   },
+   "fields": "spend,impressions",
+   "why": "read-only: has delivery resumed after the Meta outage"
   }
  ]
 }
