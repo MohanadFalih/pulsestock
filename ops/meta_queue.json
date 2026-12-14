@@ -4772,6 +4772,32 @@
    "source_budget": 3.57,
    "rule": "owner",
    "why": "owner 13 Dec: season-end arm B — finish the copy (ad step timed out)"
+  },
+  {
+   "id": "2026-12-14-10h-probe-reach",
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "params": {
+    "level": "account",
+    "time_increment": "1",
+    "time_range": "{\"since\": \"2026-06-01\", \"until\": \"2026-12-14\"}",
+    "limit": "5"
+   },
+   "fields": "spend,impressions,reach,inline_link_clicks,actions",
+   "why": "read-only: why profit sync Meta read returns 400 since 07:04"
+  },
+  {
+   "id": "2026-12-14-10h-probe-noreach",
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "params": {
+    "level": "account",
+    "time_increment": "1",
+    "time_range": "{\"since\": \"2026-06-01\", \"until\": \"2026-12-14\"}",
+    "limit": "5"
+   },
+   "fields": "spend,impressions,inline_link_clicks,actions",
+   "why": "read-only: same without reach"
   }
  ]
 }
