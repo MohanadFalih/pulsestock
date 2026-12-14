@@ -53688,5 +53688,69 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-14-12h-camp-issues",
+  "op": "raw",
+  "target": "act_2373500359518271/campaigns",
+  "why": "read-only: delivery status of campaigns",
+  "at": "2026-12-14T12:18+03:00",
+  "day": "2026-12-14",
+  "raw": {
+   "data": [
+    {
+     "name": "DENIZ | RETARGETING | WARM – MODELS (ABO)",
+     "effective_status": "ACTIVE",
+     "id": "120253732172110723"
+    },
+    {
+     "name": "TIME | 24H – MODELS (ABO)",
+     "effective_status": "ACTIVE",
+     "id": "120253711624810723"
+    },
+    {
+     "name": "CATALOG | SELVIM",
+     "effective_status": "ACTIVE",
+     "id": "120253327710670723"
+    },
+    {
+     "name": "TEST PRODUCTS",
+     "effective_status": "ACTIVE",
+     "id": "120253253012680723"
+    },
+    {
+     "name": "CATALOG | TURKEY ACTIVE",
+     "effective_status": "ACTIVE",
+     "id": "120253169085000723"
+    },
+    {
+     "name": "DENIZ | LAST PIECES | CHAT",
+     "effective_status": "ACTIVE",
+     "id": "120252218976640723"
+    },
+    {
+     "name": "MESSAGES CAMPAIGN",
+     "effective_status": "ACTIVE",
+     "id": "120252141524090723"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVDNyS3BZAeXVYUWdfam91NFF1dWoxUWdmTGpwVk1vQ2hHU1ZABNXFXVHUxSnVRQkJFR0lnZA1JoY3hKZAnExeHV4dFUZD",
+     "after": "QVFIVFVYcmdwMXdkcGFwUkN2Unc5NnJXZAFdiOUlhR0NsUVRJOGljX216Q3FZAbVBKVjhubDlUOERRR29La1pGaFNzMUEZD"
+    }
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-14-12h-acct-more",
+  "op": "raw",
+  "target": "act_2373500359518271",
+  "why": "read-only: tz and daily spend limit",
+  "at": "2026-12-14T12:18+03:00",
+  "day": "2026-12-14",
+  "result": "error",
+  "reason": "(#100) Tried accessing nonexisting field (adtrust_dsl)"
  }
 ]
