@@ -51403,5 +51403,38 @@
   "day": "2026-12-13",
   "result": "error",
   "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
+ },
+ {
+  "id": "2026-12-14-season-A",
+  "op": "lp_duplicate",
+  "target": "",
+  "why": "owner 13 Dec: summer season-end arm A (19k) — finish the copy made 13 Dec; 10$ split from TODAY, LP total stays 50$",
+  "at": "2026-12-14T09:04+03:00",
+  "day": "2026-12-14",
+  "adset": "120253903044980723",
+  "ads": [
+   {
+    "ad": "120253903045170723",
+    "creative": "1196031120014622",
+    "reused": true
+   }
+  ],
+  "check": {
+   "ad_status": "ACTIVE",
+   "product_set": "2948233985538916",
+   "new_budget": "1000",
+   "source_budget": "570"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-14-season-B",
+  "op": "lp_duplicate",
+  "target": "",
+  "why": "owner 13 Dec: summer season-end arm B (25k); 10$ split from UNSEEN, LP total stays 50$",
+  "at": "2026-12-14T09:04+03:00",
+  "day": "2026-12-14",
+  "result": "error",
+  "reason": "An unexpected error has occurred. Please retry your request later."
  }
 ]
