@@ -35,6 +35,7 @@ import os
 import re
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -214,13 +215,41 @@ PURCHASE_TYPES = ("omni_purchase", "purchase")
 
 
 def _meta_rows(account, token, params):
+    """All insight rows. 14 Dec 2026: a bare 'HTTP Error 400' hid Meta's reason, so the error now
+    carries Meta's own message (token-free), and a range Meta refuses is retried month by month."""
+    try:
+        return _meta_rows_once(account, token, params)
+    except RuntimeError as e:
+        tr = json.loads(params.get("time_range") or "{}")
+        if not tr.get("since") or "time_range" not in params:
+            raise
+        log(f"  meta: whole range refused ({e}); retrying month by month")
+        rows, start = [], dt.date.fromisoformat(tr["since"])
+        end = dt.date.fromisoformat(tr["until"])
+        while start <= end:
+            stop = min(end, (start.replace(day=28) + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1))
+            rows.extend(_meta_rows_once(account, token, dict(params, time_range=json.dumps(
+                {"since": start.isoformat(), "until": stop.isoformat()}))))
+            start = stop + dt.timedelta(days=1)
+        return rows
+
+
+def _meta_rows_once(account, token, params):
     params = dict(params, access_token=token, limit="500")
     url = f"{META_API}/act_{account}/insights?{urllib.parse.urlencode(params)}"
     rows = []
     while url:
         req = urllib.request.Request(url, headers={"User-Agent": "pulsestock-profit/1.1"})
-        with urllib.request.urlopen(req, timeout=90) as r:
-            payload = json.load(r)
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                payload = json.load(r)
+        except urllib.error.HTTPError as e:
+            try:
+                err = json.load(e).get("error", {})
+                msg = f"HTTP {e.code}: {err.get('message', '')} (code {err.get('code')}/{err.get('error_subcode')})"
+            except Exception:
+                msg = f"HTTP {e.code}"
+            raise RuntimeError(re.sub(r"access_token=[^&\s]+", "access_token=***", msg)[:300]) from None
         if "error" in payload:
             raise RuntimeError(payload["error"].get("message", "meta api error"))
         rows.extend(payload.get("data", []))
@@ -247,10 +276,14 @@ def fetch_meta(today):
         raise RuntimeError("META_ACCESS_TOKEN / META_AD_ACCOUNT_ID not set")
 
     # Account level, one row per day: spend + delivery health inputs.
-    rows = _meta_rows(account, token, {
-        "level": "account", "time_increment": "1",
-        "fields": "spend,impressions,reach,inline_link_clicks,actions",
-        "time_range": json.dumps({"since": SINCE, "until": today})})
+    acc = {"level": "account", "time_increment": "1",
+           "fields": "spend,impressions,reach,inline_link_clicks,actions",
+           "time_range": json.dumps({"since": SINCE, "until": today})}
+    try:
+        rows = _meta_rows(account, token, acc)
+    except RuntimeError as e:               # 14 Dec: keep spend even if Meta refuses reach
+        log(f"  meta account rows failed ({e}); retrying without reach")
+        rows = _meta_rows(account, token, dict(acc, fields="spend,impressions,inline_link_clicks,actions"))
     daily, detail = {}, {}
     for row in rows:
         d = row["date_start"]
