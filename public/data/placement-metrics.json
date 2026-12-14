@@ -1,6 +1,6 @@
 {
- "syncedAt": "2026-12-14T07:33:48.013712+00:00",
- "metaSyncedAt": "2026-12-14T07:33:48.013712+00:00",
+ "syncedAt": "2026-12-14T07:47:10.376227+00:00",
+ "metaSyncedAt": "2026-12-14T07:47:10.376227+00:00",
  "window": {
   "since": "2026-12-01",
   "until": "2026-12-14",
@@ -9,6 +9,6 @@
  "tz": "dates are in the ad account timezone as returned by Meta",
  "currency": "USD",
  "note": "Per-campaign Platform x Placement DAILY series over the 14-day window (including today), from Meta Insights with breakdowns=publisher_platform,platform_position. Each campaign carries placements[] ({platform, position, daily[]}); each daily row: date, spendUSD, impressions, clicks, ctrPct, cpmUSD, purchases. Missing date = zero delivery. purchases = Meta action type 'omni_purchase' (fallback 'purchase') — the Ads Manager Purchases column; null when zero. ctrPct/cpmUSD straight from the API. error!=null means the fetch failed — campaigns.json, ads-7d.json and ads-metrics.json are unaffected.",
- "error": "meta placement fetch failed: HTTP Error 403: Forbidden",
+ "error": "meta placement fetch failed: HTTP Error 400: Bad Request",
  "campaigns": []
 }
