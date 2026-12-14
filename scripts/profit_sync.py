@@ -221,7 +221,8 @@ def _meta_rows(account, token, params):
         return _meta_rows_once(account, token, params)
     except RuntimeError as e:
         tr = json.loads(params.get("time_range") or "{}")
-        if not tr.get("since") or "time_range" not in params:
+        # a rate limit (code 4/17/613/80004) is not about the range: splitting it only burns more calls
+        if not tr.get("since") or "time_range" not in params or re.search(r"code (4|17|613|80004)/", str(e)):
             raise
         log(f"  meta: whole range refused ({e}); retrying month by month")
         rows, start = [], dt.date.fromisoformat(tr["since"])
