@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:12:54.352Z",
+ "generatedAt": "2026-12-14T13:11:33.916Z",
  "today": "2026-12-14",
  "mode": "enter",
  "summary": {
@@ -1572,6 +1572,62 @@
   },
   {
    "id": "ap-2026-12-14-11h-test-L-8888",
+   "op": "create_test",
+   "code": "L-8888",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-08",
+   "rule": "1",
+   "why": "autopilot rule 1: L-8888 1 pc(s) in 7 days · trial ended 2026-12-08 → enters ONLY with a new video · supplier 357 · new video 2026-12-10"
+  },
+  {
+   "id": "ap-2026-12-14-16h-room",
+   "op": "balance",
+   "rule": "charter",
+   "reserve_usd": 18,
+   "fill": false,
+   "weak": [
+    "H-1985",
+    "H-1974",
+    "T-8044",
+    "H-1978",
+    "T-8059",
+    "H-1976"
+   ],
+   "strong": [
+    "L-1648",
+    "T-8039",
+    "L-2507",
+    "H-1994",
+    "T-8073",
+    "T-8024",
+    "H-1987",
+    "H-1976",
+    "L-1729",
+    "L-3317",
+    "T-8059",
+    "H-1986",
+    "T-8053"
+   ],
+   "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest"
+  },
+  {
+   "id": "ap-2026-12-14-16h-test-T-8017",
+   "op": "create_test",
+   "code": "T-8017",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 165"
+  },
+  {
+   "id": "ap-2026-12-14-16h-test-L-9803",
+   "op": "create_test",
+   "code": "L-9803",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-05",
+   "rule": "1",
+   "why": "autopilot rule 1: L-9803 4 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 217 · new video 2026-12-09"
+  },
+  {
+   "id": "ap-2026-12-14-16h-test-L-8888",
    "op": "create_test",
    "code": "L-8888",
    "prefix": "TEST V2",
