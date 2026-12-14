@@ -41,8 +41,9 @@ jobs:
           SCHEDULED: ${{ github.event_name == 'schedule' && '1' || '0' }}
           TEST_EVENT_CODE: ${{ inputs.test_event_code }}
           ORDER_HOURS: ${{ inputs.order_hours || '26' }}
-          CHAT_DAYS: "4"
-          IG_CHAT_DAYS: "3"
+          CHAT_DAYS: "3"
+          IG_CHAT_DAYS: "2"
+          IG_MAX_CONVS: "400"   # 14 Dec: the hourly chat reads used up the app's Meta request limit
           META_WRITE_TOKEN: ${{ secrets.META_WRITE_TOKEN }}
           META_PAGE_MSG_TOKEN: ${{ secrets.META_PAGE_MSG_TOKEN }}
           META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
