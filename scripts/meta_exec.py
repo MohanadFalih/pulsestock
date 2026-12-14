@@ -1123,7 +1123,7 @@ def main():
                             "result": "rejected", "reason": f"cap: {max_creates} creates per run"})
                 continue
             if created:
-                time.sleep(int(os.environ.get("META_EXEC_PACE", "240")))
+                time.sleep(int(os.environ.get("META_EXEC_PACE", "60")))
             created += 1
         e = {"id": a.get("id"), "op": a.get("op"), "target": str(a.get("target", "")),
              "why": a.get("why", ""), "at": now.isoformat(timespec="minutes"), "day": today}

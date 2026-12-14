@@ -83,6 +83,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           H=$(TZ=Asia/Baghdad date +%H)
+          # syncs run twice an hour — start the autopilot (and posting) only from the first one
+          if [ "$(date -u +%M)" -ge 20 ]; then echo "autopilot: already started this hour"; exit 0; fi
           case "$H" in 10|16) MODE=enter ;; 21) MODE=night ;; *) echo "not an autopilot hour ($H)"; exit 0 ;; esac
           gh workflow run autopilot.yml --ref main -f mode=$MODE -R "$GITHUB_REPOSITORY"
           echo "autopilot started: $MODE"
