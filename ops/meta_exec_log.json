@@ -53752,5 +53752,111 @@
   "day": "2026-12-14",
   "result": "error",
   "reason": "(#100) Tried accessing nonexisting field (adtrust_dsl)"
+ },
+ {
+  "id": "2026-12-14-12h-acct-more",
+  "op": "raw",
+  "target": "act_2373500359518271",
+  "why": "read-only: tz and daily spend limit",
+  "at": "2026-12-14T12:40+03:00",
+  "day": "2026-12-14",
+  "result": "error",
+  "reason": "(#100) Tried accessing nonexisting field (adtrust_dsl)"
+ },
+ {
+  "id": "2026-12-14-12h45-today-hourly",
+  "op": "raw",
+  "target": "act_2373500359518271/insights",
+  "why": "read-only: has delivery resumed after the Meta outage",
+  "at": "2026-12-14T12:40+03:00",
+  "day": "2026-12-14",
+  "raw": {
+   "data": [
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "00:00:00 - 00:59:59",
+     "impressions": "6395",
+     "spend": "10.846608"
+    },
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "01:00:00 - 01:59:59",
+     "impressions": "3589",
+     "spend": "7.500936"
+    },
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "02:00:00 - 02:59:59",
+     "impressions": "2200",
+     "spend": "5.218467"
+    },
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "03:00:00 - 03:59:59",
+     "impressions": "1197",
+     "spend": "3.023785"
+    },
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "04:00:00 - 04:59:59",
+     "impressions": "832",
+     "spend": "2.04837"
+    },
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "05:00:00 - 05:59:59",
+     "impressions": "970",
+     "spend": "2.770177"
+    },
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "06:00:00 - 06:59:59",
+     "impressions": "1642",
+     "spend": "3.579771"
+    },
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "07:00:00 - 07:59:59",
+     "impressions": "19",
+     "spend": "0.019508"
+    },
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "09:00:00 - 09:59:59",
+     "impressions": "103",
+     "spend": "0.28287"
+    },
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "10:00:00 - 10:59:59",
+     "impressions": "157",
+     "spend": "0.185329"
+    },
+    {
+     "date_start": "2026-12-14",
+     "date_stop": "2026-12-14",
+     "hourly_stats_aggregated_by_advertiser_time_zone": "11:00:00 - 11:59:59",
+     "impressions": "11",
+     "spend": "0"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "MAZDZD",
+     "after": "MTAZD"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
