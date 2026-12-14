@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T14:04:10.047084+00:00",
+ "syncedAt": "2026-12-14T14:33:48.880340+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -2147,7 +2147,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 110,
-    "lastChecked": "2026-12-14T13:56:56Z",
+    "lastChecked": "2026-12-14T14:28:13Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -15539,20 +15539,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-10-29",
    "firstOrderDate": "2026-10-29",
-   "lastOrderDate": "2026-12-13",
-   "orders": 79,
-   "units": 83,
-   "revenue": 6723000,
+   "lastOrderDate": "2026-12-14",
+   "orders": 80,
+   "units": 84,
+   "revenue": 6804000,
    "delivered": 81,
    "returned": 11,
-   "unitsBoughtFromSupplier": 77,
+   "unitsBoughtFromSupplier": 78,
    "returnedStock": 6,
    "unitPrice": 81000.0,
-   "orderVelocity7d": 0.71,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.86,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 76,
-    "lastChecked": "2026-12-13T08:05:25Z",
+    "qty": 75,
+    "lastChecked": "2026-12-14T14:28:13Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -15613,7 +15613,7 @@
      {
       "color": "أسود / Siyah",
       "size": "10",
-      "qty": 6,
+      "qty": 5,
       "product_id": 732212
      },
      {
@@ -20597,20 +20597,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-10-12",
    "firstOrderDate": "2026-10-13",
-   "lastOrderDate": "2026-12-12",
-   "orders": 27,
-   "units": 28,
-   "revenue": 2745000,
+   "lastOrderDate": "2026-12-14",
+   "orders": 28,
+   "units": 29,
+   "revenue": 2844000,
    "delivered": 24,
    "returned": 2,
-   "unitsBoughtFromSupplier": 26,
+   "unitsBoughtFromSupplier": 27,
    "returnedStock": 1,
    "unitPrice": 99000.0,
-   "orderVelocity7d": 1.0,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 1.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 54,
-    "lastChecked": "2026-12-13T15:07:43Z",
+    "qty": 53,
+    "lastChecked": "2026-12-14T14:26:46Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -20629,19 +20629,19 @@
      {
       "color": "قهوائي / Kahve",
       "size": "4",
-      "qty": 2,
+      "qty": 1,
       "product_id": 731315
      },
      {
       "color": "قهوائي / Kahve",
       "size": "1",
-      "qty": 3,
+      "qty": 2,
       "product_id": 731316
      },
      {
       "color": "قهوائي / Kahve",
       "size": "2",
-      "qty": 4,
+      "qty": 5,
       "product_id": 731317
      },
      {
@@ -51523,6 +51523,11 @@
      1,
      1,
      81000
+    ],
+    "2026-12-14": [
+     1,
+     1,
+     81000
     ]
    },
    "7477": {
@@ -52935,6 +52940,11 @@
      2,
      2,
      198000
+    ],
+    "2026-12-14": [
+     1,
+     1,
+     99000
     ]
    },
    "7411": {
@@ -64717,10 +64727,52 @@
    "2026-12-11": 46,
    "2026-12-12": 52,
    "2026-12-13": 54,
-   "2026-12-14": 19
+   "2026-12-14": 21
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36302",
+   "d": "2026-12-14",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1951",
+     "pid": 732209,
+     "qty": 1,
+     "price": 81000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 7"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36301",
+   "d": "2026-12-14",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8025",
+     "pid": 731317,
+     "qty": 1,
+     "price": 99000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve, 2"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36300",
    "d": "2026-12-14",
@@ -261796,6 +261848,14 @@
    "qty": 0,
    "cost": 47317,
    "created": "2026-11-28",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-3010SLK540",
+   "model": "M-3010SLK540",
+   "qty": 0,
+   "cost": 42217,
+   "created": "2026-12-02",
    "costSrc": "vendor"
   },
   {
