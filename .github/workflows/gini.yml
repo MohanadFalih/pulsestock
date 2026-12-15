@@ -1,0 +1,34 @@
+name: gini
+# GINI marketplace (owner 15 Dec 2026). Runs when ops/gini_request.json changes on main.
+on:
+  push:
+    branches: [main]
+    paths: [ops/gini_request.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gini
+  cancel-in-progress: false
+jobs:
+  gini:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run
+        env:
+          GINI_API_KEY: ${{ secrets.GINI_API_KEY }}
+          GINI_API_SECRET: ${{ secrets.GINI_API_SECRET }}
+        run: python3 scripts/gini.py
+      - name: Commit result
+        run: |
+          git config user.name "pulsestock-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add ops/gini_probe.json || true
+          git diff --cached --quiet && exit 0
+          git commit -m "ops: gini probe"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
