@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-15T13:10:58.563Z",
+ "generatedAt": "2026-12-15T13:41:06.925Z",
  "today": "2026-12-15",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 263203,
+  "operatingPerDay": 263191,
   "operatingPerDayLastMonthSameDays": 257845
  },
  "tonight": {
@@ -13,19 +13,19 @@
   "needVideo": 2,
   "tomorrowIfReplaced": 33,
   "offDone": 0,
-  "enterDone": 0
+  "enterDone": 1
  },
  "open": [
   {
    "id": "wave:2026-12-15",
    "severity": "red",
    "title": "Wave: 8 leave the ads tonight, 3 ready to replace (38 → 33 tomorrow)",
-   "detail": "Switch off (0/8 done): H-1908, H-1954, H-1970, H-1997, K-6729, T-8023, T-8043, T-8046. Enter a trial (0/3 done): L-1010, K-6720, T-8017. Need a new video first: L-9803, T-8014.",
+   "detail": "Switch off (0/8 done): H-1908, H-1954, H-1970, H-1997, K-6729, T-8023, T-8043, T-8046. Enter a trial (1/3 done): L-1010, K-6720, T-8017. Need a new video first: L-9803, T-8014.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-15T00:10:28.354Z",
-   "lastSeen": "2026-12-15T13:10:58.563Z"
+   "lastSeen": "2026-12-15T13:41:06.925Z"
   },
   {
    "id": "grow:2026-12-15",
@@ -36,7 +36,18 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-15T00:10:28.354Z",
-   "lastSeen": "2026-12-15T13:10:58.563Z"
+   "lastSeen": "2026-12-15T13:41:06.925Z"
+  },
+  {
+   "id": "refused:2026-12-15",
+   "severity": "amber",
+   "title": "Autopilot could not open 2 trial(s) — a person is needed",
+   "detail": "T-8017: T-8017: every page post found has no photo/video for ads — needs a new video pos · L-9803: L-9803: every page post found has no photo/video for ads — needs a new video pos",
+   "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
+   "owner": "Posting (staff)",
+   "status": "open",
+   "firstSeen": "2026-12-15T13:41:06.925Z",
+   "lastSeen": "2026-12-15T13:41:06.925Z"
   },
   {
    "id": "driver:margin:ret",
@@ -47,7 +58,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-15T10:11:51.402Z",
-   "lastSeen": "2026-12-15T13:10:58.563Z"
+   "lastSeen": "2026-12-15T13:41:06.925Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,7 +69,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-15T13:10:58.563Z"
+   "lastSeen": "2026-12-15T13:41:06.925Z"
   }
  ],
  "closed": [
