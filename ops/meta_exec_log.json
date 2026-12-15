@@ -53906,5 +53906,68 @@
    "source_budget": "1073"
   },
   "result": "done"
+ },
+ {
+  "id": "ap-2026-12-15-16h-room",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest",
+  "at": "2026-12-15T16:11+03:00",
+  "day": "2026-12-15",
+  "total_before": 545.53,
+  "cuts": [],
+  "raises": [],
+  "lp": [],
+  "total_after": 545.53,
+  "note": "still 570$ with tonight's new sets > 400$ — some creates will be refused",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-15-16h-test-L-1010",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 139",
+  "at": "2026-12-15T16:11+03:00",
+  "day": "2026-12-15",
+  "result": "error",
+  "reason": "{\"adset\": \"120253925596970723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1638969271599526\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 1 candidates\"}"
+ },
+ {
+  "id": "ap-2026-12-15-16h-test-K-6720",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: K-6720 1 pc(s) in 7 days with no own ad · supplier 40",
+  "at": "2026-12-15T16:11+03:00",
+  "day": "2026-12-15",
+  "adset": "120253925613980723",
+  "ads": [
+   {
+    "ad": "120253925617280723",
+    "post": "115435042437123_1657532743076512"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-15-16h-test-T-8017",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 164",
+  "at": "2026-12-15T16:11+03:00",
+  "day": "2026-12-15",
+  "result": "rejected",
+  "reason": "T-8017: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-15-16h-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 3 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 214 · new video 2026-12-09",
+  "at": "2026-12-15T16:11+03:00",
+  "day": "2026-12-15",
+  "result": "rejected",
+  "reason": "L-9803: every page post found has no photo/video for ads — needs a new video post"
  }
 ]
