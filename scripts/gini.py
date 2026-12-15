@@ -16,6 +16,7 @@ import hashlib
 import hmac
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -85,9 +86,9 @@ def multipart(method, path, fields, files=()):
                      f'Content-Type: image/jpeg\r\n\r\n'.encode() + data + b"\r\n")
     body = b"".join(parts) + f"--{boundary}--\r\n".encode()
 
-    def send(sign_body):
+    def send(signed_body):
         ts = str(int(time.time()))
-        msg = (method + path + "?").encode() + (body if sign_body else b"") + ts.encode()
+        msg = (method + path + "?").encode() + signed_body + ts.encode()
         sig = hmac.new(SECRET.encode(), msg, hashlib.sha256).hexdigest()
         req = urllib.request.Request(HOST + path, method=method, data=body)
         for h, v in (("X-API-KEY", KEY), ("X-TIMESTAMP", ts), ("X-SIGNATURE", sig), ("X-SIGNATURE-VERSION", "2"),
@@ -100,12 +101,41 @@ def multipart(method, path, fields, files=()):
         except urllib.error.HTTPError as e:
             return e.code, e.read().decode(errors="replace")[:500], e.headers.get("Retry-After")
 
-    # docs say multipart bodies are not signed, but the server signed the body on 15 Dec
-    # ("body_signed": true); try as documented, then with the body
-    st, r = _retry(lambda: send(False))
-    if st == 401 and '"body_signed":true' in str(r).replace(" ", ""):
-        st, r = _retry(lambda: send(True))
+    # The docs say multipart bodies are not signed, but the server signs a canonical form of the text
+    # fields (15 Dec: "body_signed": true, body_bytes 865 for a ~800 KB upload). Its diagnostics give the
+    # sha256 of that canonical body, so we find which encoding it is and sign with it.
+    st, r = _retry(lambda: send(b""))
+    m = re.search(r'"body_sha256":"([0-9a-f]{64})"', str(r))
+    if st == 401 and m:
+        want = m.group(1)
+        for name, cand in canonical_bodies(fields):
+            if hashlib.sha256(cand).hexdigest() == want:
+                CANON[0] = name
+                st, r = _retry(lambda c=cand: send(c))
+                break
+        else:
+            r = f"no canonical body matched sha {want[:12]}; " + str(r)[:200]
     return st, r
+
+
+CANON = [""]
+
+
+def canonical_bodies(fields):
+    from urllib.parse import urlencode
+    d = dict(fields)
+    out = []
+    for sort in (False, True):
+        items = sorted(d.items()) if sort else list(d.items())
+        dd = dict(items)
+        for ea in (False, True):
+            for seps in ((",", ":"), (", ", ": ")):
+                j = json.dumps(dd, ensure_ascii=ea, separators=seps)
+                out.append((f"json sort={sort} ascii={ea} seps={seps!r}", j.encode()))
+                out.append((f"json sort={sort} ascii={ea} seps={seps!r} slashes", j.replace("/", "\\/").encode()))
+        out.append((f"urlencode sort={sort}", urlencode(items).encode()))
+        out.append((f"urlencode %20 sort={sort}", urlencode(items).replace("+", "%20").encode()))
+    return out
 
 
 def probe():

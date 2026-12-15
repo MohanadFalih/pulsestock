@@ -191,14 +191,17 @@ def run(call, multipart, limit_new=25):
             summary["hidden"].append(sku)
             continue
         qty_by_vsku = {f"{sku}-{v.get('product_id')}": min(MAX_QTY, int(v["qty"])) for v in w["variants"]}
+        items.append({"sku": sku, "is_visible": True})     # visibility is per product, not per variant
         for gv in p.get("_variants") or []:
             items.append({"sku": sku, "variant_id": gv.get("id"), "price": w["price"],
-                          "quantity": qty_by_vsku.get(gv.get("sku"), 0), "is_visible": True})
+                          "quantity": qty_by_vsku.get(gv.get("sku"), 0)})
         summary["updated"] += 1
     for i in range(0, len(items), 500):
         st, r = call("POST", f"{BASE}/products/stock-updates", {"items": items[i:i + 500]})
         if st not in (200, 202):
             summary["errors"].append({"step": "stock-updates", "status": st, "body": str(r)[:200]})
+    main_mod = sys.modules.get("__main__")
+    summary["multipart_canon"] = getattr(main_mod, "CANON", [""])[0]
     with open("ops/gini_sync.json", "w") as f:
         json.dump(summary, f, ensure_ascii=False, indent=1)
     print(f"gini sync: eligible {len(want)}, created {len(summary['created'])}, updated {summary['updated']}, "
