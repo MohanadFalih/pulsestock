@@ -1,23 +1,613 @@
 {
- "at": "2026-12-15T11:55:49Z",
+ "at": "2026-12-15T12:05:06Z",
  "ping": {
-  "status": 401,
-  "body": "{\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"GET\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/ping\",\"signed_query\":\"\",\"body_signed\":false,\"body_bytes\":0,\"body_sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\"timestamp_used\":\"1797335749\",\"server_time\":1797335750,\"skew_seconds\":1,\"string_to_sign_sha256\":\"b0a9a06bbd64e2c384f251b4fb0dfb3f692e6afcb497039bafd084ceb39fde91\",\"string_to_sign_preview\":\"GET\\/api\\/v2.0\\/third-party\\/ping?17973357"
+  "status": 200,
+  "body": "ok"
  },
  "profile": {
-  "status": 401,
-  "body": "{\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"GET\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/profile\",\"signed_query\":\"\",\"body_signed\":false,\"body_bytes\":0,\"body_sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\"timestamp_used\":\"1797335750\",\"server_time\":1797335750,\"skew_seconds\":0,\"string_to_sign_sha256\":\"e93bdb7fe13e6c126992c773bad322eb1d03f1022a66e6fe1ab4d260444f0109\",\"string_to_sign_preview\":\"GET\\/api\\/v2.0\\/third-party\\/profile?17"
+  "business_name": "Deniz Moda",
+  "business_type": "ملابس نسائية",
+  "state": 5
  },
  "categories": {
-  "status": 401,
-  "body": "{\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"GET\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/categories\",\"signed_query\":\"\",\"body_signed\":false,\"body_bytes\":0,\"body_sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\"timestamp_used\":\"1797335750\",\"server_time\":1797335750,\"skew_seconds\":0,\"string_to_sign_sha256\":\"0f666ec41cbf48b5ef5812558a98c19dd6a283bbc39b169871f434a1cb1b6a00\",\"string_to_sign_preview\":\"GET\\/api\\/v2.0\\/third-party\\/categor"
+  "data": [
+   {
+    "id": 1,
+    "name": "الأزياء والإكسسوارات",
+    "slug": "fb3d9e8f-446c-407f-828d-6e3106b728cc",
+    "is_active": 1,
+    "image_url": "https://d6hjbwlfnpy16.cloudfront.net/categories/gEGeD6vBnTZn4AY2dIacLItFJvs5VeVNfWw1YeRz.webp",
+    "icon_url": "https://d6hjbwlfnpy16.cloudfront.net/categories_icons/rB5W9GagVKQyM5B7bdTkroTrjSNZgalfirmvwEPZ.png",
+    "subcategories": [
+     {
+      "id": 1,
+      "name": "ملابس نسائية",
+      "slug": "ملابس-نسائية-1722384503",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/7fQ9CLWBSuLL7hTX2MZNcLzSF1ddffgCtZsY3Ayy.webp"
+     },
+     {
+      "id": 13,
+      "name": "ملابس رجالية",
+      "slug": "ملابس-رجالية-1722384503",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/dxzajEYUNlZgFM9cpeea0HI6KTi3aHTIotJDsSRr.webp"
+     },
+     {
+      "id": 16,
+      "name": "نظارات شمسية",
+      "slug": "النظارات-1722384503",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/Lb4AQwv1ZLEJuHjGY4IWJF4hS7MIPm7UGywGNENa.webp"
+     },
+     {
+      "id": 25,
+      "name": "ملابس الاطفال",
+      "slug": "ملابس-الاطفال-1722384503",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/2kHL8NKWUqsTIecfcHPLEFX15JV7lejjVTanqFpS.webp"
+     },
+     {
+      "id": 28,
+      "name": "إكسسوارات متنوعة",
+      "slug": "الاكسسوارات-1722384503",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/1PY1jOWWaU2pdSB59Ya9kdPvuizuP8GlnOYmw6wY.webp"
+     },
+     {
+      "id": 63,
+      "name": "اساور ومحافظ",
+      "slug": "اساور-ومحافظ-1724088690",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/OWgMIksxJaK092RWs6nkFSNDKOPxZW5R0vppxK2e.webp"
+     },
+     {
+      "id": 64,
+      "name": "حقائب متنوعة",
+      "slug": "حقائب-يد-متنوعة-1724088731",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/1ak3Q2RumvA88frz0CmW7OZrfN8XZ9vdCUtyGYBq.webp"
+     },
+     {
+      "id": 65,
+      "name": "منتجات اخرى",
+      "slug": "اخرى-1724088744",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/KcHsnvtYaQmIdYI4GHJRo5BOLOPTP7skT2PLRKv3.webp"
+     },
+     {
+      "id": 72,
+      "name": "احذية رجالية",
+      "slug": "احذية-رجالية-1724094498",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/6n7rKr2ygfhtEb4iy8oQG2IS8tJQdH6kOzPkKiim.webp"
+     },
+     {
+      "id": 73,
+      "name": "احذية نسائية",
+      "slug": "احذية-نسائية-1724094522",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/TmbItmFy5Z50klIFHGgp2s2ucsX9ISf0AFABG30k.webp"
+     },
+     {
+      "id": 74,
+      "name": "احذية اطفال",
+      "slug": "احذية-اطفال-1724094540",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/qHPHsew8VMogqGF0rigl8ZG3123cC1kFzhUIUpwg.webp"
+     },
+     {
+      "id": 75,
+      "name": "منتجات اخرى",
+      "slug": "اخرى-1724094554",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/yUFL9OMM543ug3LQf7sIurI1mHuHHXKsyXFZTHuL.webp"
+     },
+     {
+      "id": 98,
+      "name": "حقائب نسائية",
+      "slug": "01af0aae-4284-4550-aef0-2d3dcfb805a4",
+      "is_active": 1,
+      "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/JExpMYz77G7j8u7cHvPkITn28zsVwK3ygbAQTKYy.webp"
+     }
+    ]
+   }
+  ]
  },
- "attributes": {
-  "status": 401,
-  "body": "{\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"GET\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/attributes\",\"signed_query\":\"\",\"body_signed\":false,\"body_bytes\":0,\"body_sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\"timestamp_used\":\"1797335750\",\"server_time\":1797335750,\"skew_seconds\":0,\"string_to_sign_sha256\":\"62cb51616c6b8ab61701fbe0ac8dbaaeb3cdd75cb46497366d5078f4f873205d\",\"string_to_sign_preview\":\"GET\\/api\\/v2.0\\/third-party\\/attribu"
- },
+ "attributes": [
+  {
+   "id": 185,
+   "name": "القياس",
+   "type": "select",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "STD",
+    "s",
+    "m",
+    "l",
+    "xl"
+   ]
+  },
+  {
+   "id": 184,
+   "name": "اللون",
+   "type": "select",
+   "values": [
+    "خاكي",
+    "رصاصي",
+    "اسود",
+    "ازرق",
+    "بيج",
+    "نيلي",
+    "قهوائي",
+    "احمر",
+    "رصاصي فاتح",
+    "عنابي",
+    "عسلي",
+    "خردلي",
+    "سمائي",
+    "وردي",
+    "سكري",
+    "نعناعي",
+    "اخضر",
+    "كريمي",
+    "ابيض",
+    "زهري",
+    "بنفسجي",
+    "زمردي",
+    "فيزون",
+    "أزرق غامق",
+    "أصفر غامق",
+    "أحمر غامق جداً",
+    "أخضر غامق",
+    "أسود غامق",
+    "تركواز غامق",
+    "رمادي غامق",
+    "برتقالي غامق",
+    "أزرق غامق جداً",
+    "أصفر فاتح جداً",
+    "أخضر فاتح",
+    "أزرق متوسط",
+    "أحمر فاتح جداً",
+    "تركواز",
+    "وردي غامق جداً",
+    "أحمر فاتح",
+    "رمادي متوسط",
+    "بنفسجي غامق",
+    "أبيض فاتح جداً"
+   ]
+  }
+ ],
  "products_sample": {
-  "status": 401,
-  "body": "{\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"GET\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"per_page=5\",\"body_signed\":false,\"body_bytes\":0,\"body_sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\"timestamp_used\":\"1797335750\",\"server_time\":1797335751,\"skew_seconds\":1,\"string_to_sign_sha256\":\"3d4fb3b3b3e2c190cb9021793cb01a7ac5e3f4cafb24df4ff32020bb158a54d0\",\"string_to_sign_preview\":\"GET\\/api\\/v2.0\\/third-party\\"
+  "data": [
+   {
+    "id": 218048,
+    "name": "طقم قطعتين",
+    "slug": "a28189e3-181a-4074-bbfa-71e70b50793c",
+    "sku": "L-1867",
+    "sort_order": 4,
+    "description": "لطقم الاكثر طلبا رجعت توفر مرە ثانیة🌸🫶🏻\nالكود : L-1867\n\nالقیاس: 1 یناسب 38-40-42\nالقیاس: 2 یناسب 44-46\nالقیاس: 3 یناسب 48-50\nالقیاس: 4 یناسب 52-54\n\nطول التونک: 120سم\nطول البنطرون: 98 سم",
+    "price": 64000,
+    "is_installment_same_price": false,
+    "discounted_price": 0,
+    "final_price": 64000,
+    "formatted_amounts": {
+     "final_price": "IQD 64,000",
+     "price": "IQD 64,000",
+     "discounted_price": "IQD 0",
+     "difference": "IQD 64,000"
+    },
+    "security_stock": 2,
+    "quantity": 2,
+    "category_id": 1,
+    "subcategory_id": 1,
+    "category": {
+     "id": 1,
+     "name": "الأزياء والإكسسوارات",
+     "slug": "fb3d9e8f-446c-407f-828d-6e3106b728cc",
+     "is_active": 1,
+     "image_url": "https://d6hjbwlfnpy16.cloudfront.net/categories/gEGeD6vBnTZn4AY2dIacLItFJvs5VeVNfWw1YeRz.webp",
+     "icon_url": "https://d6hjbwlfnpy16.cloudfront.net/categories_icons/rB5W9GagVKQyM5B7bdTkroTrjSNZgalfirmvwEPZ.png"
+    },
+    "subcategory": {
+     "id": 1,
+     "name": "ملابس نسائية",
+     "slug": "ملابس-نسائية-1722384503",
+     "is_active": 1,
+     "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/7fQ9CLWBSuLL7hTX2MZNcLzSF1ddffgCtZsY3Ayy.webp"
+    },
+    "client_id": 4411,
+    "is_visible": 1,
+    "visibility_locked": false,
+    "visibility_lock_reason": null,
+    "is_pre_order": false,
+    "pre_order": null,
+    "is_b2b_enabled": false,
+    "b2b_price": null,
+    "b2b_min_quantity": 1,
+    "months": null,
+    "image": "https://d6hjbwlfnpy16.cloudfront.net/products/oyIIRVYIf0oaUS0IqZcMcPys0Rb2GO3RZNfo6eSI.jpg",
+    "thumb_image": "https://d6hjbwlfnpy16.cloudfront.net/products_thumbs-01/oyIIRVYIf0oaUS0IqZcMcPys0Rb2GO3RZNfo6eSI.webp",
+    "images": [
+     "https://d6hjbwlfnpy16.cloudfront.net/products/oyIIRVYIf0oaUS0IqZcMcPys0Rb2GO3RZNfo6eSI.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/inJUqrTTwqzEkmk4uXt7Ob696jr5XgWjY1Kpo0Wv.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/EyitaNPr96HXWwlcjLhN6YEBEeNBSp7MflANzz1C.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/GAow46YeibkGgYW5RWttA6Bo5VqxcPjORWW9GKGi.jpg"
+    ],
+    "allow_multiple_addons": false,
+    "is_used": false,
+    "product_label": null,
+    "client_store_id": null,
+    "tags": "",
+    "options": null,
+    "is_favouritable": false,
+    "is_cartable": false,
+    "discountable": null,
+    "created_at": "2026-02-19T09:32:42.000000Z",
+    "updated_at": "2026-10-27T12:17:42.000000Z"
+   },
+   {
+    "id": 252263,
+    "name": "طقم مريح بقياسات كبيره",
+    "slug": "23c8bca8-10aa-4030-a4ed-cd221a65bd61",
+    "sku": "H-1682",
+    "sort_order": 5,
+    "description": "✨ طقم مريح و واسع ✨\nاطلبي هسه والتوصيل لكل محافظات العراق 🚀\n\nالكود : H-1682\n👈🏻السعر : 64 الف\nالقماش : كرستال                \nالقياس  : من 44 الى 54\n            طول التونك : 98 سم\n            طول البنطلون : 108 سم\n",
+    "price": 64000,
+    "is_installment_same_price": false,
+    "discounted_price": 0,
+    "final_price": 64000,
+    "formatted_amounts": {
+     "final_price": "IQD 64,000",
+     "price": "IQD 64,000",
+     "discounted_price": "IQD 0",
+     "difference": "IQD 64,000"
+    },
+    "security_stock": 3,
+    "quantity": 60,
+    "category_id": 1,
+    "subcategory_id": 1,
+    "category": {
+     "id": 1,
+     "name": "الأزياء والإكسسوارات",
+     "slug": "fb3d9e8f-446c-407f-828d-6e3106b728cc",
+     "is_active": 1,
+     "image_url": "https://d6hjbwlfnpy16.cloudfront.net/categories/gEGeD6vBnTZn4AY2dIacLItFJvs5VeVNfWw1YeRz.webp",
+     "icon_url": "https://d6hjbwlfnpy16.cloudfront.net/categories_icons/rB5W9GagVKQyM5B7bdTkroTrjSNZgalfirmvwEPZ.png"
+    },
+    "subcategory": {
+     "id": 1,
+     "name": "ملابس نسائية",
+     "slug": "ملابس-نسائية-1722384503",
+     "is_active": 1,
+     "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/7fQ9CLWBSuLL7hTX2MZNcLzSF1ddffgCtZsY3Ayy.webp"
+    },
+    "client_id": 4411,
+    "is_visible": 1,
+    "visibility_locked": false,
+    "visibility_lock_reason": null,
+    "is_pre_order": false,
+    "pre_order": null,
+    "is_b2b_enabled": false,
+    "b2b_price": null,
+    "b2b_min_quantity": 1,
+    "months": null,
+    "image": "https://d6hjbwlfnpy16.cloudfront.net/products/1IyuIf4lEhQLjMf0n0bs6ql6uGFBRet1DTc3BwGg.jpg",
+    "thumb_image": "https://d6hjbwlfnpy16.cloudfront.net/products_thumbs-01/1IyuIf4lEhQLjMf0n0bs6ql6uGFBRet1DTc3BwGg.webp",
+    "images": [
+     "https://d6hjbwlfnpy16.cloudfront.net/products/1IyuIf4lEhQLjMf0n0bs6ql6uGFBRet1DTc3BwGg.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/gKqTQaCbBc59FbOfgIZgZYykvMesPKbHfe9WWdhv.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/k4KSxdETaZo3mw2mdq2u2wBEIRXekUPwmAl1KyEG.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/cNHuy9Kh4RjGKVh4LvI0dlEbclUDGEToyCUFj7Zz.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/on2ssbSYYm70OUe8fIfoaNSUapgIK2eaZSOtU0WL.jpg"
+    ],
+    "allow_multiple_addons": false,
+    "is_used": false,
+    "product_label": null,
+    "client_store_id": null,
+    "tags": "",
+    "options": null,
+    "is_favouritable": false,
+    "is_cartable": false,
+    "discountable": null,
+    "created_at": "2026-04-13T12:51:14.000000Z",
+    "updated_at": "2026-04-13T12:51:14.000000Z"
+   },
+   {
+    "id": 257986,
+    "name": "فستان راقي بتفاصيل جميله",
+    "slug": "55fc3096-8098-4cac-be1f-8a804f5045c8",
+    "sku": "T-7012",
+    "sort_order": 10,
+    "description": "🌹🌹 فستان راقي بتفاصيل تجنن🌹🌹\nاطلبي هسه والتوصيل لكل محافظات العراق 🚀\n\nالكود: T-7012\n👈🏻السعر :84 الف \nالقماش : تنسيل\nالقياس : رقم 1 يناسب 38-40-42\n             رقم 2 يناسب 44-46\n             رقم 3 يناسب 48-50\n             رقم 4 يناسب 52-54\n              \n\nطول الفستان : 136 سم\n\nيتوفر توصيل لجميع المحافظات🚘",
+    "price": 84000,
+    "is_installment_same_price": false,
+    "discounted_price": 0,
+    "final_price": 84000,
+    "formatted_amounts": {
+     "final_price": "IQD 84,000",
+     "price": "IQD 84,000",
+     "discounted_price": "IQD 0",
+     "difference": "IQD 84,000"
+    },
+    "security_stock": 2,
+    "quantity": 480,
+    "category_id": 1,
+    "subcategory_id": 1,
+    "category": {
+     "id": 1,
+     "name": "الأزياء والإكسسوارات",
+     "slug": "fb3d9e8f-446c-407f-828d-6e3106b728cc",
+     "is_active": 1,
+     "image_url": "https://d6hjbwlfnpy16.cloudfront.net/categories/gEGeD6vBnTZn4AY2dIacLItFJvs5VeVNfWw1YeRz.webp",
+     "icon_url": "https://d6hjbwlfnpy16.cloudfront.net/categories_icons/rB5W9GagVKQyM5B7bdTkroTrjSNZgalfirmvwEPZ.png"
+    },
+    "subcategory": {
+     "id": 1,
+     "name": "ملابس نسائية",
+     "slug": "ملابس-نسائية-1722384503",
+     "is_active": 1,
+     "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/7fQ9CLWBSuLL7hTX2MZNcLzSF1ddffgCtZsY3Ayy.webp"
+    },
+    "client_id": 4411,
+    "is_visible": 1,
+    "visibility_locked": false,
+    "visibility_lock_reason": null,
+    "is_pre_order": false,
+    "pre_order": null,
+    "is_b2b_enabled": false,
+    "b2b_price": null,
+    "b2b_min_quantity": 1,
+    "months": null,
+    "image": "https://d6hjbwlfnpy16.cloudfront.net/products/0KbmGZ4P6P08ie4101uKZ1RbfFJ7dRr4xhCu3HEF.jpg",
+    "thumb_image": "https://d6hjbwlfnpy16.cloudfront.net/products_thumbs-01/0KbmGZ4P6P08ie4101uKZ1RbfFJ7dRr4xhCu3HEF.webp",
+    "images": [
+     "https://d6hjbwlfnpy16.cloudfront.net/products/0KbmGZ4P6P08ie4101uKZ1RbfFJ7dRr4xhCu3HEF.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/QjCkdEjv23vDq0FkTQAdtWCmEn1wUxaa2ChiAP61.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/1fxwwg3zMABRJZ9J9LCm31cffRf2KRCY4jX1FTBe.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/SnlBMMK8FkOAe6ZUTyzIZtDHxBRKp7r860tBb7sG.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/dDDzX6FHQdgP5mbMyBpaVYwrRMmYst3KwHAwHk5z.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/LpEnPq10MMtyjxWLfzlHRJAzGYaWIeDmk1hrU92t.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/IRpsXOoQl79p1XkzDE38r93kbcVzImtIaNUErYvb.jpg"
+    ],
+    "allow_multiple_addons": false,
+    "is_used": false,
+    "product_label": null,
+    "client_store_id": null,
+    "tags": null,
+    "options": null,
+    "is_favouritable": false,
+    "is_cartable": false,
+    "discountable": null,
+    "created_at": "2026-04-21T11:21:35.000000Z",
+    "updated_at": "2026-10-27T12:17:43.000000Z"
+   },
+   {
+    "id": 258602,
+    "name": "✨سوت ثلاث قطع مميز وانيق ✨",
+    "slug": "4ff65cb1-82b9-4460-9bfc-b90de3699b6e",
+    "sku": "T—7001",
+    "sort_order": 14,
+    "description": "✨سوت ثلاث قطع مميز وانيق ✨\nالكود : T-7001\nالقیاس : رقم 1 يناسب 38-40-42\n               رقم 2 يناسب 44-46\n                رقم 3 يناسب 48-50\n                رقم 4 يناسب 52-54\n\nالقماش: تينسل  \nطول التونك   : 70 سم \nطول القميص : 125 سم\nطول البنطلون : 103 سم \n\n________\n🔸السعر: 89 الف \n____\nيتوفر توصيل لجميع المحافظات🚘",
+    "price": 89000,
+    "is_installment_same_price": false,
+    "discounted_price": 0,
+    "final_price": 89000,
+    "formatted_amounts": {
+     "final_price": "IQD 89,000",
+     "price": "IQD 89,000",
+     "discounted_price": "IQD 0",
+     "difference": "IQD 89,000"
+    },
+    "security_stock": 2,
+    "quantity": 50,
+    "category_id": 1,
+    "subcategory_id": 1,
+    "category": {
+     "id": 1,
+     "name": "الأزياء والإكسسوارات",
+     "slug": "fb3d9e8f-446c-407f-828d-6e3106b728cc",
+     "is_active": 1,
+     "image_url": "https://d6hjbwlfnpy16.cloudfront.net/categories/gEGeD6vBnTZn4AY2dIacLItFJvs5VeVNfWw1YeRz.webp",
+     "icon_url": "https://d6hjbwlfnpy16.cloudfront.net/categories_icons/rB5W9GagVKQyM5B7bdTkroTrjSNZgalfirmvwEPZ.png"
+    },
+    "subcategory": {
+     "id": 1,
+     "name": "ملابس نسائية",
+     "slug": "ملابس-نسائية-1722384503",
+     "is_active": 1,
+     "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/7fQ9CLWBSuLL7hTX2MZNcLzSF1ddffgCtZsY3Ayy.webp"
+    },
+    "client_id": 4411,
+    "is_visible": 1,
+    "visibility_locked": false,
+    "visibility_lock_reason": null,
+    "is_pre_order": false,
+    "pre_order": null,
+    "is_b2b_enabled": false,
+    "b2b_price": null,
+    "b2b_min_quantity": 1,
+    "months": null,
+    "image": "https://d6hjbwlfnpy16.cloudfront.net/products/BFGUByvBVbn9rzmvBXVgaxh7JrSE5UCcrr3vcd3E.jpg",
+    "thumb_image": "https://d6hjbwlfnpy16.cloudfront.net/products_thumbs-01/BFGUByvBVbn9rzmvBXVgaxh7JrSE5UCcrr3vcd3E.webp",
+    "images": [
+     "https://d6hjbwlfnpy16.cloudfront.net/products/BFGUByvBVbn9rzmvBXVgaxh7JrSE5UCcrr3vcd3E.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/c2Ukzso5E5HapryCKX2eICdl0oP4b23kGycugOEk.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/7t0CjcB5YBqoWT6yj0nkymaYazOSKzTrWPbcqaeH.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/IyRdt3TPAwf5qZnXsMhV2zlhhAa8uYdEb3mnlhKc.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/i5FcjMBcMd3yhn3hlJUKH89F06kJ3YEHqR6fuAdD.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/zcTLOBJ7lpU7rAdmmHz3Q8Mf8rL05oXJbwSw4KPz.jpg"
+    ],
+    "allow_multiple_addons": false,
+    "is_used": false,
+    "product_label": null,
+    "client_store_id": null,
+    "tags": null,
+    "options": null,
+    "is_favouritable": false,
+    "is_cartable": false,
+    "discountable": null,
+    "created_at": "2026-04-22T10:25:54.000000Z",
+    "updated_at": "2026-04-22T10:25:54.000000Z"
+   },
+   {
+    "id": 219341,
+    "name": "فخامة القماش وأناقة التصميم.. طقم \"نيفرا\" الجديد وصل!",
+    "slug": "2cdb0871-2b60-4c27-98f3-3944892e225a",
+    "sku": "H-1724",
+    "sort_order": 14,
+    "description": "فخامة القماش وأناقة التصميم.. طقم \"نيفرا\" الجديد وصل! ✨\nلكل من تبحث عن إطلالة ملكية تجمع بين الراحة والتميز، نقدم لكم طقم نيفرا (Nevra Takım) من تشكيلة الموسم الجديد. يتميز بخامة الكوبرا الفاخرة التي تمنحك انسيابية ومظهراً لا مثيل له.\nلماذا تختارين طقم نيفرا؟\n• قماش الكوبرا (Qupra): خامة ناعمة، باردة، وتتمتع بلمعة هادئة تزيد من فخامة القطعة.\n• تصميم متكامل: تونيك طويل بتصميم عصري مع بنطلون متناسق لإطلالة محتشمة وأنيقة.\n• ألوان تخطف الأنفاس: متوفر بألوان (الأرجواني الملكي، الأخضر الفخم، البيج الهادئ، والأسود الكلاسيكي).\n• الطول المثالي: التونيك بطول 102 سم، والبنطلون بطول 100 سم.\nالتفاصيل والمقاسات:\n• كود المنتج: 1724.\n• المقاسات المتاحة: (42 - 44 - 46 - 48 - 50).",
+    "price": 60000,
+    "is_installment_same_price": false,
+    "discounted_price": 0,
+    "final_price": 60000,
+    "formatted_amounts": {
+     "final_price": "IQD 60,000",
+     "price": "IQD 60,000",
+     "discounted_price": "IQD 0",
+     "difference": "IQD 60,000"
+    },
+    "security_stock": 2,
+    "quantity": 90,
+    "category_id": 1,
+    "subcategory_id": 1,
+    "category": {
+     "id": 1,
+     "name": "الأزياء والإكسسوارات",
+     "slug": "fb3d9e8f-446c-407f-828d-6e3106b728cc",
+     "is_active": 1,
+     "image_url": "https://d6hjbwlfnpy16.cloudfront.net/categories/gEGeD6vBnTZn4AY2dIacLItFJvs5VeVNfWw1YeRz.webp",
+     "icon_url": "https://d6hjbwlfnpy16.cloudfront.net/categories_icons/rB5W9GagVKQyM5B7bdTkroTrjSNZgalfirmvwEPZ.png"
+    },
+    "subcategory": {
+     "id": 1,
+     "name": "ملابس نسائية",
+     "slug": "ملابس-نسائية-1722384503",
+     "is_active": 1,
+     "image": "https://d6hjbwlfnpy16.cloudfront.net/subcategories/7fQ9CLWBSuLL7hTX2MZNcLzSF1ddffgCtZsY3Ayy.webp"
+    },
+    "client_id": 4411,
+    "is_visible": 1,
+    "visibility_locked": false,
+    "visibility_lock_reason": null,
+    "is_pre_order": false,
+    "pre_order": null,
+    "is_b2b_enabled": false,
+    "b2b_price": null,
+    "b2b_min_quantity": 1,
+    "months": null,
+    "image": "https://d6hjbwlfnpy16.cloudfront.net/products/FgYj6vCE9CNRikqsuhEOQy889ekFMHvA7MloFGvq.jpg",
+    "thumb_image": "https://d6hjbwlfnpy16.cloudfront.net/products_thumbs-01/FgYj6vCE9CNRikqsuhEOQy889ekFMHvA7MloFGvq.webp",
+    "images": [
+     "https://d6hjbwlfnpy16.cloudfront.net/products/FgYj6vCE9CNRikqsuhEOQy889ekFMHvA7MloFGvq.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/iOz7R4HcpwoiUB1xrZSLSfNfJEOeFZtQBOOltj92.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/WXhkeBKTVioCYwdiq0WD836dGWY1jmqiAA0oyNNl.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/Hkla46QSQXq1YocnPy7Q2bjJUhBJKsTXUzcJIsJe.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/G7r034tENHQaPMyTET7LlNB28MHShV965lc1JsO2.jpg",
+     "https://d6hjbwlfnpy16.cloudfront.net/products/CL84DU33gXuHztfhEIxLZ0u0OHPxmmpsX5TRdpRF.jpg"
+    ],
+    "allow_multiple_addons": false,
+    "is_used": false,
+    "product_label": null,
+    "client_store_id": null,
+    "tags": "",
+    "options": null,
+    "is_favouritable": false,
+    "is_cartable": false,
+    "discountable": null,
+    "created_at": "2026-02-22T09:07:40.000000Z",
+    "updated_at": "2026-10-27T12:17:42.000000Z"
+   }
+  ],
+  "links": {
+   "first": "https://merchant.gini.iq/api/v2.0/third-party/products?page=1",
+   "last": "https://merchant.gini.iq/api/v2.0/third-party/products?page=8",
+   "prev": null,
+   "next": "https://merchant.gini.iq/api/v2.0/third-party/products?page=2"
+  },
+  "meta": {
+   "current_page": 1,
+   "from": 1,
+   "last_page": 8,
+   "links": [
+    {
+     "url": null,
+     "label": "&laquo; Previous",
+     "page": null,
+     "active": false
+    },
+    {
+     "url": "https://merchant.gini.iq/api/v2.0/third-party/products?page=1",
+     "label": "1",
+     "page": 1,
+     "active": true
+    },
+    {
+     "url": "https://merchant.gini.iq/api/v2.0/third-party/products?page=2",
+     "label": "2",
+     "page": 2,
+     "active": false
+    },
+    {
+     "url": "https://merchant.gini.iq/api/v2.0/third-party/products?page=3",
+     "label": "3",
+     "page": 3,
+     "active": false
+    },
+    {
+     "url": "https://merchant.gini.iq/api/v2.0/third-party/products?page=4",
+     "label": "4",
+     "page": 4,
+     "active": false
+    },
+    {
+     "url": "https://merchant.gini.iq/api/v2.0/third-party/products?page=5",
+     "label": "5",
+     "page": 5,
+     "active": false
+    },
+    {
+     "url": "https://merchant.gini.iq/api/v2.0/third-party/products?page=6",
+     "label": "6",
+     "page": 6,
+     "active": false
+    },
+    {
+     "url": "https://merchant.gini.iq/api/v2.0/third-party/products?page=7",
+     "label": "7",
+     "page": 7,
+     "active": false
+    },
+    {
+     "url": "https://merchant.gini.iq/api/v2.0/third-party/products?page=8",
+     "label": "8",
+     "page": 8,
+     "active": false
+    },
+    {
+     "url": "https://merchant.gini.iq/api/v2.0/third-party/products?page=2",
+     "label": "Next &raquo;",
+     "page": 2,
+     "active": false
+    }
+   ],
+   "path": "https://merchant.gini.iq/api/v2.0/third-party/products",
+   "per_page": 5,
+   "to": 5,
+   "total": 37
+  }
  }
 }
