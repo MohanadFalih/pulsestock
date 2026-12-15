@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-15T00:10:28.354Z",
+ "generatedAt": "2026-12-15T00:39:48.318Z",
  "today": "2026-12-15",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 227896,
+  "operatingPerDay": 227888,
   "operatingPerDayLastMonthSameDays": 257845
  },
  "tonight": {
@@ -25,18 +25,18 @@
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-15T00:10:28.354Z",
-   "lastSeen": "2026-12-15T00:10:28.354Z"
+   "lastSeen": "2026-12-15T00:39:48.318Z"
   },
   {
    "id": "grow:2026-12-15",
    "severity": "amber",
    "title": "Grow the winners: 9 model(s) earned more budget today",
-   "detail": "H-1983 (star, rule 1), H-1986 (star, rule 1), H-1994 (raise, rule 6), H-2002 (star, rule 1), L-2507 (second, rule 6), L-3317 (raise, rule 6), T-8039 (second, rule 6), T-8053 (star, rule 1), T-8073 (second, rule 6)",
+   "detail": "H-1983 (star, rule 1), H-1986 (star, rule 1), H-1994 (raise, rule 6), H-2002 (star, rule 1), L-2507 (second, rule 6), L-3317 (raise, rule 6), T-8039 (raise, rule 6), T-8053 (star, rule 1), T-8073 (second, rule 6)",
    "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-15T00:10:28.354Z",
-   "lastSeen": "2026-12-15T00:10:28.354Z"
+   "lastSeen": "2026-12-15T00:39:48.318Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -47,7 +47,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-15T00:10:28.354Z"
+   "lastSeen": "2026-12-15T00:39:48.318Z"
   }
  ],
  "closed": [
@@ -504,58 +504,6 @@
    "firstSeen": "2026-12-11T15:40:16.567Z",
    "lastSeen": "2026-12-12T14:10:23.358Z",
    "closedAt": "2026-12-12T14:39:20.500Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "wave:2026-12-11",
-   "severity": "amber",
-   "title": "Wave: 3 leave the ads tonight, 6 ready to replace (26 → 29 tomorrow)",
-   "detail": "Switch off (0/3 done): H-1985, H-1992, T-8063. Enter a trial (0/6 done): H-1908, H-1983, H-1997, H-1998, K-66501, L-3854. Need a new video first: L-1800, H-1981, H-1916, L-8888, H-1980, L-9803, L-2020.",
-   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
-   "owner": "Ads chat + posting chat",
-   "status": "closed",
-   "firstSeen": "2026-12-11T00:10:02.196Z",
-   "lastSeen": "2026-12-11T23:39:07.718Z",
-   "closedAt": "2026-12-12T00:10:38.945Z",
-   "closedWhy": "day ended — NOT fully executed (0/3 off, 0/6 trials)"
-  },
-  {
-   "id": "grow:2026-12-11",
-   "severity": "amber",
-   "title": "Grow the winners: 4 model(s) earned more budget today",
-   "detail": "H-1987 (raise, rule 6), L-1648 (graduate, rule 1), L-2507 (star, rule 1), T-8039 (star, rule 1)",
-   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-11T00:10:02.196Z",
-   "lastSeen": "2026-12-11T23:39:07.718Z",
-   "closedAt": "2026-12-12T00:10:38.945Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "driver:wave:models",
-   "severity": "amber",
-   "title": "Wave: Models selling a day = 23.5 (target ≥ 30)",
-   "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
-   "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-11T00:10:02.196Z",
-   "lastSeen": "2026-12-11T23:39:07.718Z",
-   "closedAt": "2026-12-12T00:10:38.945Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "driver:margin:ret",
-   "severity": "amber",
-   "title": "Unit margin: Worst supplier return rate = M 25.5% (limit 25%)",
-   "detail": "Settled Turkey pieces sent back, by supplier. Over 25% = every sale freezes cash in the warehouse. · M 25.5% · H 20.1% · K 19.8% · T 19.3% · L 16.0%",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Owner",
-   "status": "closed",
-   "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-11T23:39:07.718Z",
-   "closedAt": "2026-12-12T00:10:38.945Z",
    "closedWhy": "condition no longer true"
   }
  ]
