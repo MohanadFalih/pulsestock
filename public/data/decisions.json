@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-15T03:40:45.262Z",
+ "generatedAt": "2026-12-15T04:10:14.625Z",
  "today": "2026-12-15",
  "summary": {
   "byKind": {
    "off": {
     "right": 0,
     "wrong": 0,
-    "pending": 24,
+    "pending": 23,
     "info": 0
    },
    "extend": {
@@ -20,6 +20,12 @@
     "wrong": 0,
     "pending": 1,
     "info": 1
+   },
+   "graduate": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 6,
+    "info": 0
    },
    "second": {
     "right": 0,
@@ -37,12 +43,6 @@
     "right": 0,
     "wrong": 0,
     "pending": 27,
-    "info": 0
-   },
-   "graduate": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 5,
     "info": 0
    },
    "raise": {
@@ -136,7 +136,7 @@
    "model": "H-1981",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 1 pcs at $13.6/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 1 pcs at $13.7/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 17.89,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $17.9",
    "dueOn": "2026-12-18",
@@ -162,7 +162,7 @@
    "model": "H-1998",
    "kind": "off",
    "rule": "1",
-   "why": "day 4: 1 pcs at $14.4/pc → switch off and replace tonight",
+   "why": "day 4: 1 pcs at $14.5/pc → switch off and replace tonight",
    "breakEven": 18.16,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-22",
@@ -209,14 +209,14 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-15:off:T-8045",
+   "id": "2026-12-15:graduate:T-8045",
    "day": "2026-12-15",
    "model": "T-8045",
-   "kind": "off",
+   "kind": "graduate",
    "rule": "1",
-   "why": "day 7 (extended): 4 pcs < 5 → switch off and replace tonight",
+   "why": "day 7 (extended): 5 pcs ≥ 5 → SCALE 12$",
    "breakEven": 18.12,
-   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $18.1",
    "dueOn": "2026-12-22",
    "executed": false,
    "grade": "pending"
@@ -227,7 +227,7 @@
    "model": "T-8046",
    "kind": "off",
    "rule": "1",
-   "why": "day 4: 1 pcs at $14.5/pc → switch off and replace tonight",
+   "why": "day 4: 1 pcs at $14.6/pc → switch off and replace tonight",
    "breakEven": 18.01,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-22",
