@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-15T06:33:28.898119+00:00",
+ "syncedAt": "2026-12-15T07:04:17.901760+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -2520,20 +2520,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-12-05",
    "firstOrderDate": "2026-12-05",
-   "lastOrderDate": "2026-12-14",
-   "orders": 66,
-   "units": 70,
-   "revenue": 3430000,
+   "lastOrderDate": "2026-12-15",
+   "orders": 68,
+   "units": 72,
+   "revenue": 3528000,
    "delivered": 38,
    "returned": 0,
-   "unitsBoughtFromSupplier": 71,
+   "unitsBoughtFromSupplier": 72,
    "returnedStock": 1,
    "unitPrice": 49000.0,
-   "orderVelocity7d": 7.14,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 7.43,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 140,
-    "lastChecked": "2026-12-15T06:30:14Z",
+    "qty": 139,
+    "lastChecked": "2026-12-15T06:46:05Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -2552,7 +2552,7 @@
      {
       "color": "أسود / Siyah",
       "size": "STD",
-      "qty": 30,
+      "qty": 29,
       "product_id": 738215
      },
      {
@@ -19038,17 +19038,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
-   "lastOrderDate": "2026-12-14",
-   "orders": 156,
-   "units": 156,
-   "revenue": -1219001,
+   "lastOrderDate": "2026-12-15",
+   "orders": 157,
+   "units": 157,
+   "revenue": -1222501,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 2.14,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 2.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -48405,9 +48405,14 @@
      392000
     ],
     "2026-12-14": [
-     2,
-     2,
-     98000
+     3,
+     3,
+     147000
+    ],
+    "2026-12-15": [
+     1,
+     1,
+     49000
     ]
    },
    "7755": {
@@ -53018,6 +53023,11 @@
      4,
      4,
      -18250
+    ],
+    "2026-12-15": [
+     1,
+     1,
+     -3500
     ]
    },
    "7436": {
@@ -65218,11 +65228,40 @@
    "2026-12-11": 46,
    "2026-12-12": 52,
    "2026-12-13": 54,
-   "2026-12-14": 37,
-   "2026-12-15": 5
+   "2026-12-14": 38,
+   "2026-12-15": 6
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36330",
+   "d": "2026-12-15",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2507",
+     "pid": 738213,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "فيزون / Vizon"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -3500,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36329",
    "d": "2026-12-15",
@@ -65360,6 +65399,27 @@
      "del": 0,
      "route": "turkey",
      "var": "قهوائي / Kahve, 46"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36320",
+   "d": "2026-12-14",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2507",
+     "pid": 738215,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
     }
    ],
    "src": "Instagram",
