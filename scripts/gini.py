@@ -61,18 +61,28 @@ def multipart(method, path, fields, files=()):
         parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"; filename="{name}"\r\n'
                      f'Content-Type: image/jpeg\r\n\r\n'.encode() + data + b"\r\n")
     body = b"".join(parts) + f"--{boundary}--\r\n".encode()
-    ts = str(int(time.time()))
-    sig = hmac.new(SECRET.encode(), (method + path + "?" + ts).encode(), hashlib.sha256).hexdigest()
-    req = urllib.request.Request(HOST + path, method=method, data=body)
-    for h, v in (("X-API-KEY", KEY), ("X-TIMESTAMP", ts), ("X-SIGNATURE", sig), ("X-SIGNATURE-VERSION", "2"),
-                 ("Accept", "application/json"), ("Content-Type", f"multipart/form-data; boundary={boundary}")):
-        req.add_header(h, v)
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            txt = r.read().decode()
-            return r.status, (json.loads(txt) if txt.strip().startswith(("{", "[")) else txt[:300])
-    except urllib.error.HTTPError as e:
-        return e.code, e.read().decode(errors="replace")[:500]
+
+    def send(sign_body):
+        ts = str(int(time.time()))
+        msg = (method + path + "?").encode() + (body if sign_body else b"") + ts.encode()
+        sig = hmac.new(SECRET.encode(), msg, hashlib.sha256).hexdigest()
+        req = urllib.request.Request(HOST + path, method=method, data=body)
+        for h, v in (("X-API-KEY", KEY), ("X-TIMESTAMP", ts), ("X-SIGNATURE", sig), ("X-SIGNATURE-VERSION", "2"),
+                     ("Accept", "application/json"), ("Content-Type", f"multipart/form-data; boundary={boundary}")):
+            req.add_header(h, v)
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                txt = r.read().decode()
+                return r.status, (json.loads(txt) if txt.strip().startswith(("{", "[")) else txt[:300])
+        except urllib.error.HTTPError as e:
+            return e.code, e.read().decode(errors="replace")[:500]
+
+    # docs say multipart bodies are not signed, but the server signed the body on 15 Dec
+    # ("body_signed": true); try as documented, then with the body
+    st, r = send(False)
+    if st == 401 and '"body_signed":true' in str(r).replace(" ", ""):
+        st, r = send(True)
+    return st, r
 
 
 def probe():
