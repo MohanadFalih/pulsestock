@@ -1,10 +1,12 @@
 {
- "at": "2026-12-15T15:58:43Z",
+ "at": "2026-12-15T16:03:19Z",
  "eligible": 239,
  "created": [
   {
    "code": "H-2003",
-   "images": 3
+   "images": 3,
+   "variants": 18,
+   "colour_photos": 3
   }
  ],
  "updated": 4,
@@ -40,14 +42,9 @@
   "T-6937",
   "H-1725"
  ],
- "deleted": [],
- "errors": [
-  {
-   "code": "H-2003",
-   "step": "variants",
-   "status": 422,
-   "body": "{\"message\":\"An image is required when creating a new variant. (and 17 more errors)\",\"errors\":{\"variants.0.image\":[\"An image is required when creating a new variant.\"],\"variants.1.image\":[\"An image is "
-  }
+ "deleted": [
+  "H-2003"
  ],
+ "errors": [],
  "multipart_canon": "rfc3986 sorted + file sha256"
 }
