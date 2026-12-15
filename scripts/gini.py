@@ -121,10 +121,18 @@ def multipart(method, path, fields, files=()):
 CANON = [""]
 
 
+def form_canonical(fields):
+    """GINI's form signing (their Postman pre-request script): text fields only, each key and value
+    RFC 3986-encoded, sorted by key then value, joined key=value with &. Files are not signed."""
+    from urllib.parse import quote
+    enc = [(quote(str(k), safe="-_.~"), quote(str(v), safe="-_.~")) for k, v in fields]
+    return "&".join(f"{k}={v}" for k, v in sorted(enc)).encode()
+
+
 def canonical_bodies(fields):
     from urllib.parse import urlencode
     d = dict(fields)
-    out = []
+    out = [("rfc3986 sorted (postman)", form_canonical(fields))]
     for sort in (False, True):
         items = sorted(d.items()) if sort else list(d.items())
         dd = dict(items)
