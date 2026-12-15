@@ -106,5 +106,13 @@ if __name__ == "__main__":
     if req.get("cmd") == "probe":
         probe()
     else:
-        import gini_sync
-        gini_sync.run(call, multipart, limit_new=int(req.get("limit_new", 25)))
+        import traceback
+        try:
+            import gini_sync
+            gini_sync.run(call, multipart, limit_new=int(req.get("limit_new", 25)))
+        except Exception as e:  # noqa: BLE001 — write the reason so it can be read without the Actions log
+            tb = traceback.format_exc().replace(SECRET or "\x00", "***").replace(KEY or "\x00", "***")
+            with open("ops/gini_sync.json", "w") as f:
+                json.dump({"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "error": str(e)[:500],
+                           "trace": tb[-2500:]}, f, ensure_ascii=False, indent=1)
+            print("gini sync failed:", str(e)[:300])
