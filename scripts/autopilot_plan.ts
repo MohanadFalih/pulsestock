@@ -185,8 +185,6 @@ const provenRecent = Object.keys(camp).filter((m) => {
   return onScale(m) && t.breakEven[m] && p >= 3 && spendRecent(m) / p < t.breakEven[m];
 });
 const weak = ranked.map((r) => r.m).filter((m) => !provenRecent.includes(m));
-// Owner 15 Dec: room for new trials comes from pausing losers (cost/pc above break-even), not trims.
-const losers = ranked.filter((r) => r.ratio > 1).map((r) => r.m).filter((m) => !provenRecent.includes(m));
 const strong = [...new Set([...ranked.filter((r) => r.ratio < 1).map((r) => r.m).reverse(), ...provenRecent])];
 const budgetOf = (a: Q) => Number((a as { budget?: number }).budget ?? 6);
 const room = (list: Q[], fill: boolean, tag: string): Q => ({
@@ -196,7 +194,6 @@ const room = (list: Q[], fill: boolean, tag: string): Q => ({
   reserve_usd: list.reduce((s, a) => s + budgetOf(a), 0),
   fill,
   weak,
-  losers,
   strong,
   why: `charter: total 390–400$ — ${fill ? "fill to the floor with the strongest" : "make room for tonight's new sets from the weakest"}`,
 });

@@ -846,26 +846,28 @@ def balance(a, log, cents, today):
 
     own = lambda code: [x for x in sets if x["campaign_id"] != LP_CAMPAIGN and _re.match(
         r"^(SCALE[A-Z0-9 ]*|TIME[^A-Z0-9]*|RT[^A-Z0-9]*)\s*\b" + _re.escape(code) + r"\b", (x.get("name") or "").strip().upper())]
-    # B. Make room (owner 15 Dec, fewer edits): pause the losing models' own sets, worst first,
-    # instead of trimming 20% off many sets — one edit instead of ten, and every set that stays
-    # keeps learning untouched. Losers = cost per piece over 7 complete days above break-even.
-    for code in a.get("losers", []):
-        if total + reserve <= CEILING_USD:
+    # B. Make room (charter 9 Dec; owner 15 Dec: fewer edits). Room comes first from the rulebook
+    # switch-offs (rules 4, 6, 7 and the day-3 trial verdicts) that run earlier in the same plan —
+    # no new kill criterion here. If still over, the weakest models' sets lose 20%, at most 3 sets
+    # a night (was: as many as needed, up to 38 budget edits a night on 10 Dec).
+    trims = 0
+    for code in a.get("weak", []):
+        if total + reserve <= CEILING_USD or trims >= 3:
             break
         for x in own(code):
-            if (x.get("name") or "").strip().upper().startswith("TEST"):
+            if total + reserve <= CEILING_USD or trims >= 3:
+                break
+            if recent(x):
                 continue
-            call("POST", x["id"], {"status": "PAUSED"})
-            log.append({"id": f"{a.get('id')}:{x['id']}", "op": "pause", "target": x["id"], "name": x.get("name"),
-                        "rule": a.get("rule", "charter"), "day": today, "result": "done",
-                        "why": f"charter: make room inside {CEILING_USD:.0f}$ by pausing a loser ({code}: cost/pc over break-even)"})
-            total -= usd[x["id"]]
-            done["cuts"].append({"model": code, "set": x.get("name"), "to": "paused"})
+            trims += 1
+            done["cuts"].append({"model": code, "set": x.get("name"),
+                                 "to": setb(x, usd[x["id"]] * 0.8, f"charter: make room inside {CEILING_USD:.0f}$ — {code} is among the weakest (cost/pc vs break-even)")})
     # B2. Owner 10 Dec: "the profit leak is ad spend" — the 400$ ceiling is hard. If cutting the
     # weakest models was not enough, every other non-trial budget (SCALE / TIME / RT sets and
     # CBO campaigns such as the catalogs; never LAST PIECES, never TEST trials) is cut by the
     # same factor, at most 20% per budget per night and once per 3 days.
-    if total + reserve > CEILING_USD + 0.5:
+    # B2 is the last resort and touches many budgets: only when still more than 10$ over the ceiling.
+    if total + reserve > CEILING_USD + 10:
         cut_ids = {c["set"] for c in done["cuts"]}
         # Money follows proof: the proven models (cost/pc under break-even) keep their budget.
         strong_ids = {x["id"] for code in a.get("strong", []) for x in own(code)}
@@ -895,12 +897,9 @@ def balance(a, log, cents, today):
                                 "day": today, "result": "done"})
                     total += new - old
                     done["cuts"].append({"campaign": x.get("name") or x["id"], "to": new})
-    # C. Fill to the floor with the strongest SCALE sets (+20% at most). Owner 15 Dec: only on
-    # Sunday and Wednesday nights, at most 5 sets, and only a raise of 15% or more is worth an edit.
-    fill_day = dt.date.fromisoformat(today).weekday() in (6, 2)
-    if a.get("fill") and floor and not fill_day:
-        done["fill_skipped"] = "fills run on Sunday and Wednesday only"
-    if a.get("fill") and floor and fill_day:
+    # C. Fill to the floor with the strongest SCALE sets (+20% at most). Rule 13 (owner 15 Dec):
+    # any day, but at most 5 sets a night and only a raise of 15% or more is worth an edit.
+    if a.get("fill") and floor:
         for code in a.get("strong", []):
             if total >= floor or len(done["raises"]) >= 5:
                 break
