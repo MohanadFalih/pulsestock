@@ -27,6 +27,8 @@ SECRET = os.environ.get("GINI_API_SECRET", "")
 
 
 def call(method, path, body=None, query=""):
+    # the server signs the query with its keys sorted (diagnostics 15 Dec: "page=1&per_page=100")
+    query = "&".join(sorted(q for q in query.split("&") if q))
     raw = json.dumps(body, ensure_ascii=False, separators=(",", ":")) if body is not None else ""
     ts = str(int(time.time()))
     # v2 string to sign = METHOD + PATH + "?" + QUERY + BODY + TIMESTAMP (verified 15 Dec against the
