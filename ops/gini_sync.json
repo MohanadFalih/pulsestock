@@ -1,0 +1,5 @@
+{
+ "at": "2026-12-15T12:52:19Z",
+ "error": "list products 401: {\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"GET\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"page=1&per_page=100\",\"body_signed\":false,\"bod",
+ "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/pulsestock/pulsestock/scripts/gini.py\", line 112, in <module>\n    gini_sync.run(call, multipart, limit_new=int(req.get(\"limit_new\", 25)))\n  File \"/home/runner/work/pulsestock/pulsestock/scripts/gini_sync.py\", line 120, in run\n    have = gini_products(call)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/pulsestock/pulsestock/scripts/gini_sync.py\", line 62, in gini_products\n    raise RuntimeError(f\"list products {st}: {str(r)[:200]}\")\nRuntimeError: list products 401: {\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"GET\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"page=1&per_page=100\",\"body_signed\":false,\"bod\n"
+}
