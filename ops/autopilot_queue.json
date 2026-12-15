@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-15T13:11:44.100Z",
+ "generatedAt": "2026-12-15T18:13:51.210Z",
  "today": "2026-12-15",
- "mode": "enter",
+ "mode": "night",
  "summary": {
   "underAd": 38,
   "leaving": 8,
@@ -1638,6 +1638,368 @@
    "posts_after": "2026-12-05",
    "rule": "1",
    "why": "autopilot rule 1: L-9803 3 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 214 · new video 2026-12-09"
+  },
+  {
+   "id": "ap-2026-12-15-off-H-1908",
+   "op": "pause_model",
+   "code": "H-1908",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1908 day 4: 0 pcs → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-15-off-H-1954",
+   "op": "pause_model",
+   "code": "H-1954",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1954 day 4: 0 pcs → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-15-guard-H-1970",
+   "op": "pause_model",
+   "code": "H-1970",
+   "scope": "own",
+   "rule": "6",
+   "why": "autopilot rule 6: H-1970 7 days $38.9 for 2 pcs ($19.5/pc) > break-even $18.3 → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-15-off-H-1997",
+   "op": "pause_model",
+   "code": "H-1997",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1997 day 4: 0 pcs → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-15-off-K-6729",
+   "op": "pause_model",
+   "code": "K-6729",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: K-6729 day 7 (extended): 3 pcs < 5 → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-15-off-T-8023",
+   "op": "pause_model",
+   "code": "T-8023",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8023 day 7 (extended): 2 pcs < 5 → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-15-off-T-8043",
+   "op": "pause_model",
+   "code": "T-8043",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8043 day 4: 1 pcs at $18.3/pc → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-15-off-T-8046",
+   "op": "pause_model",
+   "code": "T-8046",
+   "scope": "test",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8046 day 4: 1 pcs at $18.6/pc → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-15-retire-H-1978",
+   "op": "pause_model",
+   "code": "H-1978",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE H-1978 spent $61.8 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-H-1986",
+   "op": "pause_model",
+   "code": "H-1986",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE H-1986 spent $19.6 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-H-1987",
+   "op": "pause_model",
+   "code": "H-1987",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE H-1987 spent $72.3 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-H-1994",
+   "op": "pause_model",
+   "code": "H-1994",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE H-1994 spent $19.4 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-L-1648",
+   "op": "pause_model",
+   "code": "L-1648",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE L-1648 spent $21.9 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-L-1729",
+   "op": "pause_model",
+   "code": "L-1729",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE L-1729 spent $75.5 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-L-2507",
+   "op": "pause_model",
+   "code": "L-2507",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE L-2507 spent $139.1 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-L-3317",
+   "op": "pause_model",
+   "code": "L-3317",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE L-3317 spent $157.9 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-T-8024",
+   "op": "pause_model",
+   "code": "T-8024",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE T-8024 spent $9.6 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-T-8039",
+   "op": "pause_model",
+   "code": "T-8039",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE T-8039 spent $96.1 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-T-8053",
+   "op": "pause_model",
+   "code": "T-8053",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE T-8053 spent $21.5 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-T-8059",
+   "op": "pause_model",
+   "code": "T-8059",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE T-8059 spent $122.7 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-retire-T-8073",
+   "op": "pause_model",
+   "code": "T-8073",
+   "scope": "test",
+   "rule": "5",
+   "why": "autopilot rule 5: SCALE T-8073 spent $8.7 > 2$ → TEST set off"
+  },
+  {
+   "id": "ap-2026-12-15-room",
+   "op": "balance",
+   "rule": "charter",
+   "reserve_usd": 120,
+   "fill": false,
+   "weak": [
+    "H-1985",
+    "H-1974",
+    "T-8044",
+    "T-8059",
+    "H-1976",
+    "H-1978"
+   ],
+   "strong": [
+    "L-1648",
+    "L-2507",
+    "H-1994",
+    "T-8039",
+    "T-8024",
+    "T-8073",
+    "H-1987",
+    "L-1729",
+    "L-3317",
+    "H-1978",
+    "H-1986",
+    "T-8053"
+   ],
+   "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest"
+  },
+  {
+   "id": "ap-2026-12-15-scale-H-1983",
+   "op": "create_test",
+   "code": "H-1983",
+   "prefix": "SCALE",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1983 8 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video"
+  },
+  {
+   "id": "ap-2026-12-15-scale2-H-1983",
+   "op": "create_test",
+   "code": "H-1983",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1983 8 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video"
+  },
+  {
+   "id": "ap-2026-12-15-scale-H-2002",
+   "op": "create_test",
+   "code": "H-2002",
+   "prefix": "SCALE",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "1",
+   "why": "autopilot rule 1: H-2002 12 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video"
+  },
+  {
+   "id": "ap-2026-12-15-scale2-H-2002",
+   "op": "create_test",
+   "code": "H-2002",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "1",
+   "why": "autopilot rule 1: H-2002 12 pcs in 4 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video"
+  },
+  {
+   "id": "ap-2026-12-15-scale2-L-2507",
+   "op": "create_test",
+   "code": "L-2507",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "6",
+   "why": "autopilot rule 6: L-2507 3 days $3.0/pc < a third of break-even $3.3 with 13 pcs → second SCALE set 12$, another video"
+  },
+  {
+   "id": "ap-2026-12-15-scale2-T-8039",
+   "op": "create_test",
+   "code": "T-8039",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "6",
+   "why": "autopilot rule 6: T-8039 3 days $4.3/pc < a third of break-even $5.8 with 9 pcs → second SCALE set 12$, another video"
+  },
+  {
+   "id": "ap-2026-12-15-scale-T-8045",
+   "op": "create_test",
+   "code": "T-8045",
+   "prefix": "SCALE",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8045 day 7 (extended): 6 pcs ≥ 5 → SCALE 12$"
+  },
+  {
+   "id": "ap-2026-12-15-scale2-T-8073",
+   "op": "create_test",
+   "code": "T-8073",
+   "prefix": "SCALE V2",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "6",
+   "why": "autopilot rule 6: T-8073 3 days $3.7/pc < a third of break-even $6.1 with 9 pcs → second SCALE set 12$, another video"
+  },
+  {
+   "id": "ap-2026-12-15-test-K-24905",
+   "op": "create_test",
+   "code": "K-24905",
+   "rule": "1",
+   "why": "autopilot rule 1: K-24905 1 pc(s) in 7 days with no own ad · supplier 43"
+  },
+  {
+   "id": "ap-2026-12-15-test-L-1010",
+   "op": "create_test",
+   "code": "L-1010",
+   "rule": "1",
+   "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 139"
+  },
+  {
+   "id": "ap-2026-12-15-test-T-8017",
+   "op": "create_test",
+   "code": "T-8017",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 160"
+  },
+  {
+   "id": "ap-2026-12-15-test-L-9803",
+   "op": "create_test",
+   "code": "L-9803",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-05",
+   "rule": "1",
+   "why": "autopilot rule 1: L-9803 3 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 213 · new video 2026-12-09"
+  },
+  {
+   "id": "ap-2026-12-15-raise-H-1994",
+   "op": "raise_model",
+   "code": "H-1994",
+   "pct": 20,
+   "rule": "6",
+   "why": "autopilot rule 6: H-1994 3 days $8.3/pc < half break-even $9.0 with 6 pcs → +20% on the SCALE set"
+  },
+  {
+   "id": "ap-2026-12-15-raise-H-2003",
+   "op": "raise_model",
+   "code": "H-2003",
+   "pct": 20,
+   "rule": "6",
+   "why": "autopilot rule 6: H-2003 3 days $1.0/pc < half break-even $9.1 with 4 pcs → +20% on the SCALE set"
+  },
+  {
+   "id": "ap-2026-12-15-fill",
+   "op": "balance",
+   "rule": "charter",
+   "reserve_usd": 0,
+   "fill": true,
+   "weak": [
+    "H-1985",
+    "H-1974",
+    "T-8044",
+    "T-8059",
+    "H-1976",
+    "H-1978"
+   ],
+   "strong": [
+    "L-1648",
+    "L-2507",
+    "H-1994",
+    "T-8039",
+    "T-8024",
+    "T-8073",
+    "H-1987",
+    "L-1729",
+    "L-3317",
+    "H-1978",
+    "H-1986",
+    "T-8053"
+   ],
+   "why": "charter: total 390–400$ — fill to the floor with the strongest"
   }
  ]
 }
