@@ -806,6 +806,10 @@ def balance(a, log, cents, today):
     import re as _re
     floor, lp_target = _floor_usd()
     reserve = float(a.get("reserve_usd") or 0)
+    # owner 15 Dec: only the sets that can still open today (5 a day) need room
+    made_today = sum(1 for e in log if e.get("op") == "create_test" and e.get("result") == "done" and e.get("day") == today)
+    left = max(0, int(os.environ.get("META_EXEC_MAX_CREATES_DAY", "5")) - made_today)
+    reserve = min(reserve, left * 6.0)
     camps = get_all(f"act_{ACCOUNT}/campaigns", {"fields": "id,name,effective_status,daily_budget"})
     active = {c["id"]: c for c in camps if c.get("effective_status") == "ACTIVE"}
     sets = [x for x in get_all(f"act_{ACCOUNT}/adsets", {"fields": "id,name,campaign_id,status,daily_budget"})
@@ -842,17 +846,21 @@ def balance(a, log, cents, today):
 
     own = lambda code: [x for x in sets if x["campaign_id"] != LP_CAMPAIGN and _re.match(
         r"^(SCALE[A-Z0-9 ]*|TIME[^A-Z0-9]*|RT[^A-Z0-9]*)\s*\b" + _re.escape(code) + r"\b", (x.get("name") or "").strip().upper())]
-    # B. Make room: total + reserve must stay within the ceiling.
-    for code in a.get("weak", []):
+    # B. Make room (owner 15 Dec, fewer edits): pause the losing models' own sets, worst first,
+    # instead of trimming 20% off many sets — one edit instead of ten, and every set that stays
+    # keeps learning untouched. Losers = cost per piece over 7 complete days above break-even.
+    for code in a.get("losers", []):
         if total + reserve <= CEILING_USD:
             break
         for x in own(code):
-            if total + reserve <= CEILING_USD:
-                break
-            if recent(x):
+            if (x.get("name") or "").strip().upper().startswith("TEST"):
                 continue
-            done["cuts"].append({"model": code, "set": x.get("name"),
-                                 "to": setb(x, usd[x["id"]] * 0.8, f"charter: make room inside {CEILING_USD:.0f}$ — {code} is among the weakest (cost/pc vs break-even)")})
+            call("POST", x["id"], {"status": "PAUSED"})
+            log.append({"id": f"{a.get('id')}:{x['id']}", "op": "pause", "target": x["id"], "name": x.get("name"),
+                        "rule": a.get("rule", "charter"), "day": today, "result": "done",
+                        "why": f"charter: make room inside {CEILING_USD:.0f}$ by pausing a loser ({code}: cost/pc over break-even)"})
+            total -= usd[x["id"]]
+            done["cuts"].append({"model": code, "set": x.get("name"), "to": "paused"})
     # B2. Owner 10 Dec: "the profit leak is ad spend" — the 400$ ceiling is hard. If cutting the
     # weakest models was not enough, every other non-trial budget (SCALE / TIME / RT sets and
     # CBO campaigns such as the catalogs; never LAST PIECES, never TEST trials) is cut by the
@@ -887,10 +895,14 @@ def balance(a, log, cents, today):
                                 "day": today, "result": "done"})
                     total += new - old
                     done["cuts"].append({"campaign": x.get("name") or x["id"], "to": new})
-    # C. Fill to the floor with the strongest SCALE sets (+20% at most, once a day).
-    if a.get("fill") and floor:
+    # C. Fill to the floor with the strongest SCALE sets (+20% at most). Owner 15 Dec: only on
+    # Sunday and Wednesday nights, at most 5 sets, and only a raise of 15% or more is worth an edit.
+    fill_day = dt.date.fromisoformat(today).weekday() in (6, 2)
+    if a.get("fill") and floor and not fill_day:
+        done["fill_skipped"] = "fills run on Sunday and Wednesday only"
+    if a.get("fill") and floor and fill_day:
         for code in a.get("strong", []):
-            if total >= floor:
+            if total >= floor or len(done["raises"]) >= 5:
                 break
             for x in own(code):
                 if total >= floor or not (x.get("name") or "").upper().startswith("SCALE"):
@@ -898,7 +910,7 @@ def balance(a, log, cents, today):
                 if raised_today(log, x["id"], today) or recent(x):
                     continue
                 room = min(usd[x["id"]] * MAX_RAISE, CEILING_USD - total)
-                if room < 0.5:
+                if room < 0.5 or room < usd[x["id"]] * 0.15 or len(done["raises"]) >= 5:
                     continue
                 done["raises"].append({"model": code, "set": x.get("name"),
                                        "to": setb(x, usd[x["id"]] + room, f"charter: fill to {floor:.0f}$ — {code} is among the strongest")})
@@ -1117,10 +1129,16 @@ def main():
         if a.get("op") in ("create_test", "multi_off", "set_welcome"):
             # 13 Dec: 50 planned creates × 4-minute pace outran the 2-hour job and nothing was
             # logged; a run creates at most 8 sets, the rest wait for a fresh plan.
-            if a.get("op") == "create_test" and created >= max_creates:
+            # Owner 15 Dec: at most 5 new sets a day (trials + graduations) across all runs — a
+            # steady wave without days of 9–17 creates and the budget trims that came with them.
+            made_today = sum(1 for e in log if e.get("op") == "create_test" and e.get("result") == "done"
+                             and e.get("day") == today)
+            day_cap = int(os.environ.get("META_EXEC_MAX_CREATES_DAY", "5"))
+            if a.get("op") == "create_test" and (created >= max_creates or made_today >= day_cap):
                 log.append({"id": a.get("id"), "op": a.get("op"), "target": str(a.get("target", "")),
                             "why": a.get("why", ""), "at": now.isoformat(timespec="minutes"), "day": today,
-                            "result": "rejected", "reason": f"cap: {max_creates} creates per run"})
+                            "result": "rejected",
+                            "reason": f"cap: {day_cap} creates a day" if made_today >= day_cap else f"cap: {max_creates} creates per run"})
                 continue
             if created:
                 time.sleep(int(os.environ.get("META_EXEC_PACE", "60")))
