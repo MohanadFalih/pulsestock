@@ -164,7 +164,7 @@ def run(call, multipart, limit_new=25):
             ("is_visible", "1"), ("sku", code)], files)
         if st not in (200, 201):
             summary["errors"].append({"code": code, "step": "create", "status": st, "images": len(files),
-                                      "image_bytes": sum(len(f[2]) for f in files), "body": str(r)[:300]})
+                                      "image_bytes": sum(len(f[2]) for f in files), "body": str(r)[:3000]})
             continue
         fields = [("_method", "PUT")]
         for n, v in enumerate(w["variants"]):

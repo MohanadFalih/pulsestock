@@ -114,7 +114,9 @@ def multipart(method, path, fields, files=()):
                 st, r = _retry(lambda c=cand: send(c))
                 break
         else:
-            r = f"no canonical body matched sha {want[:12]}; " + str(r)[:200]
+            lens = {n: len(c) for n, c in canonical_bodies(fields)}
+            r = (f"no canonical body matched sha {want[:12]}; our lengths "
+                 + json.dumps(lens, ensure_ascii=False) + "; server " + str(r)[:1500])
     return st, r
 
 
@@ -132,7 +134,17 @@ def form_canonical(fields):
 def canonical_bodies(fields):
     from urllib.parse import urlencode
     d = dict(fields)
+    from urllib.parse import quote
     out = [("rfc3986 sorted (postman)", form_canonical(fields))]
+    trimmed = [(k, str(v).strip()) for k, v in fields if str(v).strip() != ""]
+    out.append(("rfc3986 sorted trimmed", form_canonical(trimmed)))
+    crlf = [(k, str(v).replace("\r\n", "\n").replace("\n", "\r\n")) for k, v in fields]
+    out.append(("rfc3986 sorted crlf", form_canonical(crlf)))
+    php = lambda x: quote(str(x), safe="-_.").replace("%20", "+")  # PHP urlencode / http_build_query RFC1738
+    for nm, fl in (("php", fields), ("php trimmed", trimmed)):
+        out.append((f"{nm} http_build_query ksort", "&".join(f"{php(k)}={php(v)}" for k, v in sorted(fl)).encode()))
+    raw = lambda fl: "&".join(f"{k}={v}" for k, v in sorted(fl)).encode()
+    out.append(("raw unencoded sorted", raw(fields)))
     for sort in (False, True):
         items = sorted(d.items()) if sort else list(d.items())
         dd = dict(items)
