@@ -1,64 +1,42 @@
 {
- "generatedAt": "2026-12-14T23:40:23.028Z",
- "today": "2026-12-14",
+ "generatedAt": "2026-12-15T00:10:28.354Z",
+ "today": "2026-12-15",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 227022,
-  "operatingPerDayLastMonthSameDays": 275868
+  "operatingPerDay": 227896,
+  "operatingPerDayLastMonthSameDays": 257845
  },
  "tonight": {
   "underAd": 36,
-  "leaving": 4,
-  "ready": 5,
-  "needVideo": 3,
-  "tomorrowIfReplaced": 37,
+  "leaving": 9,
+  "ready": 4,
+  "needVideo": 2,
+  "tomorrowIfReplaced": 31,
   "offDone": 0,
   "enterDone": 0
  },
  "open": [
   {
-   "id": "wave:2026-12-14",
-   "severity": "amber",
-   "title": "Wave: 4 leave the ads tonight, 5 ready to replace (36 → 37 tomorrow)",
-   "detail": "Switch off (0/4 done): H-1951, H-1970, L-6336, T-8029. Enter a trial (0/5 done): H-2003, L-1606, K-6720, T-8017, K-66501. Need a new video first: L-9803, L-8888, L-2020.",
+   "id": "wave:2026-12-15",
+   "severity": "red",
+   "title": "Wave: 9 leave the ads tonight, 4 ready to replace (36 → 31 tomorrow)",
+   "detail": "Switch off (0/9 done): H-1908, H-1954, H-1997, H-1998, K-6729, T-8023, T-8043, T-8045, T-8046. Enter a trial (0/4 done): H-2003, L-1606, K-6720, T-8017. Need a new video first: L-9803, T-8014.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
    "status": "open",
-   "firstSeen": "2026-12-14T19:42:19.048Z",
-   "lastSeen": "2026-12-14T23:40:23.028Z"
+   "firstSeen": "2026-12-15T00:10:28.354Z",
+   "lastSeen": "2026-12-15T00:10:28.354Z"
   },
   {
-   "id": "grow:2026-12-14",
+   "id": "grow:2026-12-15",
    "severity": "amber",
-   "title": "Grow the winners: 12 model(s) earned more budget today",
-   "detail": "H-1983 (star, rule 1), H-1986 (star, rule 1), H-1994 (second, rule 6), H-2002 (star, rule 1), L-1648 (star, rule 1), L-1729 (raise, rule 6), L-2507 (second, rule 6), L-3317 (raise, rule 6), T-8025 (graduate, rule 1), T-8039 (second, rule 6), T-8053 (star, rule 1), T-8073 (raise, rule 6)",
+   "title": "Grow the winners: 9 model(s) earned more budget today",
+   "detail": "H-1983 (star, rule 1), H-1986 (star, rule 1), H-1994 (raise, rule 6), H-2002 (star, rule 1), L-2507 (second, rule 6), L-3317 (raise, rule 6), T-8039 (second, rule 6), T-8053 (star, rule 1), T-8073 (second, rule 6)",
    "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
    "owner": "Ads chat",
    "status": "open",
-   "firstSeen": "2026-12-14T19:42:19.048Z",
-   "lastSeen": "2026-12-14T23:40:23.028Z"
-  },
-  {
-   "id": "refused:2026-12-14",
-   "severity": "amber",
-   "title": "Autopilot could not open 7 trial(s) — a person is needed",
-   "detail": "K-6720: no post on the page — needs a video · K-66981: tried before (old TEST set) — needs a new video · K-3539: tried before (old TEST set) — needs a new video · L-9803: L-9803: every page post found has no photo/video for ads — needs a new video pos · H-1992: tried before (old TEST set) — needs a new video · K-6669: tried before (old TEST set) — needs a new video · L-8888: L-8888: every page post found has no photo/video for ads — needs a new video pos",
-   "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
-   "owner": "Posting (staff)",
-   "status": "open",
-   "firstSeen": "2026-12-14T08:35:16.491Z",
-   "lastSeen": "2026-12-14T23:40:23.028Z"
-  },
-  {
-   "id": "driver:margin:ret",
-   "severity": "amber",
-   "title": "Unit margin: Worst supplier return rate = M 25.4% (limit 25%)",
-   "detail": "Settled Turkey pieces sent back, by supplier. Over 25% = every sale freezes cash in the warehouse. · M 25.4% · H 19.6% · K 19.5% · T 18.9% · L 15.9%",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Owner",
-   "status": "open",
-   "firstSeen": "2026-12-14T18:11:32.997Z",
-   "lastSeen": "2026-12-14T23:40:23.028Z"
+   "firstSeen": "2026-12-15T00:10:28.354Z",
+   "lastSeen": "2026-12-15T00:10:28.354Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -69,10 +47,62 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-14T23:40:23.028Z"
+   "lastSeen": "2026-12-15T00:10:28.354Z"
   }
  ],
  "closed": [
+  {
+   "id": "wave:2026-12-14",
+   "severity": "amber",
+   "title": "Wave: 4 leave the ads tonight, 5 ready to replace (36 → 37 tomorrow)",
+   "detail": "Switch off (0/4 done): H-1951, H-1970, L-6336, T-8029. Enter a trial (0/5 done): H-2003, L-1606, K-6720, T-8017, K-66501. Need a new video first: L-9803, L-8888, L-2020.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
+   "status": "closed",
+   "firstSeen": "2026-12-14T19:42:19.048Z",
+   "lastSeen": "2026-12-14T23:40:23.028Z",
+   "closedAt": "2026-12-15T00:10:28.354Z",
+   "closedWhy": "day ended — NOT fully executed (0/4 off, 0/5 trials)"
+  },
+  {
+   "id": "grow:2026-12-14",
+   "severity": "amber",
+   "title": "Grow the winners: 12 model(s) earned more budget today",
+   "detail": "H-1983 (star, rule 1), H-1986 (star, rule 1), H-1994 (second, rule 6), H-2002 (star, rule 1), L-1648 (star, rule 1), L-1729 (raise, rule 6), L-2507 (second, rule 6), L-3317 (raise, rule 6), T-8025 (graduate, rule 1), T-8039 (second, rule 6), T-8053 (star, rule 1), T-8073 (raise, rule 6)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "closed",
+   "firstSeen": "2026-12-14T19:42:19.048Z",
+   "lastSeen": "2026-12-14T23:40:23.028Z",
+   "closedAt": "2026-12-15T00:10:28.354Z",
+   "closedWhy": "condition no longer true"
+  },
+  {
+   "id": "refused:2026-12-14",
+   "severity": "amber",
+   "title": "Autopilot could not open 7 trial(s) — a person is needed",
+   "detail": "K-6720: no post on the page — needs a video · K-66981: tried before (old TEST set) — needs a new video · K-3539: tried before (old TEST set) — needs a new video · L-9803: L-9803: every page post found has no photo/video for ads — needs a new video pos · H-1992: tried before (old TEST set) — needs a new video · K-6669: tried before (old TEST set) — needs a new video · L-8888: L-8888: every page post found has no photo/video for ads — needs a new video pos",
+   "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
+   "owner": "Posting (staff)",
+   "status": "closed",
+   "firstSeen": "2026-12-14T08:35:16.491Z",
+   "lastSeen": "2026-12-14T23:40:23.028Z",
+   "closedAt": "2026-12-15T00:10:28.354Z",
+   "closedWhy": "condition no longer true"
+  },
+  {
+   "id": "driver:margin:ret",
+   "severity": "amber",
+   "title": "Unit margin: Worst supplier return rate = M 25.4% (limit 25%)",
+   "detail": "Settled Turkey pieces sent back, by supplier. Over 25% = every sale freezes cash in the warehouse. · M 25.4% · H 19.6% · K 19.5% · T 18.9% · L 15.9%",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Owner",
+   "status": "closed",
+   "firstSeen": "2026-12-14T18:11:32.997Z",
+   "lastSeen": "2026-12-14T23:40:23.028Z",
+   "closedAt": "2026-12-15T00:10:28.354Z",
+   "closedWhy": "condition no longer true"
+  },
   {
    "id": "trust:spendMatch",
    "severity": "red",
