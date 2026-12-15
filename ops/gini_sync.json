@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T15:39:25Z",
+ "at": "2026-12-15T15:43:52Z",
  "eligible": 239,
  "created": [],
  "updated": 4,
@@ -43,7 +43,7 @@
    "status": 401,
    "images": 3,
    "image_bytes": 784999,
-   "body": "{\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"POST\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"\",\"body_signed\":true,\"body_bytes\":865,\"body_sha256\":\"d05980f30ee512d14dff118021219da9054f91c6fb7c581a3bec3eff75f206a8\",\"timestamp_used\":\"1797349"
+   "body": "no canonical body matched sha d05980f30ee5; {\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"POST\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"\",\"body_signed\":true,\"body_bytes\":865,\"body_"
   },
   {
    "code": "H-2004",
@@ -51,7 +51,7 @@
    "status": 401,
    "images": 3,
    "image_bytes": 662848,
-   "body": "{\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"POST\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"\",\"body_signed\":true,\"body_bytes\":867,\"body_sha256\":\"f9fcac8367b2913e17d575c7c68acb634d668b3d45c072dd2ebd6cb32cb6328e\",\"timestamp_used\":\"1797349"
+   "body": "no canonical body matched sha f9fcac8367b2; {\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"POST\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"\",\"body_signed\":true,\"body_bytes\":867,\"body_"
   },
   {
    "code": "K-3539",
@@ -59,12 +59,8 @@
    "status": 401,
    "images": 3,
    "image_bytes": 684470,
-   "body": "{\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"POST\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"\",\"body_signed\":true,\"body_bytes\":937,\"body_sha256\":\"c6d9ca6058506fe2a2c2dc07b9b9557f50fa8db727583a94b42e99526b60da28\",\"timestamp_used\":\"1797349"
-  },
-  {
-   "step": "stock-updates",
-   "status": 422,
-   "body": "{\"message\":\"Only a product can be switched on or off: send is_visible without variant_id. (and 34 more errors)\",\"errors\":{\"items.0.is_visible\":[\"Only a product can be switched on or off: send is_visib"
+   "body": "no canonical body matched sha c6d9ca605850; {\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"POST\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"\",\"body_signed\":true,\"body_bytes\":937,\"body_"
   }
- ]
+ ],
+ "multipart_canon": ""
 }
