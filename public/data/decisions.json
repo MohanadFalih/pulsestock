@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-15T09:00:38.537Z",
+ "generatedAt": "2026-12-15T09:40:32.644Z",
  "today": "2026-12-15",
  "summary": {
   "byKind": {
    "off": {
     "right": 0,
     "wrong": 0,
-    "pending": 23,
+    "pending": 22,
     "info": 0
    },
    "extend": {
     "right": 3,
     "wrong": 3,
-    "pending": 6,
+    "pending": 7,
     "info": 0
    },
    "cut": {
@@ -136,7 +136,7 @@
    "model": "H-1981",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 1 pcs at $14.9/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 1 pcs at $15.2/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 17.89,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $17.9",
    "dueOn": "2026-12-18",
@@ -157,16 +157,16 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-15:off:H-1998",
+   "id": "2026-12-15:extend:H-1998",
    "day": "2026-12-15",
    "model": "H-1998",
-   "kind": "off",
+   "kind": "extend",
    "rule": "1",
-   "why": "day 4: 1 pcs at $15.6/pc → switch off and replace tonight",
+   "why": "day 4: 2 pcs at $7.9/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 18.16,
-   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
-   "dueOn": "2026-12-22",
-   "executed": false,
+   "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $18.2",
+   "dueOn": "2026-12-18",
+   "executed": null,
    "grade": "pending"
   },
   {
@@ -201,7 +201,7 @@
    "model": "T-8029",
    "kind": "cut",
    "rule": "4",
-   "why": "$30.6 spent since the last booking (2026-12-09) > 1.5 × break-even $23.5 → switch the spending ad off",
+   "why": "$30.9 spent since the last booking (2026-12-09) > 1.5 × break-even $23.5 → switch the spending ad off",
    "breakEven": 15.67,
    "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
    "dueOn": "2026-12-18",
@@ -227,7 +227,7 @@
    "model": "T-8046",
    "kind": "off",
    "rule": "1",
-   "why": "day 4: 1 pcs at $15.8/pc → switch off and replace tonight",
+   "why": "day 4: 1 pcs at $16.0/pc → switch off and replace tonight",
    "breakEven": 18.01,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-22",
@@ -240,7 +240,7 @@
    "model": "T-8073",
    "kind": "second",
    "rule": "6",
-   "why": "3 days $3.9/pc < a third of break-even $6.1 with 6 pcs → second SCALE set 12$, another video",
+   "why": "3 days $4.0/pc < a third of break-even $6.1 with 6 pcs → second SCALE set 12$, another video",
    "breakEven": 18.26,
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $18.3",
    "dueOn": "2026-12-22",
