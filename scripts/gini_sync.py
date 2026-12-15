@@ -166,8 +166,19 @@ def run(call, multipart, limit_new=25):
             summary["errors"].append({"code": code, "step": "create", "status": st, "images": len(files),
                                       "image_bytes": sum(len(f[2]) for f in files), "body": str(r)[:3000]})
             continue
+        # every new variant needs its own image: the colour's photo when Amna tagged one, else the cover
+        vimgs = odoo.kw("deniz.catalog.image", "read", [t["catalog_image_ids"]], {"fields": ["image_512", "color_value_id"]})
+        by_col = {}
+        for im in vimgs:
+            if im.get("image_512") and im.get("color_value_id"):
+                by_col.setdefault(norm(colour_ar(im["color_value_id"][1])), base64.b64decode(im["image_512"]))
+        cover = next((base64.b64decode(im["image_512"]) for im in vimgs if im.get("image_512")), None)
+        vfiles = []
         fields = [("_method", "PUT")]
         for n, v in enumerate(w["variants"]):
+            img = by_col.get(norm(colour_ar(v.get("color")))) or cover
+            if img:
+                vfiles.append((f"variants[{n}][image]", f"{code}-v{n}.jpg", img))
             col, size = cmap[norm(colour_ar(v.get("color")))], smap[norm(str(v.get("size") or "STD"))]
             fields += [(f"variants[{n}][sku]", f"{code}-{v.get('product_id')}"),
                        (f"variants[{n}][price]", str(w["price"])),
@@ -176,10 +187,13 @@ def run(call, multipart, limit_new=25):
                        (f"variants[{n}][attributes][0][value]", col),
                        (f"variants[{n}][attributes][1][attribute_id]", str(ATTR_SIZE)),
                        (f"variants[{n}][attributes][1][value]", size)]
-        st, r = multipart("POST", f"{BASE}/products/{code}/variants", fields)
+        st, r = multipart("POST", f"{BASE}/products/{code}/variants", fields, vfiles)
         if st not in (200, 201):
-            summary["errors"].append({"code": code, "step": "variants", "status": st, "body": str(r)[:200]})
-        summary["created"].append({"code": code, "images": len(files)})
+            # left without variants → next run deletes and rebuilds it
+            summary["errors"].append({"code": code, "step": "variants", "status": st, "body": str(r)[:600]})
+            continue
+        summary["created"].append({"code": code, "images": len(files), "variants": len(w["variants"]),
+                                   "colour_photos": len(by_col)})
         time.sleep(1)
 
     # update existing: price + stock per variant + visibility; hide what is no longer ours
