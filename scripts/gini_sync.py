@@ -13,6 +13,7 @@ import os
 import re
 import sys
 import time
+from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(__file__))
 from odoo_sync import ENV_PATH, Odoo, load_env  # noqa: E402
@@ -129,15 +130,21 @@ def run(call, multipart, limit_new=25):
 
     # old hand-made listings (no variants) → delete; rebuilt below if still ours
     for sku, p in list(have.items()):
-        st, r = call("GET", f"{BASE}/products/{sku}/variants")
-        has_variants = st == 200 and isinstance(r, dict) and bool(r.get("data"))
-        if not has_variants:
-            st, _ = call("DELETE", f"{BASE}/products/{sku}")
-            if st in (200, 202, 204):
-                summary["deleted"].append(sku)
-                have.pop(sku)
-        else:
-            p["_variants"] = r.get("data")
+        q = quote(str(sku), safe="-_.")   # old hand-made SKUs can hold non-ASCII (e.g. "T—7001")
+        try:
+            st, r = call("GET", f"{BASE}/products/{q}/variants")
+            has_variants = st == 200 and isinstance(r, dict) and bool(r.get("data"))
+            if not has_variants:
+                st, r = call("DELETE", f"{BASE}/products/{q}")
+                if st in (200, 202, 204):
+                    summary["deleted"].append(sku)
+                    have.pop(sku)
+                else:
+                    summary["errors"].append({"code": sku, "step": "delete", "status": st, "body": str(r)[:150]})
+            else:
+                p["_variants"] = r.get("data")
+        except Exception as e:  # noqa: BLE001 — one odd listing must not stop the run
+            summary["errors"].append({"code": sku, "step": "check", "error": str(e)[:150]})
 
     # create new
     for code, w in want.items():
