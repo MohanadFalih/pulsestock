@@ -934,6 +934,19 @@ def main():
         json.dump(payload, f, ensure_ascii=False, indent=1)
     os.replace(tmp, OUT_PATH)
 
+    # Selvim radar (owner 15 Dec): nightly stock of their public catalogue, read by the posting list.
+    # Model codes and stock only. Missing model (ERP not merged yet) = file left as is.
+    try:
+        rows = odoo.kw("deniz.selvim.radar", "search_read", [[["last_seen", ">=", (today - datetime.timedelta(days=3)).isoformat()]]],
+                       {"fields": ["code", "factory", "stock_total", "sizes_in", "sold_7d", "url", "first_seen", "last_seen"],
+                        "limit": 2000})
+        radar = {"syncedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(), "rows": [{k: r[k] for k in ("code", "factory", "stock_total", "sizes_in", "sold_7d", "url", "first_seen", "last_seen")} for r in rows]}
+        with open(os.path.join(os.path.dirname(OUT_PATH), "selvim-radar.json"), "w") as f:
+            json.dump(radar, f, ensure_ascii=False, indent=1)
+        log(f"selvim radar: {len(rows)} rows")
+    except Exception as e:  # noqa: BLE001
+        log(f"selvim radar skipped: {str(e)[:120]}")
+
     stages = {}
     for p in products:
         stages[p["stage"]] = stages.get(p["stage"], 0) + 1
