@@ -4,8 +4,13 @@ Auth (docs /developer/docs/authentication, v2): HMAC-SHA256 hex of METHOD + PATH
 API secret; headers X-API-KEY (client id), X-TIMESTAMP (unix seconds), X-SIGNATURE, X-SIGNATURE-VERSION 2.
 Secrets come from GitHub (GINI_API_KEY, GINI_API_SECRET) and are never printed or written.
 
-Commands (ops/gini_request.json → {"cmd": "probe"}): probe = ping + profile name + categories +
-attributes, written to ops/gini_probe.json (no secrets, no customer data).
+Commands (ops/gini_request.json → {"cmd": ...}):
+  probe  ping + profile name + categories + attributes → ops/gini_probe.json
+  sync   (also daily) our Turkey models (H/L/T/K, available at the supplier, caption + photos in Odoo,
+         returns <= 25%, never MSA980) → GINI at our own price, one variant per colour x size with the
+         supplier's stock (max 20). New models get photos; existing ones get price, stock and visibility.
+         The old hand-made listings (no variants) are deleted and rebuilt, or deleted if not ours any more.
+         Summary (codes and counts only) → ops/gini_sync.json.
 """
 import hashlib
 import hmac
@@ -44,6 +49,30 @@ def call(method, path, body=None, query=""):
         return e.code, e.read().decode(errors="replace")[:500]
 
 
+def multipart(method, path, fields, files=()):
+    """multipart/form-data; per the docs the body is not signed (sign an empty BODY)."""
+    boundary = "----deniz" + hashlib.md5(str(time.time()).encode()).hexdigest()
+    parts = []
+    for k, v in fields:
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+    for k, name, data in files:
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"; filename="{name}"\r\n'
+                     f'Content-Type: image/jpeg\r\n\r\n'.encode() + data + b"\r\n")
+    body = b"".join(parts) + f"--{boundary}--\r\n".encode()
+    ts = str(int(time.time()))
+    sig = hmac.new(SECRET.encode(), (method + path + "?" + ts).encode(), hashlib.sha256).hexdigest()
+    req = urllib.request.Request(HOST + path, method=method, data=body)
+    for h, v in (("X-API-KEY", KEY), ("X-TIMESTAMP", ts), ("X-SIGNATURE", sig), ("X-SIGNATURE-VERSION", "2"),
+                 ("Accept", "application/json"), ("Content-Type", f"multipart/form-data; boundary={boundary}")):
+        req.add_header(h, v)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            txt = r.read().decode()
+            return r.status, (json.loads(txt) if txt.strip().startswith(("{", "[")) else txt[:300])
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode(errors="replace")[:500]
+
+
 def probe():
     out = {"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     st, r = call("GET", "/api/v2.0/third-party/ping")
@@ -71,6 +100,11 @@ if __name__ == "__main__":
     try:
         req = json.load(open("ops/gini_request.json"))
     except (OSError, ValueError):
-        req = {"cmd": "probe"}
+        req = {"cmd": "sync"}
+    if os.environ.get("GINI_CMD"):
+        req["cmd"] = os.environ["GINI_CMD"]
     if req.get("cmd") == "probe":
         probe()
+    else:
+        import gini_sync
+        gini_sync.run(call, multipart, limit_new=int(req.get("limit_new", 25)))
