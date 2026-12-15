@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T15:48:01Z",
+ "at": "2026-12-15T15:53:22Z",
  "eligible": 239,
  "created": [],
  "updated": 4,
@@ -43,23 +43,7 @@
    "status": 401,
    "images": 3,
    "image_bytes": 784999,
-   "body": "no canonical body matched sha d05980f30ee5; {\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"POST\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"\",\"body_signed\":true,\"body_bytes\":865,\"body_"
-  },
-  {
-   "code": "H-2004",
-   "step": "create",
-   "status": 401,
-   "images": 3,
-   "image_bytes": 662848,
-   "body": "no canonical body matched sha f9fcac8367b2; {\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"POST\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"\",\"body_signed\":true,\"body_bytes\":867,\"body_"
-  },
-  {
-   "code": "K-3539",
-   "step": "create",
-   "status": 401,
-   "images": 3,
-   "image_bytes": 684470,
-   "body": "no canonical body matched sha c6d9ca605850; {\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"POST\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"\",\"body_signed\":true,\"body_bytes\":937,\"body_"
+   "body": "no canonical body matched sha d05980f30ee5; our lengths {\"rfc3986 sorted (postman)\": 628, \"rfc3986 sorted trimmed\": 628, \"rfc3986 sorted crlf\": 643, \"php http_build_query ksort\": 600, \"php trimmed http_build_query ksort\": 600, \"raw unencoded sorted\": 304, \"json sort=False ascii=False seps=(',', ':')\": 347, \"json sort=False ascii=False seps=(',', ':') slashes\": 347, \"json sort=False ascii=False seps=(', ', ': ')\": 364, \"json sort=False ascii=False seps=(', ', ': ') slashes\": 364, \"json sort=False ascii=True seps=(',', ':')\": 587, \"json sort=False ascii=True seps=(',', ':') slashes\": 587, \"json sort=False ascii=True seps=(', ', ': ')\": 604, \"json sort=False ascii=True seps=(', ', ': ') slashes\": 604, \"urlencode sort=False\": 600, \"urlencode %20 sort=False\": 628, \"json sort=True ascii=False seps=(',', ':')\": 347, \"json sort=True ascii=False seps=(',', ':') slashes\": 347, \"json sort=True ascii=False seps=(', ', ': ')\": 364, \"json sort=True ascii=False seps=(', ', ': ') slashes\": 364, \"json sort=True ascii=True seps=(',', ':')\": 587, \"json sort=True ascii=True seps=(',', ':') slashes\": 587, \"json sort=True ascii=True seps=(', ', ': ')\": 604, \"json sort=True ascii=True seps=(', ', ': ') slashes\": 604, \"urlencode sort=True\": 600, \"urlencode %20 sort=True\": 628}; server {\"error\":\"Invalid signature\",\"diagnostics\":{\"signature_version\":2,\"signed_method\":\"POST\",\"signed_path\":\"\\/api\\/v2.0\\/third-party\\/products\",\"signed_query\":\"\",\"body_signed\":true,\"body_bytes\":865,\"body_sha256\":\"d05980f30ee512d14dff118021219da9054f91c6fb7c581a3bec3eff75f206a8\",\"timestamp_used\":\"1797350057\",\"server_time\":1797350058,\"skew_seconds\":1,\"string_to_sign_sha256\":\"f8b2bbcaeaf5b7237519bd81a762fc670d19bcdda5d577c882e9bd5752269455\",\"string_to_sign_preview\":\"POST\\/api\\/v2.0\\/third-party\\/produc"
   }
  ],
  "multipart_canon": ""
