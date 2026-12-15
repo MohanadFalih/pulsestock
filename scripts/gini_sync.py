@@ -147,9 +147,11 @@ def run(call, multipart, limit_new=25):
             summary["errors"].append({"code": sku, "step": "check", "error": str(e)[:150]})
 
     # create new
+    tried = 0
     for code, w in want.items():
-        if code in have or len(summary["created"]) >= limit_new:
+        if code in have or tried >= limit_new:
             continue
+        tried += 1
         t = w["tmpl"]
         imgs = odoo.kw("deniz.catalog.image", "read", [t["catalog_image_ids"][:5]], {"fields": ["image"]})
         files = [("images[]", f"{code}-{i}.jpg", base64.b64decode(im["image"])) for i, im in enumerate(imgs) if im.get("image")]
@@ -161,7 +163,8 @@ def run(call, multipart, limit_new=25):
             ("security_stock", "0"), ("category_id", str(CATEGORY_ID)), ("subcategory_id", str(SUBCATEGORY_ID)),
             ("is_visible", "1"), ("sku", code)], files)
         if st not in (200, 201):
-            summary["errors"].append({"code": code, "step": "create", "status": st, "body": str(r)[:200]})
+            summary["errors"].append({"code": code, "step": "create", "status": st, "images": len(files),
+                                      "image_bytes": sum(len(f[2]) for f in files), "body": str(r)[:300]})
             continue
         fields = [("_method", "PUT")]
         for n, v in enumerate(w["variants"]):
@@ -176,7 +179,7 @@ def run(call, multipart, limit_new=25):
         st, r = multipart("POST", f"{BASE}/products/{code}/variants", fields)
         if st not in (200, 201):
             summary["errors"].append({"code": code, "step": "variants", "status": st, "body": str(r)[:200]})
-        summary["created"].append(code)
+        summary["created"].append({"code": code, "images": len(files)})
         time.sleep(1)
 
     # update existing: price + stock per variant + visibility; hide what is no longer ours
