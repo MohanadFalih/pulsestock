@@ -108,13 +108,13 @@ def multipart(method, path, fields, files=()):
     m = re.search(r'"body_sha256":"([0-9a-f]{64})"', str(r))
     if st == 401 and m:
         want = m.group(1)
-        for name, cand in canonical_bodies(fields):
+        for name, cand in file_bodies(fields, files) + canonical_bodies(fields):
             if hashlib.sha256(cand).hexdigest() == want:
                 CANON[0] = name
                 st, r = _retry(lambda c=cand: send(c))
                 break
         else:
-            lens = {n: len(c) for n, c in canonical_bodies(fields)}
+            lens = {n: len(c) for n, c in file_bodies(fields, files) + canonical_bodies(fields)}
             r = (f"no canonical body matched sha {want[:12]}; our lengths "
                  + json.dumps(lens, ensure_ascii=False) + "; server " + str(r)[:1500])
     return st, r
@@ -129,6 +129,17 @@ def form_canonical(fields):
     from urllib.parse import quote
     enc = [(quote(str(k), safe="-_.~"), quote(str(v), safe="-_.~")) for k, v in fields]
     return "&".join(f"{k}={v}" for k, v in sorted(enc)).encode()
+
+
+def file_bodies(fields, files):
+    """15 Dec: the server signs 237 bytes more than our text-only form for 3 images = 79 each =
+    '&images%5Bn%5D=' (15) + a 64-char hex digest → each file is signed as the sha256 of its bytes."""
+    out = []
+    for hn, hf in (("sha256", hashlib.sha256), ("md5", hashlib.md5), ("sha1", hashlib.sha1)):
+        fl = list(fields) + [(f"{k[:-2]}[{i}]" if k.endswith("[]") else k, hf(data).hexdigest())
+                             for i, (k, _n, data) in enumerate(files)]
+        out.append((f"rfc3986 sorted + file {hn}", form_canonical(fl)))
+    return out
 
 
 def canonical_bodies(fields):
