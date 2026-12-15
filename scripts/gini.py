@@ -23,6 +23,26 @@ import urllib.request
 
 HOST = "https://merchant.gini.iq"
 KEY = os.environ.get("GINI_API_KEY", "")
+_LAST = [0.0]
+GAP = 1.5          # seconds between requests: GINI answers 429 "Too Many Attempts" when we go faster
+
+
+def _pace():
+    wait = _LAST[0] + GAP - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    _LAST[0] = time.time()
+
+
+def _retry(fn):
+    """One request, retried after 429 (Retry-After or 20s/40s/60s)."""
+    for attempt in range(4):
+        _pace()
+        st, r, after = fn()
+        if st != 429:
+            return st, r
+        time.sleep(float(after or 20 * (attempt + 1)))
+    return st, r
 SECRET = os.environ.get("GINI_API_SECRET", "")
 
 
@@ -30,25 +50,28 @@ def call(method, path, body=None, query=""):
     # the server signs the query with its keys sorted (diagnostics 15 Dec: "page=1&per_page=100")
     query = "&".join(sorted(q for q in query.split("&") if q))
     raw = json.dumps(body, ensure_ascii=False, separators=(",", ":")) if body is not None else ""
-    ts = str(int(time.time()))
-    # v2 string to sign = METHOD + PATH + "?" + QUERY + BODY + TIMESTAMP (verified 15 Dec against the
-    # server's own diagnostics: string_to_sign_sha256 of "GET/api/v2.0/third-party/ping?<ts>")
-    sig = hmac.new(SECRET.encode(), (method + path + "?" + query + raw + ts).encode(), hashlib.sha256).hexdigest()
-    req = urllib.request.Request(HOST + path + (("?" + query) if query else ""), method=method,
-                                 data=raw.encode() if raw else None)
-    req.add_header("X-API-KEY", KEY)
-    req.add_header("X-TIMESTAMP", ts)
-    req.add_header("X-SIGNATURE", sig)
-    req.add_header("X-SIGNATURE-VERSION", "2")
-    req.add_header("Accept", "application/json")
-    if raw:
-        req.add_header("Content-Type", "application/json")
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            txt = r.read().decode()
-            return r.status, (json.loads(txt) if txt.strip().startswith(("{", "[")) else txt[:300])
-    except urllib.error.HTTPError as e:
-        return e.code, e.read().decode(errors="replace")[:500]
+
+    def once():
+        ts = str(int(time.time()))
+        # v2 string to sign = METHOD + PATH + "?" + QUERY + BODY + TIMESTAMP (verified 15 Dec against the
+        # server's own diagnostics: string_to_sign_sha256 of "GET/api/v2.0/third-party/ping?<ts>")
+        sig = hmac.new(SECRET.encode(), (method + path + "?" + query + raw + ts).encode(), hashlib.sha256).hexdigest()
+        req = urllib.request.Request(HOST + path + (("?" + query) if query else ""), method=method,
+                                     data=raw.encode() if raw else None)
+        req.add_header("X-API-KEY", KEY)
+        req.add_header("X-TIMESTAMP", ts)
+        req.add_header("X-SIGNATURE", sig)
+        req.add_header("X-SIGNATURE-VERSION", "2")
+        req.add_header("Accept", "application/json")
+        if raw:
+            req.add_header("Content-Type", "application/json")
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                txt = r.read().decode()
+                return r.status, (json.loads(txt) if txt.strip().startswith(("{", "[")) else txt[:300]), None
+        except urllib.error.HTTPError as e:
+            return e.code, e.read().decode(errors="replace")[:500], e.headers.get("Retry-After")
+    return _retry(once)
 
 
 def multipart(method, path, fields, files=()):
@@ -73,15 +96,15 @@ def multipart(method, path, fields, files=()):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 txt = r.read().decode()
-                return r.status, (json.loads(txt) if txt.strip().startswith(("{", "[")) else txt[:300])
+                return r.status, (json.loads(txt) if txt.strip().startswith(("{", "[")) else txt[:300]), None
         except urllib.error.HTTPError as e:
-            return e.code, e.read().decode(errors="replace")[:500]
+            return e.code, e.read().decode(errors="replace")[:500], e.headers.get("Retry-After")
 
     # docs say multipart bodies are not signed, but the server signed the body on 15 Dec
     # ("body_signed": true); try as documented, then with the body
-    st, r = send(False)
+    st, r = _retry(lambda: send(False))
     if st == 401 and '"body_signed":true' in str(r).replace(" ", ""):
-        st, r = send(True)
+        st, r = _retry(lambda: send(True))
     return st, r
 
 
