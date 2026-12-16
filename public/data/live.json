@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-16T14:34:11.715749+00:00",
+ "syncedAt": "2026-12-16T15:03:49.239363+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -178,23 +178,23 @@
    "sku": "L-0968",
    "category": "All",
    "supplier": null,
-   "stage": "created",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-12-15",
-   "firstOrderDate": null,
-   "lastOrderDate": null,
-   "orders": 0,
-   "units": 0,
-   "revenue": 0,
+   "firstOrderDate": "2026-12-16",
+   "lastOrderDate": "2026-12-16",
+   "orders": 1,
+   "units": 1,
+   "revenue": 85000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 0,
+   "unitsBoughtFromSupplier": 1,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": null,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 240,
-    "lastChecked": "2026-12-15T15:17:17Z",
+    "qty": 237,
+    "lastChecked": "2026-12-16T14:43:26Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -207,7 +207,7 @@
      {
       "color": "نيلي / Laci",
       "size": "2",
-      "qty": 20,
+      "qty": 19,
       "product_id": 739587
      },
      {
@@ -225,7 +225,7 @@
      {
       "color": "أسود / Siyah",
       "size": "2",
-      "qty": 20,
+      "qty": 19,
       "product_id": 739590
      },
      {
@@ -249,7 +249,7 @@
      {
       "color": "خاكي / Haki",
       "size": "3",
-      "qty": 20,
+      "qty": 19,
       "product_id": 739594
      },
      {
@@ -2771,19 +2771,19 @@
    "odooCreatedDate": "2026-12-05",
    "firstOrderDate": "2026-12-05",
    "lastOrderDate": "2026-12-16",
-   "orders": 71,
-   "units": 75,
-   "revenue": 3675000,
+   "orders": 72,
+   "units": 76,
+   "revenue": 3724000,
    "delivered": 42,
    "returned": 4,
-   "unitsBoughtFromSupplier": 73,
+   "unitsBoughtFromSupplier": 74,
    "returnedStock": 19,
    "unitPrice": 49000.0,
-   "orderVelocity7d": 6.14,
+   "orderVelocity7d": 6.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 132,
-    "lastChecked": "2026-12-16T14:23:09Z",
+    "qty": 131,
+    "lastChecked": "2026-12-16T14:48:26Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -2808,7 +2808,7 @@
      {
       "color": "رصاصي / Antrasit",
       "size": "STD",
-      "qty": 23,
+      "qty": 22,
       "product_id": 738216
      },
      {
@@ -48588,6 +48588,13 @@
      91000
     ]
    },
+   "7822": {
+    "2026-12-16": [
+     1,
+     1,
+     85000
+    ]
+   },
    "7821": {
     "2026-12-15": [
      2,
@@ -48852,9 +48859,9 @@
      98000
     ],
     "2026-12-16": [
-     2,
-     2,
-     98000
+     3,
+     3,
+     147000
     ]
    },
    "7755": {
@@ -65761,10 +65768,52 @@
    "2026-12-13": 54,
    "2026-12-14": 38,
    "2026-12-15": 51,
-   "2026-12-16": 24
+   "2026-12-16": 26
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36402",
+   "d": "2026-12-16",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2507",
+     "pid": 738215,
+     "qty": 1,
+     "price": 49000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36401",
+   "d": "2026-12-16",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-0968",
+     "pid": 739593,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "خاكي / Haki, 2"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36400",
    "d": "2026-12-16",
@@ -68366,6 +68415,7 @@
      "del": 0
     }
    ],
+   "pd": "2026-12-16",
    "src": "Facebook",
    "ful": "محمود"
   },
@@ -69296,6 +69346,7 @@
      "del": 1
     }
    ],
+   "pd": "2026-12-16",
    "src": "Facebook",
    "ful": "محمود"
   },
