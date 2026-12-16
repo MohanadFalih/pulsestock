@@ -54619,5 +54619,384 @@
   "day": "2026-12-16",
   "result": "rejected",
   "reason": "L-9803: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-16-guard-H-1970",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: H-1970 7 days $34.0 for 1 pcs ($34.0/pc) > break-even $18.3 → all ads off, rest 7–10 days",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active own ad set for H-1970",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-guard-L-6336",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: L-6336 7 days $42.6 for 1 pcs ($42.6/pc) > break-even $16.8 → all ads off, rest 7–10 days",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "paused": [
+   "TEST L-6336"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-guard-T-8023",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: T-8023 7 days $34.0 for 1 pcs ($34.0/pc) > break-even $15.5 → all ads off, rest 7–10 days",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active own ad set for T-8023",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-guard-T-8024",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: T-8024 7 days $61.2 for 3 pcs ($20.4/pc) > break-even $16.3 → all ads off, rest 7–10 days",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "paused": [
+   "SCALE T-8024"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-guard-T-8029",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 6: T-8029 7 days $40.6 for 0 pcs (no pcs/pc) > break-even $15.8 → all ads off, rest 7–10 days",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "paused": [
+   "TEST T-8029"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-H-1978",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE H-1978 spent $45.3 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for H-1978",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-H-1986",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE H-1986 spent $39.6 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for H-1986",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-H-1987",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE H-1987 spent $72.2 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for H-1987",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-H-1994",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE H-1994 spent $39.0 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for H-1994",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-L-1648",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE L-1648 spent $40.7 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for L-1648",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-L-1729",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE L-1729 spent $68.8 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for L-1729",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-L-2507",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE L-2507 spent $126.5 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for L-2507",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-L-3317",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE L-3317 spent $138.2 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for L-3317",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-T-8039",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE T-8039 spent $109.3 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for T-8039",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-T-8053",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE T-8053 spent $41.3 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for T-8053",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-T-8059",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE T-8059 spent $88.1 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for T-8059",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-retire-T-8073",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 5: SCALE T-8073 spent $19.2 > 2$ → TEST set off",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "note": "no active test ad set for T-8073",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-room",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "total_before": 424.87,
+  "cuts": [],
+  "raises": [],
+  "lp": [],
+  "total_after": 424.87,
+  "note": "still 443$ with tonight's new sets > 400$ — some creates will be refused",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-scale2-H-1951",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 6: H-1951 3 days $5.2/pc < a third of break-even $6.7 with 3 pcs → second SCALE set 12$, another video",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "adset": "120253949837430723",
+  "ads": [
+   {
+    "ad": "120253949843270723",
+    "post": "115435042437123_1648118650684588"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-scale-H-1983",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1983 9 pcs in 5 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "adset": "120253949851110723",
+  "ads": [
+   {
+    "ad": "120253949853910723",
+    "post": "115435042437123_1654090623420724"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-scale2-H-1983",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1983 9 pcs in 5 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "adset": "120253949862660723",
+  "ads": [
+   {
+    "ad": "120253949866780723",
+    "post": "115435042437123_1654090623420724"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-scale-H-2002",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-2002 17 pcs in 5 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-16-scale2-H-2002",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-2002 17 pcs in 5 day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-16-scale2-T-8039",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 6: T-8039 3 days $4.0/pc < a third of break-even $5.9 with 8 pcs → second SCALE set 12$, another video",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-16-scale2-T-8073",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 6: T-8073 3 days $4.4/pc < a third of break-even $6.1 with 9 pcs → second SCALE set 12$, another video",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-16-test-L-0968",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-0968 1 pc(s) in 7 days with no own ad · supplier 237",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-16-test-L-1010",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 138",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-16-test-T-8017",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 159",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-16-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 10 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 267 · new video 2026-12-07",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-16-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 3 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 212 · new video 2026-12-09",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-16-raise-H-1986",
+  "op": "raise_model",
+  "target": "",
+  "why": "autopilot rule 6: H-1986 3 days $8.5/pc < half break-even $9.1 with 7 pcs → +20% on the SCALE set",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "ceiling: 463 > 400$"
+ },
+ {
+  "id": "ap-2026-12-16-raise-L-2507",
+  "op": "raise_model",
+  "target": "",
+  "why": "autopilot rule 6: L-2507 3 days $4.3/pc < half break-even $5.0 with 8 pcs → +20% on the SCALE set",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "ceiling: 462 > 400$"
+ },
+ {
+  "id": "ap-2026-12-16-fill",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — fill to the floor with the strongest",
+  "at": "2026-12-16T21:14+03:00",
+  "day": "2026-12-16",
+  "result": "error",
+  "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
  }
 ]
