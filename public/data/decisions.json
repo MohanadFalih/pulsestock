@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T14:10:27.434Z",
+ "generatedAt": "2026-12-16T14:43:09.003Z",
  "today": "2026-12-16",
  "summary": {
   "byKind": {
@@ -15,12 +15,6 @@
     "pending": 6,
     "info": 0
    },
-   "enter": {
-    "right": 2,
-    "wrong": 3,
-    "pending": 26,
-    "info": 0
-   },
    "guard": {
     "right": 0,
     "wrong": 0,
@@ -31,6 +25,12 @@
     "right": 8,
     "wrong": 0,
     "pending": 15,
+    "info": 0
+   },
+   "enter": {
+    "right": 2,
+    "wrong": 3,
+    "pending": 25,
     "info": 0
    },
    "cut": {
@@ -105,25 +105,12 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-16:enter:L-1240",
-   "day": "2026-12-16",
-   "model": "L-1240",
-   "kind": "enter",
-   "rule": "1",
-   "why": "1 pc(s) in 7 days with no own ad · supplier 109",
-   "breakEven": 19.8,
-   "prediction": "trial opens and wins on day 3 (graduate / star)",
-   "dueOn": "2026-12-23",
-   "executed": true,
-   "grade": "pending"
-  },
-  {
    "id": "2026-12-16:guard:L-6336",
    "day": "2026-12-16",
    "model": "L-6336",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $41.0 for 1 pcs ($41.0/pc) > break-even $16.8 → all ads off, rest 7–10 days",
+   "why": "7 days $41.1 for 1 pcs ($41.1/pc) > break-even $16.8 → all ads off, rest 7–10 days",
    "breakEven": 16.76,
    "prediction": "resting 7 days saves the spend above break-even $16.8; pieces without ads recorded",
    "dueOn": "2026-12-23",
@@ -136,7 +123,7 @@
    "model": "T-8003",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 1 pcs at $15.8/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 1 pcs at $15.9/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 16.85,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $16.9",
    "dueOn": "2026-12-19",
@@ -162,7 +149,7 @@
    "model": "T-8029",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $39.5 for 0 pcs (no pcs/pc) > break-even $15.8 → all ads off, rest 7–10 days",
+   "why": "7 days $39.8 for 0 pcs (no pcs/pc) > break-even $15.8 → all ads off, rest 7–10 days",
    "breakEven": 15.85,
    "prediction": "resting 7 days saves the spend above break-even $15.8; pieces without ads recorded",
    "dueOn": "2026-12-23",
