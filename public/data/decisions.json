@@ -1,8 +1,14 @@
 {
- "generatedAt": "2026-12-16T07:41:35.610Z",
+ "generatedAt": "2026-12-16T08:10:47.154Z",
  "today": "2026-12-16",
  "summary": {
   "byKind": {
+   "raise": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 10,
+    "info": 0
+   },
    "extend": {
     "right": 3,
     "wrong": 6,
@@ -25,12 +31,6 @@
     "right": 8,
     "wrong": 0,
     "pending": 15,
-    "info": 0
-   },
-   "raise": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 9,
     "info": 0
    },
    "cut": {
@@ -79,12 +79,25 @@
  },
  "decisions": [
   {
+   "id": "2026-12-16:raise:H-1986",
+   "day": "2026-12-16",
+   "model": "H-1986",
+   "kind": "raise",
+   "rule": "6",
+   "why": "3 days $8.1/pc < half break-even $9.1 with 6 pcs → +20% on the SCALE set",
+   "breakEven": 18.17,
+   "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $18.2",
+   "dueOn": "2026-12-23",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
    "id": "2026-12-16:extend:L-1181",
    "day": "2026-12-16",
    "model": "L-1181",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 3 pcs at $4.2/pc (3–4) → 3 more days at 6$",
+   "why": "day 4: 3 pcs at $4.3/pc (3–4) → 3 more days at 6$",
    "breakEven": 18.77,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $18.8",
    "dueOn": "2026-12-19",
@@ -123,7 +136,7 @@
    "model": "T-8003",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 1 pcs at $13.0/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 1 pcs at $13.3/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 16.85,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $16.9",
    "dueOn": "2026-12-19",
@@ -149,7 +162,7 @@
    "model": "T-8029",
    "kind": "guard",
    "rule": "6",
-   "why": "7 days $37.6 for 0 pcs (no pcs/pc) > break-even $15.8 → all ads off, rest 7–10 days",
+   "why": "7 days $37.8 for 0 pcs (no pcs/pc) > break-even $15.8 → all ads off, rest 7–10 days",
    "breakEven": 15.85,
    "prediction": "resting 7 days saves the spend above break-even $15.8; pieces without ads recorded",
    "dueOn": "2026-12-23",

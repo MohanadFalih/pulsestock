@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-16T07:34:04.229835+00:00",
+ "syncedAt": "2026-12-16T08:04:09.954260+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -5122,19 +5122,19 @@
    "odooCreatedDate": "2026-11-28",
    "firstOrderDate": "2026-11-29",
    "lastOrderDate": "2026-12-16",
-   "orders": 22,
-   "units": 22,
-   "revenue": 1870000,
+   "orders": 23,
+   "units": 23,
+   "revenue": 1955000,
    "delivered": 12,
    "returned": 0,
-   "unitsBoughtFromSupplier": 22,
+   "unitsBoughtFromSupplier": 23,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 2.0,
+   "orderVelocity7d": 2.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 68,
-    "lastChecked": "2026-12-16T06:38:15Z",
+    "qty": 67,
+    "lastChecked": "2026-12-16T07:49:23Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -5209,12 +5209,6 @@
       "size": "1",
       "qty": 6,
       "product_id": 736960
-     },
-     {
-      "color": "رصاصي فاتح / Gri",
-      "size": "2",
-      "qty": 1,
-      "product_id": 736961
      },
      {
       "color": "رصاصي فاتح / Gri",
@@ -40411,20 +40405,20 @@
    "sku": "T-6992",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-01-11",
    "firstOrderDate": "2026-01-11",
-   "lastOrderDate": "2026-11-22",
-   "orders": 19,
-   "units": 23,
-   "revenue": 912000,
+   "lastOrderDate": "2026-12-16",
+   "orders": 20,
+   "units": 24,
+   "revenue": 939000,
    "delivered": 23,
    "returned": 5,
    "unitsBoughtFromSupplier": 20,
    "returnedStock": 3,
    "unitPrice": 72000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 24,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -49381,9 +49375,9 @@
      170000
     ],
     "2026-12-16": [
-     1,
-     1,
-     85000
+     2,
+     2,
+     170000
     ]
    },
    "7700": {
@@ -61874,6 +61868,11 @@
      1,
      1,
      26000
+    ],
+    "2026-12-16": [
+     1,
+     1,
+     27000
     ]
    },
    "6600": {
@@ -65694,10 +65693,50 @@
    "2026-12-13": 54,
    "2026-12-14": 38,
    "2026-12-15": 52,
-   "2026-12-16": 12
+   "2026-12-16": 14
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36391",
+   "d": "2026-12-16",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-6992",
+     "pid": 688556,
+     "qty": 1,
+     "price": 27000,
+     "discPct": 0,
+     "del": 0,
+     "var": "رصاصي غامق / Fume, 3"
+    }
+   ],
+   "src": "Facebook"
+  },
+  {
+   "id": "S36389",
+   "d": "2026-12-16",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1986",
+     "pid": 736950,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "فيزون / Vizon, 3"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36388",
    "d": "2026-12-16",
