@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-16T02:33:35.092462+00:00",
+ "syncedAt": "2026-12-16T03:04:09.928576+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -25646,20 +25646,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-09-28",
    "firstOrderDate": "2026-09-29",
-   "lastOrderDate": "2026-12-15",
-   "orders": 103,
-   "units": 105,
-   "revenue": 8104000,
+   "lastOrderDate": "2026-12-16",
+   "orders": 104,
+   "units": 106,
+   "revenue": 8182000,
    "delivered": 103,
    "returned": 13,
    "unitsBoughtFromSupplier": 99,
    "returnedStock": 9,
    "unitPrice": 78000.0,
-   "orderVelocity7d": 0.57,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.71,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 166,
-    "lastChecked": "2026-12-15T10:48:02Z",
+    "qty": 164,
+    "lastChecked": "2026-12-16T02:59:02Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -25738,7 +25738,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "54",
-      "qty": 4,
+      "qty": 3,
       "product_id": 730479
      },
      {
@@ -25798,7 +25798,7 @@
      {
       "color": "أحمر / Bordo",
       "size": "44",
-      "qty": 7,
+      "qty": 6,
       "product_id": 730489
      },
      {
@@ -55717,6 +55717,11 @@
      1,
      1,
      78000
+    ],
+    "2026-12-16": [
+     1,
+     1,
+     78000
     ]
    },
    "7362": {
@@ -65669,10 +65674,31 @@
    "2026-12-13": 54,
    "2026-12-14": 38,
    "2026-12-15": 52,
-   "2026-12-16": 8
+   "2026-12-16": 9
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36385",
+   "d": "2026-12-16",
+   "st": "sale",
+   "fee": 5000,
+   "disc": -8000,
+   "lines": [
+    {
+     "sku": "H-1916",
+     "pid": 730489,
+     "qty": 1,
+     "price": 78000,
+     "discPct": 9.6,
+     "del": 0,
+     "route": "turkey",
+     "var": "أحمر / Bordo, 44"
+    }
+   ],
+   "src": "Website",
+   "ful": "turkey"
+  },
   {
    "id": "S36384",
    "d": "2026-12-16",
