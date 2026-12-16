@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T20:10:35.902Z",
+ "generatedAt": "2026-12-16T20:40:42.804Z",
  "today": "2026-12-16",
  "summary": {
   "byKind": {
@@ -18,7 +18,7 @@
    "enter": {
     "right": 2,
     "wrong": 3,
-    "pending": 27,
+    "pending": 28,
     "info": 0
    },
    "extend": {
@@ -97,11 +97,24 @@
    "model": "H-1986",
    "kind": "raise",
    "rule": "6",
-   "why": "3 days $8.7/pc < half break-even $9.1 with 7 pcs → +20% on the SCALE set",
+   "why": "3 days $8.8/pc < half break-even $9.1 with 7 pcs → +20% on the SCALE set",
    "breakEven": 18.15,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $18.1",
    "dueOn": "2026-12-23",
    "executed": true,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-16:enter:H-2006",
+   "day": "2026-12-16",
+   "model": "H-2006",
+   "kind": "enter",
+   "rule": "1",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 30",
+   "breakEven": 18.23,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2026-12-23",
+   "executed": false,
    "grade": "pending"
   },
   {
@@ -123,7 +136,7 @@
    "model": "L-1181",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 3 pcs at $5.7/pc (3–4) → 3 more days at 6$",
+   "why": "day 4: 3 pcs at $5.8/pc (3–4) → 3 more days at 6$",
    "breakEven": 18.71,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $18.7",
    "dueOn": "2026-12-19",
@@ -162,7 +175,7 @@
    "model": "T-8003",
    "kind": "extend",
    "rule": "1",
-   "why": "day 4: 1 pcs at $18.0/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
+   "why": "day 4: 1 pcs at $18.3/pc → HOLDOUT, 3 more days at 6$ to measure false kills",
    "breakEven": 16.85,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $16.9",
    "dueOn": "2026-12-19",
