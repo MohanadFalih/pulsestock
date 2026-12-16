@@ -54536,5 +54536,88 @@
   "day": "2026-12-16",
   "result": "error",
   "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
+ },
+ {
+  "id": "ap-2026-12-16-10h-test-L-1010",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 139",
+  "at": "2026-12-16T16:05+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "L-1010: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-16-16h-room",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest",
+  "at": "2026-12-16T16:05+03:00",
+  "day": "2026-12-16",
+  "total_before": 438.55,
+  "cuts": [],
+  "raises": [],
+  "lp": [],
+  "total_after": 438.55,
+  "note": "still 463$ with tonight's new sets > 400$ — some creates will be refused",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-16h-test-L-1010",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 139",
+  "at": "2026-12-16T16:05+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "L-1010: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-16-16h-test-T-8017",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 160",
+  "at": "2026-12-16T16:05+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "T-8017: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-16-16h-test-L-1240",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1240 1 pc(s) in 7 days with no own ad · supplier 109",
+  "at": "2026-12-16T16:05+03:00",
+  "day": "2026-12-16",
+  "adset": "120253944298170723",
+  "ads": [
+   {
+    "ad": "120253944299070723",
+    "post": "115435042437123_1652693940227059"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-16-16h-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 10 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 268 · new video 2026-12-07",
+  "at": "2026-12-16T16:05+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "L-1800: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-16-16h-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 3 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 213 · new video 2026-12-09",
+  "at": "2026-12-16T16:05+03:00",
+  "day": "2026-12-16",
+  "result": "rejected",
+  "reason": "L-9803: every page post found has no photo/video for ads — needs a new video post"
  }
 ]

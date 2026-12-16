@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-16T07:11:23.662Z",
+ "generatedAt": "2026-12-16T13:05:41.191Z",
  "today": "2026-12-16",
  "mode": "enter",
  "summary": {
-  "underAd": 39,
+  "underAd": 40,
   "leaving": 5,
-  "ready": 4,
+  "ready": 3,
   "needVideo": 2
  },
  "actions": [
@@ -1881,21 +1881,57 @@
    "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 139"
   },
   {
-   "id": "ap-2026-12-16-10h-test-T-8017",
+   "id": "ap-2026-12-16-16h-room",
+   "op": "balance",
+   "rule": "charter",
+   "reserve_usd": 30,
+   "fill": false,
+   "weak": [
+    "H-1976",
+    "H-1985",
+    "T-8059",
+    "H-1978",
+    "T-8024"
+   ],
+   "strong": [
+    "H-1986",
+    "T-8053",
+    "L-1648",
+    "L-2507",
+    "H-1994",
+    "T-8039",
+    "T-8024",
+    "T-8073",
+    "H-1987",
+    "L-1729",
+    "L-3317",
+    "H-1978"
+   ],
+   "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest"
+  },
+  {
+   "id": "ap-2026-12-16-16h-test-L-1010",
+   "op": "create_test",
+   "code": "L-1010",
+   "rule": "1",
+   "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 139"
+  },
+  {
+   "id": "ap-2026-12-16-16h-test-T-8017",
    "op": "create_test",
    "code": "T-8017",
    "rule": "1",
    "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 160"
   },
   {
-   "id": "ap-2026-12-16-10h-test-L-1240",
+   "id": "ap-2026-12-16-16h-test-L-1240",
    "op": "create_test",
    "code": "L-1240",
    "rule": "1",
    "why": "autopilot rule 1: L-1240 1 pc(s) in 7 days with no own ad · supplier 109"
   },
   {
-   "id": "ap-2026-12-16-10h-test-L-1800",
+   "id": "ap-2026-12-16-16h-test-L-1800",
    "op": "create_test",
    "code": "L-1800",
    "prefix": "TEST V2",
@@ -1904,7 +1940,7 @@
    "why": "autopilot rule 1: L-1800 10 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 268 · new video 2026-12-07"
   },
   {
-   "id": "ap-2026-12-16-10h-test-L-9803",
+   "id": "ap-2026-12-16-16h-test-L-9803",
    "op": "create_test",
    "code": "L-9803",
    "prefix": "TEST V2",
