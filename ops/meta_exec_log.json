@@ -108110,5 +108110,41 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-17-raw-selvim-campaign",
+  "op": "raw",
+  "target": "act_2373500359518271/insights",
+  "why": "read-only: campaign spend by month since 1 Oct (owner 17 Dec: Selvim profit since start)",
+  "at": "2026-12-17T11:17+03:00",
+  "day": "2026-12-17",
+  "result": "error",
+  "reason": "Syntax error \"Field campaign_name specified more than once. This is only possible before version 2.1\" at character 27: campaign_name,campaign_name,spend,actions"
+ },
+ {
+  "id": "2026-12-17-selvim-top-drop-MSA980",
+  "op": "product_set_exclude",
+  "target": "901255989712559",
+  "why": "owner 17 Dec: drop weak Selvim factories — MSA980 returns 40% (14 of 36 pcs since 1 Nov)",
+  "at": "2026-12-17T11:17+03:00",
+  "day": "2026-12-17",
+  "set": "ADS | SELVIM TOP",
+  "how": "removed from include list",
+  "product_count_before": 142,
+  "product_count_after": 142,
+  "result": "done"
+ },
+ {
+  "id": "2026-12-17-selvim-all-drop-BLU797",
+  "op": "product_set_exclude",
+  "target": "1547043557182218",
+  "why": "owner 17 Dec: drop weak Selvim factories — BLU797 returns 32% (7 of 22 pcs since 1 Nov)",
+  "at": "2026-12-17T11:17+03:00",
+  "day": "2026-12-17",
+  "set": "ADS | SELVIM NEW",
+  "how": "added name not-contains",
+  "product_count_before": 4759,
+  "product_count_after": 4759,
+  "result": "done"
  }
 ]
