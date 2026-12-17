@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:42:15.101Z",
+ "generatedAt": "2026-12-17T21:11:35.111Z",
  "today": "2026-12-17",
  "summary": {
   "byKind": {
@@ -14,12 +14,6 @@
     "wrong": 0,
     "pending": 11,
     "info": 2
-   },
-   "raise": {
-    "right": 1,
-    "wrong": 0,
-    "pending": 10,
-    "info": 0
    },
    "enter": {
     "right": 5,
@@ -43,6 +37,12 @@
     "right": 2,
     "wrong": 0,
     "pending": 7,
+    "info": 0
+   },
+   "raise": {
+    "right": 1,
+    "wrong": 0,
+    "pending": 9,
     "info": 0
    },
    "extend": {
@@ -131,19 +131,6 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-17:raise:L-2908",
-   "day": "2026-12-17",
-   "model": "L-2908",
-   "kind": "raise",
-   "rule": "3",
-   "why": "3 days $1.0/pc < half break-even $5.8 with 3 pcs → +20% on the SCALE set",
-   "breakEven": 11.56,
-   "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $11.6",
-   "dueOn": "2026-12-24",
-   "executed": true,
-   "grade": "pending"
-  },
-  {
    "id": "2026-12-17:enter:T-8047",
    "day": "2026-12-17",
    "model": "T-8047",
@@ -162,7 +149,7 @@
    "model": "T-8053",
    "kind": "cut",
    "rule": "4",
-   "why": "$38.0 spent since the last booking (2026-12-15) > 1.5 × break-even $27.9 → switch the spending ad off",
+   "why": "$38.4 spent since the last booking (2026-12-15) > 1.5 × break-even $27.9 → switch the spending ad off",
    "breakEven": 18.61,
    "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
    "dueOn": "2026-12-20",
