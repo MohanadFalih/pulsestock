@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-17T11:03:29.884287+00:00",
+ "syncedAt": "2026-12-17T11:34:12.725777+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -37984,20 +37984,20 @@
    "sku": "H-1774",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-05-04",
    "firstOrderDate": "2026-05-05",
-   "lastOrderDate": "2026-10-02",
-   "orders": 47,
-   "units": 49,
-   "revenue": 2891000,
+   "lastOrderDate": "2026-12-17",
+   "orders": 48,
+   "units": 50,
+   "revenue": 2916000,
    "delivered": 49,
    "returned": 8,
    "unitsBoughtFromSupplier": 46,
    "returnedStock": 1,
    "unitPrice": 68000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 76,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -45217,27 +45217,27 @@
    "stage": "selling",
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
-   "lastOrderDate": "2026-12-15",
-   "orders": 1007,
-   "units": 1172,
-   "revenue": 39782000,
+   "lastOrderDate": "2026-12-17",
+   "orders": 1008,
+   "units": 1173,
+   "revenue": 39821000,
    "delivered": 1174,
    "returned": 232,
-   "unitsBoughtFromSupplier": 950,
+   "unitsBoughtFromSupplier": 951,
    "returnedStock": 8,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 1.29,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 1.43,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 267,
-    "lastChecked": "2026-12-16T15:01:29Z",
+    "qty": 266,
+    "lastChecked": "2026-12-17T11:27:21Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
       "color": "فيزون / Vizon",
       "size": "STD",
-      "qty": 16,
+      "qty": 15,
       "product_id": 672394
      },
      {
@@ -61132,6 +61132,11 @@
      1,
      1,
      59000
+    ],
+    "2026-12-17": [
+     1,
+     1,
+     25000
     ]
    },
    "7010": {
@@ -64540,6 +64545,11 @@
      1,
      1,
      39000
+    ],
+    "2026-12-17": [
+     1,
+     1,
+     39000
     ]
    },
    "5857": {
@@ -66167,10 +66177,50 @@
    "2026-12-14": 38,
    "2026-12-15": 51,
    "2026-12-16": 39,
-   "2026-12-17": 17
+   "2026-12-17": 19
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36436",
+   "d": "2026-12-17",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1800",
+     "pid": 675802,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "عنابي / Murdum"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36435",
+   "d": "2026-12-17",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1774-فيزونvizon-48",
+     "pid": 724158,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "فيزون / Vizon, 48"
+    }
+   ],
+   "src": "Facebook"
+  },
   {
    "id": "S36434",
    "d": "2026-12-17",
