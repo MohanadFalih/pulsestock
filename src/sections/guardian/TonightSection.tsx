@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 const KIND: Record<ActionKind, { label: string; tone: string }> = {
   star: { label: "Star", tone: "bg-pos/15 text-pos" },
   graduate: { label: "Graduate", tone: "bg-pos/15 text-pos" },
-  second: { label: "2nd set", tone: "bg-pos/15 text-pos" },
+  revive: { label: "Revive", tone: "bg-pos/15 text-pos" },
   raise: { label: "Raise +20%", tone: "bg-pos/15 text-pos" },
   extend: { label: "Extend", tone: "bg-lime/15 text-lime" },
   enter: { label: "Enter trial", tone: "bg-lime/15 text-lime" },

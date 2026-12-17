@@ -346,7 +346,11 @@ def create_test(a, cents):
     # set opens only if it fits. The night plan queues graduations before trials, so a star takes
     # the room first and a trial that does not fit waits for tomorrow.
     if _run_total + budget > CEILING_USD + 0.01:
-        raise Reject(f"ceiling: {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — waits for tomorrow")
+        if str(a.get("prefix", "TEST")).upper().startswith("SCALE"):
+            # page §5: at the ceiling the graduation takes its place first (trials wait)
+            print(f"ceiling {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — graduation opens first (page §5)", flush=True)
+        else:
+            raise Reject(f"ceiling: {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — waits for tomorrow")
 
     if tpl_ad not in _tpl_ad:
         _tpl_ad[tpl_ad] = call("GET", tpl_ad, {"fields": "tracking_specs,creative{asset_feed_spec,degrees_of_freedom_spec}"})
@@ -806,6 +810,8 @@ def balance(a, log, cents, today):
     import re as _re
     floor, lp_target = _floor_usd()
     lp_only = bool(a.get("lp_only"))   # rules page §6 (17 Dec): only hold LAST PIECES at its 50$; no cuts, no fill
+    if not lp_only:
+        raise Reject("rules page (17 Dec): budget cuts and fill are retired — balance runs LAST PIECES-only")
     reserve = float(a.get("reserve_usd") or 0)
     # owner 15 Dec: only the sets that can still open today (5 a day) need room
     made_today = sum(1 for e in log if e.get("op") == "create_test" and e.get("result") == "done" and e.get("day") == today)

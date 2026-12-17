@@ -102,7 +102,7 @@ def main():
             born = created_on.get(e.get("target"))
             r = rule_of(e)
             if born and (dt.date.fromisoformat(e["day"]) - dt.date.fromisoformat(born)).days < 3 \
-                    and r not in ("4", "2", "owner"):
+                    and r not in ("4", "owner"):
                 red.append({"rule": "R1", "text": f"{e.get('name')} انطفت قبل حكم اليوم الرابع (انفتحت {born}، القاعدة: {r or '—'})"})
 
     # R6 — guardian on a fresh graduate
