@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T09:11:28.019Z",
+ "generatedAt": "2026-12-17T09:42:06.733Z",
  "today": "2026-12-17",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 232026,
+  "operatingPerDay": 232023,
   "operatingPerDayLastMonthSameDays": 273704
  },
  "tonight": {
@@ -25,7 +25,7 @@
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-17T00:09:54.648Z",
-   "lastSeen": "2026-12-17T09:11:28.019Z"
+   "lastSeen": "2026-12-17T09:42:06.733Z"
   },
   {
    "id": "grow:2026-12-17",
@@ -36,7 +36,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T00:09:54.648Z",
-   "lastSeen": "2026-12-17T09:11:28.019Z"
+   "lastSeen": "2026-12-17T09:42:06.733Z"
   },
   {
    "id": "refused:2026-12-17",
@@ -47,7 +47,7 @@
    "owner": "Posting (staff)",
    "status": "open",
    "firstSeen": "2026-12-17T07:42:47.319Z",
-   "lastSeen": "2026-12-17T09:11:28.019Z"
+   "lastSeen": "2026-12-17T09:42:06.733Z"
   },
   {
    "id": "driver:wave:models",
@@ -58,7 +58,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T00:09:54.648Z",
-   "lastSeen": "2026-12-17T09:11:28.019Z"
+   "lastSeen": "2026-12-17T09:42:06.733Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -69,7 +69,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-17T09:11:28.019Z"
+   "lastSeen": "2026-12-17T09:42:06.733Z"
   },
   {
    "id": "driver:supply:low",
@@ -80,7 +80,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-16T07:10:54.835Z",
-   "lastSeen": "2026-12-17T09:11:28.019Z"
+   "lastSeen": "2026-12-17T09:42:06.733Z"
   }
  ],
  "closed": [
@@ -394,19 +394,6 @@
    "firstSeen": "2026-12-14T09:11:41.765Z",
    "lastSeen": "2026-12-14T09:41:12.353Z",
    "closedAt": "2026-12-14T10:09:26.347Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "trust:spendMatch",
-   "severity": "red",
-   "title": "Data: Spend by model adds up to the account — failing",
-   "detail": "2026-12-13: no spend by model — per-model numbers are blind today",
-   "fix": "Do not act on the affected numbers until fixed. Check the sync in GitHub Actions or the cost in Odoo.",
-   "owner": "Dashboard chat / owner",
-   "status": "closed",
-   "firstSeen": "2026-12-14T08:23:59.756Z",
-   "lastSeen": "2026-12-14T08:35:16.491Z",
-   "closedAt": "2026-12-14T09:11:41.765Z",
    "closedWhy": "condition no longer true"
   }
  ]
