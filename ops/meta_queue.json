@@ -5475,6 +5475,22 @@
    "rule": "read",
    "why": "read-only: Selvim ad set product set + budget (owner 17 Dec: drop weak factories)",
    "fields": "name,daily_budget,status,promoted_object,campaign{name,daily_budget}"
+  },
+  {
+   "id": "2026-12-17-raw-selvim-ads-catalog",
+   "op": "raw",
+   "target": "120253327710680723/ads",
+   "rule": "read",
+   "why": "read-only: Selvim ads' product sets",
+   "fields": "name,effective_status,creative{product_set_id,name}"
+  },
+  {
+   "id": "2026-12-17-raw-selvim-ads-top",
+   "op": "raw",
+   "target": "120253797602680723/ads",
+   "rule": "read",
+   "why": "read-only: Selvim ads' product sets",
+   "fields": "name,effective_status,creative{product_set_id,name}"
   }
  ]
 }
