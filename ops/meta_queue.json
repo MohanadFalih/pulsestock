@@ -5507,6 +5507,22 @@
    "rule": "read",
    "why": "read-only: Selvim product set filter",
    "fields": "name,filter,product_count,product_catalog{id}"
+  },
+  {
+   "id": "2026-12-17-selvim-top-drop-MSA980",
+   "op": "product_set_exclude",
+   "target": "901255989712559",
+   "code": "M-1005MSA980",
+   "rule": "9",
+   "why": "owner 17 Dec: drop weak Selvim factories — MSA980 returns 40% (14 of 36 pcs since 1 Nov)"
+  },
+  {
+   "id": "2026-12-17-selvim-all-drop-BLU797",
+   "op": "product_set_exclude",
+   "target": "1547043557182218",
+   "code": "BLU797",
+   "rule": "9",
+   "why": "owner 17 Dec: drop weak Selvim factories — BLU797 returns 32% (7 of 22 pcs since 1 Nov)"
   }
  ]
 }
