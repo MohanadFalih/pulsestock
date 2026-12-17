@@ -5431,6 +5431,34 @@
    "source_budget": 10.73,
    "rule": "owner",
    "why": "owner 15 Dec: clearance lane «مطلوب وواكف» own ad set, 10$ from CHAT (20.73 → 10.73), LAST PIECES stays 50$; judged 18 Dec"
+  },
+  {
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "rule": "read",
+   "id": "2026-12-17-raw-selvim-campaign",
+   "why": "read-only: campaign spend by month since 1 Oct (owner 17 Dec: Selvim profit since start)",
+   "fields": "campaign_name,campaign_name,spend,actions",
+   "params": {
+    "level": "campaign",
+    "time_increment": "monthly",
+    "time_range": "{\"since\": \"2026-09-01\", \"until\": \"2026-12-16\"}",
+    "limit": "500"
+   }
+  },
+  {
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "rule": "read",
+   "id": "2026-12-17-raw-selvim-adset",
+   "why": "read-only: adset spend by month since 1 Oct (owner 17 Dec: Selvim profit since start)",
+   "fields": "adset_name,campaign_name,spend,actions",
+   "params": {
+    "level": "adset",
+    "time_increment": "monthly",
+    "time_range": "{\"since\": \"2026-09-01\", \"until\": \"2026-12-16\"}",
+    "limit": "500"
+   }
   }
  ]
 }
