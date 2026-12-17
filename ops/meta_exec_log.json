@@ -107938,5 +107938,63 @@
    ]
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-17-raw-selvim-campaign",
+  "op": "raw",
+  "target": "act_2373500359518271/insights",
+  "why": "read-only: campaign spend by month since 1 Oct (owner 17 Dec: Selvim profit since start)",
+  "at": "2026-12-17T11:14+03:00",
+  "day": "2026-12-17",
+  "result": "error",
+  "reason": "Syntax error \"Field campaign_name specified more than once. This is only possible before version 2.1\" at character 27: campaign_name,campaign_name,spend,actions"
+ },
+ {
+  "id": "2026-12-17-raw-selvim-ps-catalog",
+  "op": "raw",
+  "target": "120253327710680723",
+  "why": "read-only: Selvim ad set product set + budget (owner 17 Dec: drop weak factories)",
+  "at": "2026-12-17T11:14+03:00",
+  "day": "2026-12-17",
+  "raw": {
+   "name": "CATALOG | SELVIM",
+   "daily_budget": "1474",
+   "status": "ACTIVE",
+   "promoted_object": {
+    "pixel_id": "950131427639553",
+    "custom_event_type": "PURCHASE",
+    "smart_pse_enabled": false
+   },
+   "campaign": {
+    "name": "CATALOG | SELVIM",
+    "id": "120253327710670723"
+   },
+   "id": "120253327710680723"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-17-raw-selvim-ps-top",
+  "op": "raw",
+  "target": "120253797602680723",
+  "why": "read-only: Selvim ad set product set + budget (owner 17 Dec: drop weak factories)",
+  "at": "2026-12-17T11:14+03:00",
+  "day": "2026-12-17",
+  "raw": {
+   "name": "DENIZ | SELVIM TOP",
+   "daily_budget": "614",
+   "status": "ACTIVE",
+   "promoted_object": {
+    "pixel_id": "950131427639553",
+    "custom_event_type": "PURCHASE",
+    "smart_pse_enabled": false
+   },
+   "campaign": {
+    "name": "CATALOG | SELVIM",
+    "id": "120253327710670723"
+   },
+   "id": "120253797602680723"
+  },
+  "result": "done"
  }
 ]
