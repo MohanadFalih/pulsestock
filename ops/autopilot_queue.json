@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-17T07:10:41.799Z",
+ "generatedAt": "2026-12-17T13:12:15.567Z",
  "today": "2026-12-17",
  "mode": "enter",
  "summary": {
-  "underAd": 33,
-  "leaving": 6,
-  "ready": 5,
-  "needVideo": 2
+  "underAd": 36,
+  "leaving": 8,
+  "ready": 3,
+  "needVideo": 3
  },
  "actions": [
   {
@@ -2355,6 +2355,22 @@
    "posts_after": "2026-12-05",
    "rule": "1",
    "why": "autopilot rule 1: L-9803 3 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 212 · new video 2026-12-09"
+  },
+  {
+   "id": "ap-2026-12-17-retire-H-1951",
+   "op": "pause_model",
+   "code": "H-1951",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-1951 graduated (SCALE live) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-17-retire-H-1983",
+   "op": "pause_model",
+   "code": "H-1983",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-1983 graduated (SCALE live) → TEST ad off"
   }
  ]
 }
