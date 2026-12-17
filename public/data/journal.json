@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T07:10:19.400Z",
+ "generatedAt": "2026-12-17T07:42:47.825Z",
  "today": "2026-12-17",
  "since": "2026-11-26",
  "lesson": [
-  "Wed 2026-12-16: 31 orders (-5 vs day before, -8 vs last Wed), operating -120k IQD, spend $392.6, chat→order 5% (still growing: ~43% of a day's ad orders book in the next 2 days).",
+  "Wed 2026-12-16: 31 orders (-5 vs day before, -8 vs last Wed), operating -120k IQD, spend $392.7, chat→order 5% (still growing: ~43% of a day's ad orders book in the next 2 days).",
   "Why: the chat→order rate moved most (chats -2 orders, rate -4.6 orders vs the 7-day base). Carried by H-2002 (+3.3, trial), L-2908 (+2, none), K-6729 (+1.6, none). Dropped: L-2507 (-4.7, scale), L-1800 (-2.1, none), L-3317 (-1.7, scale).",
   "Decisions graded today: 7 right, 3 wrong — wrong: enter K-6729 (lost its trial); enter T-8023 (lost its trial); off T-8073 (12 pcs in 7 days after switching off — it kept selling: the trial may have been judged too early)",
   "Today: 6 model(s) leave the ads tonight, 5 trial(s) ready to open, 2 need a new video first (L-1800, L-9803)."
@@ -13,66 +13,109 @@
    "day": "2026-12-17",
    "weekday": "Thu",
    "complete": false,
-   "orders": 5,
-   "pieces": 6,
-   "spend": 81.2,
-   "chats": 145,
-   "rate": 3.4,
+   "orders": 7,
+   "pieces": 8,
+   "spend": 89.7,
+   "chats": 157,
+   "rate": 4.5,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
-   "modelsUnderAd": 25,
-   "modelsSelling": 5,
-   "fromChats": -28.2,
-   "fromRate": -3.2,
+   "modelsUnderAd": 28,
+   "modelsSelling": 6,
+   "fromChats": -27.6,
+   "fromRate": -1.9,
    "carriers": [],
    "droppers": [
     {
      "model": "L-2507",
      "group": "scale",
-     "pieces": 1,
-     "delta": -5.1,
-     "spend": 2.1
+     "pieces": 2,
+     "delta": -4.1,
+     "spend": 2.5
     },
     {
      "model": "H-2002",
      "group": "none",
      "pieces": 0,
      "delta": -2.4,
-     "spend": 0.7
+     "spend": 0.9
     },
     {
      "model": "H-1986",
      "group": "scale",
      "pieces": 0,
      "delta": -2.1,
-     "spend": 3.1
+     "spend": 3.6
     },
     {
      "model": "T-8073",
      "group": "scale",
      "pieces": 0,
      "delta": -1.7,
-     "spend": 2.1
+     "spend": 2.3
     },
     {
      "model": "H-1994",
      "group": "scale",
      "pieces": 0,
      "delta": -1.7,
-     "spend": 3.9
+     "spend": 4.3
     },
     {
      "model": "L-3317",
      "group": "scale",
      "pieces": 0,
      "delta": -1.6,
-     "spend": 2.3
+     "spend": 2.5
     }
    ],
-   "executed": [],
+   "executed": [
+    {
+     "kind": "10h",
+     "model": "",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "L-2908",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "H-2006",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "L-0968",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "T-8017",
+     "result": "rejected",
+     "note": "T-8017: every page post found has no photo/video for ads — needs a new video post"
+    },
+    {
+     "kind": "test",
+     "model": "L-1800",
+     "result": "rejected",
+     "note": "L-1800: every page post found has no photo/video for ads — needs a new video post"
+    },
+    {
+     "kind": "test",
+     "model": "L-9803",
+     "result": "rejected",
+     "note": "L-9803: every page post found has no photo/video for ads — needs a new video post"
+    }
+   ],
    "events": [],
-   "writtenAt": "2026-12-17T07:10:19.400Z"
+   "writtenAt": "2026-12-17T07:42:47.825Z"
   },
   {
    "day": "2026-12-16",
@@ -80,12 +123,12 @@
    "complete": true,
    "orders": 31,
    "pieces": 35,
-   "spend": 392.6,
+   "spend": 392.7,
    "chats": 623,
    "rate": 5,
-   "beforeFixed": 167138,
-   "operating": -119827,
-   "operatingAvg7": 189938,
+   "beforeFixed": 166983,
+   "operating": -119982,
+   "operatingAvg7": 189916,
    "modelsUnderAd": 33,
    "modelsSelling": 20,
    "fromChats": -2,
@@ -161,7 +204,7 @@
      "group": "scale",
      "pieces": 0,
      "delta": -1.6,
-     "spend": 18
+     "spend": 18.1
     },
     {
      "model": "T-8053",
@@ -403,7 +446,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-17T07:10:19.400Z"
+   "writtenAt": "2026-12-17T07:42:47.825Z"
   },
   {
    "day": "2026-12-15",

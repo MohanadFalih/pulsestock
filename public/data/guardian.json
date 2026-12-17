@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T07:10:19.098Z",
+ "generatedAt": "2026-12-17T07:42:47.319Z",
  "today": "2026-12-17",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 238977,
+  "operatingPerDay": 238967,
   "operatingPerDayLastMonthSameDays": 273704
  },
  "tonight": {
@@ -13,19 +13,19 @@
   "needVideo": 2,
   "tomorrowIfReplaced": 32,
   "offDone": 0,
-  "enterDone": 0
+  "enterDone": 3
  },
  "open": [
   {
    "id": "wave:2026-12-17",
    "severity": "red",
    "title": "Wave: 6 leave the ads tonight, 5 ready to replace (33 → 32 tomorrow)",
-   "detail": "Switch off (0/6 done): H-1992, K-3539, K-6669, L-6336, T-8024, T-8029. Enter a trial (0/5 done): L-2908, H-2006, L-0968, L-1010, T-8017. Need a new video first: L-1800, L-9803.",
+   "detail": "Switch off (0/6 done): H-1992, K-3539, K-6669, L-6336, T-8024, T-8029. Enter a trial (3/5 done): L-2908, H-2006, L-0968, L-1010, T-8017. Need a new video first: L-1800, L-9803.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-17T00:09:54.648Z",
-   "lastSeen": "2026-12-17T07:10:19.098Z"
+   "lastSeen": "2026-12-17T07:42:47.319Z"
   },
   {
    "id": "grow:2026-12-17",
@@ -36,7 +36,18 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T00:09:54.648Z",
-   "lastSeen": "2026-12-17T07:10:19.098Z"
+   "lastSeen": "2026-12-17T07:42:47.319Z"
+  },
+  {
+   "id": "refused:2026-12-17",
+   "severity": "amber",
+   "title": "Autopilot could not open 3 trial(s) — a person is needed",
+   "detail": "T-8017: T-8017: every page post found has no photo/video for ads — needs a new video pos · L-1800: L-1800: every page post found has no photo/video for ads — needs a new video pos · L-9803: L-9803: every page post found has no photo/video for ads — needs a new video pos",
+   "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
+   "owner": "Posting (staff)",
+   "status": "open",
+   "firstSeen": "2026-12-17T07:42:47.319Z",
+   "lastSeen": "2026-12-17T07:42:47.319Z"
   },
   {
    "id": "driver:wave:models",
@@ -47,7 +58,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T00:09:54.648Z",
-   "lastSeen": "2026-12-17T07:10:19.098Z"
+   "lastSeen": "2026-12-17T07:42:47.319Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,7 +69,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-17T07:10:19.098Z"
+   "lastSeen": "2026-12-17T07:42:47.319Z"
   },
   {
    "id": "driver:supply:low",
@@ -69,7 +80,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-16T07:10:54.835Z",
-   "lastSeen": "2026-12-17T07:10:19.098Z"
+   "lastSeen": "2026-12-17T07:42:47.319Z"
   }
  ],
  "closed": [
