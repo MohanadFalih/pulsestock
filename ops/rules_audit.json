@@ -1,19 +1,24 @@
 {
- "generatedAt": "2026-12-17T16:12+03:00",
+ "generatedAt": "2026-12-17T21:15+03:00",
  "days": [
   "2026-12-16",
   "2026-12-17"
  ],
- "writes": 48,
+ "writes": 60,
  "byOp": {
   "set_budget": 15,
   "balance": 4,
-  "create_test": 8,
-  "pause_model": 19,
-  "product_set_exclude": 2
+  "create_test": 10,
+  "pause_model": 27,
+  "product_set_exclude": 2,
+  "raise_model": 2
  },
  "red": [],
  "amber": [
+  {
+   "rule": "R6",
+   "text": "T-8024: الحارس طفاه وعمر تخرجه أقل من 7 أيام (تخرج 2026-12-13) — تأكد إن الحساب من يوم التخرج"
+  },
   {
    "rule": "R6",
    "text": "T-8024: الحارس طفاه وعمر تخرجه أقل من 7 أيام (تخرج 2026-12-13) — تأكد إن الحساب من يوم التخرج"
