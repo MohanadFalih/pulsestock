@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:11:44.020Z",
+ "generatedAt": "2026-12-17T13:41:10.605Z",
  "today": "2026-12-17",
  "since": "2026-11-26",
  "lesson": [
@@ -13,25 +13,32 @@
    "day": "2026-12-17",
    "weekday": "Thu",
    "complete": false,
-   "orders": 15,
-   "pieces": 16,
-   "spend": 191.9,
-   "chats": 296,
-   "rate": 5.1,
+   "orders": 17,
+   "pieces": 19,
+   "spend": 200.1,
+   "chats": 309,
+   "rate": 5.5,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
    "modelsUnderAd": 33,
-   "modelsSelling": 14,
-   "fromChats": -19.7,
-   "fromRate": -1.7,
+   "modelsSelling": 15,
+   "fromChats": -19,
+   "fromRate": -0.5,
    "carriers": [
+    {
+     "model": "H-1998",
+     "group": "trial",
+     "pieces": 2,
+     "delta": 1.4,
+     "spend": 2.8
+    },
     {
      "model": "H-1980",
      "group": "trial",
      "pieces": 1,
      "delta": 1,
-     "spend": 2.5
+     "spend": 2.6
     }
    ],
    "droppers": [
@@ -40,42 +47,42 @@
      "group": "scale",
      "pieces": 2,
      "delta": -4.1,
-     "spend": 5.3
+     "spend": 5.6
     },
     {
      "model": "H-1986",
      "group": "scale",
      "pieces": 0,
      "delta": -2.1,
-     "spend": 8
+     "spend": 8.4
     },
     {
      "model": "L-3317",
      "group": "scale",
      "pieces": 0,
      "delta": -1.6,
-     "spend": 6.2
+     "spend": 6.4
     },
     {
      "model": "H-1983",
      "group": "trial",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 13.2
+     "spend": 13.5
     },
     {
      "model": "L-1648",
      "group": "scale",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 8.9
+     "spend": 9.4
     },
     {
      "model": "T-8053",
      "group": "scale",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 8.9
+     "spend": 9.4
     }
    ],
    "executed": [
@@ -126,10 +133,28 @@
      "model": "",
      "result": "done",
      "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "L-1010",
+     "result": "rejected",
+     "note": "L-1010: every page post found has no photo/video for ads — needs a new video post"
+    },
+    {
+     "kind": "retire",
+     "model": "H-1951",
+     "result": "done",
+     "note": "paused TEST H-1951"
+    },
+    {
+     "kind": "retire",
+     "model": "H-1983",
+     "result": "done",
+     "note": "paused TEST H-1983"
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-17T13:11:44.020Z"
+   "writtenAt": "2026-12-17T13:41:10.605Z"
   },
   {
    "day": "2026-12-16",
@@ -140,9 +165,9 @@
    "spend": 393.2,
    "chats": 623,
    "rate": 5,
-   "beforeFixed": 172324,
-   "operating": -114641,
-   "operatingAvg7": 195516,
+   "beforeFixed": 172309,
+   "operating": -114657,
+   "operatingAvg7": 195513,
    "modelsUnderAd": 33,
    "modelsSelling": 20,
    "fromChats": -2,
@@ -460,7 +485,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-17T13:11:44.020Z"
+   "writtenAt": "2026-12-17T13:41:10.605Z"
   },
   {
    "day": "2026-12-15",
