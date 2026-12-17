@@ -342,11 +342,15 @@ def create_test(a, cents):
     global _run_total, _tpl_ad
     if _run_total is None:
         _run_total = active_daily_total(cents)
-    # Owner 11 Dec: trials are the account's weapon — a new trial opens even while the total is
-    # still above the ceiling; the nightly balance keeps cutting the other budgets down to it.
-    if _run_total + budget > CEILING_USD:
-        log_note = f"over ceiling {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — trial opens anyway (owner 11 Dec)"
-        print(log_note, flush=True)
+    # Rules page §5 (owner 17 Dec): the ceiling (500$) is a hard cap with no cutting games — a new
+    # set opens only if it fits. The night plan queues graduations before trials, so a star takes
+    # the room first and a trial that does not fit waits for tomorrow.
+    if _run_total + budget > CEILING_USD + 0.01:
+        if str(a.get("prefix", "TEST")).upper() == "SCALE":
+            # page §5: at the ceiling the graduation takes its place first (trials wait)
+            print(f"ceiling {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — graduation opens first (page §5)", flush=True)
+        else:
+            raise Reject(f"ceiling: {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — waits for tomorrow")
 
     if tpl_ad not in _tpl_ad:
         _tpl_ad[tpl_ad] = call("GET", tpl_ad, {"fields": "tracking_specs,creative{asset_feed_spec,degrees_of_freedom_spec}"})
@@ -805,6 +809,9 @@ def balance(a, log, cents, today):
     floor is topped up by +20% on the strongest models' SCALE sets (strong list, best first)."""
     import re as _re
     floor, lp_target = _floor_usd()
+    lp_only = bool(a.get("lp_only"))   # rules page §6 (17 Dec): only hold LAST PIECES at its 50$; no cuts, no fill
+    if not lp_only:
+        raise Reject("rules page (17 Dec): budget cuts and fill are retired — balance runs LAST PIECES-only")
     reserve = float(a.get("reserve_usd") or 0)
     # owner 15 Dec: only the sets that can still open today (5 a day) need room
     made_today = sum(1 for e in log if e.get("op") == "create_test" and e.get("result") == "done" and e.get("day") == today)
@@ -850,6 +857,11 @@ def balance(a, log, cents, today):
     # switch-offs (rules 4, 6, 7 and the day-3 trial verdicts) that run earlier in the same plan —
     # no new kill criterion here. If still over, the weakest models' sets lose 20%, at most 3 sets
     # a night (was: as many as needed, up to 38 budget edits a night on 10 Dec).
+    if lp_only:
+        done["total_after"] = round(total, 2)
+        if total > CEILING_USD + 0.5:
+            done["note"] = f"total {total:.0f}$ > {CEILING_USD:.0f}$ — new sets wait (no cuts by rule)"
+        return done
     trims = 0
     for code in a.get("weak", []):
         if total + reserve <= CEILING_USD or trims >= 3:

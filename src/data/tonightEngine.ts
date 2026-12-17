@@ -34,7 +34,7 @@ export type ActionKind =
   | "extend"
   | "off"
   | "raise"
-  | "second"
+  | "revive"
   | "guard"
   | "cut"
   | "enter";
@@ -96,7 +96,7 @@ export function computeTonight(
   const spend = (m: string, d: string) => sd[d]?.[m] ?? 0;
   const camp: Record<string, { campaign: string; spend: number }[]> = profit?.meta?.skuCampaigns7d ?? {};
   /** Spend in the last 7 days outside TEST (MESSAGES / TIME / RETARGETING / catalogs) = not a plain trial. */
-  const hasNonTest = (m: string) => (camp[m] ?? []).some((r) => r.spend > 0 && !/^TEST/i.test(r.campaign));
+  const hasNonTest = (m: string) => (camp[m] ?? []).some((r) => r.spend > 0 && /^MESSAGES/i.test(r.campaign)); // TIME/RT struck 17 Dec
   const hasTest = (m: string) => (camp[m] ?? []).some((r) => r.spend > 0 && /^TEST/i.test(r.campaign));
 
   // Turkey pieces per model per day; prices (30d); settled lines (14–90d).
@@ -192,12 +192,6 @@ export function computeTonight(
     return d;
   };
 
-  /** Holdout draw (charter §د): 1 in 3, fixed by model + run start so reruns agree. */
-  const holdout = (m: string, start: string) => {
-    let h = 0;
-    for (const ch of `${m}|${start}`) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-    return h % 3 === 0;
-  };
   const actions: Action[] = [];
   const notes: string[] = [];
   let leaving = 0;
@@ -220,31 +214,25 @@ export function computeTonight(
     // A young run with SCALE spend is a revival or a fresh graduate: judged by rules 4 and 6 instead.
     const isTrial = day <= 7 && !m.startsWith("M-") && hasTest(m) && !hasNonTest(m);
     if (day <= 7 && hasTest(m) && runPcs >= 8 && !m.startsWith("M-") && hasNonTest(m)) {
-      push("star", "1", `${runPcs} pcs in ${day} day(s) since its ads started (≥ 8): keep SCALE 12$ + second SCALE 12$ with another video`);
+      push("star", "2", `${runPcs} pcs in ${day} day(s) since its ads started (≥ 8): SCALE 24$ (one set)`);
       continue;
     }
     if (isTrial) {
       const cpp = runPcs ? runSpend / runPcs : Infinity;
-      if (runPcs >= 8) {
-        push("star", "1", `${runPcs} pcs in ${day} day(s) of trial (≥ 8) → SCALE 12$ + second SCALE 12$ with another video`);
-        continue;
-      }
-      // Experiment charter §د (owner 9 Dec): judged on the evening of day 4, so the late
-      // bookings of days 1–3 are counted. 5–7 graduate; 3–4 always get 3 more days; 0–2 off,
-      // except the holdout that measures false kills: every 2-piece trial and 1 in 3 of the
-      // 0–1-piece trials (fixed by model + start date) also run 3 more days.
+      // Rules page §2 (owner 17 Dec): judged on the evening of day 4, so the late bookings of
+      // days 1–3 are counted. ≥ 8 star (24$), 5–7 graduate (12$), 3–4 three more days, 0–2 off.
       if (day === 4) {
         const at = runPcs ? ` at ${usd(cpp)}/pc` : "";
-        if (runPcs >= 5) push("graduate", "1", `day 4: ${runPcs} pcs (5–7) → SCALE 12$`);
-        else if (runPcs >= 3) push("extend", "1", `day 4: ${runPcs} pcs${at} (3–4) → 3 more days at 6$`);
-        else if (runPcs === 2 || holdout(m, start))
-          push("extend", "1", `day 4: ${runPcs} pcs${at} → HOLDOUT, 3 more days at 6$ to measure false kills`);
-        else push("off", "1", `day 4: ${runPcs} pcs${at} → switch off and replace tonight`, true);
+        if (runPcs >= 8) push("star", "2", `day 4: ${runPcs} pcs (≥ 8) → SCALE 24$ (one set)`);
+        else if (runPcs >= 5) push("graduate", "2", `day 4: ${runPcs} pcs (5–7) → SCALE 12$`);
+        else if (runPcs >= 3) push("extend", "2", `day 4: ${runPcs} pcs${at} (3–4) → 3 more days at 6$`);
+        // Rules page §2 (owner 17 Dec): 0–2 pieces switch off — the loser sample (holdout) ended.
+        else push("off", "2", `day 4: ${runPcs} pcs${at} → switch off`, true);
         continue;
       }
       if (day === 7) {
-        if (runPcs >= 5) push("graduate", "1", `day 7 (extended): ${runPcs} pcs ≥ 5 → SCALE 12$`);
-        else push("off", "1", `day 7 (extended): ${runPcs} pcs < 5 → switch off and replace tonight`, true);
+        if (runPcs >= 5) push("graduate", "2", `day 7 (extended): ${runPcs} pcs ≥ 5 → SCALE 12$`);
+        else push("off", "2", `day 7 (extended): ${runPcs} pcs < 5 → switch off and replace tonight`, true);
         continue;
       }
       continue; // days 1–3, 5–6: no verdict tonight
@@ -258,8 +246,22 @@ export function computeTonight(
     const c3 = p3 ? s3 / p3 : Infinity;
     const c7 = p7 ? s7 / p7 : Infinity;
     if (day >= 7 && s7 > b && c7 > b) {
-      push("guard", "6", `7 days ${usd(s7)} for ${p7} pcs (${p7 ? usd(c7) : "no pcs"}/pc) > break-even ${usd(b)} → all ads off, rest 7–10 days`, true);
+      push("guard", "4", `7 days ${usd(s7)} for ${p7} pcs (${p7 ? usd(c7) : "no pcs"}/pc) > break-even ${usd(b)} → all ads off, rest 7–10 days`, true);
       continue;
+    }
+    // Rules page §4 — fatigue (owner 17 Dec): a graduate (run ≥ 10 days ≈ 7 days after graduating)
+    // whose ads still deliver (spend in the last 3 complete days ≥ 70% of its daily average the week
+    // before) but whose pieces fell below half that week's daily average → off and rest 7–10 days.
+    // Not when the supplier is short (that is a stock problem: change the video instead).
+    {
+      const c1 = addDays(today, -1), c3s = addDays(today, -3), w1 = addDays(today, -10), w7 = addDays(today, -4);
+      const pLast = pieces(m, c3s, c1) / 3, pWeek = pieces(m, w1, w7) / 7;
+      const sLast = spendRange(m, c3s, c1) / 3, sWeek = spendRange(m, w1, w7) / 7;
+      const stocked = !sup || sup.status !== "out" && (sup.qty == null || sup.qty >= 30);
+      if (day >= 10 && pWeek >= 1 && sWeek > 0 && sLast >= 0.7 * sWeek && pLast < 0.5 * pWeek && stocked) {
+        push("guard", "4", `tired: last 3 days ${pLast.toFixed(1)} pcs/day vs ${pWeek.toFixed(1)} the week before at the same spend → all ads off, rest 7–10 days`, true);
+        continue;
+      }
     }
     let last = "";
     for (const [d, v] of pcs.get(m) ?? []) if (v > 0 && d > last) last = d;
@@ -269,10 +271,9 @@ export function computeTonight(
       continue;
     }
     const low = sup && !m.startsWith("M-") && sup.qty != null && sup.qty < 30;
-    if (p3 >= 3 && c3 < b / 3 && day - 6 >= 3 && !low)
-      push("second", "6", `3 days ${usd(c3)}/pc < a third of break-even ${usd(b / 3)} with ${p3} pcs → second SCALE set 12$, another video`);
-    else if (p3 >= 3 && c3 < 0.5 * b && !low)
-      push("raise", "6", `3 days ${usd(c3)}/pc < half break-even ${usd(0.5 * b)} with ${p3} pcs → +20% on the SCALE set`);
+    // Rules page §3: no second ad set any more — the second video goes into the same set (morning report).
+    if (p3 >= 3 && c3 < 0.5 * b && !low)
+      push("raise", "3", `3 days ${usd(c3)}/pc < half break-even ${usd(0.5 * b)} with ${p3} pcs → +20% on the SCALE set`);
     else if (low && p3 >= 3 && c3 < 0.5 * b)
       notes.push(`${m}: would be raised (rule 6) but the supplier has ${sup?.qty} — new video in a stocked colour first (rule 8)`);
   }
@@ -305,11 +306,25 @@ export function computeTonight(
     const r = retOf(m);
     if (r && r.rate > U.maxReturn) continue;
     const run = lastRun(m);
-    if (run && run[2] >= 7 && ageOf(run[1]) <= 10) {
+    // Rules page §4: a rested graduate returns ONCE as SCALE 12$; after a second long run it is off for good.
+    let longRuns = 0;
+    for (let d = addDays(today, -60), inRun = 0; d <= today; d = addDays(d, 1)) {
+      if (spend(m, d) >= OWN_AD_MIN) inRun += 1;
+      else { if (inRun >= 8) longRuns += 1; inRun = 0; } // ≥ 8 days = it graduated (a trial lives ≤ 7)
+    }
+    if (longRuns >= 2) {
+      notes.push(`${m}: already revived once after resting — off for good (rules page §4)`);
+      continue;
+    }
+    if (run && run[2] >= 8 && ageOf(run[1]) > 7 && longRuns === 1) {
+      cand.push({ kind: "revive", model: m, rule: "4", why: `rested since ${run[1]} after ${run[2]} days on ads, sold ${n7} pc(s) in 7 days → returns once as SCALE 12$`, leaves: false });
+      continue;
+    }
+    if (run && run[2] >= 8 && ageOf(run[1]) <= 7) {
       notes.push(`${m}: sold ${n7} pc(s) but rests after ${run[2]} days on ads (rule 7, since ${run[1]}) — not a candidate`);
       continue;
     }
-    const lost = run && run[2] <= 6 && ageOf(run[1]) <= 14;
+    const lost = run && run[2] <= 7 && ageOf(run[1]) <= 14; // a trial lives up to 7 days (extension)
     if (lost) needVideo += 1;
     else candidates += 1;
     cand.push({
