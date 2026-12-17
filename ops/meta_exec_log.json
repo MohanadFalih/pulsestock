@@ -108064,5 +108064,51 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-17-raw-selvim-campaign",
+  "op": "raw",
+  "target": "act_2373500359518271/insights",
+  "why": "read-only: campaign spend by month since 1 Oct (owner 17 Dec: Selvim profit since start)",
+  "at": "2026-12-17T11:16+03:00",
+  "day": "2026-12-17",
+  "result": "error",
+  "reason": "Syntax error \"Field campaign_name specified more than once. This is only possible before version 2.1\" at character 27: campaign_name,campaign_name,spend,actions"
+ },
+ {
+  "id": "2026-12-17-raw-selvim-set-all",
+  "op": "raw",
+  "target": "1547043557182218",
+  "why": "read-only: Selvim product set filter",
+  "at": "2026-12-17T11:16+03:00",
+  "day": "2026-12-17",
+  "raw": {
+   "id": "1547043557182218",
+   "name": "ADS | SELVIM NEW",
+   "filter": "{\"and\":[{\"brand\":{\"eq\":\"modaselvim\"}},{\"name\":{\"i_not_contains\":\"M-4043HBSK1217\"}},{\"name\":{\"i_not_contains\":\"M-2991SL432\"}},{\"name\":{\"i_not_contains\":\"M-24063UKB139\"}},{\"name\":{\"i_not_contains\":\"MSA980\"}}]}",
+   "product_count": 4759,
+   "product_catalog": {
+    "id": "1629907048347042"
+   }
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-17-raw-selvim-set-top",
+  "op": "raw",
+  "target": "901255989712559",
+  "why": "read-only: Selvim product set filter",
+  "at": "2026-12-17T11:16+03:00",
+  "day": "2026-12-17",
+  "raw": {
+   "id": "901255989712559",
+   "name": "ADS | SELVIM TOP",
+   "filter": "{\"and\":[{\"brand\":{\"eq\":\"modaselvim\"}},{\"or\":[{\"name\":{\"i_contains\":\"M-PL9268\"}},{\"name\":{\"i_contains\":\"M-2595SL432\"}},{\"name\":{\"i_contains\":\"M-5678ZNNK1102\"}},{\"name\":{\"i_contains\":\"M-5718ZNNK1102\"}},{\"name\":{\"i_contains\":\"M-269NZRK1200\"}},{\"name\":{\"i_contains\":\"M-1005MSA980\"}}]}]}",
+   "product_count": 142,
+   "product_catalog": {
+    "id": "1629907048347042"
+   }
+  },
+  "result": "done"
  }
 ]
