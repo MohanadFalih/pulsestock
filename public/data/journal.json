@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:11:36.909Z",
+ "generatedAt": "2026-12-17T18:41:52.269Z",
  "today": "2026-12-17",
  "since": "2026-11-26",
  "lesson": [
@@ -15,30 +15,30 @@
    "complete": false,
    "orders": 21,
    "pieces": 23,
-   "spend": 281.5,
-   "chats": 442,
-   "rate": 4.8,
+   "spend": 292.2,
+   "chats": 469,
+   "rate": 4.5,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
    "modelsUnderAd": 33,
    "modelsSelling": 18,
-   "fromChats": -11.5,
-   "fromRate": -4.1,
+   "fromChats": -9.9,
+   "fromRate": -5.6,
    "carriers": [
     {
      "model": "H-1998",
      "group": "trial",
      "pieces": 2,
      "delta": 1.4,
-     "spend": 4.4
+     "spend": 4.6
     },
     {
      "model": "H-1980",
      "group": "trial",
      "pieces": 1,
      "delta": 1,
-     "spend": 3.8
+     "spend": 4.1
     }
    ],
    "droppers": [
@@ -47,35 +47,35 @@
      "group": "scale",
      "pieces": 3,
      "delta": -3.1,
-     "spend": 8.4
+     "spend": 8.8
     },
     {
      "model": "H-1986",
      "group": "scale",
      "pieces": 0,
      "delta": -2.1,
-     "spend": 13
+     "spend": 13.6
     },
     {
      "model": "H-1983",
      "group": "trial",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 16.8
+     "spend": 17.3
     },
     {
      "model": "T-8053",
      "group": "scale",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 13.1
+     "spend": 14
     },
     {
      "model": "H-2002",
      "group": "trial",
      "pieces": 1,
      "delta": -1.4,
-     "spend": 3.2
+     "spend": 3.3
     }
    ],
    "executed": [
@@ -144,10 +144,100 @@
      "model": "H-1983",
      "result": "done",
      "note": "paused TEST H-1983"
+    },
+    {
+     "kind": "off",
+     "model": "H-1992",
+     "result": "done",
+     "note": "paused TEST V2 H-1992"
+    },
+    {
+     "kind": "off",
+     "model": "K-3539",
+     "result": "done",
+     "note": "paused TEST K-3539"
+    },
+    {
+     "kind": "off",
+     "model": "K-6669",
+     "result": "done",
+     "note": "paused TEST V2 K-6669"
+    },
+    {
+     "kind": "off",
+     "model": "K-66981",
+     "result": "done",
+     "note": "paused TEST K-66981"
+    },
+    {
+     "kind": "guard",
+     "model": "L-1648",
+     "result": "done",
+     "note": "paused SCALE V2 L-1648, SCALE L-1648"
+    },
+    {
+     "kind": "guard",
+     "model": "L-6336",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "guard",
+     "model": "T-8024",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "guard",
+     "model": "T-8029",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "scale",
+     "model": "H-2002",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "revive",
+     "model": "T-8044",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "T-8047",
+     "result": "rejected",
+     "note": "cap: 5 creates a day"
+    },
+    {
+     "kind": "test",
+     "model": "H-1978",
+     "result": "rejected",
+     "note": "cap: 5 creates a day"
+    },
+    {
+     "kind": "raise",
+     "model": "H-1951",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "raise",
+     "model": "L-2507",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "raise",
+     "model": "L-2908",
+     "result": "rejected",
+     "note": "no active SCALE ad set with its own budget for L-2908"
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-17T18:11:36.909Z"
+   "writtenAt": "2026-12-17T18:41:52.269Z"
   },
   {
    "day": "2026-12-16",
@@ -158,9 +248,9 @@
    "spend": 393.3,
    "chats": 623,
    "rate": 5.1,
-   "beforeFixed": 204274,
-   "operating": -82691,
-   "operatingAvg7": 200080,
+   "beforeFixed": 204259,
+   "operating": -82707,
+   "operatingAvg7": 200078,
    "modelsUnderAd": 33,
    "modelsSelling": 20,
    "fromChats": -2,
@@ -478,7 +568,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-17T18:11:36.909Z"
+   "writtenAt": "2026-12-17T18:41:52.269Z"
   },
   {
    "day": "2026-12-15",
