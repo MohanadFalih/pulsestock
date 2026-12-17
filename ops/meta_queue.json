@@ -5491,6 +5491,22 @@
    "rule": "read",
    "why": "read-only: Selvim ads' product sets",
    "fields": "name,effective_status,creative{product_set_id,name}"
+  },
+  {
+   "id": "2026-12-17-raw-selvim-set-all",
+   "op": "raw",
+   "target": "1547043557182218",
+   "rule": "read",
+   "why": "read-only: Selvim product set filter",
+   "fields": "name,filter,product_count,product_catalog{id}"
+  },
+  {
+   "id": "2026-12-17-raw-selvim-set-top",
+   "op": "raw",
+   "target": "901255989712559",
+   "rule": "read",
+   "why": "read-only: Selvim product set filter",
+   "fields": "name,filter,product_count,product_catalog{id}"
   }
  ]
 }
