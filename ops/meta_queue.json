@@ -5459,6 +5459,22 @@
     "time_range": "{\"since\": \"2026-09-01\", \"until\": \"2026-12-16\"}",
     "limit": "500"
    }
+  },
+  {
+   "id": "2026-12-17-raw-selvim-ps-catalog",
+   "op": "raw",
+   "target": "120253327710680723",
+   "rule": "read",
+   "why": "read-only: Selvim ad set product set + budget (owner 17 Dec: drop weak factories)",
+   "fields": "name,daily_budget,status,promoted_object,campaign{name,daily_budget}"
+  },
+  {
+   "id": "2026-12-17-raw-selvim-ps-top",
+   "op": "raw",
+   "target": "120253797602680723",
+   "rule": "read",
+   "why": "read-only: Selvim ad set product set + budget (owner 17 Dec: drop weak factories)",
+   "fields": "name,daily_budget,status,promoted_object,campaign{name,daily_budget}"
   }
  ]
 }
