@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T08:41:33.741Z",
+ "generatedAt": "2026-12-17T09:11:28.284Z",
  "today": "2026-12-17",
  "summary": {
   "byKind": {
@@ -20,6 +20,12 @@
     "wrong": 0,
     "pending": 8,
     "info": 0
+   },
+   "cut": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 2,
+    "info": 1
    },
    "star": {
     "right": 2,
@@ -44,12 +50,6 @@
     "wrong": 0,
     "pending": 10,
     "info": 2
-   },
-   "cut": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 1,
-    "info": 1
    },
    "graduate": {
     "right": 1,
@@ -84,7 +84,7 @@
    "model": "K-3539",
    "kind": "off",
    "rule": "1",
-   "why": "day 4: 1 pcs at $16.7/pc → switch off and replace tonight",
+   "why": "day 4: 1 pcs at $16.8/pc → switch off and replace tonight",
    "breakEven": 17.66,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-24",
@@ -127,6 +127,19 @@
    "breakEven": 17.8,
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $17.8",
    "dueOn": "2026-12-24",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-17:cut:T-8053",
+   "day": "2026-12-17",
+   "model": "T-8053",
+   "kind": "cut",
+   "rule": "4",
+   "why": "$28.0 spent since the last booking (2026-12-15) > 1.5 × break-even $27.9 → switch the spending ad off",
+   "breakEven": 18.61,
+   "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
+   "dueOn": "2026-12-20",
    "executed": false,
    "grade": "pending"
   },
