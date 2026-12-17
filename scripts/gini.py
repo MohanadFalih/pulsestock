@@ -201,6 +201,21 @@ if __name__ == "__main__":
         req["cmd"] = os.environ["GINI_CMD"]
     if req.get("cmd") == "probe":
         probe()
+    elif req.get("cmd") == "shutdown":
+        # Owner 17 Dec: Deniz Moda leaves GINI for good — hide every listing (reversible, nothing deleted).
+        import gini_sync
+        items = gini_sync.gini_products(call)
+        rows = [{"sku": sku, "is_visible": False} for sku in items]
+        errors = []
+        for i in range(0, len(rows), 200):
+            st, r = call("POST", f"{gini_sync.BASE}/products/stock-updates", {"items": rows[i:i + 200]})
+            if st not in (200, 202):
+                errors.append({"status": st, "body": str(r)[:300]})
+        left = [sku for sku, p in gini_sync.gini_products(call).items() if p.get("is_visible")]
+        with open("ops/gini_sync.json", "w") as f:
+            json.dump({"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "cmd": "shutdown",
+                       "listings": len(items), "still_visible": len(left), "errors": errors}, f, ensure_ascii=False, indent=1)
+        print(f"gini shutdown: {len(items)} listings hidden, still visible {len(left)}, errors {len(errors)}")
     else:
         import traceback
         try:
