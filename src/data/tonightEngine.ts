@@ -310,7 +310,7 @@ export function computeTonight(
     let longRuns = 0;
     for (let d = addDays(today, -60), inRun = 0; d <= today; d = addDays(d, 1)) {
       if (spend(m, d) >= OWN_AD_MIN) inRun += 1;
-      else { if (inRun >= 7) longRuns += 1; inRun = 0; }
+      else { if (inRun >= 8) longRuns += 1; inRun = 0; } // ≥ 8 days = it graduated (a trial lives ≤ 7)
     }
     if (longRuns >= 2) {
       notes.push(`${m}: already revived once after resting — off for good (rules page §4)`);

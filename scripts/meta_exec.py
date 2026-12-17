@@ -346,7 +346,7 @@ def create_test(a, cents):
     # set opens only if it fits. The night plan queues graduations before trials, so a star takes
     # the room first and a trial that does not fit waits for tomorrow.
     if _run_total + budget > CEILING_USD + 0.01:
-        if str(a.get("prefix", "TEST")).upper().startswith("SCALE"):
+        if str(a.get("prefix", "TEST")).upper() == "SCALE":
             # page §5: at the ceiling the graduation takes its place first (trials wait)
             print(f"ceiling {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — graduation opens first (page §5)", flush=True)
         else:

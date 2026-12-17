@@ -140,7 +140,7 @@ const scaleDay = new Map<string, string>();
 for (const e of execLog as { id?: string; result?: string; op?: string; day?: string }[]) {
   if (e.result !== "done" || e.op !== "create_test") continue;
   const t1 = /^ap-\d{4}-\d\d-\d\d-(?:\d\dh-)?test-([A-Z]+-\d+)$/i.exec(String(e.id ?? ""));
-  const s1 = /^ap-\d{4}-\d\d-\d\d-(?:scale2?|revive)-([A-Z]+-\d+)$/i.exec(String(e.id ?? ""));
+  const s1 = /^ap-\d{4}-\d\d-\d\d-(?:scale2?|revive)-([A-Z]+-\d+)(?:-retry)?$/i.exec(String(e.id ?? ""));
   if (t1 && (lastTestDay.get(t1[1].toUpperCase()) ?? "") < (e.day ?? "")) lastTestDay.set(t1[1].toUpperCase(), e.day ?? "");
   if (s1 && (scaleDay.get(s1[1].toUpperCase()) ?? "") < (e.day ?? "")) scaleDay.set(s1[1].toUpperCase(), e.day ?? "");
 }
@@ -199,14 +199,16 @@ const pendingGrads: Q[] = [];
   const since2 = new Date(Date.parse(`${today}T12:00:00Z`) - 2 * 86_400_000).toISOString().slice(0, 10);
   const seen = new Set(creates.map((c) => String((c as { code?: string }).code)));
   for (const e of execLog as { id?: string; result?: string; day?: string; reason?: string }[]) {
-    const g = /^ap-\d{4}-\d\d-\d\d-(scale|revive)-([A-Z]+-\d+)$/i.exec(String(e.id ?? ""));
+    const g = /^ap-\d{4}-\d\d-\d\d-(scale)2?-([A-Z]+-\d+)(?:-retry)?$/i.exec(String(e.id ?? ""));
     if (!g || e.result !== "rejected" || (e.day ?? "") < since2 || !/ceiling|per day|a day|cap/i.test(e.reason ?? "")) continue;
     const code = g[2].toUpperCase();
-    if (seen.has(code) || scaleMadeBefore.has(code) || onScale(code)) continue;
+    if (seen.has(code) || scaleMadeBefore.has(code) || onScale(code) || pauses.some((p) => p.code === code)) continue;
     seen.add(code);
     const q0 = ((existsSync(OUT) ? read(OUT).actions : []) as Q[]).find((x) => x.id === e.id);
-    const star = Number((q0 as { budget?: number } | undefined)?.budget ?? 12) >= 24;
-    pendingGrads.push({ id: id(g[1].toLowerCase() === "revive" ? "revive" : "scale", code) + "-retry", op: "create_test", code, prefix: g[1].toLowerCase() === "revive" ? "SCALE R" : "SCALE",
+    // old-system stars were queued as SCALE + SCALE V2 (12$ each): a refused SCALE V2 also means a star
+    const star = Number((q0 as { budget?: number } | undefined)?.budget ?? 12) >= 24 || /-scale2-/i.test(String(e.id)) ||
+      (execLog as { id?: string }[]).some((x) => String(x.id ?? "") === String(e.id).replace("-scale-", "-scale2-"));
+    pendingGrads.push({ id: id("scale", code) + "-retry", op: "create_test", code, prefix: "SCALE",
       budget: star ? 24 : 12, ...SCALE_TEMPLATE, rule: "2", why: `rules page §5: graduation refused on ${e.day} (${e.reason}) — takes the first place tonight` });
   }
 }
