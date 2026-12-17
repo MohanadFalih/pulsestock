@@ -54998,5 +54998,114 @@
   "day": "2026-12-16",
   "result": "error",
   "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
+ },
+ {
+  "id": "ap-2026-12-17-10h-room",
+  "op": "balance",
+  "target": "",
+  "why": "charter: total 390–400$ — make room for tonight's new sets from the weakest",
+  "at": "2026-12-17T10:10+03:00",
+  "day": "2026-12-17",
+  "total_before": 460.87,
+  "cuts": [],
+  "raises": [],
+  "lp": [],
+  "total_after": 460.87,
+  "note": "still 491$ with tonight's new sets > 400$ — some creates will be refused",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-17-10h-test-L-2908",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-2908 2 pc(s) in 7 days with no own ad · supplier 89",
+  "at": "2026-12-17T10:10+03:00",
+  "day": "2026-12-17",
+  "adset": "120253957507400723",
+  "ads": [
+   {
+    "ad": "120253957508790723",
+    "post": "115435042437123_1659016589594794"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-17-10h-test-H-2006",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-2006 1 pc(s) in 7 days with no own ad · supplier 29 (low — check the video colour ≥ 10)",
+  "at": "2026-12-17T10:10+03:00",
+  "day": "2026-12-17",
+  "adset": "120253957529960723",
+  "ads": [
+   {
+    "ad": "120253957531540723",
+    "post": "115435042437123_1659080599588393"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-17-10h-test-L-0968",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-0968 1 pc(s) in 7 days with no own ad · supplier 237",
+  "at": "2026-12-17T10:10+03:00",
+  "day": "2026-12-17",
+  "adset": "120253957544030723",
+  "ads": [
+   {
+    "ad": "120253957545130723",
+    "post": "115435042437123_1657897919706661"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-17-10h-test-L-1010",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 138",
+  "at": "2026-12-17T10:10+03:00",
+  "day": "2026-12-17",
+  "result": "error",
+  "reason": "{\"adset\": \"120253957558890723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1658960612933725\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 1 candidates\"}"
+ },
+ {
+  "id": "ap-2026-12-17-10h-test-T-8017",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 159",
+  "at": "2026-12-17T10:10+03:00",
+  "day": "2026-12-17",
+  "result": "rejected",
+  "reason": "T-8017: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-17-10h-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 8 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 267 · new video 2026-12-07",
+  "at": "2026-12-17T10:10+03:00",
+  "day": "2026-12-17",
+  "result": "rejected",
+  "reason": "L-1800: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-17-10h-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 3 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 212 · new video 2026-12-09",
+  "at": "2026-12-17T10:10+03:00",
+  "day": "2026-12-17",
+  "result": "rejected",
+  "reason": "L-9803: every page post found has no photo/video for ads — needs a new video post"
  }
 ]
