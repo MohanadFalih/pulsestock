@@ -1,21 +1,78 @@
 {
- "generatedAt": "2026-12-16T23:39:35.215Z",
- "today": "2026-12-16",
+ "generatedAt": "2026-12-17T00:09:54.648Z",
+ "today": "2026-12-17",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 246154,
-  "operatingPerDayLastMonthSameDays": 264129
+  "operatingPerDay": 232986,
+  "operatingPerDayLastMonthSameDays": 273704
  },
  "tonight": {
-  "underAd": 41,
-  "leaving": 5,
+  "underAd": 33,
+  "leaving": 6,
   "ready": 5,
   "needVideo": 2,
-  "tomorrowIfReplaced": 41,
+  "tomorrowIfReplaced": 32,
   "offDone": 0,
   "enterDone": 0
  },
  "open": [
+  {
+   "id": "wave:2026-12-17",
+   "severity": "red",
+   "title": "Wave: 6 leave the ads tonight, 5 ready to replace (33 → 32 tomorrow)",
+   "detail": "Switch off (0/6 done): H-1992, K-3539, K-6669, L-6336, T-8024, T-8029. Enter a trial (0/5 done): L-2908, H-2006, L-0968, L-1010, T-8017. Need a new video first: L-1800, L-9803.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
+   "status": "open",
+   "firstSeen": "2026-12-17T00:09:54.648Z",
+   "lastSeen": "2026-12-17T00:09:54.648Z"
+  },
+  {
+   "id": "grow:2026-12-17",
+   "severity": "amber",
+   "title": "Grow the winners: 5 model(s) earned more budget today",
+   "detail": "H-1983 (star, rule 1), H-2002 (star, rule 1), L-2507 (raise, rule 6), T-8039 (second, rule 6), T-8073 (second, rule 6)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-17T00:09:54.648Z",
+   "lastSeen": "2026-12-17T00:09:54.648Z"
+  },
+  {
+   "id": "driver:wave:models",
+   "severity": "amber",
+   "title": "Wave: Models selling a day = 23.9 (target ≥ 30)",
+   "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
+   "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-17T00:09:54.648Z",
+   "lastSeen": "2026-12-17T00:09:54.648Z"
+  },
+  {
+   "id": "driver:ads:cpp",
+   "severity": "amber",
+   "title": "Ads: Ad cost per Turkey piece = $9.0 ($6.9)",
+   "detail": "Under half the break-even = raise (rule 6); above the break-even = losing.",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-17T00:09:54.648Z"
+  },
+  {
+   "id": "driver:supply:low",
+   "severity": "amber",
+   "title": "Supplier stock: Advertised models under 30 at the supplier = 2 of 30 (target 0)",
+   "detail": "An ad on a colour about to run out books orders we cannot ship. Under 30 = new video in a stocked colour now (rule 8). · K-3539: 0 · H-1998: 15",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-16T07:10:54.835Z",
+   "lastSeen": "2026-12-17T00:09:54.648Z"
+  }
+ ],
+ "closed": [
   {
    "id": "wave:2026-12-16",
    "severity": "amber",
@@ -23,9 +80,11 @@
    "detail": "Switch off (0/5 done): H-1970, L-6336, T-8023, T-8024, T-8029. Enter a trial (0/5 done): L-2908, H-2006, L-0968, L-1010, T-8017. Need a new video first: L-1800, L-9803.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-16T07:10:54.835Z",
-   "lastSeen": "2026-12-16T23:39:35.215Z"
+   "lastSeen": "2026-12-16T23:39:35.215Z",
+   "closedAt": "2026-12-17T00:09:54.648Z",
+   "closedWhy": "day ended — NOT fully executed (0/5 off, 0/5 trials)"
   },
   {
    "id": "grow:2026-12-16",
@@ -34,9 +93,11 @@
    "detail": "H-1986 (raise, rule 6), H-2002 (star, rule 1), L-2507 (raise, rule 6), T-8039 (second, rule 6), T-8073 (second, rule 6)",
    "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
    "owner": "Ads chat",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-16T07:10:54.835Z",
-   "lastSeen": "2026-12-16T23:39:35.215Z"
+   "lastSeen": "2026-12-16T23:39:35.215Z",
+   "closedAt": "2026-12-17T00:09:54.648Z",
+   "closedWhy": "condition no longer true"
   },
   {
    "id": "refused:2026-12-16",
@@ -45,9 +106,11 @@
    "detail": "L-1010: cap: 5 creates a day · T-8017: cap: 5 creates a day · L-1800: cap: 5 creates a day · L-9803: cap: 5 creates a day · H-2002: cap: 5 creates a day · T-8039: cap: 5 creates a day · T-8073: cap: 5 creates a day · L-0968: cap: 5 creates a day",
    "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
    "owner": "Posting (staff)",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-16T13:41:18.141Z",
-   "lastSeen": "2026-12-16T23:39:35.215Z"
+   "lastSeen": "2026-12-16T23:39:35.215Z",
+   "closedAt": "2026-12-17T00:09:54.648Z",
+   "closedWhy": "condition no longer true"
   },
   {
    "id": "driver:margin:ret",
@@ -56,34 +119,12 @@
    "detail": "Settled Turkey pieces sent back, by supplier. Over 25% = every sale freezes cash in the warehouse. · M 25.3% · H 19.7% · K 19.4% · T 18.2% · L 16.2%",
    "fix": "See the driver on the Guardian page.",
    "owner": "Owner",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-15T10:11:51.402Z",
-   "lastSeen": "2026-12-16T23:39:35.215Z"
+   "lastSeen": "2026-12-16T23:39:35.215Z",
+   "closedAt": "2026-12-17T00:09:54.648Z",
+   "closedWhy": "condition no longer true"
   },
-  {
-   "id": "driver:ads:cpp",
-   "severity": "amber",
-   "title": "Ads: Ad cost per Turkey piece = $9.0 ($7.0)",
-   "detail": "Under half the break-even = raise (rule 6); above the break-even = losing.",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-16T23:39:35.215Z"
-  },
-  {
-   "id": "driver:supply:low",
-   "severity": "amber",
-   "title": "Supplier stock: Advertised models under 30 at the supplier = 2 of 33 (target 0)",
-   "detail": "An ad on a colour about to run out books orders we cannot ship. Under 30 = new video in a stocked colour now (rule 8). · K-3539: 0 · H-1998: 15",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-16T07:10:54.835Z",
-   "lastSeen": "2026-12-16T23:39:35.215Z"
-  }
- ],
- "closed": [
   {
    "id": "trust:spendMatch",
    "severity": "red",
