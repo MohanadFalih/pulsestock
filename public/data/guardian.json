@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T00:09:54.648Z",
+ "generatedAt": "2026-12-17T00:39:14.545Z",
  "today": "2026-12-17",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 232986,
+  "operatingPerDay": 232976,
   "operatingPerDayLastMonthSameDays": 273704
  },
  "tonight": {
@@ -25,7 +25,7 @@
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-17T00:09:54.648Z",
-   "lastSeen": "2026-12-17T00:09:54.648Z"
+   "lastSeen": "2026-12-17T00:39:14.545Z"
   },
   {
    "id": "grow:2026-12-17",
@@ -36,7 +36,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T00:09:54.648Z",
-   "lastSeen": "2026-12-17T00:09:54.648Z"
+   "lastSeen": "2026-12-17T00:39:14.545Z"
   },
   {
    "id": "driver:wave:models",
@@ -47,7 +47,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T00:09:54.648Z",
-   "lastSeen": "2026-12-17T00:09:54.648Z"
+   "lastSeen": "2026-12-17T00:39:14.545Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,7 +58,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-17T00:09:54.648Z"
+   "lastSeen": "2026-12-17T00:39:14.545Z"
   },
   {
    "id": "driver:supply:low",
@@ -69,7 +69,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-16T07:10:54.835Z",
-   "lastSeen": "2026-12-17T00:09:54.648Z"
+   "lastSeen": "2026-12-17T00:39:14.545Z"
   }
  ],
  "closed": [
@@ -435,45 +435,6 @@
    "firstSeen": "2026-12-14T00:10:12.193Z",
    "lastSeen": "2026-12-14T08:05:33.355Z",
    "closedAt": "2026-12-14T08:23:59.756Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "wave:2026-12-13",
-   "severity": "amber",
-   "title": "Wave: 3 leave the ads tonight, 5 ready to replace (36 → 38 tomorrow)",
-   "detail": "Switch off (2/3 done): H-1976, H-1978, T-8059. Enter a trial (1/5 done): K-66981, K-3539, T-8017, K-66501, L-3854. Need a new video first: L-9803, L-8888, K-6669, L-2020.",
-   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
-   "owner": "Ads chat + posting chat",
-   "status": "closed",
-   "firstSeen": "2026-12-13T13:40:55.615Z",
-   "lastSeen": "2026-12-13T23:40:16.127Z",
-   "closedAt": "2026-12-14T00:10:12.193Z",
-   "closedWhy": "day ended — NOT fully executed (2/3 off, 1/5 trials)"
-  },
-  {
-   "id": "grow:2026-12-13",
-   "severity": "amber",
-   "title": "Grow the winners: 3 model(s) earned more budget today",
-   "detail": "H-1987 (raise, rule 6), L-2507 (raise, rule 6), T-8039 (raise, rule 6)",
-   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-13T13:40:55.615Z",
-   "lastSeen": "2026-12-13T23:40:16.127Z",
-   "closedAt": "2026-12-14T00:10:12.193Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "refused:2026-12-13",
-   "severity": "amber",
-   "title": "Autopilot could not open 11 trial(s) — a person is needed",
-   "detail": "H-1986: tried before (old TEST set) — needs a new video · H-1987: tried before (old TEST set) — needs a new video · H-1994: tried before (old TEST set) — needs a new video · L-1648: tried before (old TEST set) — needs a new video · T-8017: cap: 8 creates per run · L-1800: L-1800: every page post found has no photo/video for ads — needs a new video pos · L-8888: cap: 8 creates per run · L-9803: cap: 8 creates per run · H-2002: no active SCALE ad set with its own budget for H-2002 · K-3539: cap: 8 creates per run · K-6669: cap: 8 creates per run",
-   "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
-   "owner": "Posting (staff)",
-   "status": "closed",
-   "firstSeen": "2026-12-13T09:10:38.974Z",
-   "lastSeen": "2026-12-13T23:40:16.127Z",
-   "closedAt": "2026-12-14T00:10:12.193Z",
    "closedWhy": "condition no longer true"
   }
  ]
