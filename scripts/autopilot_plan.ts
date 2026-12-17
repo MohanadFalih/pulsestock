@@ -76,12 +76,9 @@ for (const a of t.actions) {
       creates.push({ id: id("scale", a.model), op: "create_test", code: a.model, prefix: "SCALE", budget: 12, ...SCALE_TEMPLATE, rule: a.rule, why });
       break;
     case "star":
-      if (onScale(a.model)) break; // already SCALE (+ V2): nothing to create
-      creates.push({ id: id("scale", a.model), op: "create_test", code: a.model, prefix: "SCALE", budget: 12, ...SCALE_TEMPLATE, rule: a.rule, why });
-      creates.push({ id: id("scale2", a.model), op: "create_test", code: a.model, prefix: "SCALE V2", budget: 12, ...SCALE_TEMPLATE, rule: a.rule, why });
-      break;
-    case "second":
-      creates.push({ id: id("scale2", a.model), op: "create_test", code: a.model, prefix: "SCALE V2", budget: 12, ...SCALE_TEMPLATE, rule: a.rule, why });
+      // Rules page §2 (owner 17 Dec): a star graduates to ONE SCALE set at 24$ (no V2 set).
+      if (onScale(a.model)) break;
+      creates.push({ id: id("scale", a.model), op: "create_test", code: a.model, prefix: "SCALE", budget: 24, ...SCALE_TEMPLATE, rule: a.rule, why });
       break;
     case "raise":
       raises.push({ id: id("raise", a.model), op: "raise_model", code: a.model, pct: 20, rule: a.rule, why });
@@ -125,84 +122,71 @@ for (const a of t.actions) {
   }
 }
 
-// Rule 5: once the SCALE set spends, the model's TEST set goes off.
+// Rules page §2 (owner 17 Dec): the TEST ad goes off as soon as the graduate's SCALE set is live —
+// i.e. at the first run after the SCALE set was created (it has passed review by then), or once
+// the SCALE set spends, whichever comes first.
+type AdM = { adId: string; adName?: string; campaignName: string; daily: { date: string; spendUSD: number }[] };
+const adsM: Record<string, { ads: AdM[] }> = existsSync("public/data/ads-metrics.json") ? read("public/data/ads-metrics.json").skus ?? {} : {};
+const yDay = new Date(Date.parse(`${today}T12:00:00Z`) - 86_400_000).toISOString().slice(0, 10);
+/** The model's TEST ad spent yesterday or today (so a pause is still needed). */
+const testLive = (code: string) =>
+  (adsM[code]?.ads ?? []).some((ad) => /^TEST/i.test(ad.campaignName) && ad.daily.some((r) => (r.date === yDay || r.date === today) && r.spendUSD > 0));
+const scaleMadeBefore = new Set<string>();
+for (const e of execLog as { id?: string; result?: string; op?: string; at?: string }[]) {
+  const mm = /-scale2?-([A-Z]+-\d+)$/i.exec(String(e.id ?? ""));
+  if (mm && e.result === "done" && e.op === "create_test") scaleMadeBefore.add(mm[1].toUpperCase());
+}
 for (const [code, rows] of Object.entries(camp)) {
   const test = rows.some((r) => /^TEST/i.test(r.campaign) && r.spend > 0);
   const scale = rows.filter((r) => /^MESSAGES/i.test(r.campaign)).reduce((s, r) => s + r.spend, 0);
-  if (test && scale > 2 && !pauses.some((p) => p.code === code))
-    pauses.push({ id: id("retire", code), op: "pause_model", code, scope: "test", rule: "5", why: `autopilot rule 5: SCALE ${code} spent $${scale.toFixed(1)} > 2$ → TEST set off` });
+  if (test && testLive(code) && (scale > 2 || scaleMadeBefore.has(code)) && !pauses.some((p) => p.code === code))
+    pauses.push({ id: id("retire", code), op: "pause_model", code, scope: "test", rule: "2", why: `rules page §2: ${code} graduated (SCALE ${scale > 2 ? `spent $${scale.toFixed(1)}` : "live"}) → TEST ad off` });
 }
 
-// Order: switch-offs first (frees budget under the ceiling), then new sets, then raises.
-// Day runs only open trials; every verdict waits for the full day (night run).
-// Experiment charter (owner 9 Dec): total budget 390–400$. Rank the models on their own sets by
-// cost per piece over 7 days ÷ break-even: the weakest give room, the strongest fill the floor.
-const MODEL_RE = /^([A-Za-z]{1,4})-(\d{3,6})/;
-const pcs7 = new Map<string, number>();
-// Only complete days (3+ days old): ~43% of ad orders book 1–2 days late, so the last days
-// under-count and would cut models that are merely unlucky (independent review 9 Dec).
-const dayN = (n: number) => new Date(Date.parse(`${today}T12:00:00Z`) - n * 86_400_000).toISOString().slice(0, 10);
-const from7 = dayN(9);
-const to7 = dayN(3);
-for (const o of live.ordersDetail as { d: string; st: string; lines: { sku: string; qty: number; route?: string; discPct?: number }[] }[]) {
-  if (o.st === "cancel" || o.d < from7 || o.d > to7) continue;
+// Rules page §4 — one ad (owner 17 Dec): an ad that spent > 1.5 × break-even since the model's last
+// Turkey order goes off on its own, only when the model has another own ad running.
+const lastOrder = new Map<string, string>();
+for (const o of live.ordersDetail as { d: string; st: string; lines: { sku: string; qty: number; route?: string }[] }[]) {
+  if (o.st === "cancel") continue;
   for (const l of o.lines) {
-    if (l.route !== "turkey" || (l.discPct ?? 0) >= 100 || !(l.qty > 0)) continue;
-    const m = MODEL_RE.exec((l.sku ?? "").trim());
-    if (m) pcs7.set(`${m[1].toUpperCase()}-${m[2]}`, (pcs7.get(`${m[1].toUpperCase()}-${m[2]}`) ?? 0) + l.qty);
+    if (l.route !== "turkey" || !(l.qty > 0)) continue;
+    const mm = /^([A-Za-z]{1,4})-(\d{3,6})/.exec((l.sku ?? "").trim());
+    if (!mm) continue;
+    const k = `${mm[1].toUpperCase()}-${mm[2]}`;
+    if ((lastOrder.get(k) ?? "") < o.d) lastOrder.set(k, o.d);
   }
 }
-const sdAll: Record<string, Record<string, number>> = profit?.meta?.skuDaily ?? {};
-const spend7 = (m: string) => {
-  let s = 0;
-  for (let i = 3; i <= 9; i++) s += sdAll[dayN(i)]?.[m] ?? 0;
-  return s;
-};
-const ranked = Object.keys(camp)
-  .filter((m) => onScale(m) && t.breakEven[m] && spend7(m) >= 20) // enough spend to judge
-  .map((m) => ({ m, ratio: (pcs7.get(m) ? spend7(m) / pcs7.get(m)! : Infinity) / t.breakEven[m] }))
-  .sort((a, b) => b.ratio - a.ratio);
-// Owner 11 Dec: a new star (e.g. L-2507, 14 pcs in a day) has no 3 complete SCALE days yet, so the
-// ranking above missed it and the even cut took 20% off it. Protect any model whose last 7 days
-// INCLUDING the recent ones already beat break-even (late bookings only make it look worse).
-const pcsRecent = new Map<string, number>();
-const fromR = dayN(6);
-for (const o of live.ordersDetail as { d: string; st: string; lines: { sku: string; qty: number; route?: string; discPct?: number }[] }[]) {
-  if (o.st === "cancel" || o.d < fromR || o.d > today) continue;
-  for (const l of o.lines) {
-    if (l.route !== "turkey" || (l.discPct ?? 0) >= 100 || !(l.qty > 0)) continue;
-    const m = MODEL_RE.exec((l.sku ?? "").trim());
-    if (m) pcsRecent.set(`${m[1].toUpperCase()}-${m[2]}`, (pcsRecent.get(`${m[1].toUpperCase()}-${m[2]}`) ?? 0) + l.qty);
+const adPauses: Q[] = [];
+for (const [code, v] of Object.entries(adsM)) {
+  if (code.startsWith("M-") || !t.breakEven[code]) continue;
+  const own = (v.ads ?? []).filter((ad) => /^(TEST|MESSAGES)/i.test(ad.campaignName));
+  const running = own.filter((ad) => ad.daily.some((r) => (r.date === yDay || r.date === today) && r.spendUSD > 0));
+  if (running.length < 2) continue; // last ad of the model: the guard (rule 4 "loser") decides
+  const since = lastOrder.get(code) ?? "0000-00-00";
+  let offHere = 0;
+  for (const ad of running) {
+    const spent = ad.daily.filter((r) => r.date > since).reduce((s, r) => s + (r.spendUSD || 0), 0);
+    if (spent > 1.5 * t.breakEven[code] && offHere < running.length - 1 && ++offHere)
+      adPauses.push({ id: `ap-${today}-adoff-${ad.adId}`, op: "pause", target: ad.adId, rule: "4",
+        why: `rules page §4: ${code} ad ${ad.adId} spent $${spent.toFixed(1)} since the last order (${since}) > 1.5 × break-even $${(1.5 * t.breakEven[code]).toFixed(1)}; the model has another ad running` });
   }
 }
-const spendRecent = (m: string) => {
-  let s = 0;
-  for (let i = 0; i <= 6; i++) s += sdAll[dayN(i)]?.[m] ?? 0;
-  return s;
-};
-const provenRecent = Object.keys(camp).filter((m) => {
-  const p = pcsRecent.get(m) ?? 0;
-  return onScale(m) && t.breakEven[m] && p >= 3 && spendRecent(m) / p < t.breakEven[m];
-});
-const weak = ranked.map((r) => r.m).filter((m) => !provenRecent.includes(m));
-const strong = [...new Set([...ranked.filter((r) => r.ratio < 1).map((r) => r.m).reverse(), ...provenRecent])];
-const budgetOf = (a: Q) => Number((a as { budget?: number }).budget ?? 6);
-const room = (list: Q[], fill: boolean, tag: string): Q => ({
-  id: `ap-${today}-${MODE === "enter" ? slot : ""}${tag}`,
-  op: "balance",
-  rule: "charter",
-  reserve_usd: list.reduce((s, a) => s + budgetOf(a), 0),
-  fill,
-  weak,
-  strong,
-  why: `charter: total 390–400$ — ${fill ? "fill to the floor with the strongest" : "make room for tonight's new sets from the weakest"}`,
-});
-const dayCreates = creates.filter((a) => a.id.includes("-test-"));
+
+// Rules page (owner 17 Dec): no cutting, no filling. Order: switch-offs, graduations (star first),
+// trials, raises; then a LAST PIECES-only balance that holds it at 50$ and records the total.
+// Day runs (10:05, 16:05) open trials only, at most 3 new sets a day by day, so 2 of the 5 stay
+// for the night's graduations. The executor refuses any new set that does not fit under the ceiling.
+const lpHold = (tag: string): Q => ({ id: `ap-${today}-${MODE === "enter" ? slot : ""}${tag}`, op: "balance", rule: "6", lp_only: true,
+  why: "rules page §6: LAST PIECES held at 50$; record the total vs the ceiling" });
+const madeToday = execLog.filter((e) => (e as { op?: string }).op === "create_test" && e.result === "done" && e.day === today).length;
+const dayCreates = creates.filter((a) => a.id.includes("-test-")).slice(0, Math.max(0, 3 - madeToday));
+const grads = creates.filter((a) => !a.id.includes("-test-")).sort((a, b) => Number((b as { budget?: number }).budget ?? 0) - Number((a as { budget?: number }).budget ?? 0));
+const trials = creates.filter((a) => a.id.includes("-test-"));
 const plan = !dataOk
   ? []
   : MODE === "enter"
-    ? dayCreates.length ? [room(dayCreates, false, "room"), ...dayCreates] : []
-    : [...pauses, room(creates, false, "room"), ...creates, ...raises, room([], true, "fill")];
+    ? dayCreates
+    : [...pauses, ...adPauses, ...grads, ...trials, ...raises, lpHold("lp")];
 const prev: { actions?: Q[] } = existsSync(OUT) ? read(OUT) : {};
 // Keep earlier runs (their ids are in the log); replace only this run's own slot.
 const mine = (a: Q) => (MODE === "enter" ? a.id.startsWith(`ap-${today}-${slot}`) : a.id.startsWith(`ap-${today}-`) && !/-\d\dh-/.test(a.id));
