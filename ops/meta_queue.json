@@ -5523,6 +5523,21 @@
    "code": "BLU797",
    "rule": "9",
    "why": "owner 17 Dec: drop weak Selvim factories — BLU797 returns 32% (7 of 22 pcs since 1 Nov)"
+  },
+  {
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "rule": "read",
+   "id": "2026-12-18-raw-clearance-verdict",
+   "why": "read-only: spend per LP ad set 14–17 Dec for the 18 Dec clearance verdicts (season A/B, ASKED vs CHAT)",
+   "fields": "adset_id,adset_name,spend",
+   "params": {
+    "level": "adset",
+    "time_increment": "1",
+    "time_range": "{\"since\": \"2026-12-14\", \"until\": \"2026-12-17\"}",
+    "filtering": "[{\"field\":\"campaign.id\",\"operator\":\"EQUAL\",\"value\":\"120252218976640723\"}]",
+    "limit": "500"
+   }
   }
  ]
 }
