@@ -289,12 +289,25 @@ _BAD_POSTS = None
 
 
 def bad_posts(log):
-    """Post ids Meta already refused as creatives (no photo/video) — from earlier create_test errors."""
+    """Post ids Meta already refused as creatives (no photo/video) — from earlier create_test errors.
+    Owner 18 Dec: a video refused minutes after posting may only still be processing, so one refusal
+    blocks the post for 12 hours; a second refusal blocks it for good."""
     import re
-    out = set()
+    seen, last = {}, {}
     for e in log:
         if e.get("op") == "create_test" and "skipped_posts" in str(e.get("reason", "")):
-            out.update(re.findall(r"\d+_\d+", str(e["reason"]).split("skipped_posts", 1)[1].split("]", 1)[0]))
+            for p in re.findall(r"\d+_\d+", str(e["reason"]).split("skipped_posts", 1)[1].split("]", 1)[0]):
+                seen[p] = seen.get(p, 0) + 1
+                last[p] = max(last.get(p, ""), str(e.get("at", "")))
+    now = dt.datetime.now(BAGHDAD)
+    out = set()
+    for p, n in seen.items():
+        try:
+            recent = now - dt.datetime.fromisoformat(last[p]) < dt.timedelta(hours=12)
+        except ValueError:
+            recent = False
+        if n >= 2 or recent:
+            out.add(p)
     return out
 
 
