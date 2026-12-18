@@ -5567,6 +5567,30 @@
     "time_increment": "1",
     "time_range": "{\"since\": \"2026-12-01\", \"until\": \"2026-12-18\"}"
    }
+  },
+  {
+   "op": "raw",
+   "target": "120253253012680723/adsets",
+   "rule": "read",
+   "id": "2026-12-18-raw-msg-purchase-template",
+   "why": "read-only: settings of the owner's new 'purchases through messaging' ad set (template candidate)",
+   "fields": "id,name,status,effective_status,daily_budget,optimization_goal,destination_type,promoted_object,billing_event,bid_strategy,attribution_spec,created_time",
+   "params": {
+    "filtering": "[{\"field\":\"name\",\"operator\":\"CONTAIN\",\"value\":\"essenger\"}]",
+    "limit": "10"
+   }
+  },
+  {
+   "op": "raw",
+   "target": "120253253012680723/adsets",
+   "rule": "read",
+   "id": "2026-12-18-raw-msg-purchase-template-b",
+   "why": "read-only: same, by TEMPLATE name",
+   "fields": "id,name,status,effective_status,daily_budget,optimization_goal,destination_type,promoted_object,billing_event,bid_strategy,created_time",
+   "params": {
+    "filtering": "[{\"field\":\"name\",\"operator\":\"CONTAIN\",\"value\":\"TEMPLATE\"}]",
+    "limit": "10"
+   }
   }
  ]
 }
