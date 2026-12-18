@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-18T19:33:49.667404+00:00",
+ "syncedAt": "2026-12-18T20:03:32.954186+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -678,7 +678,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 23,
-    "lastChecked": "2026-12-18T19:03:32Z",
+    "lastChecked": "2026-12-18T19:35:49Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -45327,20 +45327,20 @@
    "stage": "selling",
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
-   "lastOrderDate": "2026-12-17",
-   "orders": 1008,
-   "units": 1173,
-   "revenue": 39821000,
+   "lastOrderDate": "2026-12-18",
+   "orders": 1009,
+   "units": 1174,
+   "revenue": 39860000,
    "delivered": 1174,
    "returned": 232,
-   "unitsBoughtFromSupplier": 951,
+   "unitsBoughtFromSupplier": 952,
    "returnedStock": 8,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 1.0,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 262,
-    "lastChecked": "2026-12-18T15:01:24Z",
+    "lastChecked": "2026-12-18T19:39:31Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -64800,6 +64800,11 @@
      1,
      1,
      39000
+    ],
+    "2026-12-18": [
+     1,
+     1,
+     39000
     ]
    },
    "5857": {
@@ -66444,10 +66449,31 @@
    "2026-12-15": 50,
    "2026-12-16": 40,
    "2026-12-17": 38,
-   "2026-12-18": 39
+   "2026-12-18": 40
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36498",
+   "d": "2026-12-18",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1800",
+     "pid": 715723,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36497",
    "d": "2026-12-18",
