@@ -108750,5 +108750,252 @@
   "day": "2026-12-18",
   "result": "error",
   "reason": "(#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+ },
+ {
+  "id": "ap-2026-12-18-off-H-1916",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 2: H-1916 day 7 (extended): 2 pcs < 5 → switch off and replace tonight",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "paused": [
+   "TEST V2 H-1916"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-off-H-1980",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 2: H-1980 day 7 (extended): 2 pcs < 5 → switch off and replace tonight",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "paused": [
+   "TEST V2 H-1980"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-off-H-1981",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 2: H-1981 day 7 (extended): 1 pcs < 5 → switch off and replace tonight",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "paused": [
+   "TEST V2 H-1981"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-off-K-6720",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 2: K-6720 day 4: 1 pcs at $16.7/pc → switch off",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "paused": [
+   "TEST K-6720"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-guard-L-1648",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 4: L-1648 tired: last 3 days 0.7 pcs/day vs 1.6 the week before at the same spend → all ads off, rest 7–10 days",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "note": "no active own ad set for L-1648",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-guard-T-8053",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 4: T-8053 7 days $118.1 for 5 pcs ($23.6/pc) > break-even $18.7 → all ads off, rest 7–10 days",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "paused": [
+   "SCALE V2 T-8053",
+   "SCALE T-8053"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-scale-H-1998",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 2: H-1998 day 7 (extended): 8 pcs ≥ 5 → SCALE 12$",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "adset": "120253981453850723",
+  "ads": [
+   {
+    "ad": "120253981457430723",
+    "post": "115435042437123_1648274057335714"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-scale-H-2003",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 2: H-2003 day 4: 7 pcs (5–7) → SCALE 12$",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "adset": "120253981472840723",
+  "ads": [
+   {
+    "ad": "120253981484120723",
+    "post": "115435042437123_1656796063150180"
+   }
+  ],
+  "skipped_posts": [
+   "115435042437123_1657776173052169"
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1800 7 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 262 · new video 2026-12-18",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "result": "rejected",
+  "reason": "ad set 'TEST V2 L-1800' already exists and is running (or waits for the owner's video)"
+ },
+ {
+  "id": "ap-2026-12-18-test-L-9803",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-9803 3 pc(s) in 7 days · trial ended 2026-12-05 → enters ONLY with a new video · supplier 211 · new video 2026-12-18",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "adset": "120253981520570723",
+  "ads": [],
+  "skipped_posts": [
+   "115435042437123_1660983086064811"
+  ],
+  "needs_video": true,
+  "note": "Meta refused all 1 post(s) — the set stays open with no ads; the owner adds the video",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-test-H-1978",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1978 2 pc(s) in 7 days · trial ended 2026-12-12 → enters ONLY with a new video · supplier 104 · new video 2026-12-17",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "adset": "120253981528650723",
+  "ads": [
+   {
+    "ad": "120253981530180723",
+    "post": "115435042437123_1659864696176650"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-test-T-8043",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8043 1 pc(s) in 7 days · trial ended 2026-12-15 → enters ONLY with a new video · supplier 132 · new video 2026-12-17",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "adset": "120253981550490723",
+  "ads": [
+   {
+    "ad": "120253981553200723",
+    "post": "115435042437123_1659893029507150"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-test-T-8023",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8023 1 pc(s) in 7 days · trial ended 2026-12-15 → enters ONLY with a new video · supplier 85 · new video 2026-12-17",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-18-test-T-8009",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8009 1 pc(s) in 7 days with no own ad · supplier 32",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-18-test-L-1010",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 138",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-18-test-T-8047",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8047 1 pc(s) in 7 days with no own ad · supplier 65",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-18-test-T-8017",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 144",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "result": "rejected",
+  "reason": "cap: 5 creates a day"
+ },
+ {
+  "id": "ap-2026-12-18-raise-H-1951",
+  "op": "raise_model",
+  "target": "",
+  "why": "autopilot rule 3: H-1951 3 days $9.3/pc < half break-even $10.1 with 3 pcs → +20% on the SCALE set",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "set": "SCALE H-1951",
+  "name": "SCALE H-1951",
+  "old_usd": 5.89,
+  "new_usd": 7.07,
+  "raise": true,
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-raise-H-1986",
+  "op": "raise_model",
+  "target": "",
+  "why": "autopilot rule 3: H-1986 3 days $9.0/pc < half break-even $9.1 with 6 pcs → +20% on the SCALE set",
+  "at": "2026-12-18T21:10+03:00",
+  "day": "2026-12-18",
+  "result": "error",
+  "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
  }
 ]
