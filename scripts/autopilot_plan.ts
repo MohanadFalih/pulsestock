@@ -87,6 +87,17 @@ for (const a of t.actions) {
       raises.push({ id: id("raise", a.model), op: "raise_model", code: a.model, pct: 20, rule: a.rule, why });
       break;
     case "enter":
+      // Owner 18 Dec: a trial set already open and waiting for the owner's video — nothing to plan.
+      if (
+        execLog.some(
+          (e) =>
+            (e as { needs_video?: boolean }).needs_video === true &&
+            e.result === "done" &&
+            String(e.id ?? "").endsWith(`-test-${a.model}`) &&
+            ageOf(String(e.day ?? "")) <= 14
+        )
+      )
+        break;
       // Skip a model the executor already refused for want of a usable post — until the page gets a
       // video newer than that refusal (owner 18 Dec: so refused models don't eat the first places).
       if (
@@ -214,7 +225,7 @@ const pendingGrads: Q[] = [];
       budget: star ? 24 : 12, ...SCALE_TEMPLATE, rule: "2", why: `rules page §5: graduation refused on ${e.day} (${e.reason}) — takes the first place tonight` });
   }
 }
-const madeToday = execLog.filter((e) => (e as { op?: string }).op === "create_test" && e.result === "done" && e.day === today).length;
+const madeToday = execLog.filter((e) => (e as { op?: string }).op === "create_test" && e.result === "done" && e.day === today && !(e as { needs_video?: boolean }).needs_video).length;
 // Owner 18 Dec: a model that came back with a NEW video (TEST V2) goes first, then the most pieces
 // in 7 days — so a proven seller with fresh videos never waits behind 1-piece entries.
 const pcs7 = (a: Q) => Number(/(\d+) pc\(s\) in 7 days/.exec(String((a as { why?: string }).why ?? ""))?.[1] ?? 0);

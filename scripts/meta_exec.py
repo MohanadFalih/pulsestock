@@ -311,6 +311,24 @@ def bad_posts(log):
     return out
 
 
+def waiting_shell(a, code, prefix, budget, tpl_set, why, cents):
+    """Owner 18 Dec: when no usable video exists, open the trial set anyway — named as usual, with
+    its budget, ACTIVE but with no ads (so it spends nothing). The morning report lists it; the
+    owner adds the video in Ads Manager and the trial starts. Not counted in the 5-a-day cap."""
+    global _run_total
+    if _run_total is None:
+        _run_total = active_daily_total(cents)
+    if _run_total + budget > CEILING_USD + 0.01:
+        raise Reject(f"ceiling: {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — waits for tomorrow")
+    new_set = a.get("reuse_adset") or call("POST", f"{tpl_set}/copies",
+                   {"deep_copy": "false", "status_option": "PAUSED"})["copied_adset_id"]
+    call("POST", new_set, {"name": f"{prefix} {code}"})
+    call("POST", new_set, {"daily_budget": str(int(budget * cents))})
+    call("POST", new_set, {"status": "ACTIVE"})
+    _run_total += budget
+    return {"adset": new_set, "ads": [], "needs_video": True, "note": f"{why} — set open with no ads, waits for the owner's video"}
+
+
 def create_test(a, cents):
     tpl_set = a.get("template_adset", TEST_TEMPLATE_ADSET)
     tpl_ad = a.get("template_ad", TEST_TEMPLATE_AD)
@@ -330,9 +348,13 @@ def create_test(a, cents):
         # TEST V2 L-9803 for days. A running set still refuses (nothing doubles); a paused one is
         # renamed "<name> OLD <date>" so its history stays and the new trial can open.
         if any(x.get("effective_status") in ("ACTIVE", "IN_PROCESS", "WITH_ISSUES") for x in same):
-            raise Reject(f"ad set '{prefix} {code}' already exists and is running")
+            raise Reject(f"ad set '{prefix} {code}' already exists and is running (or waits for the owner's video)")
         stamp = dt.date.today().strftime("%Y%m%d")
         for x in same:
+            # owner 18 Dec: an empty paused set (a failed earlier try) is reused, not renamed
+            if not a.get("reuse_adset") and not get_all(f"{x['id']}/ads", {"fields": "id", "limit": "1"}):
+                a = dict(a, reuse_adset=x["id"])
+                continue
             call("POST", x["id"], {"name": f"{prefix} {code} OLD {stamp}"})
     posts = a.get("posts")
     if not posts:
@@ -345,11 +367,15 @@ def create_test(a, cents):
         # the next one tried, until MAX_POSTS ads exist
         posts = sorted(cands, key=lambda pid: -post_score(pid))
     if not posts:
+        if str(prefix).upper().startswith("TEST"):
+            return waiting_shell(a, code, prefix, budget, tpl_set, "no page post found", cents)
         raise Reject(f"no page post found for {code}")
     usable = [p for p in posts if p not in (_BAD_POSTS or set())]
     if not usable:
         # 12 Dec: L-1800/L-8888/L-9803/T-8017 were retried every run, each retry copied an empty
         # ad set and the API calls hit Meta's rate limit. Refuse before copying anything.
+        if str(prefix).upper().startswith("TEST"):
+            return waiting_shell(a, code, prefix, budget, tpl_set, "every page post found has no photo/video for ads", cents)
         raise Reject(f"{code}: every page post found has no photo/video for ads — needs a new video post")
     posts = usable
     global _run_total, _tpl_ad
@@ -417,6 +443,12 @@ def create_test(a, cents):
             out["ads"].append({"ad": ad, "post": post})
         if skipped:
             out["skipped_posts"] = skipped
+        if not out["ads"] and str(prefix).upper().startswith("TEST"):
+            step = "activate empty set"
+            call("POST", new_set, {"status": "ACTIVE"})
+            _run_total += budget
+            out.update(needs_video=True, note=f"Meta refused all {len(posts)} post(s) — the set stays open with no ads; the owner adds the video")
+            return out
         if not out["ads"]:
             raise RuntimeError(f"no usable post with a photo/video among {len(posts)} candidates")
         step = "activate"
@@ -1156,7 +1188,7 @@ def main():
             # Owner 15 Dec: at most 5 new sets a day (trials + graduations) across all runs — a
             # steady wave without days of 9–17 creates and the budget trims that came with them.
             made_today = sum(1 for e in log if e.get("op") == "create_test" and e.get("result") == "done"
-                             and e.get("day") == today)
+                             and e.get("day") == today and not e.get("needs_video"))
             day_cap = int(os.environ.get("META_EXEC_MAX_CREATES_DAY", "5"))
             if a.get("op") == "create_test" and (created >= max_creates or made_today >= day_cap):
                 log.append({"id": a.get("id"), "op": a.get("op"), "target": str(a.get("target", "")),
