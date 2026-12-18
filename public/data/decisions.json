@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T20:41:00.008Z",
+ "generatedAt": "2026-12-18T21:11:07.351Z",
  "today": "2026-12-18",
  "summary": {
   "byKind": {
@@ -9,11 +9,17 @@
     "pending": 22,
     "info": 0
    },
-   "graduate": {
-    "right": 1,
+   "star": {
+    "right": 2,
     "wrong": 0,
     "pending": 8,
     "info": 0
+   },
+   "raise": {
+    "right": 1,
+    "wrong": 0,
+    "pending": 11,
+    "info": 1
    },
    "extend": {
     "right": 3,
@@ -33,11 +39,11 @@
     "pending": 12,
     "info": 2
    },
-   "raise": {
+   "graduate": {
     "right": 1,
     "wrong": 0,
-    "pending": 10,
-    "info": 1
+    "pending": 6,
+    "info": 0
    },
    "cut": {
     "right": 0,
@@ -47,12 +53,6 @@
    },
    "second": {
     "right": 1,
-    "wrong": 0,
-    "pending": 7,
-    "info": 0
-   },
-   "star": {
-    "right": 2,
     "wrong": 0,
     "pending": 7,
     "info": 0
@@ -118,27 +118,27 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-18:graduate:H-1998",
+   "id": "2026-12-18:star:H-1998",
    "day": "2026-12-18",
    "model": "H-1998",
-   "kind": "graduate",
+   "kind": "star",
    "rule": "2",
-   "why": "day 7 (extended): 8 pcs ≥ 5 → SCALE 12$",
+   "why": "8 pcs in 7 day(s) since its ads started (≥ 8): SCALE 24$ (one set)",
    "breakEven": 18.31,
-   "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $18.3",
+   "prediction": "next 7 days: pieces at cost/pc ≤ break-even $18.3",
    "dueOn": "2026-12-25",
    "executed": true,
    "grade": "pending"
   },
   {
-   "id": "2026-12-18:graduate:H-2003",
+   "id": "2026-12-18:raise:H-2003",
    "day": "2026-12-18",
    "model": "H-2003",
-   "kind": "graduate",
-   "rule": "2",
-   "why": "day 4: 7 pcs (5–7) → SCALE 12$",
+   "kind": "raise",
+   "rule": "3",
+   "why": "3 days $5.2/pc < half break-even $9.1 with 3 pcs → +20% on the SCALE set",
    "breakEven": 18.18,
-   "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $18.2",
+   "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $18.2",
    "dueOn": "2026-12-25",
    "executed": true,
    "grade": "pending"
@@ -188,7 +188,7 @@
    "model": "T-8053",
    "kind": "guard",
    "rule": "4",
-   "why": "7 days $118.4 for 5 pcs ($23.7/pc) > break-even $18.7 → all ads off, rest 7–10 days",
+   "why": "7 days $118.5 for 5 pcs ($23.7/pc) > break-even $18.7 → all ads off, rest 7–10 days",
    "breakEven": 18.68,
    "prediction": "resting 7 days saves the spend above break-even $18.7; pieces without ads recorded",
    "dueOn": "2026-12-25",
