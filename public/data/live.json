@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-18T07:22:48.669638+00:00",
+ "syncedAt": "2026-12-18T07:34:27.451203+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -66,20 +66,20 @@
    "sku": "M-3022SLK540",
    "category": "All",
    "supplier": null,
-   "stage": "created",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-12-17",
-   "firstOrderDate": null,
-   "lastOrderDate": null,
-   "orders": 0,
-   "units": 0,
-   "revenue": 0,
+   "firstOrderDate": "2026-12-18",
+   "lastOrderDate": "2026-12-18",
+   "orders": 1,
+   "units": 1,
+   "revenue": 98000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": 98000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": null,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -682,20 +682,20 @@
    "sku": "M-8481AB368",
    "category": "All",
    "supplier": null,
-   "stage": "created",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-12-15",
-   "firstOrderDate": null,
-   "lastOrderDate": null,
-   "orders": 0,
-   "units": 0,
-   "revenue": 0,
+   "firstOrderDate": "2026-12-18",
+   "lastOrderDate": "2026-12-18",
+   "orders": 1,
+   "units": 1,
+   "revenue": 105000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": 105000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": null,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -13661,14 +13661,14 @@
    "revenue": 4294000,
    "delivered": 25,
    "returned": 1,
-   "unitsBoughtFromSupplier": 36,
+   "unitsBoughtFromSupplier": 37,
    "returnedStock": 1,
    "unitPrice": 113000.0,
    "orderVelocity7d": 2.86,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 101,
-    "lastChecked": "2026-12-17T13:37:13Z",
+    "qty": 100,
+    "lastChecked": "2026-12-18T07:23:20Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -13693,7 +13693,7 @@
      {
       "color": "نيلي / Laci",
       "size": "3",
-      "qty": 5,
+      "qty": 4,
       "product_id": 733184
      },
      {
@@ -16639,15 +16639,15 @@
    "odooCreatedDate": "2026-10-29",
    "firstOrderDate": "2026-10-29",
    "lastOrderDate": "2026-12-18",
-   "orders": 85,
-   "units": 89,
-   "revenue": 7209000,
+   "orders": 84,
+   "units": 88,
+   "revenue": 7128000,
    "delivered": 83,
    "returned": 11,
-   "unitsBoughtFromSupplier": 83,
+   "unitsBoughtFromSupplier": 82,
    "returnedStock": 7,
    "unitPrice": 81000.0,
-   "orderVelocity7d": 1.14,
+   "orderVelocity7d": 1.0,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 69,
@@ -48880,6 +48880,13 @@
      158000
     ]
    },
+   "7841": {
+    "2026-12-18": [
+     1,
+     1,
+     98000
+    ]
+   },
    "7832": {
     "2026-12-16": [
      1,
@@ -48907,6 +48914,13 @@
      2,
      3,
      117000
+    ]
+   },
+   "7825": {
+    "2026-12-18": [
+     1,
+     1,
+     105000
     ]
    },
    "7822": {
@@ -53026,9 +53040,9 @@
      81000
     ],
     "2026-12-17": [
-     2,
      1,
-     81000
+     0,
+     0
     ],
     "2026-12-18": [
      1,
@@ -67882,14 +67896,24 @@
    "disc": 0,
    "lines": [
     {
-     "sku": "H-1951",
-     "pid": 732212,
+     "sku": "M-8481AB368",
+     "pid": 739655,
      "qty": 1,
-     "price": 81000,
+     "price": 105000,
      "discPct": 0,
      "del": 0,
      "route": "turkey",
-     "var": "أسود / Siyah, 10"
+     "var": "أسود / Siyah, 52"
+    },
+    {
+     "sku": "M-3022SLK540",
+     "pid": 740015,
+     "qty": 1,
+     "price": 98000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 52"
     }
    ],
    "src": "Facebook",
