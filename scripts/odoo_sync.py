@@ -940,7 +940,16 @@ def main():
         rows = odoo.kw("deniz.selvim.radar", "search_read", [[["last_seen", ">=", (today - datetime.timedelta(days=3)).isoformat()]]],
                        {"fields": ["code", "factory", "stock_total", "sizes_in", "sold_7d", "url", "first_seen", "last_seen"],
                         "limit": 2000})
-        radar = {"syncedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(), "rows": [{k: r[k] for k in ("code", "factory", "stock_total", "sizes_in", "sold_7d", "url", "first_seen", "last_seen")} for r in rows]}
+        # 18 Dec: the radar stopped after its first night (last_seen 16 Dec) — expose the cron's state
+        # (when it last ran, next run, active) so a stalled radar shows instead of silent zeros.
+        cron = {}
+        try:
+            cr = odoo.kw("ir.cron", "search_read", [[["cron_name", "ilike", "رادار"], ["active", "in", [True, False]]]],
+                         {"fields": ["active", "lastcall", "nextcall", "failure_count", "first_failure_date"], "limit": 1})
+            cron = {k: (str(v) if v else v) for k, v in (cr[0] if cr else {}).items() if k != "id"}
+        except Exception as ce:  # noqa: BLE001
+            cron = {"error": str(ce)[:160]}
+        radar = {"syncedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(), "cron": cron, "rows": [{k: r[k] for k in ("code", "factory", "stock_total", "sizes_in", "sold_7d", "url", "first_seen", "last_seen")} for r in rows]}
         with open(os.path.join(os.path.dirname(OUT_PATH), "selvim-radar.json"), "w") as f:
             json.dump(radar, f, ensure_ascii=False, indent=1)
         log(f"selvim radar: {len(rows)} rows")
