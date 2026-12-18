@@ -5540,13 +5540,20 @@
    }
   },
   {
-   "id": "2026-12-18-owner-test-L-1800",
-   "op": "create_test",
-   "code": "L-1800",
-   "prefix": "TEST V2",
-   "posts_after": "2026-12-04",
-   "rule": "1",
-   "why": "owner 18 Dec 19:33: rule 1 — L-1800 7 pc(s) in 7 days, trial ended 2026-12-04, new videos posted 18 Dec → takes tonight's trial place ahead of 1-piece entries (day cap 5 still holds)"
+   "op": "raw",
+   "target": "115435042437123_1661080566055063",
+   "rule": "read",
+   "id": "2026-12-18-raw-L1800-post-1",
+   "why": "read-only: why Meta refused the new L-1800 posts as creatives",
+   "fields": "created_time,status_type,is_eligible_for_promotion,is_published,attachments{media_type,type,media}"
+  },
+  {
+   "op": "raw",
+   "target": "115435042437123_1661078779388575",
+   "rule": "read",
+   "id": "2026-12-18-raw-L1800-post-2",
+   "why": "read-only: why Meta refused the new L-1800 posts as creatives",
+   "fields": "created_time,status_type,is_eligible_for_promotion,is_published,attachments{media_type,type,media}"
   }
  ]
 }

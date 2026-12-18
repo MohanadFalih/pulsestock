@@ -108710,5 +108710,45 @@
   "day": "2026-12-18",
   "result": "rejected",
   "reason": "T-8017: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "2026-12-18-owner-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "owner 18 Dec 19:33: rule 1 — L-1800 7 pc(s) in 7 days, trial ended 2026-12-04, new videos posted 18 Dec → takes tonight's trial place ahead of 1-piece entries (day cap 5 still holds)",
+  "at": "2026-12-18T19:34+03:00",
+  "day": "2026-12-18",
+  "result": "error",
+  "reason": "{\"adset\": \"120253980807850723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1661080566055063\", \"115435042437123_1661078779388575\"], \"error_after_copy\": \"creative 1: no usable post with a photo/video among 2 candidates\"}"
+ },
+ {
+  "id": "2026-12-18-owner-test-L-1800",
+  "op": "create_test",
+  "target": "",
+  "why": "owner 18 Dec 19:33: rule 1 — L-1800 7 pc(s) in 7 days, trial ended 2026-12-04, new videos posted 18 Dec → takes tonight's trial place ahead of 1-piece entries (day cap 5 still holds)",
+  "at": "2026-12-18T19:36+03:00",
+  "day": "2026-12-18",
+  "result": "error",
+  "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
+ },
+ {
+  "id": "2026-12-18-raw-L1800-post-1",
+  "op": "raw",
+  "target": "115435042437123_1661080566055063",
+  "why": "read-only: why Meta refused the new L-1800 posts as creatives",
+  "at": "2026-12-18T19:42+03:00",
+  "day": "2026-12-18",
+  "result": "error",
+  "reason": "(#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+ },
+ {
+  "id": "2026-12-18-raw-L1800-post-2",
+  "op": "raw",
+  "target": "115435042437123_1661078779388575",
+  "why": "read-only: why Meta refused the new L-1800 posts as creatives",
+  "at": "2026-12-18T19:42+03:00",
+  "day": "2026-12-18",
+  "result": "error",
+  "reason": "(#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
  }
 ]
