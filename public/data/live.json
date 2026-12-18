@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-18T16:33:46.609945+00:00",
+ "syncedAt": "2026-12-18T17:03:48.383416+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -554,19 +554,19 @@
    "odooCreatedDate": "2026-12-16",
    "firstOrderDate": "2026-12-16",
    "lastOrderDate": "2026-12-18",
-   "orders": 4,
-   "units": 4,
-   "revenue": 320000,
+   "orders": 5,
+   "units": 5,
+   "revenue": 400000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 3,
+   "unitsBoughtFromSupplier": 4,
    "returnedStock": 0,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 0.71,
+   "orderVelocity7d": 0.86,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 24,
-    "lastChecked": "2026-12-18T16:13:19Z",
+    "qty": 23,
+    "lastChecked": "2026-12-18T16:58:10Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -597,7 +597,7 @@
      {
       "color": "رصاصي فاتح / Gri",
       "size": "1",
-      "qty": 3,
+      "qty": 2,
       "product_id": 739730
      },
      {
@@ -19945,15 +19945,15 @@
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
    "lastOrderDate": "2026-12-18",
-   "orders": 172,
-   "units": 172,
-   "revenue": -1323751,
+   "orders": 173,
+   "units": 173,
+   "revenue": -1328751,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 3.14,
+   "orderVelocity7d": 3.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
@@ -42972,15 +42972,15 @@
    "odooCreatedDate": "2025-11-05",
    "firstOrderDate": "2025-11-06",
    "lastOrderDate": "2026-12-18",
-   "orders": 167,
-   "units": 176,
-   "revenue": 6756000,
+   "orders": 168,
+   "units": 177,
+   "revenue": 6832000,
    "delivered": 174,
    "returned": 39,
    "unitsBoughtFromSupplier": 129,
    "returnedStock": 0,
    "unitPrice": 76000.0,
-   "orderVelocity7d": 0.43,
+   "orderVelocity7d": 0.57,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 387,
@@ -49048,9 +49048,9 @@
      80000
     ],
     "2026-12-18": [
-     3,
-     3,
-     240000
+     4,
+     4,
+     320000
     ]
    },
    "7829": {
@@ -54238,9 +54238,9 @@
      -19000
     ],
     "2026-12-18": [
-     4,
-     4,
-     -29500
+     5,
+     5,
+     -34500
     ]
    },
    "7436": {
@@ -63430,9 +63430,9 @@
      76000
     ],
     "2026-12-18": [
-     1,
-     1,
-     76000
+     2,
+     2,
+     152000
     ]
    },
    "6182": {
@@ -66332,10 +66332,60 @@
    "2026-12-15": 50,
    "2026-12-16": 40,
    "2026-12-17": 38,
-   "2026-12-18": 37
+   "2026-12-18": 39
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36496",
+   "d": "2026-12-18",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1606",
+     "pid": 678791,
+     "qty": 1,
+     "price": 76000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "خاكي / Haki, 3"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36495",
+   "d": "2026-12-18",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-2006",
+     "pid": 739730,
+     "qty": 1,
+     "price": 80000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي فاتح / Gri, 1"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -5000,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36494",
    "d": "2026-12-18",
@@ -238818,6 +238868,13 @@
    "sku": "L-1606",
    "model": "L-1606",
    "qty": 0,
+   "cost": 28571,
+   "created": "2025-11-05"
+  },
+  {
+   "sku": "L-1606",
+   "model": "L-1606",
+   "qty": 0,
    "cost": 26000,
    "created": "2025-11-05"
   },
@@ -262285,6 +262342,13 @@
    "cost": 42677,
    "created": "2026-12-01",
    "costSrc": "vendor"
+  },
+  {
+   "sku": "M-2859AYD574",
+   "model": "M-2859AYD574",
+   "qty": 0,
+   "cost": 0,
+   "created": "2026-12-18"
   },
   {
    "sku": "M-2859SL432",

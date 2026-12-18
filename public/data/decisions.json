@@ -1,18 +1,24 @@
 {
- "generatedAt": "2026-12-18T16:41:40.491Z",
+ "generatedAt": "2026-12-18T17:11:14.490Z",
  "today": "2026-12-18",
  "summary": {
   "byKind": {
    "off": {
     "right": 8,
     "wrong": 1,
-    "pending": 23,
+    "pending": 22,
     "info": 0
    },
    "graduate": {
     "right": 1,
     "wrong": 0,
     "pending": 8,
+    "info": 0
+   },
+   "extend": {
+    "right": 3,
+    "wrong": 6,
+    "pending": 7,
     "info": 0
    },
    "enter": {
@@ -49,12 +55,6 @@
     "right": 2,
     "wrong": 0,
     "pending": 7,
-    "info": 0
-   },
-   "extend": {
-    "right": 3,
-    "wrong": 6,
-    "pending": 6,
     "info": 0
    }
   },
@@ -149,7 +149,7 @@
    "model": "K-6720",
    "kind": "off",
    "rule": "2",
-   "why": "day 4: 1 pcs at $16.1/pc → switch off",
+   "why": "day 4: 1 pcs at $16.3/pc → switch off",
    "breakEven": 19.18,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-25",
@@ -157,16 +157,16 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-18:off:L-1606",
+   "id": "2026-12-18:extend:L-1606",
    "day": "2026-12-18",
    "model": "L-1606",
-   "kind": "off",
+   "kind": "extend",
    "rule": "2",
-   "why": "day 4: 2 pcs at $9.0/pc → switch off",
-   "breakEven": 23.11,
-   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
-   "dueOn": "2026-12-25",
-   "executed": false,
+   "why": "day 4: 3 pcs at $6.1/pc (3–4) → 3 more days at 6$",
+   "breakEven": 23.25,
+   "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $23.3",
+   "dueOn": "2026-12-21",
+   "executed": null,
    "grade": "pending"
   },
   {
@@ -188,7 +188,7 @@
    "model": "T-8053",
    "kind": "guard",
    "rule": "4",
-   "why": "7 days $116.5 for 5 pcs ($23.3/pc) > break-even $18.7 → all ads off, rest 7–10 days",
+   "why": "7 days $117.0 for 5 pcs ($23.4/pc) > break-even $18.7 → all ads off, rest 7–10 days",
    "breakEven": 18.68,
    "prediction": "resting 7 days saves the spend above break-even $18.7; pieces without ads recorded",
    "dueOn": "2026-12-25",
