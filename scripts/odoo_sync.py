@@ -949,6 +949,11 @@ def main():
             cron = {k: (str(v) if v else v) for k, v in (cr[0] if cr else {}).items() if k != "id"}
         except Exception as ce:  # noqa: BLE001
             cron = {"error": str(ce)[:160]}
+        try:  # what the last night actually read, page by page (ERP radar-diagnostics)
+            lr = odoo.kw("ir.config_parameter", "get_param", ["deniz_selvim.radar_last_run"])
+            cron["lastRun"] = json.loads(lr) if lr else None
+        except Exception as le:  # noqa: BLE001
+            cron["lastRunError"] = str(le)[:160]
         radar = {"syncedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(), "cron": cron, "rows": [{k: r[k] for k in ("code", "factory", "stock_total", "sizes_in", "sold_7d", "url", "first_seen", "last_seen")} for r in rows]}
         with open(os.path.join(os.path.dirname(OUT_PATH), "selvim-radar.json"), "w") as f:
             json.dump(radar, f, ensure_ascii=False, indent=1)
