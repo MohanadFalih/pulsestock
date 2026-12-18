@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:04:45.505Z",
+ "generatedAt": "2026-12-18T07:29:35.467Z",
  "today": "2026-12-18",
  "since": "2026-11-26",
  "lesson": [
@@ -12,32 +12,32 @@
    "day": "2026-12-18",
    "weekday": "Fri",
    "complete": false,
-   "orders": 6,
-   "pieces": 8,
-   "spend": 75.8,
-   "chats": 140,
-   "rate": 4.3,
+   "orders": 7,
+   "pieces": 9,
+   "spend": 83.4,
+   "chats": 153,
+   "rate": 4.6,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
-   "modelsUnderAd": 27,
-   "modelsSelling": 5,
-   "fromChats": -27.3,
-   "fromRate": -1.8,
+   "modelsUnderAd": 28,
+   "modelsSelling": 6,
+   "fromChats": -26.6,
+   "fromRate": -1.6,
    "carriers": [
     {
      "model": "L-2908",
      "group": "trial",
      "pieces": 3,
      "delta": 2.6,
-     "spend": 1.7
+     "spend": 1.8
     },
     {
      "model": "H-1951",
      "group": "scale",
      "pieces": 2,
      "delta": 1.3,
-     "spend": 1.3
+     "spend": 1.5
     },
     {
      "model": "M-2639",
@@ -53,47 +53,90 @@
      "group": "scale",
      "pieces": 0,
      "delta": -5.7,
-     "spend": 3.4
-    },
-    {
-     "model": "T-8039",
-     "group": "scale",
-     "pieces": 0,
-     "delta": -3.1,
-     "spend": 3.1
+     "spend": 3.6
     },
     {
      "model": "H-2002",
      "group": "scale",
      "pieces": 0,
      "delta": -2.6,
-     "spend": 6.2
+     "spend": 6.7
+    },
+    {
+     "model": "T-8039",
+     "group": "scale",
+     "pieces": 1,
+     "delta": -2.1,
+     "spend": 3.3
     },
     {
      "model": "H-1986",
      "group": "scale",
      "pieces": 0,
      "delta": -1.7,
-     "spend": 3.9
+     "spend": 4
     },
     {
      "model": "H-1994",
      "group": "scale",
      "pieces": 0,
      "delta": -1.7,
-     "spend": 4.2
+     "spend": 4.5
     },
     {
      "model": "T-8073",
      "group": "scale",
      "pieces": 0,
      "delta": -1.7,
-     "spend": 2.2
+     "spend": 2.5
     }
    ],
-   "executed": [],
+   "executed": [
+    {
+     "kind": "retire",
+     "model": "H-1951",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "retire",
+     "model": "H-1983",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "retire",
+     "model": "H-2002",
+     "result": "done",
+     "note": "paused TEST H-2002"
+    },
+    {
+     "kind": "test",
+     "model": "L-1010",
+     "result": "rejected",
+     "note": "L-1010: every page post found has no photo/video for ads — needs a new video post"
+    },
+    {
+     "kind": "test",
+     "model": "T-8047",
+     "result": "rejected",
+     "note": "no page post found for T-8047"
+    },
+    {
+     "kind": "test",
+     "model": "T-8017",
+     "result": "rejected",
+     "note": "T-8017: every page post found has no photo/video for ads — needs a new video post"
+    },
+    {
+     "kind": "test",
+     "model": "L-1800",
+     "result": "rejected",
+     "note": "L-1800: every page post found has no photo/video for ads — needs a new video post"
+    }
+   ],
    "events": [],
-   "writtenAt": "2026-12-18T07:04:45.505Z"
+   "writtenAt": "2026-12-18T07:29:35.467Z"
   },
   {
    "day": "2026-12-17",
@@ -104,9 +147,9 @@
    "spend": 341.2,
    "chats": 567,
    "rate": 4.6,
-   "beforeFixed": 301745,
-   "operating": 14710,
-   "operatingAvg7": 159563,
+   "beforeFixed": 301729,
+   "operating": 14695,
+   "operatingAvg7": 159561,
    "modelsUnderAd": 33,
    "modelsSelling": 20,
    "fromChats": -4.4,
@@ -323,7 +366,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-18T07:04:45.505Z"
+   "writtenAt": "2026-12-18T07:29:35.467Z"
   },
   {
    "day": "2026-12-16",

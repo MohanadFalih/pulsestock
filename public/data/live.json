@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-18T06:58:02.210923+00:00",
+ "syncedAt": "2026-12-18T07:22:48.669638+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -13655,17 +13655,17 @@
    "stage": "selling",
    "odooCreatedDate": "2026-11-07",
    "firstOrderDate": "2026-11-12",
-   "lastOrderDate": "2026-12-17",
-   "orders": 36,
-   "units": 37,
-   "revenue": 4181000,
+   "lastOrderDate": "2026-12-18",
+   "orders": 37,
+   "units": 38,
+   "revenue": 4294000,
    "delivered": 25,
    "returned": 1,
    "unitsBoughtFromSupplier": 36,
    "returnedStock": 1,
    "unitPrice": 113000.0,
-   "orderVelocity7d": 2.71,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 2.86,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 101,
     "lastChecked": "2026-12-17T13:37:13Z",
@@ -19763,17 +19763,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
-   "lastOrderDate": "2026-12-17",
-   "orders": 168,
-   "units": 168,
-   "revenue": -1294251,
+   "lastOrderDate": "2026-12-18",
+   "orders": 169,
+   "units": 169,
+   "revenue": -1297751,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 2.57,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 2.71,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -51870,6 +51870,11 @@
      4,
      4,
      452000
+    ],
+    "2026-12-18": [
+     1,
+     1,
+     113000
     ]
    },
    "7522": {
@@ -54013,6 +54018,11 @@
      2,
      2,
      -19000
+    ],
+    "2026-12-18": [
+     1,
+     1,
+     -3500
     ]
    },
    "7436": {
@@ -66047,10 +66057,39 @@
    "2026-12-15": 50,
    "2026-12-16": 40,
    "2026-12-17": 38,
-   "2026-12-18": 6
+   "2026-12-18": 7
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36464",
+   "d": "2026-12-18",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8039",
+     "pid": 733187,
+     "qty": 1,
+     "price": 113000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 2"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -3500,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36463",
    "d": "2026-12-18",
