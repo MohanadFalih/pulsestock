@@ -108598,5 +108598,69 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-retire-H-1951",
+  "op": "pause_model",
+  "target": "",
+  "why": "rules page §2: H-1951 graduated (SCALE spent $10.1) → TEST ad off",
+  "at": "2026-12-18T10:05+03:00",
+  "day": "2026-12-18",
+  "note": "no active test ad set for H-1951",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-retire-H-1983",
+  "op": "pause_model",
+  "target": "",
+  "why": "rules page §2: H-1983 graduated (SCALE spent $18.3) → TEST ad off",
+  "at": "2026-12-18T10:05+03:00",
+  "day": "2026-12-18",
+  "note": "no active test ad set for H-1983",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-retire-H-2002",
+  "op": "pause_model",
+  "target": "",
+  "why": "rules page §2: H-2002 graduated (SCALE live) → TEST ad off",
+  "at": "2026-12-18T10:05+03:00",
+  "day": "2026-12-18",
+  "paused": [
+   "TEST H-2002"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-18-10h-test-L-1010",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 138",
+  "at": "2026-12-18T10:05+03:00",
+  "day": "2026-12-18",
+  "result": "rejected",
+  "reason": "L-1010: every page post found has no photo/video for ads — needs a new video post"
+ },
+ {
+  "id": "ap-2026-12-18-10h-test-T-8047",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8047 1 pc(s) in 7 days with no own ad · supplier 67",
+  "at": "2026-12-18T10:05+03:00",
+  "day": "2026-12-18",
+  "result": "rejected",
+  "reason": "no page post found for T-8047"
+ },
+ {
+  "id": "ap-2026-12-18-10h-test-T-8017",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 144",
+  "at": "2026-12-18T10:05+03:00",
+  "day": "2026-12-18",
+  "result": "rejected",
+  "reason": "T-8017: every page post found has no photo/video for ads — needs a new video post"
  }
 ]

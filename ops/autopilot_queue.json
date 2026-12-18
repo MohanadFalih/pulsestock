@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-17T18:12:17.933Z",
- "today": "2026-12-17",
- "mode": "night",
+ "generatedAt": "2026-12-18T07:05:19.932Z",
+ "today": "2026-12-18",
+ "mode": "enter",
  "summary": {
-  "underAd": 36,
-  "leaving": 8,
+  "underAd": 33,
+  "leaving": 7,
   "ready": 3,
-  "needVideo": 3
+  "needVideo": 8
  },
  "actions": [
   {
@@ -2539,19 +2539,49 @@
    "why": "autopilot rule 3: T-8039 3 days $3.7/pc < half break-even $8.9 with 9 pcs → +20% on the SCALE set"
   },
   {
-   "id": "ap-2026-12-17-raise-T-8073",
-   "op": "raise_model",
-   "code": "T-8073",
-   "pct": 20,
-   "rule": "3",
-   "why": "autopilot rule 3: T-8073 3 days $6.1/pc < half break-even $9.2 with 6 pcs → +20% on the SCALE set"
+   "id": "ap-2026-12-18-retire-H-1951",
+   "op": "pause_model",
+   "code": "H-1951",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-1951 graduated (SCALE spent $10.1) → TEST ad off"
   },
   {
-   "id": "ap-2026-12-17-lp",
-   "op": "balance",
-   "rule": "6",
-   "lp_only": true,
-   "why": "rules page §6: LAST PIECES held at 50$; record the total vs the ceiling"
+   "id": "ap-2026-12-18-retire-H-1983",
+   "op": "pause_model",
+   "code": "H-1983",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-1983 graduated (SCALE spent $18.3) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-18-retire-H-2002",
+   "op": "pause_model",
+   "code": "H-2002",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-2002 graduated (SCALE live) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-18-10h-test-L-1010",
+   "op": "create_test",
+   "code": "L-1010",
+   "rule": "1",
+   "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 138"
+  },
+  {
+   "id": "ap-2026-12-18-10h-test-T-8047",
+   "op": "create_test",
+   "code": "T-8047",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8047 1 pc(s) in 7 days with no own ad · supplier 67"
+  },
+  {
+   "id": "ap-2026-12-18-10h-test-T-8017",
+   "op": "create_test",
+   "code": "T-8017",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 144"
   }
  ]
 }
