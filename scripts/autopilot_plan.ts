@@ -87,13 +87,26 @@ for (const a of t.actions) {
       raises.push({ id: id("raise", a.model), op: "raise_model", code: a.model, pct: 20, rule: a.rule, why });
       break;
     case "enter":
+      // Owner 18 Dec: a trial set already open and waiting for the owner's video — nothing to plan.
       if (
         execLog.some(
           (e) =>
-            e.day === today &&
+            (e as { needs_video?: boolean }).needs_video === true &&
+            e.result === "done" &&
+            String(e.id ?? "").endsWith(`-test-${a.model}`) &&
+            ageOf(String(e.day ?? "")) <= 14
+        )
+      )
+        break;
+      // Skip a model the executor already refused for want of a usable post — until the page gets a
+      // video newer than that refusal (owner 18 Dec: so refused models don't eat the first places).
+      if (
+        execLog.some(
+          (e) =>
             e.result === "rejected" &&
             String(e.id ?? "").endsWith(`-test-${a.model}`) &&
-            /no page post|already exists/i.test(e.reason ?? "")
+            ((e.day === today && /already exists/i.test(e.reason ?? "")) ||
+              (/no page post|no photo\/video/i.test(e.reason ?? "") && (e.day ?? "") > (posted?.models?.[a.model]?.lastVideo ?? "")))
         )
       )
         break;
@@ -212,10 +225,14 @@ const pendingGrads: Q[] = [];
       budget: star ? 24 : 12, ...SCALE_TEMPLATE, rule: "2", why: `rules page §5: graduation refused on ${e.day} (${e.reason}) — takes the first place tonight` });
   }
 }
-const madeToday = execLog.filter((e) => (e as { op?: string }).op === "create_test" && e.result === "done" && e.day === today).length;
-const dayCreates = creates.filter((a) => a.id.includes("-test-")).slice(0, Math.max(0, 3 - madeToday));
+const madeToday = execLog.filter((e) => (e as { op?: string }).op === "create_test" && e.result === "done" && e.day === today && !(e as { needs_video?: boolean }).needs_video).length;
+// Owner 18 Dec: a model that came back with a NEW video (TEST V2) goes first, then the most pieces
+// in 7 days — so a proven seller with fresh videos never waits behind 1-piece entries.
+const pcs7 = (a: Q) => Number(/(\d+) pc\(s\) in 7 days/.exec(String((a as { why?: string }).why ?? ""))?.[1] ?? 0);
+const isV2 = (a: Q) => Number((a as { prefix?: string }).prefix === "TEST V2");
+const trials = creates.filter((a) => a.id.includes("-test-")).sort((a, b) => isV2(b) - isV2(a) || pcs7(b) - pcs7(a));
+const dayCreates = trials.slice(0, Math.max(0, 3 - madeToday));
 const grads = creates.filter((a) => !a.id.includes("-test-")).sort((a, b) => Number((b as { budget?: number }).budget ?? 0) - Number((a as { budget?: number }).budget ?? 0));
-const trials = creates.filter((a) => a.id.includes("-test-"));
 const plan = !dataOk
   ? []
   : MODE === "enter"
