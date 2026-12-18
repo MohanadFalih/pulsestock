@@ -5554,6 +5554,19 @@
    "id": "2026-12-18-raw-L1800-post-2",
    "why": "read-only: why Meta refused the new L-1800 posts as creatives",
    "fields": "created_time,status_type,is_eligible_for_promotion,is_published,attachments{media_type,type,media}"
+  },
+  {
+   "op": "raw",
+   "target": "act_2373500359518271/insights",
+   "rule": "read",
+   "id": "2026-12-18-raw-purchase-types",
+   "why": "read-only: purchase action types per day 1–18 Dec (why 'Results' fell after Zapier was replaced)",
+   "fields": "actions,spend",
+   "params": {
+    "level": "account",
+    "time_increment": "1",
+    "time_range": "{\"since\": \"2026-12-01\", \"until\": \"2026-12-18\"}"
+   }
   }
  ]
 }
