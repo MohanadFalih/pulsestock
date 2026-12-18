@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-18T18:10:29.755Z",
+ "generatedAt": "2026-12-18T18:41:30.375Z",
  "today": "2026-12-18",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 231945,
+  "operatingPerDay": 231944,
   "operatingPerDayLastMonthSameDays": 284805
  },
  "tonight": {
   "underAd": 35,
   "leaving": 6,
   "ready": 4,
-  "needVideo": 8,
+  "needVideo": 7,
   "tomorrowIfReplaced": 33,
   "offDone": 0,
   "enterDone": 0
@@ -20,34 +20,34 @@
    "id": "wave:2026-12-18",
    "severity": "red",
    "title": "Wave: 6 leave the ads tonight, 4 ready to replace (35 → 33 tomorrow)",
-   "detail": "Switch off (0/6 done): H-1916, H-1980, H-1981, K-6720, L-1648, T-8053. Enter a trial (0/4 done): T-8009, L-1010, T-8047, T-8017. Need a new video first: L-1800, K-6729, L-9803, H-1978, H-1908, T-8046, T-8043, T-8023.",
+   "detail": "Switch off (0/6 done): H-1916, H-1980, H-1981, K-6720, L-1648, T-8053. Enter a trial (0/4 done): T-8009, L-1010, T-8047, T-8017. Need a new video first: K-6729, L-9803, H-1978, H-1908, T-8046, T-8043, T-8023.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-18T00:12:09.271Z",
-   "lastSeen": "2026-12-18T18:10:29.755Z"
+   "lastSeen": "2026-12-18T18:41:30.375Z"
   },
   {
    "id": "grow:2026-12-18",
    "severity": "amber",
-   "title": "Grow the winners: 8 model(s) earned more budget today",
-   "detail": "H-1951 (raise, rule 3), H-1983 (star, rule 2), H-1986 (raise, rule 3), H-1998 (graduate, rule 2), H-2002 (star, rule 2), H-2003 (graduate, rule 2), L-2507 (raise, rule 3), T-8039 (raise, rule 3)",
+   "title": "Grow the winners: 5 model(s) earned more budget today",
+   "detail": "H-1951 (raise, rule 3), H-1983 (star, rule 2), H-2002 (star, rule 2), L-2507 (raise, rule 3), T-8039 (raise, rule 3)",
    "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-18T00:12:09.271Z",
-   "lastSeen": "2026-12-18T18:10:29.755Z"
+   "lastSeen": "2026-12-18T18:41:30.375Z"
   },
   {
    "id": "refused:2026-12-18",
    "severity": "amber",
-   "title": "Autopilot could not open 4 trial(s) — a person is needed",
-   "detail": "L-1010: L-1010: every page post found has no photo/video for ads — needs a new video pos · T-8047: no post on the page — needs a video · T-8017: T-8017: every page post found has no photo/video for ads — needs a new video pos · L-1800: L-1800: every page post found has no photo/video for ads — needs a new video pos",
+   "title": "Autopilot could not open 6 trial(s) — a person is needed",
+   "detail": "L-1010: cap: 5 creates a day · T-8047: cap: 5 creates a day · T-8017: cap: 5 creates a day · L-1800: tried before (old TEST set) — needs a new video · T-8023: cap: 5 creates a day · T-8009: cap: 5 creates a day",
    "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
    "owner": "Posting (staff)",
    "status": "open",
    "firstSeen": "2026-12-18T07:29:34.987Z",
-   "lastSeen": "2026-12-18T18:10:29.755Z"
+   "lastSeen": "2026-12-18T18:41:30.375Z"
   },
   {
    "id": "driver:demand:orders",
@@ -58,7 +58,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-18T00:12:09.271Z",
-   "lastSeen": "2026-12-18T18:10:29.755Z"
+   "lastSeen": "2026-12-18T18:41:30.375Z"
   },
   {
    "id": "driver:wave:models",
@@ -69,7 +69,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-18T18:10:29.755Z"
+   "lastSeen": "2026-12-18T18:41:30.375Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -80,7 +80,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-18T18:10:29.755Z"
+   "lastSeen": "2026-12-18T18:41:30.375Z"
   }
  ],
  "closed": [

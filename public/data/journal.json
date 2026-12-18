@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-18T18:10:30.098Z",
+ "generatedAt": "2026-12-18T18:41:31.074Z",
  "today": "2026-12-18",
  "since": "2026-11-26",
  "lesson": [
   "Thu 2026-12-17: 26 orders (-6 vs day before, -9 vs last Thu), operating 14k IQD, spend $341.9, chat→order 4.6% (still growing: ~43% of a day's ad orders book in the next 2 days).",
   "Why: the chat→order rate moved most (chats -4.4 orders, rate -6.1 orders vs the 7-day base). Carried by H-1998 (+2.4, trial), M-5735 (+2, none). Dropped: H-1983 (-1.4, trial), T-8053 (-1.4, scale), H-2002 (-1.4, trial).",
-  "Today: 6 model(s) leave the ads tonight, 4 trial(s) ready to open, 8 need a new video first (L-1800, K-6729, L-9803, H-1978, H-1908, T-8046)."
+  "Today: 6 model(s) leave the ads tonight, 4 trial(s) ready to open, 7 need a new video first (K-6729, L-9803, H-1978, H-1908, T-8046, T-8043)."
  ],
  "pages": [
   {
@@ -14,51 +14,51 @@
    "complete": false,
    "orders": 31,
    "pieces": 33,
-   "spend": 321.7,
-   "chats": 535,
-   "rate": 5.8,
+   "spend": 333.4,
+   "chats": 563,
+   "rate": 5.5,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
    "modelsUnderAd": 30,
    "modelsSelling": 20,
-   "fromChats": -5.2,
-   "fromRate": 1.1,
+   "fromChats": -3.7,
+   "fromRate": -0.5,
    "carriers": [
     {
      "model": "L-2908",
      "group": "trial",
      "pieces": 6,
      "delta": 5.6,
-     "spend": 5.2
+     "spend": 5.3
     },
     {
      "model": "H-2006",
      "group": "trial",
      "pieces": 4,
      "delta": 3.9,
-     "spend": 5
+     "spend": 5.1
     },
     {
      "model": "L-1606",
      "group": "trial",
      "pieces": 2,
      "delta": 1.7,
-     "spend": 5.4
+     "spend": 5.7
     },
     {
      "model": "H-1951",
      "group": "scale",
      "pieces": 2,
      "delta": 1.4,
-     "spend": 9
+     "spend": 9.3
     },
     {
      "model": "H-1998",
      "group": "scale",
      "pieces": 2,
      "delta": 1.1,
-     "spend": 5.2
+     "spend": 5.4
     },
     {
      "model": "T-8009",
@@ -74,42 +74,42 @@
      "group": "scale",
      "pieces": 3,
      "delta": -2.7,
-     "spend": 12.7
+     "spend": 13.1
     },
     {
      "model": "T-8039",
      "group": "scale",
      "pieces": 1,
      "delta": -2.1,
-     "spend": 10.8
+     "spend": 11
     },
     {
      "model": "T-8073",
      "group": "scale",
      "pieces": 0,
      "delta": -1.7,
-     "spend": 11.1
+     "spend": 11.7
     },
     {
      "model": "H-2002",
      "group": "scale",
      "pieces": 1,
      "delta": -1.6,
-     "spend": 18.6
+     "spend": 19.2
     },
     {
      "model": "H-1983",
      "group": "scale",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 19.1
+     "spend": 19.5
     },
     {
      "model": "L-3317",
      "group": "scale",
      "pieces": 0,
      "delta": -1.3,
-     "spend": 10.2
+     "spend": 10.5
     }
    ],
    "executed": [
@@ -160,10 +160,94 @@
      "model": "H-2007",
      "result": "done",
      "note": ""
+    },
+    {
+     "kind": "off",
+     "model": "H-1916",
+     "result": "done",
+     "note": "paused TEST V2 H-1916"
+    },
+    {
+     "kind": "off",
+     "model": "H-1980",
+     "result": "done",
+     "note": "paused TEST V2 H-1980"
+    },
+    {
+     "kind": "off",
+     "model": "H-1981",
+     "result": "done",
+     "note": "paused TEST V2 H-1981"
+    },
+    {
+     "kind": "off",
+     "model": "K-6720",
+     "result": "done",
+     "note": "paused TEST K-6720"
+    },
+    {
+     "kind": "guard",
+     "model": "L-1648",
+     "result": "done",
+     "note": "paused "
+    },
+    {
+     "kind": "guard",
+     "model": "T-8053",
+     "result": "done",
+     "note": "paused SCALE V2 T-8053, SCALE T-8053"
+    },
+    {
+     "kind": "scale",
+     "model": "H-1998",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "scale",
+     "model": "H-2003",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "L-9803",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "H-1978",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "T-8043",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "test",
+     "model": "T-8023",
+     "result": "rejected",
+     "note": "cap: 5 creates a day"
+    },
+    {
+     "kind": "test",
+     "model": "T-8009",
+     "result": "rejected",
+     "note": "cap: 5 creates a day"
+    },
+    {
+     "kind": "raise",
+     "model": "H-1951",
+     "result": "done",
+     "note": ""
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-18T18:10:30.098Z"
+   "writtenAt": "2026-12-18T18:41:31.074Z"
   },
   {
    "day": "2026-12-17",
@@ -174,9 +258,9 @@
    "spend": 341.9,
    "chats": 567,
    "rate": 4.6,
-   "beforeFixed": 301084,
-   "operating": 14049,
-   "operatingAvg7": 169156,
+   "beforeFixed": 301068,
+   "operating": 14034,
+   "operatingAvg7": 169154,
    "modelsUnderAd": 33,
    "modelsSelling": 20,
    "fromChats": -4.4,
@@ -386,7 +470,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-18T18:10:30.098Z"
+   "writtenAt": "2026-12-18T18:41:31.074Z"
   },
   {
    "day": "2026-12-16",
