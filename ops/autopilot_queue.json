@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-18T07:10:50.590Z",
+ "generatedAt": "2026-12-18T13:13:50.362Z",
  "today": "2026-12-18",
  "mode": "enter",
  "summary": {
-  "underAd": 33,
+  "underAd": 34,
   "leaving": 7,
-  "ready": 3,
+  "ready": 4,
   "needVideo": 8
  },
  "actions": [
@@ -2608,6 +2608,51 @@
    "posts_after": "2026-12-04",
    "rule": "1",
    "why": "autopilot rule 1: L-1800 7 pc(s) in 7 days · trial ended 2026-12-04 → enters ONLY with a new video · supplier 266 · new video 2026-12-07"
+  },
+  {
+   "id": "ap-2026-12-18-retire-H-1951",
+   "op": "pause_model",
+   "code": "H-1951",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-1951 graduated (SCALE spent $10.1) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-18-retire-H-1983",
+   "op": "pause_model",
+   "code": "H-1983",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-1983 graduated (SCALE spent $18.3) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-18-retire-H-2002",
+   "op": "pause_model",
+   "code": "H-2002",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-2002 graduated (SCALE live) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-18-16h-test-H-2007",
+   "op": "create_test",
+   "code": "H-2007",
+   "rule": "1",
+   "why": "autopilot rule 1: H-2007 1 pc(s) in 7 days with no own ad · supplier 138"
+  },
+  {
+   "id": "ap-2026-12-18-16h-test-L-1010",
+   "op": "create_test",
+   "code": "L-1010",
+   "rule": "1",
+   "why": "autopilot rule 1: L-1010 1 pc(s) in 7 days with no own ad · supplier 138"
+  },
+  {
+   "id": "ap-2026-12-18-16h-test-T-8017",
+   "op": "create_test",
+   "code": "T-8017",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8017 1 pc(s) in 7 days with no own ad · supplier 144"
   }
  ]
 }
