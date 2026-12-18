@@ -113910,5 +113910,73 @@
    }
   },
   "result": "done"
+ },
+ {
+  "id": "2026-12-18-raw-L1800-post-1",
+  "op": "raw",
+  "target": "115435042437123_1661080566055063",
+  "why": "read-only: why Meta refused the new L-1800 posts as creatives",
+  "at": "2026-12-18T22:35+03:00",
+  "day": "2026-12-18",
+  "result": "error",
+  "reason": "(#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+ },
+ {
+  "id": "2026-12-18-raw-L1800-post-2",
+  "op": "raw",
+  "target": "115435042437123_1661078779388575",
+  "why": "read-only: why Meta refused the new L-1800 posts as creatives",
+  "at": "2026-12-18T22:35+03:00",
+  "day": "2026-12-18",
+  "result": "error",
+  "reason": "(#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
+ },
+ {
+  "id": "2026-12-18-raw-msg-purchase-template",
+  "op": "raw",
+  "target": "120253253012680723/adsets",
+  "why": "read-only: settings of the owner's new 'purchases through messaging' ad set (template candidate)",
+  "at": "2026-12-18T22:35+03:00",
+  "day": "2026-12-18",
+  "raw": {
+   "data": []
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-18-raw-msg-purchase-template-b",
+  "op": "raw",
+  "target": "120253253012680723/adsets",
+  "why": "read-only: same, by TEMPLATE name",
+  "at": "2026-12-18T22:35+03:00",
+  "day": "2026-12-18",
+  "raw": {
+   "data": [
+    {
+     "id": "120253981987180723",
+     "name": "TEMPLATE | MSG PURCHASE",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "daily_budget": "2000",
+     "optimization_goal": "MESSAGING_PURCHASE_CONVERSION",
+     "destination_type": "MESSAGING_INSTAGRAM_DIRECT_MESSENGER",
+     "promoted_object": {
+      "custom_event_type": "PURCHASE",
+      "page_id": "115435042437123",
+      "smart_pse_enabled": false
+     },
+     "billing_event": "IMPRESSIONS",
+     "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+     "created_time": "2026-12-18T22:34:19+0300"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVDJkaHJXbFRWOUdkeWljRlN5Y2RsRVFNZA0tlVEllVW43SnhDQWNrN29rY0t0aDVqSFJkQkR5N2dzYjJ3dGM0UFY5QzNMdU8yUXB2ZA2dPSlB5WjA3aXdB",
+     "after": "QVFIVDJkaHJXbFRWOUdkeWljRlN5Y2RsRVFNZA0tlVEllVW43SnhDQWNrN29rY0t0aDVqSFJkQkR5N2dzYjJ3dGM0UFY5QzNMdU8yUXB2ZA2dPSlB5WjA3aXdB"
+    }
+   }
+  },
+  "result": "done"
  }
 ]
