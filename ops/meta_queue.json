@@ -5616,6 +5616,14 @@
    "budget": 6,
    "rule": "6",
    "why": "price lab (owner 19 Dec): T-8029 99k → 89k; first trial created fresh on the messaging-purchase goal (test of the new path)"
+  },
+  {
+   "op": "raw",
+   "target": "120253988527040723",
+   "rule": "read",
+   "id": "2026-12-19-raw-lab-T8029-goal",
+   "why": "read-only: confirm the goal of the new T-8029 trial",
+   "fields": "name,optimization_goal,destination_type,effective_status,daily_budget"
   }
  ]
 }
