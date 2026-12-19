@@ -114078,5 +114078,87 @@
   "day": "2026-12-19",
   "result": "rejected",
   "reason": "cap: 8 creates per run"
+ },
+ {
+  "id": "2026-12-19-raw-template-full",
+  "op": "raw",
+  "target": "120253981987180723",
+  "why": "read-only: full settings of the messaging-purchase template, to create trial ad sets from scratch (copies are refused #2490408)",
+  "at": "2026-12-19T14:26+03:00",
+  "day": "2026-12-19",
+  "raw": {
+   "name": "TEMPLATE | MSG PURCHASE",
+   "campaign_id": "120253253012680723",
+   "optimization_goal": "MESSAGING_PURCHASE_CONVERSION",
+   "destination_type": "MESSAGING_INSTAGRAM_DIRECT_MESSENGER",
+   "promoted_object": {
+    "custom_event_type": "PURCHASE",
+    "page_id": "115435042437123",
+    "smart_pse_enabled": false
+   },
+   "billing_event": "IMPRESSIONS",
+   "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+   "attribution_spec": [
+    {
+     "event_type": "CLICK_THROUGH",
+     "window_days": 7
+    }
+   ],
+   "targeting": {
+    "age_max": 65,
+    "age_min": 18,
+    "age_range": [
+     18,
+     65
+    ],
+    "geo_locations": {
+     "countries": [
+      "IQ"
+     ],
+     "location_types": [
+      "home",
+      "recent"
+     ]
+    },
+    "brand_safety_content_filter_levels": [
+     "FACEBOOK_RELAXED",
+     "AN_RELAXED"
+    ],
+    "targeting_automation": {
+     "advantage_audience": 1,
+     "individual_setting": {
+      "age": 1,
+      "gender": 1
+     }
+    }
+   },
+   "is_dynamic_creative": false,
+   "pacing_type": [
+    "standard"
+   ],
+   "optimization_sub_event": "NONE",
+   "daily_budget": "2000",
+   "multi_optimization_goal_weight": "UNDEFINED",
+   "id": "120253981987180723"
+  },
+  "result": "done"
+ },
+ {
+  "id": "2026-12-19-raw-test-campaign",
+  "op": "raw",
+  "target": "120253253012680723",
+  "why": "read-only: TEST PRODUCTS campaign objective/settings",
+  "at": "2026-12-19T14:26+03:00",
+  "day": "2026-12-19",
+  "raw": {
+   "id": "120253253012680723",
+   "name": "TEST PRODUCTS",
+   "objective": "OUTCOME_SALES",
+   "buying_type": "AUCTION",
+   "special_ad_categories": [],
+   "is_budget_schedule_enabled": false,
+   "smart_promotion_type": "GUIDED_CREATION"
+  },
+  "result": "done"
  }
 ]
