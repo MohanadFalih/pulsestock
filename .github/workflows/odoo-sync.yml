@@ -89,7 +89,8 @@ jobs:
           # syncs run twice an hour — start the autopilot (and posting) only from the first one
           # posting list: any first-of-hour sync from 10:00 to 13:00 starts it until today's list is sent
           # (ops/posting_log.json), so one failed hour no longer skips the day
-          if [ "$(date -u +%M)" -lt 20 ] && [ "$H" -ge 10 ] && [ "$H" -le 13 ] && ! grep -q "\"$(TZ=Asia/Baghdad date +%F)\"" ops/posting_log.json 2>/dev/null; then
+          # (no minute check: a slow sync can reach the clock after :20; the posting job itself sends once a day)
+          if [ "$H" -ge 10 ] && [ "$H" -le 13 ] && ! grep -q "\"$(TZ=Asia/Baghdad date +%F)\"" ops/posting_log.json 2>/dev/null; then
             gh workflow run posting.yml --ref main -R "$GITHUB_REPOSITORY" && echo "posting started"
           fi
           if [ "$(date -u +%M)" -ge 20 ]; then echo "autopilot: already started this hour"; exit 0; fi
