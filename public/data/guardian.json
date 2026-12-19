@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:54:03.257Z",
+ "generatedAt": "2026-12-19T15:10:19.082Z",
  "today": "2026-12-19",
  "goal": {
   "month": "2026-12",
@@ -7,36 +7,25 @@
   "operatingPerDayLastMonthSameDays": 283994
  },
  "tonight": {
-  "underAd": 33,
-  "leaving": 8,
-  "ready": 5,
-  "needVideo": 3,
-  "tomorrowIfReplaced": 30,
+  "underAd": 0,
+  "leaving": 0,
+  "ready": 42,
+  "needVideo": 0,
+  "tomorrowIfReplaced": 42,
   "offDone": 0,
-  "enterDone": 0
+  "enterDone": 2
  },
  "open": [
   {
-   "id": "wave:2026-12-19",
+   "id": "trust:spendMatch",
    "severity": "red",
-   "title": "Wave: 8 leave the ads tonight, 5 ready to replace (33 → 30 tomorrow)",
-   "detail": "Switch off (0/8 done): H-1981, H-1983, H-1987, K-24905, L-1240, L-2507, T-8003, T-8053. Enter a trial (0/5 done): L-1010, T-8017, L-6301, T-8009, T-8047. Need a new video first: K-6729, L-9803, H-1908.",
-   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
-   "owner": "Ads chat + posting chat",
+   "title": "Data: Spend by model adds up to the account — failing",
+   "detail": "2026-12-18: no spend by model — per-model numbers are blind today",
+   "fix": "Do not act on the affected numbers until fixed. Check the sync in GitHub Actions or the cost in Odoo.",
+   "owner": "Dashboard chat / owner",
    "status": "open",
-   "firstSeen": "2026-12-19T00:10:55.030Z",
-   "lastSeen": "2026-12-19T14:54:03.257Z"
-  },
-  {
-   "id": "grow:2026-12-19",
-   "severity": "amber",
-   "title": "Grow the winners: 5 model(s) earned more budget today",
-   "detail": "H-2003 (star, rule 2), L-1181 (graduate, rule 2), T-8025 (raise, rule 3), T-8039 (raise, rule 3), T-8045 (raise, rule 3)",
-   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-19T00:10:55.030Z",
-   "lastSeen": "2026-12-19T14:54:03.257Z"
+   "firstSeen": "2026-12-19T15:10:19.082Z",
+   "lastSeen": "2026-12-19T15:10:19.082Z"
   },
   {
    "id": "driver:wave:models",
@@ -47,7 +36,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-19T14:54:03.257Z"
+   "lastSeen": "2026-12-19T15:10:19.082Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,10 +47,36 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-19T14:54:03.257Z"
+   "lastSeen": "2026-12-19T15:10:19.082Z"
   }
  ],
  "closed": [
+  {
+   "id": "wave:2026-12-19",
+   "severity": "red",
+   "title": "Wave: 8 leave the ads tonight, 5 ready to replace (33 → 30 tomorrow)",
+   "detail": "Switch off (0/8 done): H-1981, H-1983, H-1987, K-24905, L-1240, L-2507, T-8003, T-8053. Enter a trial (0/5 done): L-1010, T-8017, L-6301, T-8009, T-8047. Need a new video first: K-6729, L-9803, H-1908.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
+   "status": "closed",
+   "firstSeen": "2026-12-19T00:10:55.030Z",
+   "lastSeen": "2026-12-19T14:54:03.257Z",
+   "closedAt": "2026-12-19T15:10:19.082Z",
+   "closedWhy": "executed: switch-offs and trials done"
+  },
+  {
+   "id": "grow:2026-12-19",
+   "severity": "amber",
+   "title": "Grow the winners: 5 model(s) earned more budget today",
+   "detail": "H-2003 (star, rule 2), L-1181 (graduate, rule 2), T-8025 (raise, rule 3), T-8039 (raise, rule 3), T-8045 (raise, rule 3)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "closed",
+   "firstSeen": "2026-12-19T00:10:55.030Z",
+   "lastSeen": "2026-12-19T14:54:03.257Z",
+   "closedAt": "2026-12-19T15:10:19.082Z",
+   "closedWhy": "condition no longer true"
+  },
   {
    "id": "wave:2026-12-18",
    "severity": "red",
