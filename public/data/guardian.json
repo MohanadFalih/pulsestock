@@ -1,21 +1,67 @@
 {
- "generatedAt": "2026-12-18T23:40:21.721Z",
- "today": "2026-12-18",
+ "generatedAt": "2026-12-19T00:10:55.030Z",
+ "today": "2026-12-19",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 232030,
-  "operatingPerDayLastMonthSameDays": 284805
+  "operatingPerDay": 226741,
+  "operatingPerDayLastMonthSameDays": 283994
  },
  "tonight": {
-  "underAd": 35,
-  "leaving": 6,
-  "ready": 4,
-  "needVideo": 7,
-  "tomorrowIfReplaced": 33,
+  "underAd": 30,
+  "leaving": 9,
+  "ready": 3,
+  "needVideo": 3,
+  "tomorrowIfReplaced": 24,
   "offDone": 0,
   "enterDone": 0
  },
  "open": [
+  {
+   "id": "wave:2026-12-19",
+   "severity": "red",
+   "title": "Wave: 9 leave the ads tonight, 3 ready to replace (30 → 24 tomorrow)",
+   "detail": "Switch off (0/9 done): H-1981, H-1983, H-1987, K-24905, L-1181, L-1240, L-2507, T-8003, T-8053. Enter a trial (0/3 done): T-8009, L-1010, T-8047. Need a new video first: K-6729, L-9803, H-1908.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
+   "status": "open",
+   "firstSeen": "2026-12-19T00:10:55.030Z",
+   "lastSeen": "2026-12-19T00:10:55.030Z"
+  },
+  {
+   "id": "grow:2026-12-19",
+   "severity": "amber",
+   "title": "Grow the winners: 1 model(s) earned more budget today",
+   "detail": "T-8039 (raise, rule 3)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-19T00:10:55.030Z",
+   "lastSeen": "2026-12-19T00:10:55.030Z"
+  },
+  {
+   "id": "driver:wave:models",
+   "severity": "amber",
+   "title": "Wave: Models selling a day = 23.8 (target ≥ 30)",
+   "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
+   "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-17T20:42:14.836Z",
+   "lastSeen": "2026-12-19T00:10:55.030Z"
+  },
+  {
+   "id": "driver:ads:cpp",
+   "severity": "amber",
+   "title": "Ads: Ad cost per Turkey piece = $9.0 ($7.1)",
+   "detail": "Under half the break-even = raise (rule 6); above the break-even = losing.",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-19T00:10:55.030Z"
+  }
+ ],
+ "closed": [
   {
    "id": "wave:2026-12-18",
    "severity": "red",
@@ -23,9 +69,11 @@
    "detail": "Switch off (0/6 done): H-1916, H-1980, H-1981, K-6720, L-1648, T-8053. Enter a trial (0/4 done): T-8009, L-1010, T-8047, T-8017. Need a new video first: K-6729, L-9803, H-1978, H-1908, T-8046, T-8043, T-8023.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-18T00:12:09.271Z",
-   "lastSeen": "2026-12-18T23:40:21.721Z"
+   "lastSeen": "2026-12-18T23:40:21.721Z",
+   "closedAt": "2026-12-19T00:10:55.030Z",
+   "closedWhy": "day ended — NOT fully executed (0/6 off, 0/4 trials)"
   },
   {
    "id": "grow:2026-12-18",
@@ -34,9 +82,11 @@
    "detail": "H-1983 (star, rule 2), H-2002 (star, rule 2), L-2507 (raise, rule 3), T-8039 (raise, rule 3)",
    "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
    "owner": "Ads chat",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-18T00:12:09.271Z",
-   "lastSeen": "2026-12-18T23:40:21.721Z"
+   "lastSeen": "2026-12-18T23:40:21.721Z",
+   "closedAt": "2026-12-19T00:10:55.030Z",
+   "closedWhy": "condition no longer true"
   },
   {
    "id": "refused:2026-12-18",
@@ -45,9 +95,11 @@
    "detail": "L-1010: cap: 5 creates a day · T-8047: cap: 5 creates a day · T-8017: cap: 5 creates a day · L-1800: tried before (old TEST set) — needs a new video · T-8023: cap: 5 creates a day · T-8009: cap: 5 creates a day",
    "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
    "owner": "Posting (staff)",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-18T07:29:34.987Z",
-   "lastSeen": "2026-12-18T23:40:21.721Z"
+   "lastSeen": "2026-12-18T23:40:21.721Z",
+   "closedAt": "2026-12-19T00:10:55.030Z",
+   "closedWhy": "condition no longer true"
   },
   {
    "id": "driver:demand:orders",
@@ -56,34 +108,12 @@
    "detail": "Bookings from Turkey per day. Falls with spend, weak models or slow chat replies.",
    "fix": "See the driver on the Guardian page.",
    "owner": "Owner",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-18T00:12:09.271Z",
-   "lastSeen": "2026-12-18T23:40:21.721Z"
+   "lastSeen": "2026-12-18T23:40:21.721Z",
+   "closedAt": "2026-12-19T00:10:55.030Z",
+   "closedWhy": "condition no longer true"
   },
-  {
-   "id": "driver:wave:models",
-   "severity": "amber",
-   "title": "Wave: Models selling a day = 23.9 (target ≥ 30)",
-   "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
-   "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-18T23:40:21.721Z"
-  },
-  {
-   "id": "driver:ads:cpp",
-   "severity": "amber",
-   "title": "Ads: Ad cost per Turkey piece = $9.0 ($7.0)",
-   "detail": "Under half the break-even = raise (rule 6); above the break-even = losing.",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-18T23:40:21.721Z"
-  }
- ],
- "closed": [
   {
    "id": "wave:2026-12-17",
    "severity": "red",
@@ -251,45 +281,6 @@
    "firstSeen": "2026-12-15T16:12:13.154Z",
    "lastSeen": "2026-12-16T06:10:04.957Z",
    "closedAt": "2026-12-16T06:39:15.713Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "wave:2026-12-15",
-   "severity": "red",
-   "title": "Wave: 9 leave the ads tonight, 3 ready to replace (39 → 33 tomorrow)",
-   "detail": "Switch off (0/9 done): H-1908, H-1954, H-1970, H-1997, K-6729, T-8023, T-8024, T-8043, T-8046. Enter a trial (0/3 done): K-24905, L-1010, T-8017. Need a new video first: L-9803, T-8014.",
-   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
-   "owner": "Ads chat + posting chat",
-   "status": "closed",
-   "firstSeen": "2026-12-15T00:10:28.354Z",
-   "lastSeen": "2026-12-15T23:40:20.781Z",
-   "closedAt": "2026-12-16T00:10:42.762Z",
-   "closedWhy": "day ended — NOT fully executed (0/9 off, 0/3 trials)"
-  },
-  {
-   "id": "grow:2026-12-15",
-   "severity": "amber",
-   "title": "Grow the winners: 10 model(s) earned more budget today",
-   "detail": "H-1951 (raise, rule 6), H-1983 (star, rule 1), H-1986 (star, rule 1), H-1994 (raise, rule 6), H-2002 (star, rule 1), L-2507 (second, rule 6), T-8039 (second, rule 6), T-8045 (graduate, rule 1), T-8053 (star, rule 1), T-8073 (second, rule 6)",
-   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-15T00:10:28.354Z",
-   "lastSeen": "2026-12-15T23:40:20.781Z",
-   "closedAt": "2026-12-16T00:10:42.762Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "refused:2026-12-15",
-   "severity": "amber",
-   "title": "Autopilot could not open 3 trial(s) — a person is needed",
-   "detail": "T-8017: T-8017: every page post found has no photo/video for ads — needs a new video pos · L-9803: L-9803: every page post found has no photo/video for ads — needs a new video pos · L-1010: L-1010: every page post found has no photo/video for ads — needs a new video pos",
-   "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
-   "owner": "Posting (staff)",
-   "status": "closed",
-   "firstSeen": "2026-12-15T13:41:06.925Z",
-   "lastSeen": "2026-12-15T23:40:20.781Z",
-   "closedAt": "2026-12-16T00:10:42.762Z",
    "closedWhy": "condition no longer true"
   }
  ]
