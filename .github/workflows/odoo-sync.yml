@@ -78,18 +78,24 @@ jobs:
         run: node --experimental-strip-types --no-warnings scripts/journal_run.ts
 
       - name: Autopilot clock (10:00 / 16:00 enter, 21:00 night — Baghdad)
+        # 19 Dec: the 10:00 Odoo read failed (Odoo.sh restarting after a merge) and the whole
+        # clock was skipped — no day trials, no posting list. The clock runs even if a sync step fails.
+        if: ${{ always() }}
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           H=$(TZ=Asia/Baghdad date +%H)
           # syncs run twice an hour — start the autopilot (and posting) only from the first one
+          # posting list: any first-of-hour sync from 10:00 to 13:00 starts it until today's list is sent
+          # (ops/posting_log.json), so one failed hour no longer skips the day
+          if [ "$(date -u +%M)" -lt 20 ] && [ "$H" -ge 10 ] && [ "$H" -le 13 ] && ! grep -q "\"$(TZ=Asia/Baghdad date +%F)\"" ops/posting_log.json 2>/dev/null; then
+            gh workflow run posting.yml --ref main -R "$GITHUB_REPOSITORY" && echo "posting started"
+          fi
           if [ "$(date -u +%M)" -ge 20 ]; then echo "autopilot: already started this hour"; exit 0; fi
           case "$H" in 10|16) MODE=enter ;; 21) MODE=night ;; *) echo "not an autopilot hour ($H)"; exit 0 ;; esac
           gh workflow run autopilot.yml --ref main -f mode=$MODE -R "$GITHUB_REPOSITORY"
           echo "autopilot started: $MODE"
-          # the daily posting list goes to the Telegram group in the 10:00 hour (sent once a day)
-          if [ "$H" = "10" ]; then gh workflow run posting.yml --ref main -R "$GITHUB_REPOSITORY"; echo "posting started"; fi
 
       - name: Purchase sender clock (hourly — GitHub's own cron for it did not fire on 12 Dec)
         continue-on-error: true
