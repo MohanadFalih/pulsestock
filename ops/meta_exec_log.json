@@ -114205,5 +114205,88 @@
   "day": "2026-12-19",
   "name": "TEST LAB T-8029",
   "result": "done"
+ },
+ {
+  "id": "ap-2026-12-19-retire-H-1978",
+  "op": "pause_model",
+  "target": "",
+  "why": "rules page §2: H-1978 graduated (SCALE spent $8.5) → TEST ad off",
+  "at": "2026-12-19T16:12+03:00",
+  "day": "2026-12-19",
+  "paused": [
+   "TEST V2 H-1978"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-19-retire-H-1998",
+  "op": "pause_model",
+  "target": "",
+  "why": "rules page §2: H-1998 graduated (SCALE live) → TEST ad off",
+  "at": "2026-12-19T16:12+03:00",
+  "day": "2026-12-19",
+  "paused": [
+   "TEST H-1998"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-19-retire-H-2002",
+  "op": "pause_model",
+  "target": "",
+  "why": "rules page §2: H-2002 graduated (SCALE spent $22.9) → TEST ad off",
+  "at": "2026-12-19T16:12+03:00",
+  "day": "2026-12-19",
+  "note": "no active test ad set for H-2002",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-19-retire-H-2003",
+  "op": "pause_model",
+  "target": "",
+  "why": "rules page §2: H-2003 graduated (SCALE live) → TEST ad off",
+  "at": "2026-12-19T16:12+03:00",
+  "day": "2026-12-19",
+  "paused": [
+   "TEST H-2003"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-19-16h-test-K-6729",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: K-6729 3 pc(s) in 7 days · trial ended 2026-12-15 → enters ONLY with a new video · supplier 110 · new video 2026-12-19",
+  "at": "2026-12-19T16:12+03:00",
+  "day": "2026-12-19",
+  "adset": "120253989373010723",
+  "ads": [
+   {
+    "ad": "120253989373460723",
+    "post": "115435042437123_1662034362626350"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-19-16h-test-H-1908",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1908 1 pc(s) in 7 days · trial ended 2026-12-15 → enters ONLY with a new video · supplier 121 · new video 2026-12-19",
+  "at": "2026-12-19T16:12+03:00",
+  "day": "2026-12-19",
+  "adset": "120253989377470723",
+  "ads": [
+   {
+    "ad": "120253989377950723",
+    "post": "115435042437123_1662047015958418"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
  }
 ]

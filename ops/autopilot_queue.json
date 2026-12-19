@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-18T18:10:58.364Z",
- "today": "2026-12-18",
- "mode": "night",
+ "generatedAt": "2026-12-19T13:12:03.588Z",
+ "today": "2026-12-19",
+ "mode": "enter",
  "summary": {
-  "underAd": 35,
-  "leaving": 6,
-  "ready": 4,
-  "needVideo": 8
+  "underAd": 33,
+  "leaving": 9,
+  "ready": 5,
+  "needVideo": 3
  },
  "actions": [
   {
@@ -2766,27 +2766,54 @@
    "why": "autopilot rule 3: H-1986 3 days $9.0/pc < half break-even $9.1 with 6 pcs → +20% on the SCALE set"
   },
   {
-   "id": "ap-2026-12-18-raise-L-2507",
-   "op": "raise_model",
-   "code": "L-2507",
-   "pct": 20,
-   "rule": "3",
-   "why": "autopilot rule 3: L-2507 3 days $3.2/pc < half break-even $5.0 with 11 pcs → +20% on the SCALE set"
+   "id": "ap-2026-12-19-retire-H-1978",
+   "op": "pause_model",
+   "code": "H-1978",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-1978 graduated (SCALE spent $8.5) → TEST ad off"
   },
   {
-   "id": "ap-2026-12-18-raise-T-8039",
-   "op": "raise_model",
-   "code": "T-8039",
-   "pct": 20,
-   "rule": "3",
-   "why": "autopilot rule 3: T-8039 3 days $4.8/pc < half break-even $8.9 with 7 pcs → +20% on the SCALE set"
+   "id": "ap-2026-12-19-retire-H-1998",
+   "op": "pause_model",
+   "code": "H-1998",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-1998 graduated (SCALE live) → TEST ad off"
   },
   {
-   "id": "ap-2026-12-18-lp",
-   "op": "balance",
-   "rule": "6",
-   "lp_only": true,
-   "why": "rules page §6: LAST PIECES held at 50$; record the total vs the ceiling"
+   "id": "ap-2026-12-19-retire-H-2002",
+   "op": "pause_model",
+   "code": "H-2002",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-2002 graduated (SCALE spent $22.9) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-19-retire-H-2003",
+   "op": "pause_model",
+   "code": "H-2003",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: H-2003 graduated (SCALE live) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-19-16h-test-K-6729",
+   "op": "create_test",
+   "code": "K-6729",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-15",
+   "rule": "1",
+   "why": "autopilot rule 1: K-6729 3 pc(s) in 7 days · trial ended 2026-12-15 → enters ONLY with a new video · supplier 110 · new video 2026-12-19"
+  },
+  {
+   "id": "ap-2026-12-19-16h-test-H-1908",
+   "op": "create_test",
+   "code": "H-1908",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-15",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1908 1 pc(s) in 7 days · trial ended 2026-12-15 → enters ONLY with a new video · supplier 121 · new video 2026-12-19"
   }
  ]
 }
