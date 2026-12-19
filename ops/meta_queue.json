@@ -5591,6 +5591,22 @@
     "filtering": "[{\"field\":\"name\",\"operator\":\"CONTAIN\",\"value\":\"TEMPLATE\"}]",
     "limit": "10"
    }
+  },
+  {
+   "op": "raw",
+   "target": "120253981987180723",
+   "rule": "read",
+   "id": "2026-12-19-raw-template-full",
+   "why": "read-only: full settings of the messaging-purchase template, to create trial ad sets from scratch (copies are refused #2490408)",
+   "fields": "name,campaign_id,optimization_goal,destination_type,promoted_object,billing_event,bid_strategy,attribution_spec,targeting,is_dynamic_creative,pacing_type,optimization_sub_event,dsa_beneficiary,dsa_payor,daily_budget,multi_optimization_goal_weight"
+  },
+  {
+   "op": "raw",
+   "target": "120253253012680723",
+   "rule": "read",
+   "id": "2026-12-19-raw-test-campaign",
+   "why": "read-only: TEST PRODUCTS campaign objective/settings",
+   "fields": "name,objective,buying_type,special_ad_categories,smart_promotion_type,bid_strategy,daily_budget,is_budget_schedule_enabled"
   }
  ]
 }
