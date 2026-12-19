@@ -1,9 +1,37 @@
 {
- "syncedAt": "2026-12-19T19:47:57.689234+00:00",
+ "syncedAt": "2026-12-19T20:04:14.185183+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
  "products": [
+  {
+   "odooId": 7854,
+   "name": "H-2008",
+   "sku": "H-2008",
+   "category": "All",
+   "supplier": null,
+   "stage": "created",
+   "odooCreatedDate": "2026-12-19",
+   "firstOrderDate": null,
+   "lastOrderDate": null,
+   "orders": 0,
+   "units": 0,
+   "revenue": 0,
+   "delivered": 0,
+   "returned": 0,
+   "unitsBoughtFromSupplier": 0,
+   "returnedStock": 0,
+   "unitPrice": 78000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": null,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
   {
    "odooId": 7853,
    "name": "M-5672ZNNK1102",
@@ -14852,20 +14880,20 @@
    "sku": "H-1959",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-11-05",
    "firstOrderDate": "2026-11-07",
-   "lastOrderDate": "2026-12-01",
-   "orders": 8,
-   "units": 8,
-   "revenue": 584000,
+   "lastOrderDate": "2026-12-19",
+   "orders": 9,
+   "units": 9,
+   "revenue": 631000,
    "delivered": 8,
    "returned": 4,
    "unitsBoughtFromSupplier": 8,
    "returnedStock": 4,
    "unitPrice": 73000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 18,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 1,
     "lastChecked": "2026-12-19T15:14:24Z",
@@ -52709,6 +52737,11 @@
      1,
      1,
      73000
+    ],
+    "2026-12-19": [
+     1,
+     1,
+     47000
     ]
    },
    "7510": {
@@ -66626,10 +66659,29 @@
    "2026-12-16": 40,
    "2026-12-17": 38,
    "2026-12-18": 41,
-   "2026-12-19": 44
+   "2026-12-19": 45
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36555",
+   "d": "2026-12-19",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1959",
+     "pid": 732912,
+     "qty": 1,
+     "price": 47000,
+     "discPct": 0,
+     "del": 0,
+     "var": "رصاصي فاتح / Gri, 42"
+    }
+   ],
+   "src": "Instagram"
+  },
   {
    "id": "S36554",
    "d": "2026-12-19",
@@ -223016,6 +223068,150 @@
    "qty": 0,
    "cost": 33646,
    "created": "2026-12-17",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "H-2008",
+   "model": "H-2008",
+   "qty": 0,
+   "cost": 37188,
+   "created": "2026-12-19",
    "costSrc": "vendor"
   },
   {
