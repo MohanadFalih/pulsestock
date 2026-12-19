@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:39:38.174Z",
+ "generatedAt": "2026-12-19T21:09:44.148Z",
  "today": "2026-12-19",
  "summary": {
   "byKind": {
@@ -8,6 +8,12 @@
     "wrong": 0,
     "pending": 15,
     "info": 3
+   },
+   "cut": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 2,
+    "info": 2
    },
    "star": {
     "right": 2,
@@ -21,12 +27,6 @@
     "pending": 23,
     "info": 0
    },
-   "graduate": {
-    "right": 1,
-    "wrong": 0,
-    "pending": 8,
-    "info": 1
-   },
    "enter": {
     "right": 5,
     "wrong": 5,
@@ -39,17 +39,17 @@
     "pending": 13,
     "info": 1
    },
+   "graduate": {
+    "right": 1,
+    "wrong": 0,
+    "pending": 7,
+    "info": 1
+   },
    "extend": {
     "right": 6,
     "wrong": 7,
     "pending": 3,
     "info": 0
-   },
-   "cut": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 1,
-    "info": 2
    },
    "second": {
     "right": 1,
@@ -118,6 +118,19 @@
    "grade": "pending"
   },
   {
+   "id": "2026-12-19:cut:H-2002",
+   "day": "2026-12-19",
+   "model": "H-2002",
+   "kind": "cut",
+   "rule": "4",
+   "why": "$27.6 spent since the last booking (2026-12-18) > 1.5 × break-even $26.8 → switch the spending ad off",
+   "breakEven": 17.84,
+   "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
+   "dueOn": "2026-12-22",
+   "executed": true,
+   "grade": "pending"
+  },
+  {
    "id": "2026-12-19:star:H-2003",
    "day": "2026-12-19",
    "model": "H-2003",
@@ -139,19 +152,6 @@
    "why": "day 4: 2 pcs at $10.1/pc → switch off",
    "breakEven": 20.41,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
-   "dueOn": "2026-12-26",
-   "executed": true,
-   "grade": "pending"
-  },
-  {
-   "id": "2026-12-19:graduate:L-1181",
-   "day": "2026-12-19",
-   "model": "L-1181",
-   "kind": "graduate",
-   "rule": "2",
-   "why": "day 7 (extended): 5 pcs ≥ 5 → SCALE 12$",
-   "breakEven": 18.65,
-   "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $18.6",
    "dueOn": "2026-12-26",
    "executed": true,
    "grade": "pending"
