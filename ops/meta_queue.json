@@ -5607,6 +5607,15 @@
    "id": "2026-12-19-raw-test-campaign",
    "why": "read-only: TEST PRODUCTS campaign objective/settings",
    "fields": "name,objective,buying_type,special_ad_categories,smart_promotion_type,bid_strategy,daily_budget,is_budget_schedule_enabled"
+  },
+  {
+   "id": "2026-12-19-lab2-T-8029",
+   "op": "create_test",
+   "code": "T-8029",
+   "prefix": "TEST LAB",
+   "budget": 6,
+   "rule": "6",
+   "why": "price lab (owner 19 Dec): T-8029 99k → 89k; first trial created fresh on the messaging-purchase goal (test of the new path)"
   }
  ]
 }
