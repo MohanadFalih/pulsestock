@@ -5624,6 +5624,13 @@
    "id": "2026-12-19-raw-lab-T8029-goal",
    "why": "read-only: confirm the goal of the new T-8029 trial",
    "fields": "name,optimization_goal,destination_type,effective_status,daily_budget"
+  },
+  {
+   "id": "2026-12-19-pause-lab-T-8029-oldgoal",
+   "op": "pause",
+   "target": "120253988527040723",
+   "rule": "owner",
+   "why": "owner 19 Dec: lab trials wait for the messaging-purchase goal; this one fell back to the old goal — paused, reversible"
   }
  ]
 }
