@@ -234,7 +234,32 @@ _tpl_ad = {}
 # Owner 18 Dec: trials learn from purchases through messaging (our sender's business_messaging events),
 # not "website purchases" (2–8 a day since 13 Dec). Template made by the owner in Ads Manager, paused:
 # MESSAGING_PURCHASE_CONVERSION, Messenger + Instagram. Old template: 120253586159010723 (TEST H-1980).
-TEST_TEMPLATE_ADSET = "120253981987180723"   # TEMPLATE | MSG PURCHASE (paused) — settings source
+OLD_TEST_TEMPLATE_ADSET = "120253586159010723"   # TEST H-1980 (paused) — website-purchase goal
+# Owner 18–19 Dec: trials learn from purchases through messaging. Meta refuses COPIES of this template
+# (#2490408), so sets are created from scratch with its settings (fresh_adset); if Meta refuses that too,
+# the trial falls back to a copy of the old template so no trial is lost.
+TEST_TEMPLATE_ADSET = "120253981987180723"   # TEMPLATE | MSG PURCHASE (paused) — MESSAGING_PURCHASE_CONVERSION
+FRESH_TEMPLATES = {"120253981987180723"}
+_FRESH_FIELDS = ("campaign_id,optimization_goal,destination_type,promoted_object,billing_event,bid_strategy,"
+                 "attribution_spec,targeting")
+
+
+def make_set(tpl_set, name, budget, cents):
+    """A new PAUSED ad set like tpl_set: copied, or for FRESH_TEMPLATES created from its settings."""
+    if tpl_set in FRESH_TEMPLATES:
+        t = call("GET", tpl_set, {"fields": _FRESH_FIELDS})
+        body = {"name": name, "status": "PAUSED", "daily_budget": str(int(budget * cents))}
+        for k in _FRESH_FIELDS.split(","):
+            if k in t:
+                body[k] = json.dumps(t[k]) if isinstance(t[k], (dict, list)) else str(t[k])
+        try:
+            return call("POST", f"act_{ACCOUNT}/adsets", body)["id"]
+        except Exception as fx:  # noqa: BLE001
+            if "2490408" not in str(fx):
+                raise
+            print(f"fresh ad set refused (#2490408) — falling back to the old template for {name}")
+            tpl_set = OLD_TEST_TEMPLATE_ADSET
+    return call("POST", f"{tpl_set}/copies", {"deep_copy": "false", "status_option": "PAUSED"})["copied_adset_id"]
 TEST_TEMPLATE_AD = "120253586159070723"
 TEST_BUDGET_USD = 6.0
 WELCOME_SOURCE_CREATIVE = "1453926309575029"  # SCALE H-1978: saved template "Start conversations 21/10/2026"
@@ -324,8 +349,7 @@ def waiting_shell(a, code, prefix, budget, tpl_set, why, cents):
         _run_total = active_daily_total(cents)
     if _run_total + budget > CEILING_USD + 0.01:
         raise Reject(f"ceiling: {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — waits for tomorrow")
-    new_set = a.get("reuse_adset") or call("POST", f"{tpl_set}/copies",
-                   {"deep_copy": "false", "status_option": "PAUSED"})["copied_adset_id"]
+    new_set = a.get("reuse_adset") or make_set(tpl_set, f"{prefix} {code}", budget, cents)
     call("POST", new_set, {"name": f"{prefix} {code}"})
     call("POST", new_set, {"daily_budget": str(int(budget * cents))})
     call("POST", new_set, {"status": "ACTIVE"})
@@ -410,8 +434,7 @@ def create_test(a, cents):
     if not any("offline_conversion" in t.get("action.type", []) for t in tracking):
         tracking.append({"action.type": ["offline_conversion"], "dataset": ["950131427639553"]})
 
-    new_set = a.get("reuse_adset") or call("POST", f"{tpl_set}/copies",
-                   {"deep_copy": "false", "status_option": "PAUSED"})["copied_adset_id"]
+    new_set = a.get("reuse_adset") or make_set(tpl_set, f"{prefix} {code}", budget, cents)
     out = {"adset": new_set, "ads": []}
     step = "rename"
     try:
