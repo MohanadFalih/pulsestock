@@ -234,7 +234,7 @@ _tpl_ad = {}
 # Owner 18 Dec: trials learn from purchases through messaging (our sender's business_messaging events),
 # not "website purchases" (2–8 a day since 13 Dec). Template made by the owner in Ads Manager, paused:
 # MESSAGING_PURCHASE_CONVERSION, Messenger + Instagram. Old template: 120253586159010723 (TEST H-1980).
-TEST_TEMPLATE_ADSET = "120253981987180723"   # TEMPLATE | MSG PURCHASE (paused) — settings source
+TEST_TEMPLATE_ADSET = "120253586159010723"   # TEST H-1980 (paused) — back 19 Dec: Meta refuses API copies of the messaging-purchase template (#2490408)
 TEST_TEMPLATE_AD = "120253586159070723"
 TEST_BUDGET_USD = 6.0
 WELCOME_SOURCE_CREATIVE = "1453926309575029"  # SCALE H-1978: saved template "Start conversations 21/10/2026"
