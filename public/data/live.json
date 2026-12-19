@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-19T08:45:42.763467+00:00",
+ "syncedAt": "2026-12-19T09:04:54.506955+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -14117,15 +14117,15 @@
    "odooCreatedDate": "2026-11-07",
    "firstOrderDate": "2026-11-12",
    "lastOrderDate": "2026-12-19",
-   "orders": 38,
-   "units": 39,
-   "revenue": 4407000,
+   "orders": 39,
+   "units": 40,
+   "revenue": 4520000,
    "delivered": 25,
    "returned": 1,
    "unitsBoughtFromSupplier": 38,
    "returnedStock": 1,
    "unitPrice": 113000.0,
-   "orderVelocity7d": 2.57,
+   "orderVelocity7d": 2.71,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 99,
@@ -26558,17 +26558,17 @@
    "stage": "selling",
    "odooCreatedDate": "2026-09-28",
    "firstOrderDate": "2026-09-29",
-   "lastOrderDate": "2026-12-17",
-   "orders": 104,
-   "units": 106,
-   "revenue": 8182000,
+   "lastOrderDate": "2026-12-19",
+   "orders": 105,
+   "units": 107,
+   "revenue": 8260000,
    "delivered": 104,
    "returned": 13,
    "unitsBoughtFromSupplier": 101,
    "returnedStock": 9,
    "unitPrice": 78000.0,
-   "orderVelocity7d": 0.43,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 0.57,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 161,
     "lastChecked": "2026-12-18T15:05:41Z",
@@ -32544,20 +32544,20 @@
    "sku": "K-6647",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-08-31",
    "firstOrderDate": "2026-08-31",
-   "lastOrderDate": "2026-11-24",
-   "orders": 141,
-   "units": 145,
-   "revenue": 15968950,
+   "lastOrderDate": "2026-12-19",
+   "orders": 142,
+   "units": 147,
+   "revenue": 16116950,
    "delivered": 145,
    "returned": 29,
    "unitsBoughtFromSupplier": 123,
    "returnedStock": 7,
    "unitPrice": 116000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 25,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 115,
     "lastChecked": "2026-12-18T15:18:11Z",
@@ -52292,9 +52292,9 @@
      113000
     ],
     "2026-12-19": [
-     1,
-     1,
-     113000
+     2,
+     2,
+     226000
     ]
    },
    "7522": {
@@ -56743,6 +56743,11 @@
      1,
      1,
      78000
+    ],
+    "2026-12-19": [
+     1,
+     1,
+     78000
     ]
    },
    "7362": {
@@ -59399,6 +59404,11 @@
      1,
      2,
      232000
+    ],
+    "2026-12-19": [
+     1,
+     2,
+     148000
     ]
    },
    "7284": {
@@ -66461,10 +66471,80 @@
    "2026-12-16": 40,
    "2026-12-17": 38,
    "2026-12-18": 41,
-   "2026-12-19": 20
+   "2026-12-19": 23
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36524",
+   "d": "2026-12-19",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8039",
+     "pid": 733186,
+     "qty": 1,
+     "price": 113000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 1"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36523",
+   "d": "2026-12-19",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "K-6647-beige-46",
+     "pid": 729050,
+     "qty": 1,
+     "price": 74000,
+     "discPct": 0,
+     "del": 0,
+     "var": "بيج / Bej, 46"
+    },
+    {
+     "sku": "K-6647",
+     "pid": 730643,
+     "qty": 1,
+     "price": 74000,
+     "discPct": 0,
+     "del": 0,
+     "var": "فيزون / Vizon, 46"
+    }
+   ],
+   "src": "Instagram"
+  },
+  {
+   "id": "S36522",
+   "d": "2026-12-19",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1916",
+     "pid": 730469,
+     "qty": 1,
+     "price": 78000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 46"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36521",
    "d": "2026-12-19",
