@@ -55,6 +55,7 @@ def _ceiling():
 
 
 CEILING_USD = _ceiling()
+LAB_CEILING_USD = float(os.environ.get("META_EXEC_LAB_CEILING", "600"))   # owner 18 Dec: lab trials up to 600$
 
 
 def _lp_freeze_until():
@@ -387,12 +388,13 @@ def create_test(a, cents):
     # Rules page §5 (owner 17 Dec): the ceiling (500$) is a hard cap with no cutting games — a new
     # set opens only if it fits. The night plan queues graduations before trials, so a star takes
     # the room first and a trial that does not fit waits for tomorrow.
-    if _run_total + budget > CEILING_USD + 0.01:
+    ceiling = max(CEILING_USD, LAB_CEILING_USD) if "-lab-" in str(a.get("id", "")) else CEILING_USD
+    if _run_total + budget > ceiling + 0.01:
         if str(a.get("prefix", "TEST")).upper() == "SCALE":
             # page §5: at the ceiling the graduation takes its place first (trials wait)
             print(f"ceiling {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — graduation opens first (page §5)", flush=True)
         else:
-            raise Reject(f"ceiling: {_run_total:.0f}+{budget:.0f} > {CEILING_USD:.0f}$ — waits for tomorrow")
+            raise Reject(f"ceiling: {_run_total:.0f}+{budget:.0f} > {ceiling:.0f}$ — waits for tomorrow")
 
     if tpl_ad not in _tpl_ad:
         _tpl_ad[tpl_ad] = call("GET", tpl_ad, {"fields": "tracking_specs,creative{asset_feed_spec,degrees_of_freedom_spec}"})
@@ -1190,9 +1192,13 @@ def main():
             # logged; a run creates at most 8 sets, the rest wait for a fresh plan.
             # Owner 15 Dec: at most 5 new sets a day (trials + graduations) across all runs — a
             # steady wave without days of 9–17 creates and the budget trims that came with them.
+            # Owner 18 Dec (page §5): price-lab trials («-lab-» ids, prefix TEST LAB) have their own
+            # 10 a day on top of the 5, and may use the ceiling up to LAB_CEILING_USD.
+            is_lab = "-lab-" in str(a.get("id", ""))
             made_today = sum(1 for e in log if e.get("op") == "create_test" and e.get("result") == "done"
-                             and e.get("day") == today and not e.get("needs_video"))
-            day_cap = int(os.environ.get("META_EXEC_MAX_CREATES_DAY", "5"))
+                             and e.get("day") == today and not e.get("needs_video")
+                             and (("-lab-" in str(e.get("id", ""))) == is_lab))
+            day_cap = int(os.environ.get("META_EXEC_MAX_LAB_DAY", "10")) if is_lab else int(os.environ.get("META_EXEC_MAX_CREATES_DAY", "5"))
             if a.get("op") == "create_test" and (created >= max_creates or made_today >= day_cap):
                 log.append({"id": a.get("id"), "op": a.get("op"), "target": str(a.get("target", "")),
                             "why": a.get("why", ""), "at": now.isoformat(timespec="minutes"), "day": today,
