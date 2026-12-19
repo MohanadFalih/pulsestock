@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T13:11:33.034Z",
+ "generatedAt": "2026-12-19T13:40:57.091Z",
  "today": "2026-12-19",
  "summary": {
   "byKind": {
@@ -18,8 +18,14 @@
    "off": {
     "right": 10,
     "wrong": 1,
-    "pending": 24,
+    "pending": 23,
     "info": 0
+   },
+   "graduate": {
+    "right": 1,
+    "wrong": 0,
+    "pending": 8,
+    "info": 1
    },
    "enter": {
     "right": 5,
@@ -31,12 +37,6 @@
     "right": 1,
     "wrong": 0,
     "pending": 14,
-    "info": 1
-   },
-   "graduate": {
-    "right": 1,
-    "wrong": 0,
-    "pending": 7,
     "info": 1
    },
    "extend": {
@@ -97,7 +97,7 @@
    "model": "H-1983",
    "kind": "guard",
    "rule": "4",
-   "why": "7 days $82.3 for 7 pcs ($11.8/pc) > break-even $9.7 → all ads off, rest 7–10 days",
+   "why": "7 days $83.5 for 7 pcs ($11.9/pc) > break-even $9.7 → all ads off, rest 7–10 days",
    "breakEven": 9.67,
    "prediction": "resting 7 days saves the spend above break-even $9.7; pieces without ads recorded",
    "dueOn": "2026-12-26",
@@ -110,7 +110,7 @@
    "model": "H-1987",
    "kind": "guard",
    "rule": "4",
-   "why": "7 days $80.6 for 4 pcs ($20.2/pc) > break-even $18.0 → all ads off, rest 7–10 days",
+   "why": "7 days $81.1 for 4 pcs ($20.3/pc) > break-even $18.0 → all ads off, rest 7–10 days",
    "breakEven": 18.04,
    "prediction": "resting 7 days saves the spend above break-even $18.0; pieces without ads recorded",
    "dueOn": "2026-12-26",
@@ -127,7 +127,7 @@
    "breakEven": 18.24,
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $18.2",
    "dueOn": "2026-12-26",
-   "executed": false,
+   "executed": true,
    "grade": "pending"
   },
   {
@@ -136,7 +136,7 @@
    "model": "K-24905",
    "kind": "off",
    "rule": "2",
-   "why": "day 4: 2 pcs at $8.9/pc → switch off",
+   "why": "day 4: 2 pcs at $9.1/pc → switch off",
    "breakEven": 20.41,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-26",
@@ -144,14 +144,14 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-19:off:L-1181",
+   "id": "2026-12-19:graduate:L-1181",
    "day": "2026-12-19",
    "model": "L-1181",
-   "kind": "off",
+   "kind": "graduate",
    "rule": "2",
-   "why": "day 7 (extended): 4 pcs < 5 → switch off and replace tonight",
+   "why": "day 7 (extended): 5 pcs ≥ 5 → SCALE 12$",
    "breakEven": 18.65,
-   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $18.6",
    "dueOn": "2026-12-26",
    "executed": false,
    "grade": "pending"
@@ -214,7 +214,7 @@
    "model": "T-8025",
    "kind": "raise",
    "rule": "3",
-   "why": "3 days $5.4/pc < half break-even $8.2 with 3 pcs → +20% on the SCALE set",
+   "why": "3 days $5.5/pc < half break-even $8.2 with 3 pcs → +20% on the SCALE set",
    "breakEven": 16.38,
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $16.4",
    "dueOn": "2026-12-26",
