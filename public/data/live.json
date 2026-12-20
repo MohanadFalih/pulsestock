@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-20T07:59:21.006594+00:00",
+ "syncedAt": "2026-12-20T08:33:34.798854+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -4944,9 +4944,9 @@
    "units": 3,
    "revenue": 339000,
    "delivered": 3,
-   "returned": 1,
+   "returned": 2,
    "unitsBoughtFromSupplier": 2,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 113000.0,
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 5,
@@ -14288,20 +14288,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-11-07",
    "firstOrderDate": "2026-11-12",
-   "lastOrderDate": "2026-12-19",
-   "orders": 39,
-   "units": 40,
-   "revenue": 4520000,
+   "lastOrderDate": "2026-12-20",
+   "orders": 40,
+   "units": 41,
+   "revenue": 4633000,
    "delivered": 29,
-   "returned": 1,
+   "returned": 2,
    "unitsBoughtFromSupplier": 39,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 113000.0,
-   "orderVelocity7d": 2.14,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 2.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 98,
-    "lastChecked": "2026-12-19T09:01:10Z",
+    "qty": 97,
+    "lastChecked": "2026-12-20T08:24:11Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -14338,7 +14338,7 @@
      {
       "color": "أسود / Siyah",
       "size": "1",
-      "qty": 8,
+      "qty": 7,
       "product_id": 733186
      },
      {
@@ -14764,7 +14764,7 @@
    "units": 4,
    "revenue": 266000,
    "delivered": 4,
-   "returned": 2,
+   "returned": 3,
    "unitsBoughtFromSupplier": 3,
    "returnedStock": 1,
    "unitPrice": 76000.0,
@@ -40372,9 +40372,9 @@
    "units": 71,
    "revenue": 4005000,
    "delivered": 68,
-   "returned": 15,
+   "returned": 16,
    "unitsBoughtFromSupplier": 62,
-   "returnedStock": 3,
+   "returnedStock": 4,
    "unitPrice": 83000.0,
    "orderVelocity7d": 0.57,
    "daysSinceLastOrder": 1,
@@ -43770,9 +43770,9 @@
    "units": 15,
    "revenue": 525000,
    "delivered": 15,
-   "returned": 9,
+   "returned": 10,
    "unitsBoughtFromSupplier": 10,
-   "returnedStock": 1,
+   "returnedStock": 2,
    "unitPrice": 78000.0,
    "orderVelocity7d": 0.29,
    "daysSinceLastOrder": 5,
@@ -49044,9 +49044,9 @@
   }
  ],
  "shop": {
-  "stockUnits": 1566,
-  "stockValue": 47870129,
-  "stockVariants": 1183
+  "stockUnits": 1571,
+  "stockValue": 48112006,
+  "stockVariants": 1187
  },
  "daily": {
   "days": 90,
@@ -52247,6 +52247,11 @@
      2,
      2,
      226000
+    ],
+    "2026-12-20": [
+     1,
+     1,
+     113000
     ]
    },
    "7522": {
@@ -66216,6 +66221,10 @@
    "2026-12-19": [
     91,
     21
+   ],
+   "2026-12-20": [
+    0,
+    5
    ]
   },
   "orders": {
@@ -66309,10 +66318,31 @@
    "2026-12-17": 38,
    "2026-12-18": 41,
    "2026-12-19": 45,
-   "2026-12-20": 8
+   "2026-12-20": 9
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36571",
+   "d": "2026-12-20",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8039",
+     "pid": 733184,
+     "qty": 1,
+     "price": 113000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "نيلي / Laci, 3"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36570",
    "d": "2026-12-20",
@@ -70372,8 +70402,10 @@
      "qty": 1,
      "price": 113000,
      "discPct": 0,
-     "del": 1,
-     "var": "قهوائي / Kahve"
+     "del": 0,
+     "var": "قهوائي / Kahve",
+     "ret": 1,
+     "rd": "2026-12-20"
     }
    ],
    "src": "Instagram",
@@ -71269,8 +71301,10 @@
      "qty": 1,
      "price": 38000,
      "discPct": 0,
-     "del": 1,
-     "var": "Vizyon, 44"
+     "del": 0,
+     "var": "Vizyon, 44",
+     "ret": 1,
+     "rd": "2026-12-20"
     }
    ],
    "src": "Instagram",
@@ -71656,8 +71690,10 @@
      "qty": 1,
      "price": 26000,
      "discPct": 0,
-     "del": 1,
-     "var": "جملي / Camel, 44"
+     "del": 0,
+     "var": "جملي / Camel, 44",
+     "ret": 1,
+     "rd": "2026-12-20"
     }
    ],
    "src": "Facebook",
@@ -72789,8 +72825,10 @@
      "qty": 1,
      "price": 83000,
      "discPct": 0,
-     "del": 1,
-     "var": "قهوائي / Kahve, 3"
+     "del": 0,
+     "var": "قهوائي / Kahve, 3",
+     "ret": 1,
+     "rd": "2026-12-20"
     }
    ],
    "src": "Facebook",
@@ -72910,9 +72948,11 @@
      "qty": 1,
      "price": 113000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "أسود / Siyah, 1"
+     "var": "أسود / Siyah, 1",
+     "ret": 1,
+     "rd": "2026-12-20"
     }
    ],
    "src": "WhatsApp",
@@ -234446,7 +234486,7 @@
   {
    "sku": "K-9174",
    "model": "K-9174",
-   "qty": 0,
+   "qty": 1,
    "cost": 67200,
    "created": "2026-12-03"
   },
@@ -238710,7 +238750,7 @@
   {
    "sku": "L-1648",
    "model": "L-1648",
-   "qty": 0,
+   "qty": 1,
    "cost": 42000,
    "created": "2026-02-23"
   },
@@ -245060,7 +245100,7 @@
   {
    "sku": "M-1001MSA980",
    "model": "M-1001MSA980",
-   "qty": 0,
+   "qty": 1,
    "cost": 34927,
    "created": "2026-11-05"
   },
@@ -251302,7 +251342,7 @@
   {
    "sku": "M-2521MSA980",
    "model": "M-2521MSA980",
-   "qty": 1,
+   "qty": 2,
    "cost": 26000,
    "created": "2025-10-25"
   },
@@ -299154,7 +299194,7 @@
   {
    "sku": "T-8039",
    "model": "T-8039",
-   "qty": 0,
+   "qty": 1,
    "cost": 71750,
    "created": "2026-11-07"
   },
