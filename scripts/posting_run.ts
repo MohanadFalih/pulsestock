@@ -242,10 +242,12 @@ const SELVIM_REDUCE = ["BLU797", "BSK463", "PL"];
 const radar = opt("public/data/selvim-radar.json") as { rows?: { code: string; factory: string; stock_total: number; sizes_in: number; sold_7d: number; first_seen: string }[] } | null;
 const selvimWeight = (f: string) => (BLOCKED_FACTORIES.includes(f) ? 0 : SELVIM_BOOST.includes(f) ? 2 : SELVIM_REDUCE.includes(f) ? 0.5 : 1);
 const selvimBest = new Map<string, number>();
+// The new Selvim page (19 Dec) gives stock per colour only, so sizes_in is always 1: skip the size check then
+const sizesKnown = (radar?.rows ?? []).some((r) => r.sizes_in > 1);
 for (const r of radar?.rows ?? []) {
   const m = `M-${r.code}`;
   // ≥ 3 days of history so a sale is a real drop, enough stock and sizes to take orders
-  if (ageOf(r.first_seen) < 2 || r.stock_total < 20 || r.sizes_in < 3 || r.sold_7d < 3) continue;
+  if (ageOf(r.first_seen) < 2 || r.stock_total < 20 || (sizesKnown && r.sizes_in < 3) || r.sold_7d < 3) continue;
   if (used.has(m) || postedByUs(m, 14) || (lastPost(m) && ageOf(lastPost(m)!) <= 14)) continue;
   const score = r.sold_7d * selvimWeight(r.factory);
   if (score > (selvimBest.get(m) ?? 0)) selvimBest.set(m, score);   // colours of one model: keep the best
