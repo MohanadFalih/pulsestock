@@ -5850,6 +5850,17 @@
       "params": {
         "limit": 20
       }
+    },
+    {
+      "id": "2026-12-20-raw-test-goals",
+      "op": "raw",
+      "target": "120253253012680723/adsets",
+      "why": "read-only: owner asks which TEST ad sets run on messaging-purchase vs old goal",
+      "fields": "name,optimization_goal,destination_type,effective_status,created_time",
+      "params": {
+        "limit": 100,
+        "effective_status": "[\"ACTIVE\"]"
+      }
     }
   ]
 }
