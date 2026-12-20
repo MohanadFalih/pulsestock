@@ -62,8 +62,30 @@ const slot = MODE === "enter" ? `${String(now.getUTCHours() + 3).padStart(2, "0"
 // (the executor refuses a second set with the same name, so nothing doubles).
 const id = (kind: string, code: string) => `ap-${today}-${kind === "test" ? slot : ""}${kind}-${code}`;
 
+// Owner 20 Dec: trials on the messaging-purchase goal (the owner's template copies) graduate in their
+// own set (rename to SCALE + budget) instead of a new SCALE set, so they keep what they learned.
+type LogE = { id?: string; op?: string; result?: string; day?: string; adset?: string; goal?: string; code?: string };
+const msgTrialSet = (code: string): string | null => {
+  const hit = (execLog as LogE[])
+    .filter((e) => e.op === "create_test" && e.result === "done" && e.adset && ageOf(String(e.day ?? "")) <= 12 &&
+      (e.goal === "messaging" || /-lab-/.test(String(e.id ?? ""))) &&
+      (e.code === code || String(e.id ?? "").endsWith(`-${code}`)))
+    .pop();
+  return hit?.adset ?? null;
+};
+const gradInPlace = (code: string) =>
+  (execLog as LogE[]).some((e) => e.op === "graduate_inplace" && e.result === "done" && e.code === code && ageOf(String(e.day ?? "")) <= 10);
+
 for (const a of t.actions) {
   const why = `autopilot rule ${a.rule}: ${a.model} ${a.why}`;
+  // an in-place graduate is a SCALE now: the engine still sees TEST spend, so its trial verdicts are void
+  if (gradInPlace(a.model) && a.rule === "2" && ["graduate", "star", "extend", "off"].includes(a.kind)) continue;
+  const inPlace = (a.kind === "graduate" || a.kind === "star") ? msgTrialSet(a.model) : null;
+  if (inPlace) {
+    creates.push({ id: id("grad-inplace", a.model), op: "graduate_inplace", target: inPlace, code: a.model,
+      budget: a.kind === "star" ? 24 : 12, rule: a.rule, why: `${why} — in its own messaging-purchase set` } as Q);
+    continue;
+  }
   switch (a.kind) {
     case "off":
       pauses.push({ id: id("off", a.model), op: "pause_model", code: a.model, scope: "test", rule: a.rule, why });
