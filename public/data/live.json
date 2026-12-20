@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-20T06:33:23.189183+00:00",
+ "syncedAt": "2026-12-20T06:52:04.232764+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1259,17 +1259,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-12-16",
    "firstOrderDate": "2026-12-16",
-   "lastOrderDate": "2026-12-19",
+   "lastOrderDate": "2026-12-20",
    "orders": 13,
    "units": 16,
    "revenue": 639000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 16,
+   "unitsBoughtFromSupplier": 15,
    "returnedStock": 0,
    "unitPrice": 39000.0,
    "orderVelocity7d": 1.86,
-   "daysSinceLastOrder": 1,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 72,
     "lastChecked": "2026-12-19T18:10:07Z",
@@ -49137,9 +49137,14 @@
      234000
     ],
     "2026-12-19": [
-     5,
-     7,
-     273000
+     4,
+     6,
+     234000
+    ],
+    "2026-12-20": [
+     1,
+     1,
+     39000
     ]
    },
    "7825": {
@@ -66303,11 +66308,32 @@
    "2026-12-16": 40,
    "2026-12-17": 38,
    "2026-12-18": 41,
-   "2026-12-19": 46,
-   "2026-12-20": 7
+   "2026-12-19": 45,
+   "2026-12-20": 8
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36570",
+   "d": "2026-12-20",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2908",
+     "pid": 739698,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36569",
    "d": "2026-12-20",
@@ -66808,27 +66834,6 @@
     }
    ],
    "src": "Facebook"
-  },
-  {
-   "id": "S36538",
-   "d": "2026-12-19",
-   "st": "sale",
-   "fee": 5000,
-   "disc": 0,
-   "lines": [
-    {
-     "sku": "L-2908",
-     "pid": 739697,
-     "qty": 1,
-     "price": 39000,
-     "discPct": 0,
-     "del": 0,
-     "route": "turkey",
-     "var": "نيلي / Laci"
-    }
-   ],
-   "src": "Facebook",
-   "ful": "turkey"
   },
   {
    "id": "S36537",
