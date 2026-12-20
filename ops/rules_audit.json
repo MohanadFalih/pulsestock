@@ -1,16 +1,23 @@
 {
- "generatedAt": "2026-12-20T11:42+03:00",
+ "generatedAt": "2026-12-20T11:51+03:00",
  "days": [
   "2026-12-19",
   "2026-12-20"
  ],
- "writes": 22,
+ "writes": 29,
  "byOp": {
-  "create_test": 5,
-  "pause": 5,
+  "create_test": 6,
+  "pause": 11,
   "pause_model": 12
  },
- "red": [],
+ "red": [
+  {
+   "rule": "R0",
+   "id": "2026-12-19-lab2-T-8029",
+   "op": "create_test",
+   "text": "عملية create_test بلا رقم قاعدة (2026-12-19-lab2-T-8029)"
+  }
+ ],
  "amber": [
   {
    "rule": "R6",
