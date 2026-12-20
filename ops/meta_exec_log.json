@@ -114843,5 +114843,35 @@
   "day": "2026-12-20",
   "result": "error",
   "reason": "(#613) Calls to this API have exceeded the concurrent request rate limit of 1 calls per 30 seconds. | 4841018"
+ },
+ {
+  "id": "2026-12-20-lab-T-8029",
+  "op": "create_test",
+  "target": "",
+  "why": "price lab (owner 19 Dec): T-8029 99k → 89k; trial in the owner's copy of the messaging-purchase template (120253995607330723)",
+  "at": "2026-12-20T11:40+03:00",
+  "day": "2026-12-20",
+  "result": "error",
+  "reason": "{\"adset\": \"120253995607330723\", \"ads\": [], \"error_after_copy\": \"ad 1: Invalid parameter | 2446509 | \\u0646\\u0648\\u0639 \\u0648\\u062c\\u0647\\u0629 \\u0627\\u0644\\u062d\\u0645\\u0644\\u0629 \\u0627\\u0644\\u0625\\u0639\\u0644\\u0627\\u0646\\u064a\\u0629 \\u063a\\u064a\\u0631 \\u0635\\u0627\\u0644\\u062d | \\u0646\\u0648\\u0639 \\u0648\\u062c\\u0647\\u0629 \\u0627\\u0644\\u062d\\u0645\\u0644\\u0629 \\u0627\\u0644\\u0625\\u0639\\u0644\\u0627\\u0646\\u064a\\u0629 \\u063a\\u064a\\u0631 \\u0635\\u0627\\u0644\\u062d. \\u064a\\u0631\\u062c\\u0649 \\u062a\\u062d\\u062f\\u064a\\u062f \\u0646\\u0648\\u0639 \\u0648\\u062c\\u0647\\u0629 \\u0635\\u0627\\u0644\\u062d \\u0644\\u062d"
+ },
+ {
+  "id": "2026-12-20-lab-T-8038",
+  "op": "create_test",
+  "target": "",
+  "why": "price lab (owner 19 Dec): T-8038 99k → 89k; trial in the owner's copy of the messaging-purchase template (120253995607320723)",
+  "at": "2026-12-20T11:40+03:00",
+  "day": "2026-12-20",
+  "result": "error",
+  "reason": "{\"adset\": \"120253995607320723\", \"ads\": [], \"error_after_copy\": \"ad 1: Invalid parameter | 2446509 | \\u0646\\u0648\\u0639 \\u0648\\u062c\\u0647\\u0629 \\u0627\\u0644\\u062d\\u0645\\u0644\\u0629 \\u0627\\u0644\\u0625\\u0639\\u0644\\u0627\\u0646\\u064a\\u0629 \\u063a\\u064a\\u0631 \\u0635\\u0627\\u0644\\u062d | \\u0646\\u0648\\u0639 \\u0648\\u062c\\u0647\\u0629 \\u0627\\u0644\\u062d\\u0645\\u0644\\u0629 \\u0627\\u0644\\u0625\\u0639\\u0644\\u0627\\u0646\\u064a\\u0629 \\u063a\\u064a\\u0631 \\u0635\\u0627\\u0644\\u062d. \\u064a\\u0631\\u062c\\u0649 \\u062a\\u062d\\u062f\\u064a\\u062f \\u0646\\u0648\\u0639 \\u0648\\u062c\\u0647\\u0629 \\u0635\\u0627\\u0644\\u062d \\u0644\\u062d"
+ },
+ {
+  "id": "2026-12-20-lab-T-8063",
+  "op": "create_test",
+  "target": "",
+  "why": "price lab (owner 19 Dec): T-8063 112k → 102k; trial in the owner's copy of the messaging-purchase template (120253995607310723)",
+  "at": "2026-12-20T11:40+03:00",
+  "day": "2026-12-20",
+  "result": "error",
+  "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
  }
 ]
