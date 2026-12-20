@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T09:10:26.360Z",
+ "generatedAt": "2026-12-20T09:40:01.893Z",
  "today": "2026-12-20",
  "summary": {
   "byKind": {
@@ -27,17 +27,17 @@
     "pending": 6,
     "info": 4
    },
-   "enter": {
-    "right": 6,
-    "wrong": 7,
-    "pending": 27,
-    "info": 9
-   },
    "cut": {
     "right": 0,
     "wrong": 0,
     "pending": 2,
     "info": 2
+   },
+   "enter": {
+    "right": 6,
+    "wrong": 7,
+    "pending": 26,
+    "info": 9
    },
    "graduate": {
     "right": 1,
@@ -97,7 +97,7 @@
    "model": "H-2006",
    "kind": "extend",
    "rule": "2",
-   "why": "day 4: 4 pcs at $4.2/pc (3–4) → 3 more days at 6$",
+   "why": "day 4: 4 pcs at $4.3/pc (3–4) → 3 more days at 6$",
    "breakEven": 18.49,
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $18.5",
    "dueOn": "2026-12-23",
@@ -110,7 +110,7 @@
    "model": "L-0968",
    "kind": "off",
    "rule": "2",
-   "why": "day 4: 1 pcs at $17.9/pc → switch off",
+   "why": "day 4: 1 pcs at $18.0/pc → switch off",
    "breakEven": 19.18,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-27",
@@ -144,25 +144,12 @@
    "grade": "pending"
   },
   {
-   "id": "2026-12-20:enter:T-8017",
-   "day": "2026-12-20",
-   "model": "T-8017",
-   "kind": "enter",
-   "rule": "1",
-   "why": "1 pc(s) in 7 days with no own ad · supplier 143",
-   "breakEven": 16.3,
-   "prediction": "trial opens and wins on day 3 (graduate / star)",
-   "dueOn": "2026-12-27",
-   "executed": false,
-   "grade": "pending"
-  },
-  {
    "id": "2026-12-20:cut:T-8044",
    "day": "2026-12-20",
    "model": "T-8044",
    "kind": "cut",
    "rule": "4",
-   "why": "$29.8 spent since the last booking (2026-12-15) > 1.5 × break-even $27.7 → switch the spending ad off",
+   "why": "$30.0 spent since the last booking (2026-12-15) > 1.5 × break-even $27.7 → switch the spending ad off",
    "breakEven": 18.49,
    "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
    "dueOn": "2026-12-23",
