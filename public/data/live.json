@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-20T13:34:20.049481+00:00",
+ "syncedAt": "2026-12-20T13:53:50.723668+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -6208,20 +6208,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-11-28",
    "firstOrderDate": "2026-11-29",
-   "lastOrderDate": "2026-12-12",
-   "orders": 3,
-   "units": 3,
-   "revenue": 381000,
+   "lastOrderDate": "2026-12-20",
+   "orders": 4,
+   "units": 4,
+   "revenue": 508000,
    "delivered": 3,
    "returned": 0,
-   "unitsBoughtFromSupplier": 3,
+   "unitsBoughtFromSupplier": 4,
    "returnedStock": 0,
    "unitPrice": 127000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 8,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 72,
-    "lastChecked": "2026-12-19T15:28:18Z",
+    "lastChecked": "2026-12-20T13:39:18Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -50029,6 +50029,11 @@
      1,
      1,
      127000
+    ],
+    "2026-12-20": [
+     1,
+     1,
+     127000
     ]
    },
    "7702": {
@@ -66378,6 +66383,34 @@
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36582",
+   "d": "2026-12-20",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-2050",
+     "pid": 648067,
+     "qty": 1,
+     "price": 19000,
+     "discPct": 0,
+     "del": 0,
+     "var": "قهوائي / Kahve, 4"
+    },
+    {
+     "sku": "L-1812",
+     "pid": 721468,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "قهوائي / Kahve, 4"
+    }
+   ],
+   "src": "Facebook"
+  },
   {
    "id": "S36581",
    "d": "2026-12-20",
