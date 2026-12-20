@@ -239,7 +239,7 @@ OLD_TEST_TEMPLATE_ADSET = "120253586159010723"   # TEST H-1980 (paused) — webs
 # (#2490408), so sets are created from scratch with its settings (fresh_adset); if Meta refuses that too,
 # the trial falls back to a copy of the old template so no trial is lost.
 TEST_TEMPLATE_ADSET = "120253981987180723"   # TEMPLATE | MSG PURCHASE (paused) — MESSAGING_PURCHASE_CONVERSION
-FRESH_TEMPLATES = {"120253981987180723"}
+FRESH_TEMPLATES = set()   # 19 Dec: Meta refuses API-created sets on this goal too (#2490408) — the owner's copies are used (pool_copy)
 _FRESH_FIELDS = ("campaign_id,optimization_goal,destination_type,promoted_object,billing_event,bid_strategy,"
                  "attribution_spec,targeting")
 
@@ -354,7 +354,57 @@ def waiting_shell(a, code, prefix, budget, tpl_set, why, cents):
     call("POST", new_set, {"daily_budget": str(int(budget * cents))})
     call("POST", new_set, {"status": "ACTIVE"})
     _run_total += budget
-    return {"adset": new_set, "ads": [], "needs_video": True, "note": f"{why} — set open with no ads, waits for the owner's video"}
+    out = {"adset": new_set, "ads": [], "needs_video": True, "note": f"{why} — set open with no ads, waits for the owner's video"}
+    if tpl_set == TEST_TEMPLATE_ADSET and a.get("reuse_adset"):
+        out["goal"] = "messaging"
+    return out
+
+
+POOL_NAME = "TEMPLATE | MSG PURCHASE"
+
+
+def pool_copy(camp):
+    """Owner 20 Dec: the owner keeps a stock of Ads-Manager copies of the messaging-purchase template
+    (paused, named 'TEMPLATE | MSG PURCHASE – Copy'). A new trial takes one: its placeholder ad is
+    switched off and the model's ads are built from that placeholder's creative (Messenger+Instagram).
+    Returns (adset_id, placeholder_ad_id) or None when the stock is empty."""
+    sets = get_all(f"{camp}/adsets", {"fields": "id,name,effective_status",
+                                       "filtering": json.dumps([{"field": "name", "operator": "CONTAIN", "value": POOL_NAME}])})
+    for x in sorted(sets, key=lambda x: x["id"]):
+        nm = x.get("name", "")
+        if (x["id"] == TEST_TEMPLATE_ADSET or nm.strip() == POOL_NAME or POOL_NAME not in nm or "Copy" not in nm
+                or x.get("effective_status") != "PAUSED"):
+            continue
+        ads = get_all(f"{x['id']}/ads", {"fields": "id,effective_status"})
+        if not ads:
+            continue
+        for ad in ads:
+            if ad.get("effective_status") not in ("PAUSED", "ADSET_PAUSED", "ARCHIVED", "DELETED"):
+                call("POST", ad["id"], {"status": "PAUSED"})
+        return x["id"], ads[0]["id"]
+    return None
+
+
+def graduate_inplace(a, cents):
+    """Owner 20 Dec: a trial on the messaging-purchase goal graduates in its own set — renamed
+    'SCALE <code>' and its budget raised (12$ / 24$) — so it keeps what it learned."""
+    target, code = a["target"], a["code"].strip().upper()
+    budget = float(a.get("budget", 12))
+    cur = call("GET", target, {"fields": "name,daily_budget,effective_status,account_id"})
+    if str(cur.get("account_id", "")).replace("act_", "") != ACCOUNT:
+        raise Reject("ad set not in our account")
+    if cur.get("effective_status") not in ("ACTIVE", "IN_PROCESS", "WITH_ISSUES"):
+        raise Reject(f"{code}: trial set is {cur.get('effective_status')} — nothing to graduate")
+    before = int(cur.get("daily_budget") or 0) / cents
+    if budget < before:
+        raise Reject(f"{code}: already at {before:.0f}$ ≥ {budget:.0f}$")
+    global _run_total
+    if _run_total is None:
+        _run_total = active_daily_total(cents)
+    call("POST", target, {"name": f"SCALE {code}"})
+    call("POST", target, {"daily_budget": str(int(budget * cents))})
+    _run_total += budget - before   # page §5: the graduation takes its room first; later trials see it
+    return {"code": code, "adset": target, "budget_before": round(before, 2), "budget_after": budget, "renamed": f"SCALE {code}"}
 
 
 def create_test(a, cents):
@@ -365,6 +415,7 @@ def create_test(a, cents):
     """Clone the TEST template ad set for one model code, one ad per post
     (Meta's API exposes one post per ad), 6$/day, offline-event tracking kept."""
     code = a["code"].strip().upper()
+    goal = "messaging" if (a.get("reuse_adset") and "template_ad" in a) else None
     tpl = call("GET", tpl_set, {"fields": "id,campaign_id,account_id"})
     if str(tpl.get("account_id", "")).replace("act_", "") != ACCOUNT:
         raise Reject("template not in our account")
@@ -384,6 +435,15 @@ def create_test(a, cents):
                 a = dict(a, reuse_adset=x["id"])
                 continue
             call("POST", x["id"], {"name": f"{prefix} {code} OLD {stamp}"})
+    # Owner 20 Dec: a new trial takes one of the owner's messaging-purchase copies (after the
+    # same-name guard above, so a running "<prefix> <code>" still refuses and nothing doubles).
+    if tpl_set == TEST_TEMPLATE_ADSET and not a.get("reuse_adset"):
+        got = pool_copy(camp)
+        if got:
+            a = dict(a, reuse_adset=got[0])
+            tpl_ad, goal = got[1], "messaging"
+        else:   # stock empty: the trial still opens, on the old (website-purchase) template
+            tpl_set, tpl_ad, goal = OLD_TEST_TEMPLATE_ADSET, TEST_TEMPLATE_AD, "old (copy stock empty)"
     posts = a.get("posts")
     if not posts:
         found = find_posts(code)
@@ -436,6 +496,8 @@ def create_test(a, cents):
 
     new_set = a.get("reuse_adset") or make_set(tpl_set, f"{prefix} {code}", budget, cents)
     out = {"adset": new_set, "ads": []}
+    if goal:
+        out["goal"] = goal
     step = "rename"
     try:
         call("POST", new_set, {"name": f"{prefix} {code}"})
@@ -817,14 +879,14 @@ def raised_today(log, target, today):
                and e.get("day") == today for e in log)
 
 
-WRITE_OPS = {"pause_model", "raise_model", "balance", "pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
+WRITE_OPS = {"pause_model", "raise_model", "graduate_inplace", "balance", "pause", "activate", "set_budget", "create_test", "multi_off", "set_welcome",
              "keep_best", "create_product_set", "lp_duplicate", "product_set_exclude", "add_ad", "split_campaign", "time_new_campaign", "set_campaign_budget", "lp_retext", "selvim_top_codes", "lp_set_filter"}
 
 
 # ─── Autopilot ops (owner 8 Dec 2026): model-level, resolved here at run time ──
 # The Guardian autopilot plans by model code; these ops find the model's own
 # ad sets by name and reuse the same guarded pause / set_budget paths.
-OWN_SET_RE = r"^(TEST|SCALE[A-Z0-9 ]*|TIME[^A-Z0-9]*|RT[^A-Z0-9]*|LAB[^A-Z0-9]*)\s*\b{code}\b"
+OWN_SET_RE = r"^(TEST( V\d+| LAB)?|SCALE[A-Z0-9 ]*|TIME[^A-Z0-9]*|RT[^A-Z0-9]*|LAB[^A-Z0-9]*)\s*\b{code}\b"
 
 
 _ADSETS = None
@@ -846,7 +908,7 @@ def model_adsets(code, scope):
             continue
         name = (x.get("name") or "").strip().upper()
         if scope == "test":
-            if _re.match(rf"^TEST( V\d+)? {_re.escape(code)}$", name):
+            if _re.match(rf"^TEST( V\d+| LAB)? {_re.escape(code)}$", name):
                 out.append(x)
         elif _re.match(OWN_SET_RE.format(code=_re.escape(code)), name):
             out.append(x)
@@ -1025,6 +1087,8 @@ def run_action(a, log, cents, today):
         raise Reject("write action without a rulebook rule number (field 'rule')")
     if op == "pause_model":
         return pause_model(a, log, cents, today)
+    if op == "graduate_inplace":
+        return graduate_inplace(a, cents)
     if op == "raise_model":
         return raise_model(a, log, cents, today)
     if op == "balance":
