@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-20T17:04:21.608969+00:00",
+ "syncedAt": "2026-12-20T17:33:55.728754+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -3784,15 +3784,15 @@
    "odooCreatedDate": "2026-12-07",
    "firstOrderDate": "2026-12-10",
    "lastOrderDate": "2026-12-20",
-   "orders": 9,
-   "units": 10,
-   "revenue": 760000,
+   "orders": 10,
+   "units": 11,
+   "revenue": 836000,
    "delivered": 3,
    "returned": 1,
-   "unitsBoughtFromSupplier": 9,
+   "unitsBoughtFromSupplier": 10,
    "returnedStock": 0,
    "unitPrice": 76000.0,
-   "orderVelocity7d": 1.0,
+   "orderVelocity7d": 1.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 6,
@@ -6651,15 +6651,15 @@
    "odooCreatedDate": "2026-11-28",
    "firstOrderDate": "2026-11-29",
    "lastOrderDate": "2026-12-20",
-   "orders": 29,
-   "units": 29,
-   "revenue": 2465000,
+   "orders": 30,
+   "units": 30,
+   "revenue": 2550000,
    "delivered": 17,
    "returned": 0,
    "unitsBoughtFromSupplier": 29,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 1.71,
+   "orderVelocity7d": 1.86,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 89,
@@ -49566,9 +49566,9 @@
      152000
     ],
     "2026-12-20": [
-     1,
-     1,
-     76000
+     2,
+     2,
+     152000
     ]
    },
    "7769": {
@@ -50325,9 +50325,9 @@
      170000
     ],
     "2026-12-20": [
-     2,
-     2,
-     170000
+     3,
+     3,
+     255000
     ]
    },
    "7700": {
@@ -66546,10 +66546,52 @@
    "2026-12-17": 38,
    "2026-12-18": 41,
    "2026-12-19": 45,
-   "2026-12-20": 27
+   "2026-12-20": 29
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36591",
+   "d": "2026-12-20",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1986",
+     "pid": 736950,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "فيزون / Vizon, 3"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36590",
+   "d": "2026-12-20",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1998",
+     "pid": 738537,
+     "qty": 1,
+     "price": 76000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "قهوائي / Kahve"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36589",
    "d": "2026-12-20",
