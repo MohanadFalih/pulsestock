@@ -74,13 +74,14 @@ const msgTrialSet = (code: string): string | null => {
   return hit?.adset ?? null;
 };
 const gradInPlace = (code: string) =>
-  (execLog as LogE[]).some((e) => e.op === "graduate_inplace" && e.result === "done" && e.code === code && ageOf(String(e.day ?? "")) <= 10);
+  (execLog as LogE[]).some((e) => e.op === "graduate_inplace" && e.result === "done" &&
+    (e.code === code || String(e.id ?? "").endsWith(`grad-inplace-${code}`)) && ageOf(String(e.day ?? "")) <= 10);
 
 for (const a of t.actions) {
   const why = `autopilot rule ${a.rule}: ${a.model} ${a.why}`;
   // an in-place graduate is a SCALE now: the engine still sees TEST spend, so its trial verdicts are void
   if (gradInPlace(a.model) && a.rule === "2" && ["graduate", "star", "extend", "off"].includes(a.kind)) continue;
-  const inPlace = (a.kind === "graduate" || a.kind === "star") ? msgTrialSet(a.model) : null;
+  const inPlace = (a.kind === "graduate" || a.kind === "star") && !onScale(a.model) ? msgTrialSet(a.model) : null;
   if (inPlace) {
     creates.push({ id: id("grad-inplace", a.model), op: "graduate_inplace", target: inPlace, code: a.model,
       budget: a.kind === "star" ? 24 : 12, rule: a.rule, why: `${why} — in its own messaging-purchase set` } as Q);

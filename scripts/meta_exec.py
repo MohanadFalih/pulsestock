@@ -354,7 +354,10 @@ def waiting_shell(a, code, prefix, budget, tpl_set, why, cents):
     call("POST", new_set, {"daily_budget": str(int(budget * cents))})
     call("POST", new_set, {"status": "ACTIVE"})
     _run_total += budget
-    return {"adset": new_set, "ads": [], "needs_video": True, "note": f"{why} — set open with no ads, waits for the owner's video"}
+    out = {"adset": new_set, "ads": [], "needs_video": True, "note": f"{why} — set open with no ads, waits for the owner's video"}
+    if tpl_set == TEST_TEMPLATE_ADSET and a.get("reuse_adset"):
+        out["goal"] = "messaging"
+    return out
 
 
 POOL_NAME = "TEMPLATE | MSG PURCHASE"
@@ -368,7 +371,9 @@ def pool_copy(camp):
     sets = get_all(f"{camp}/adsets", {"fields": "id,name,effective_status",
                                        "filtering": json.dumps([{"field": "name", "operator": "CONTAIN", "value": POOL_NAME}])})
     for x in sorted(sets, key=lambda x: x["id"]):
-        if x["id"] == TEST_TEMPLATE_ADSET or x["name"].strip() == POOL_NAME or x.get("effective_status") != "PAUSED":
+        nm = x.get("name", "")
+        if (x["id"] == TEST_TEMPLATE_ADSET or nm.strip() == POOL_NAME or POOL_NAME not in nm or "Copy" not in nm
+                or x.get("effective_status") != "PAUSED"):
             continue
         ads = get_all(f"{x['id']}/ads", {"fields": "id,effective_status"})
         if not ads:
@@ -393,9 +398,13 @@ def graduate_inplace(a, cents):
     before = int(cur.get("daily_budget") or 0) / cents
     if budget < before:
         raise Reject(f"{code}: already at {before:.0f}$ ≥ {budget:.0f}$")
+    global _run_total
+    if _run_total is None:
+        _run_total = active_daily_total(cents)
     call("POST", target, {"name": f"SCALE {code}"})
     call("POST", target, {"daily_budget": str(int(budget * cents))})
-    return {"adset": target, "budget_before": round(before, 2), "budget_after": budget, "renamed": f"SCALE {code}"}
+    _run_total += budget - before   # page §5: the graduation takes its room first; later trials see it
+    return {"code": code, "adset": target, "budget_before": round(before, 2), "budget_after": budget, "renamed": f"SCALE {code}"}
 
 
 def create_test(a, cents):
@@ -407,14 +416,6 @@ def create_test(a, cents):
     (Meta's API exposes one post per ad), 6$/day, offline-event tracking kept."""
     code = a["code"].strip().upper()
     goal = "messaging" if (a.get("reuse_adset") and "template_ad" in a) else None
-    if tpl_set == TEST_TEMPLATE_ADSET and not a.get("reuse_adset"):
-        camp0 = call("GET", tpl_set, {"fields": "campaign_id"})["campaign_id"]
-        got = pool_copy(camp0)
-        if got:
-            a = dict(a, reuse_adset=got[0])
-            tpl_ad, goal = got[1], "messaging"
-        else:   # stock empty: the trial still opens, on the old (website-purchase) template
-            tpl_set, tpl_ad, goal = OLD_TEST_TEMPLATE_ADSET, TEST_TEMPLATE_AD, "old (copy stock empty)"
     tpl = call("GET", tpl_set, {"fields": "id,campaign_id,account_id"})
     if str(tpl.get("account_id", "")).replace("act_", "") != ACCOUNT:
         raise Reject("template not in our account")
@@ -434,6 +435,15 @@ def create_test(a, cents):
                 a = dict(a, reuse_adset=x["id"])
                 continue
             call("POST", x["id"], {"name": f"{prefix} {code} OLD {stamp}"})
+    # Owner 20 Dec: a new trial takes one of the owner's messaging-purchase copies (after the
+    # same-name guard above, so a running "<prefix> <code>" still refuses and nothing doubles).
+    if tpl_set == TEST_TEMPLATE_ADSET and not a.get("reuse_adset"):
+        got = pool_copy(camp)
+        if got:
+            a = dict(a, reuse_adset=got[0])
+            tpl_ad, goal = got[1], "messaging"
+        else:   # stock empty: the trial still opens, on the old (website-purchase) template
+            tpl_set, tpl_ad, goal = OLD_TEST_TEMPLATE_ADSET, TEST_TEMPLATE_AD, "old (copy stock empty)"
     posts = a.get("posts")
     if not posts:
         found = find_posts(code)
@@ -592,8 +602,6 @@ def lp_duplicate(a, cents):
     else:
         new_set = call("POST", f"act_{ACCOUNT}/adsets", body)["id"]
     out = {"adset": new_set, "ads": []}
-    if goal:
-        out["goal"] = goal
     step = "rename"
     # 13 Dec: a copy that failed after its ad was made (SEASON A) is finished by re-running with
     # reuse_adset — its existing ad is kept instead of adding a second identical one.
