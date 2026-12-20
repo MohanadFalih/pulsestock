@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T08:39:44.317Z",
+ "generatedAt": "2026-12-20T09:10:26.360Z",
  "today": "2026-12-20",
  "since": "2026-11-26",
  "lesson": [
@@ -13,24 +13,38 @@
    "day": "2026-12-20",
    "weekday": "Sun",
    "complete": false,
-   "orders": 8,
-   "pieces": 9,
-   "spend": 99.4,
-   "chats": 172,
-   "rate": 4.7,
+   "orders": 10,
+   "pieces": 12,
+   "spend": 104.1,
+   "chats": 182,
+   "rate": 5.5,
    "beforeFixed": null,
    "operating": null,
    "operatingAvg7": null,
    "modelsUnderAd": 22,
-   "modelsSelling": 8,
-   "fromChats": -24.4,
-   "fromRate": -0.7,
+   "modelsSelling": 11,
+   "fromChats": -23.9,
+   "fromRate": 0.8,
    "carriers": [
     {
      "model": "M-5678",
      "group": "none",
      "pieces": 2,
      "delta": 2,
+     "spend": 0
+    },
+    {
+     "model": "M-2868",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
+     "spend": 0
+    },
+    {
+     "model": "M-050",
+     "group": "none",
+     "pieces": 1,
+     "delta": 1,
      "spend": 0
     },
     {
@@ -54,28 +68,28 @@
      "group": "scale",
      "pieces": 0,
      "delta": -2,
-     "spend": 3.7
+     "spend": 3.8
     },
     {
      "model": "T-8039",
      "group": "scale",
      "pieces": 1,
      "delta": -1.6,
-     "spend": 4
+     "spend": 4.3
     },
     {
      "model": "H-1986",
      "group": "scale",
      "pieces": 0,
      "delta": -1.6,
-     "spend": 6.8
+     "spend": 6.9
     },
     {
      "model": "H-1994",
      "group": "scale",
      "pieces": 0,
      "delta": -1.4,
-     "spend": 7.8
+     "spend": 7.9
     },
     {
      "model": "H-2003",
@@ -85,9 +99,76 @@
      "spend": 2.9
     }
    ],
-   "executed": [],
+   "executed": [
+    {
+     "kind": "manual pause",
+     "model": "T-8029",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8038",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8063",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8051",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8042",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8058",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8052",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8021",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8056",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual pause",
+     "model": "T-8057",
+     "result": "done",
+     "note": ""
+    },
+    {
+     "kind": "manual create_test",
+     "model": "T-8029",
+     "result": "done",
+     "note": ""
+    }
+   ],
    "events": [],
-   "writtenAt": "2026-12-20T08:39:44.317Z"
+   "writtenAt": "2026-12-20T09:10:26.360Z"
   },
   {
    "day": "2026-12-19",
@@ -98,9 +179,9 @@
    "spend": 410.5,
    "chats": 805,
    "rate": 4.2,
-   "beforeFixed": 638946,
-   "operating": 351773,
-   "operatingAvg7": 142869,
+   "beforeFixed": 638899,
+   "operating": 351726,
+   "operatingAvg7": 141537,
    "modelsUnderAd": 30,
    "modelsSelling": 25,
    "fromChats": 10.1,
@@ -332,7 +413,7 @@
     }
    ],
    "events": [],
-   "writtenAt": "2026-12-20T08:39:44.317Z"
+   "writtenAt": "2026-12-20T09:10:26.360Z"
   },
   {
    "day": "2026-12-18",
