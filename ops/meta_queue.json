@@ -5609,15 +5609,6 @@
    "fields": "name,objective,buying_type,special_ad_categories,smart_promotion_type,bid_strategy,daily_budget,is_budget_schedule_enabled"
   },
   {
-   "id": "2026-12-19-lab2-T-8029",
-   "op": "create_test",
-   "code": "T-8029",
-   "prefix": "TEST LAB",
-   "budget": 6,
-   "rule": "6",
-   "why": "price lab (owner 19 Dec): T-8029 99k → 89k; first trial created fresh on the messaging-purchase goal (test of the new path)"
-  },
-  {
    "op": "raw",
    "target": "120253988527040723",
    "rule": "read",
@@ -5652,31 +5643,11 @@
    "why": "owner 20 Dec: template copy's placeholder ad 'test work?' off before the T-8029 lab trial uses this set"
   },
   {
-   "id": "2026-12-20-lab-T-8029",
-   "op": "create_test",
-   "code": "T-8029",
-   "prefix": "TEST LAB",
-   "budget": 6,
-   "rule": "6",
-   "reuse_adset": "120253995607330723",
-   "why": "price lab (owner 19 Dec): T-8029 99k → 89k; trial in the owner's copy of the messaging-purchase template (120253995607330723)"
-  },
-  {
    "id": "2026-12-20-pause-tplad-120253995607430723",
    "op": "pause",
    "target": "120253995607430723",
    "rule": "owner",
    "why": "owner 20 Dec: template copy's placeholder ad 'test work?' off before the T-8038 lab trial uses this set"
-  },
-  {
-   "id": "2026-12-20-lab-T-8038",
-   "op": "create_test",
-   "code": "T-8038",
-   "prefix": "TEST LAB",
-   "budget": 6,
-   "rule": "6",
-   "reuse_adset": "120253995607320723",
-   "why": "price lab (owner 19 Dec): T-8038 99k → 89k; trial in the owner's copy of the messaging-purchase template (120253995607320723)"
   },
   {
    "id": "2026-12-20-pause-tplad-120253995607410723",
@@ -5686,31 +5657,11 @@
    "why": "owner 20 Dec: template copy's placeholder ad 'test work?' off before the T-8063 lab trial uses this set"
   },
   {
-   "id": "2026-12-20-lab-T-8063",
-   "op": "create_test",
-   "code": "T-8063",
-   "prefix": "TEST LAB",
-   "budget": 6,
-   "rule": "6",
-   "reuse_adset": "120253995607310723",
-   "why": "price lab (owner 19 Dec): T-8063 112k → 102k; trial in the owner's copy of the messaging-purchase template (120253995607310723)"
-  },
-  {
    "id": "2026-12-20-pause-tplad-120253995607400723",
    "op": "pause",
    "target": "120253995607400723",
    "rule": "owner",
    "why": "owner 20 Dec: template copy's placeholder ad 'test work?' off before the T-8051 lab trial uses this set"
-  },
-  {
-   "id": "2026-12-20-lab-T-8051",
-   "op": "create_test",
-   "code": "T-8051",
-   "prefix": "TEST LAB",
-   "budget": 6,
-   "rule": "6",
-   "reuse_adset": "120253995607300723",
-   "why": "price lab (owner 19 Dec): T-8051 88k → 78k; trial in the owner's copy of the messaging-purchase template (120253995607300723)"
   },
   {
    "id": "2026-12-20-pause-tplad-120253995607390723",
@@ -5720,31 +5671,11 @@
    "why": "owner 20 Dec: template copy's placeholder ad 'test work?' off before the T-8042 lab trial uses this set"
   },
   {
-   "id": "2026-12-20-lab-T-8042",
-   "op": "create_test",
-   "code": "T-8042",
-   "prefix": "TEST LAB",
-   "budget": 6,
-   "rule": "6",
-   "reuse_adset": "120253995607290723",
-   "why": "price lab (owner 19 Dec): T-8042 108k → 98k; trial in the owner's copy of the messaging-purchase template (120253995607290723)"
-  },
-  {
    "id": "2026-12-20-pause-tplad-120253995607380723",
    "op": "pause",
    "target": "120253995607380723",
    "rule": "owner",
    "why": "owner 20 Dec: template copy's placeholder ad 'test work?' off before the T-8058 lab trial uses this set"
-  },
-  {
-   "id": "2026-12-20-lab-T-8058",
-   "op": "create_test",
-   "code": "T-8058",
-   "prefix": "TEST LAB",
-   "budget": 6,
-   "rule": "6",
-   "reuse_adset": "120253995607280723",
-   "why": "price lab (owner 19 Dec): T-8058 76k → 66k; trial in the owner's copy of the messaging-purchase template (120253995607280723)"
   },
   {
    "id": "2026-12-20-pause-tplad-120253995607370723",
@@ -5754,31 +5685,11 @@
    "why": "owner 20 Dec: template copy's placeholder ad 'test work?' off before the T-8052 lab trial uses this set"
   },
   {
-   "id": "2026-12-20-lab-T-8052",
-   "op": "create_test",
-   "code": "T-8052",
-   "prefix": "TEST LAB",
-   "budget": 6,
-   "rule": "6",
-   "reuse_adset": "120253995607270723",
-   "why": "price lab (owner 19 Dec): T-8052 76k → 66k; trial in the owner's copy of the messaging-purchase template (120253995607270723)"
-  },
-  {
    "id": "2026-12-20-pause-tplad-120253995607360723",
    "op": "pause",
    "target": "120253995607360723",
    "rule": "owner",
    "why": "owner 20 Dec: template copy's placeholder ad 'test work?' off before the T-8021 lab trial uses this set"
-  },
-  {
-   "id": "2026-12-20-lab-T-8021",
-   "op": "create_test",
-   "code": "T-8021",
-   "prefix": "TEST LAB",
-   "budget": 6,
-   "rule": "6",
-   "reuse_adset": "120253995607260723",
-   "why": "price lab (owner 19 Dec): T-8021 110k → 100k; trial in the owner's copy of the messaging-purchase template (120253995607260723)"
   },
   {
    "id": "2026-12-20-pause-tplad-120253995607350723",
