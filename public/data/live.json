@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-20T13:04:20.642940+00:00",
+ "syncedAt": "2026-12-20T13:34:20.049481+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -5587,20 +5587,20 @@
    "sku": "M-4800ZNK1009",
    "category": "All",
    "supplier": null,
-   "stage": "created",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-11-30",
-   "firstOrderDate": null,
-   "lastOrderDate": null,
-   "orders": 0,
-   "units": 0,
-   "revenue": 0,
+   "firstOrderDate": "2026-12-20",
+   "lastOrderDate": "2026-12-20",
+   "orders": 1,
+   "units": 1,
+   "revenue": 86000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": 86000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": null,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -6494,20 +6494,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-11-28",
    "firstOrderDate": "2026-11-29",
-   "lastOrderDate": "2026-12-18",
-   "orders": 27,
-   "units": 27,
-   "revenue": 2295000,
+   "lastOrderDate": "2026-12-20",
+   "orders": 28,
+   "units": 28,
+   "revenue": 2380000,
    "delivered": 17,
    "returned": 0,
-   "unitsBoughtFromSupplier": 27,
+   "unitsBoughtFromSupplier": 28,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 1.43,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 1.57,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 95,
-    "lastChecked": "2026-12-19T15:23:21Z",
+    "qty": 90,
+    "lastChecked": "2026-12-20T13:30:10Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -6526,19 +6526,19 @@
      {
       "color": "فيزون / Vizon",
       "size": "2",
-      "qty": 8,
+      "qty": 7,
       "product_id": 736949
      },
      {
       "color": "فيزون / Vizon",
       "size": "3",
-      "qty": 7,
+      "qty": 6,
       "product_id": 736950
      },
      {
       "color": "نيلي / Laci",
       "size": "4",
-      "qty": 9,
+      "qty": 7,
       "product_id": 736951
      },
      {
@@ -6562,7 +6562,7 @@
      {
       "color": "أسود / Siyah",
       "size": "4",
-      "qty": 7,
+      "qty": 6,
       "product_id": 736955
      },
      {
@@ -49872,6 +49872,13 @@
      74000
     ]
    },
+   "7723": {
+    "2026-12-20": [
+     1,
+     1,
+     86000
+    ]
+   },
    "7714": {
     "2026-12-01": [
      1,
@@ -50161,6 +50168,11 @@
      2,
      2,
      170000
+    ],
+    "2026-12-20": [
+     1,
+     1,
+     85000
     ]
    },
    "7700": {
@@ -66362,10 +66374,73 @@
    "2026-12-17": 38,
    "2026-12-18": 41,
    "2026-12-19": 45,
-   "2026-12-20": 16
+   "2026-12-20": 19
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36581",
+   "d": "2026-12-20",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "K-6669",
+     "pid": 736989,
+     "qty": 1,
+     "price": 127000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 44"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36580",
+   "d": "2026-12-20",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-4800ZNK1009",
+     "pid": 737324,
+     "qty": 1,
+     "price": 86000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 1"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36579",
+   "d": "2026-12-20",
+   "st": "sale",
+   "fee": 5000,
+   "disc": -81000,
+   "lines": [
+    {
+     "sku": "H-1986",
+     "pid": 736957,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 2"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36578",
    "d": "2026-12-20",
@@ -69364,6 +69439,7 @@
      "var": "خاكي / Haki, 48"
     }
    ],
+   "pd": "2026-12-20",
    "src": "Facebook",
    "ful": "مدن"
   },
@@ -69576,6 +69652,7 @@
      "var": "نيلي / Laci, 50"
     }
    ],
+   "pd": "2026-12-20",
    "src": "Facebook",
    "ful": "مدن"
   },
@@ -69664,6 +69741,7 @@
      "del": 0
     }
    ],
+   "pd": "2026-12-20",
    "src": "Facebook",
    "ful": "مدن"
   },
@@ -69854,6 +69932,7 @@
      "var": "أسود / Siyah, 48"
     }
    ],
+   "pd": "2026-12-20",
    "src": "Instagram",
    "ful": "مدن"
   },
@@ -69895,6 +69974,7 @@
      "var": "خاكي / Haki, 54"
     }
    ],
+   "pd": "2026-12-20",
    "src": "Instagram",
    "ful": "مدن"
   },
@@ -74151,6 +74231,7 @@
      "var": "رصاصي / Antrasit"
     }
    ],
+   "pd": "2026-12-20",
    "src": "Instagram",
    "ful": "مدن"
   },
@@ -75447,6 +75528,7 @@
      "var": "أسود / Siyah"
     }
    ],
+   "pd": "2026-12-20",
    "src": "Facebook",
    "ful": "مدن"
   },

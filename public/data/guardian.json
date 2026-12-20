@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-20T13:11:11.659Z",
+ "generatedAt": "2026-12-20T13:41:04.139Z",
  "today": "2026-12-20",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 241936,
+  "operatingPerDay": 241935,
   "operatingPerDayLastMonthSameDays": 236409
  },
  "tonight": {
   "underAd": 34,
   "leaving": 6,
   "ready": 3,
-  "needVideo": 2,
+  "needVideo": 3,
   "tomorrowIfReplaced": 31,
   "offDone": 0,
   "enterDone": 0
@@ -20,12 +20,12 @@
    "id": "wave:2026-12-20",
    "severity": "red",
    "title": "Wave: 6 leave the ads tonight, 3 ready to replace (34 → 31 tomorrow)",
-   "detail": "Switch off (0/6 done): H-1983, H-1986, H-1987, L-0968, L-3317, T-8003. Enter a trial (0/3 done): L-6301, T-8009, T-8047. Need a new video first: K-66981, T-8046.",
+   "detail": "Switch off (0/6 done): H-1983, H-1986, H-1987, L-0968, L-3317, T-8003. Enter a trial (0/3 done): L-6301, T-8009, T-8047. Need a new video first: K-66981, K-6669, T-8046.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-20T00:10:02.012Z",
-   "lastSeen": "2026-12-20T13:11:11.659Z"
+   "lastSeen": "2026-12-20T13:41:04.139Z"
   },
   {
    "id": "grow:2026-12-20",
@@ -36,7 +36,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-20T00:10:02.012Z",
-   "lastSeen": "2026-12-20T13:11:11.659Z"
+   "lastSeen": "2026-12-20T13:41:04.139Z"
   },
   {
    "id": "driver:wave:models",
@@ -47,7 +47,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-20T13:11:11.659Z"
+   "lastSeen": "2026-12-20T13:41:04.139Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,18 +58,18 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-20T13:11:11.659Z"
+   "lastSeen": "2026-12-20T13:41:04.139Z"
   },
   {
    "id": "driver:supply:low",
    "severity": "amber",
-   "title": "Supplier stock: Advertised models under 30 at the supplier = 2 of 28 (target 0)",
+   "title": "Supplier stock: Advertised models under 30 at the supplier = 2 of 29 (target 0)",
    "detail": "An ad on a colour about to run out books orders we cannot ship. Under 30 = new video in a stocked colour now (rule 8). · H-1998: 8 · H-2006: 22",
    "fix": "See the driver on the Guardian page.",
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-19T15:42:23.225Z",
-   "lastSeen": "2026-12-20T13:11:11.659Z"
+   "lastSeen": "2026-12-20T13:41:04.139Z"
   }
  ],
  "closed": [
@@ -253,19 +253,6 @@
    "firstSeen": "2026-12-16T07:10:54.835Z",
    "lastSeen": "2026-12-17T23:39:52.915Z",
    "closedAt": "2026-12-18T00:12:09.271Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "driver:wave:models",
-   "severity": "amber",
-   "title": "Wave: Models selling a day = 23.9 (target ≥ 30)",
-   "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
-   "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-17T00:09:54.648Z",
-   "lastSeen": "2026-12-17T12:41:40.163Z",
-   "closedAt": "2026-12-17T13:11:43.557Z",
    "closedWhy": "condition no longer true"
   }
  ]
