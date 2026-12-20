@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-20T12:10:21.877Z",
+ "generatedAt": "2026-12-20T12:41:13.196Z",
  "today": "2026-12-20",
  "summary": {
   "byKind": {
    "guard": {
     "right": 0,
     "wrong": 0,
-    "pending": 14,
+    "pending": 15,
     "info": 6
    },
    "extend": {
@@ -110,7 +110,7 @@
    "model": "L-0968",
    "kind": "off",
    "rule": "2",
-   "why": "day 4: 1 pcs at $18.5/pc → switch off",
+   "why": "day 4: 1 pcs at $18.6/pc → switch off",
    "breakEven": 19.18,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-27",
@@ -126,6 +126,19 @@
    "why": "day 4: 14 pcs (≥ 8) → SCALE 24$ (one set)",
    "breakEven": 8.99,
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $9.0",
+   "dueOn": "2026-12-27",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-20:guard:L-3317",
+   "day": "2026-12-20",
+   "model": "L-3317",
+   "kind": "guard",
+   "rule": "4",
+   "why": "tired: last 3 days 0.7 pcs/day vs 1.6 the week before at the same spend → all ads off, rest 7–10 days",
+   "breakEven": 19.47,
+   "prediction": "resting 7 days saves the spend above break-even $19.5; pieces without ads recorded",
    "dueOn": "2026-12-27",
    "executed": false,
    "grade": "pending"
@@ -149,7 +162,7 @@
    "model": "T-8044",
    "kind": "cut",
    "rule": "4",
-   "why": "$30.9 spent since the last booking (2026-12-15) > 1.5 × break-even $27.7 → switch the spending ad off",
+   "why": "$31.2 spent since the last booking (2026-12-15) > 1.5 × break-even $27.7 → switch the spending ad off",
    "breakEven": 18.49,
    "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
    "dueOn": "2026-12-23",
