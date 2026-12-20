@@ -114971,5 +114971,56 @@
   "day": "2026-12-20",
   "result": "error",
   "reason": "User request limit reached | 2446079 | يحتوي الحساب الإعلاني على الكثير من استدعاءات API | كانت هناك اتصالات كثيرة للغاية من هذا الحساب الإعلاني. انتظر قليلاً وأعد المحاولة."
+ },
+ {
+  "id": "2026-12-20-lab-b-T-8038",
+  "op": "create_test",
+  "target": "",
+  "why": "price lab (owner 19 Dec): T-8038 99k → 89k; owner's messaging-purchase copy 120253995607320723; creative from its Messenger+Instagram ad (the old template's ad carried WhatsApp, #2446509)",
+  "at": "2026-12-20T15:24+03:00",
+  "day": "2026-12-20",
+  "adset": "120253995607320723",
+  "ads": [
+   {
+    "ad": "120253997360530723",
+    "post": "115435042437123_1633097395520047"
+   }
+  ],
+  "goal": "messaging",
+  "skipped_posts": [
+   "115435042437123_1633869028776217"
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-20-lab-b-T-8063",
+  "op": "create_test",
+  "target": "",
+  "why": "price lab (owner 19 Dec): T-8063 112k → 102k; owner's messaging-purchase copy 120253995607310723; creative from its Messenger+Instagram ad (the old template's ad carried WhatsApp, #2446509)",
+  "at": "2026-12-20T15:24+03:00",
+  "day": "2026-12-20",
+  "adset": "120253995607310723",
+  "ads": [
+   {
+    "ad": "120253997372020723",
+    "post": "115435042437123_1648097797353340"
+   }
+  ],
+  "goal": "messaging",
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "2026-12-20-lab-b-T-8051",
+  "op": "create_test",
+  "target": "",
+  "why": "price lab (owner 19 Dec): T-8051 88k → 78k; owner's messaging-purchase copy 120253995607300723; creative from its Messenger+Instagram ad (the old template's ad carried WhatsApp, #2446509)",
+  "at": "2026-12-20T15:24+03:00",
+  "day": "2026-12-20",
+  "result": "error",
+  "reason": "(#613) Calls to this API have exceeded the concurrent request rate limit of 1 calls per 30 seconds. | 4841018"
  }
 ]
