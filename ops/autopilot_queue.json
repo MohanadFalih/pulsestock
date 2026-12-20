@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-20T13:11:46.232Z",
+ "generatedAt": "2026-12-20T18:11:43.493Z",
  "today": "2026-12-20",
- "mode": "enter",
+ "mode": "night",
  "summary": {
-  "underAd": 34,
-  "leaving": 6,
+  "underAd": 36,
+  "leaving": 5,
   "ready": 3,
-  "needVideo": 2
+  "needVideo": 3
  },
  "actions": [
   {
@@ -2921,12 +2921,44 @@
    "why": "autopilot rule 3: T-8039 3 days $6.1/pc < half break-even $8.9 with 6 pcs → +20% on the SCALE set"
   },
   {
-   "id": "ap-2026-12-20-retire-H-1998",
+   "id": "ap-2026-12-20-guard-H-1983",
    "op": "pause_model",
-   "code": "H-1998",
-   "scope": "test",
-   "rule": "2",
-   "why": "rules page §2: H-1998 graduated (SCALE spent $13.2) → TEST ad off"
+   "code": "H-1983",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: H-1983 7 days $86.0 for 2 pcs ($43.0/pc) > break-even $9.7 → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-20-guard-H-1986",
+   "op": "pause_model",
+   "code": "H-1986",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: H-1986 tired: last 3 days 1.0 pcs/day vs 2.1 the week before at the same spend → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-20-guard-H-1987",
+   "op": "pause_model",
+   "code": "H-1987",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: H-1987 7 days $73.8 for 4 pcs ($18.5/pc) > break-even $18.0 → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-20-guard-L-3317",
+   "op": "pause_model",
+   "code": "L-3317",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: L-3317 tired: last 3 days 0.7 pcs/day vs 1.6 the week before at the same spend → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-20-guard-T-8003",
+   "op": "pause_model",
+   "code": "T-8003",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: T-8003 7 days $34.8 for 2 pcs ($17.4/pc) > break-even $17.1 → all ads off, rest 7–10 days"
   },
   {
    "id": "ap-2026-12-20-retire-H-1998",
@@ -2951,6 +2983,88 @@
    "scope": "test",
    "rule": "2",
    "why": "rules page §2: L-1181 graduated (SCALE live) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-20-scale-L-2908",
+   "op": "create_test",
+   "code": "L-2908",
+   "prefix": "SCALE",
+   "budget": 24,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "2",
+   "why": "autopilot rule 2: L-2908 day 4: 15 pcs (≥ 8) → SCALE 24$ (one set)"
+  },
+  {
+   "id": "ap-2026-12-20-revive-T-8059",
+   "op": "create_test",
+   "code": "T-8059",
+   "prefix": "SCALE R",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "4",
+   "why": "autopilot rule 4: T-8059 rested since 2026-12-12 after 26 days on ads, sold 2 pc(s) in 7 days → returns once as SCALE 12$"
+  },
+  {
+   "id": "ap-2026-12-20-test-L-6301",
+   "op": "create_test",
+   "code": "L-6301",
+   "rule": "1",
+   "why": "autopilot rule 1: L-6301 1 pc(s) in 7 days with no own ad · supplier 398"
+  },
+  {
+   "id": "ap-2026-12-20-test-T-8009",
+   "op": "create_test",
+   "code": "T-8009",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8009 1 pc(s) in 7 days with no own ad · supplier 31"
+  },
+  {
+   "id": "ap-2026-12-20-test-T-8047",
+   "op": "create_test",
+   "code": "T-8047",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8047 1 pc(s) in 7 days with no own ad · supplier 57"
+  },
+  {
+   "id": "ap-2026-12-20-raise-H-1951",
+   "op": "raise_model",
+   "code": "H-1951",
+   "pct": 20,
+   "rule": "3",
+   "why": "autopilot rule 3: H-1951 3 days $8.9/pc < half break-even $10.1 with 4 pcs → +20% on the SCALE set"
+  },
+  {
+   "id": "ap-2026-12-20-raise-L-2507",
+   "op": "raise_model",
+   "code": "L-2507",
+   "pct": 20,
+   "rule": "3",
+   "why": "autopilot rule 3: L-2507 3 days $3.9/pc < half break-even $5.0 with 8 pcs → +20% on the SCALE set"
+  },
+  {
+   "id": "ap-2026-12-20-raise-T-8039",
+   "op": "raise_model",
+   "code": "T-8039",
+   "pct": 20,
+   "rule": "3",
+   "why": "autopilot rule 3: T-8039 3 days $7.5/pc < half break-even $9.0 with 5 pcs → +20% on the SCALE set"
+  },
+  {
+   "id": "ap-2026-12-20-raise-T-8045",
+   "op": "raise_model",
+   "code": "T-8045",
+   "pct": 20,
+   "rule": "3",
+   "why": "autopilot rule 3: T-8045 3 days $4.6/pc < half break-even $9.3 with 4 pcs → +20% on the SCALE set"
+  },
+  {
+   "id": "ap-2026-12-20-lp",
+   "op": "balance",
+   "rule": "6",
+   "lp_only": true,
+   "why": "rules page §6: LAST PIECES held at 50$; record the total vs the ceiling"
   }
  ]
 }

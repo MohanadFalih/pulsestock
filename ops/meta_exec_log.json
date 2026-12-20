@@ -115086,5 +115086,111 @@
   "day": "2026-12-20",
   "result": "error",
   "reason": "(#613) Calls to this API have exceeded the concurrent request rate limit of 1 calls per 30 seconds. | 4841018"
+ },
+ {
+  "id": "ap-2026-12-20-guard-H-1983",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 4: H-1983 7 days $86.0 for 2 pcs ($43.0/pc) > break-even $9.7 → all ads off, rest 7–10 days",
+  "at": "2026-12-20T21:11+03:00",
+  "day": "2026-12-20",
+  "note": "no active own ad set for H-1983",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-20-guard-H-1986",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 4: H-1986 tired: last 3 days 1.0 pcs/day vs 2.1 the week before at the same spend → all ads off, rest 7–10 days",
+  "at": "2026-12-20T21:11+03:00",
+  "day": "2026-12-20",
+  "paused": [
+   "SCALE V2 H-1986",
+   "SCALE H-1986"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-20-guard-H-1987",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 4: H-1987 7 days $73.8 for 4 pcs ($18.5/pc) > break-even $18.0 → all ads off, rest 7–10 days",
+  "at": "2026-12-20T21:11+03:00",
+  "day": "2026-12-20",
+  "note": "no active own ad set for H-1987",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-20-guard-L-3317",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 4: L-3317 tired: last 3 days 0.7 pcs/day vs 1.6 the week before at the same spend → all ads off, rest 7–10 days",
+  "at": "2026-12-20T21:11+03:00",
+  "day": "2026-12-20",
+  "paused": [
+   "SCALE R2 L-3317",
+   "SCALE NEW L-3317",
+   "SCALE L-3317"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-20-guard-T-8003",
+  "op": "pause_model",
+  "target": "",
+  "why": "autopilot rule 4: T-8003 7 days $34.8 for 2 pcs ($17.4/pc) > break-even $17.1 → all ads off, rest 7–10 days",
+  "at": "2026-12-20T21:11+03:00",
+  "day": "2026-12-20",
+  "note": "no active own ad set for T-8003",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-20-scale-L-2908",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 2: L-2908 day 4: 15 pcs (≥ 8) → SCALE 24$ (one set)",
+  "at": "2026-12-20T21:11+03:00",
+  "day": "2026-12-20",
+  "adset": "120253999580580723",
+  "ads": [
+   {
+    "ad": "120253999584770723",
+    "post": "115435042437123_1659844232845363"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-20-revive-T-8059",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 4: T-8059 rested since 2026-12-12 after 26 days on ads, sold 2 pc(s) in 7 days → returns once as SCALE 12$",
+  "at": "2026-12-20T21:11+03:00",
+  "day": "2026-12-20",
+  "adset": "120253999595330723",
+  "ads": [
+   {
+    "ad": "120253999597870723",
+    "post": "115435042437123_1648138460682607"
+   }
+  ],
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-20-test-L-6301",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-6301 1 pc(s) in 7 days with no own ad · supplier 398",
+  "at": "2026-12-20T21:11+03:00",
+  "day": "2026-12-20",
+  "result": "error",
+  "reason": "{\"adset\": \"120253995139230723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1661319192697867\"], \"error_after_copy\": \"activate empty set: (#613) Calls to this API have exceeded the concurrent request rate limit of 1 calls per 30 seconds. | 4841018\"}"
  }
 ]
