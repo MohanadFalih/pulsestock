@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T12:33:26.275353+00:00",
+ "syncedAt": "2026-12-21T13:04:03.553234+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -9041,20 +9041,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-11-22",
    "firstOrderDate": "2026-12-03",
-   "lastOrderDate": "2026-12-13",
-   "orders": 6,
-   "units": 6,
-   "revenue": 510000,
+   "lastOrderDate": "2026-12-21",
+   "orders": 7,
+   "units": 7,
+   "revenue": 595000,
    "delivered": 6,
    "returned": 0,
-   "unitsBoughtFromSupplier": 6,
+   "unitsBoughtFromSupplier": 7,
    "returnedStock": 0,
    "unitPrice": 85000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 8,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 58,
-    "lastChecked": "2026-12-20T15:24:06Z",
+    "lastChecked": "2026-12-21T12:59:43Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -42943,14 +42943,14 @@
    "revenue": 6908000,
    "delivered": 175,
    "returned": 39,
-   "unitsBoughtFromSupplier": 130,
+   "unitsBoughtFromSupplier": 131,
    "returnedStock": 1,
    "unitPrice": 76000.0,
    "orderVelocity7d": 0.57,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 383,
-    "lastChecked": "2026-12-20T15:16:48Z",
+    "qty": 382,
+    "lastChecked": "2026-12-21T12:35:20Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -42975,7 +42975,7 @@
      {
       "color": "أسود / Siyah",
       "size": "4",
-      "qty": 16,
+      "qty": 15,
       "product_id": 678784
      },
      {
@@ -50681,6 +50681,11 @@
      85000
     ],
     "2026-12-13": [
+     1,
+     1,
+     85000
+    ],
+    "2026-12-21": [
      1,
      1,
      85000
@@ -66371,10 +66376,31 @@
    "2026-12-18": 41,
    "2026-12-19": 45,
    "2026-12-20": 34,
-   "2026-12-21": 10
+   "2026-12-21": 11
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36608",
+   "d": "2026-12-21",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1981",
+     "pid": 736020,
+     "qty": 1,
+     "price": 85000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي فاتح / Gri, 2"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36607",
    "d": "2026-12-21",
