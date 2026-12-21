@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T08:04:38.500025+00:00",
+ "syncedAt": "2026-12-21T08:33:33.165988+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -3547,7 +3547,7 @@
    "sku": "M-2859SL432",
    "category": "All",
    "supplier": null,
-   "stage": "ads-live",
+   "stage": "selling-returns",
    "odooCreatedDate": "2026-12-09",
    "firstOrderDate": "2026-12-11",
    "lastOrderDate": "2026-12-11",
@@ -3555,9 +3555,9 @@
    "units": 1,
    "revenue": 74000,
    "delivered": 1,
-   "returned": 0,
+   "returned": 1,
    "unitsBoughtFromSupplier": 1,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 74000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 10,
@@ -3928,9 +3928,9 @@
    "units": 11,
    "revenue": 836000,
    "delivered": 3,
-   "returned": 1,
-   "unitsBoughtFromSupplier": 10,
-   "returnedStock": 0,
+   "returned": 2,
+   "unitsBoughtFromSupplier": 9,
+   "returnedStock": 1,
    "unitPrice": 76000.0,
    "orderVelocity7d": 1.14,
    "daysSinceLastOrder": 1,
@@ -6795,9 +6795,9 @@
    "units": 30,
    "revenue": 2550000,
    "delivered": 17,
-   "returned": 0,
+   "returned": 1,
    "unitsBoughtFromSupplier": 30,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 85000.0,
    "orderVelocity7d": 1.57,
    "daysSinceLastOrder": 1,
@@ -7163,7 +7163,7 @@
    "sku": "H-1985",
    "category": "All",
    "supplier": null,
-   "stage": "selling",
+   "stage": "selling-returns",
    "odooCreatedDate": "2026-11-27",
    "firstOrderDate": "2026-11-28",
    "lastOrderDate": "2026-12-08",
@@ -7171,9 +7171,9 @@
    "units": 18,
    "revenue": 1530000,
    "delivered": 18,
-   "returned": 1,
+   "returned": 3,
    "unitsBoughtFromSupplier": 17,
-   "returnedStock": 0,
+   "returnedStock": 2,
    "unitPrice": 85000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 13,
@@ -49051,9 +49051,9 @@
   }
  ],
  "shop": {
-  "stockUnits": 1575,
-  "stockValue": 48198571,
-  "stockVariants": 1191
+  "stockUnits": 1580,
+  "stockValue": 48398085,
+  "stockVariants": 1195
  },
  "daily": {
   "days": 90,
@@ -66222,7 +66222,7 @@
    ],
    "2026-12-21": [
     0,
-    9
+    14
    ]
   },
   "orders": {
@@ -74134,9 +74134,11 @@
      "qty": 1,
      "price": 76000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "رصاصي فاتح / Gri"
+     "var": "رصاصي فاتح / Gri",
+     "ret": 1,
+     "rd": "2026-12-21"
     }
    ],
    "src": "Facebook",
@@ -75724,9 +75726,11 @@
      "qty": 1,
      "price": 74000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "أسود / Siyah, 48"
+     "var": "أسود / Siyah, 48",
+     "ret": 1,
+     "rd": "2026-12-21"
     },
     {
      "sku": "L-2507",
@@ -83919,9 +83923,11 @@
      "qty": 1,
      "price": 85000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "أسود / Siyah, 4"
+     "var": "أسود / Siyah, 4",
+     "ret": 1,
+     "rd": "2026-12-21"
     }
    ],
    "src": "Facebook",
@@ -90998,9 +91004,11 @@
      "qty": 1,
      "price": 85000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "أسود / Siyah, 1"
+     "var": "أسود / Siyah, 1",
+     "ret": 1,
+     "rd": "2026-12-21"
     },
     {
      "sku": "H-1985",
@@ -91008,9 +91016,11 @@
      "qty": 1,
      "price": 85000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "أسود / Siyah, 1"
+     "var": "أسود / Siyah, 1",
+     "ret": 1,
+     "rd": "2026-12-21"
     },
     {
      "sku": "H-1985",
@@ -220217,7 +220227,7 @@
   {
    "sku": "H-1985",
    "model": "H-1985",
-   "qty": 0,
+   "qty": 2,
    "cost": 43750,
    "created": "2026-11-27"
   },
@@ -220358,7 +220368,7 @@
   {
    "sku": "H-1986",
    "model": "H-1986",
-   "qty": 0,
+   "qty": 1,
    "cost": 43750,
    "created": "2026-11-28"
   },
@@ -221009,7 +221019,7 @@
   {
    "sku": "H-1998",
    "model": "H-1998",
-   "qty": 0,
+   "qty": 1,
    "cost": 35000,
    "created": "2026-12-07"
   },
@@ -262638,7 +262648,7 @@
   {
    "sku": "M-2859SL432",
    "model": "M-2859SL432",
-   "qty": 0,
+   "qty": 1,
    "cost": 33264,
    "created": "2026-12-09"
   },
