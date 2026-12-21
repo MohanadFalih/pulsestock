@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T17:33:26.668820+00:00",
+ "syncedAt": "2026-12-21T18:04:26.534756+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -15273,17 +15273,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-11-05",
    "firstOrderDate": "2026-11-07",
-   "lastOrderDate": "2026-12-15",
-   "orders": 4,
-   "units": 4,
-   "revenue": 266000,
+   "lastOrderDate": "2026-12-21",
+   "orders": 5,
+   "units": 5,
+   "revenue": 304000,
    "delivered": 4,
    "returned": 3,
    "unitsBoughtFromSupplier": 3,
    "returnedStock": 2,
    "unitPrice": 76000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 6,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -39774,20 +39774,20 @@
    "sku": "T-6943 ",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-02-23",
    "firstOrderDate": "2026-02-23",
-   "lastOrderDate": "2026-10-03",
-   "orders": 123,
-   "units": 132,
-   "revenue": 6807000,
+   "lastOrderDate": "2026-12-21",
+   "orders": 124,
+   "units": 133,
+   "revenue": 6832000,
    "delivered": 132,
    "returned": 48,
    "unitsBoughtFromSupplier": 107,
    "returnedStock": 1,
    "unitPrice": 64000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 79,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -52706,6 +52706,11 @@
      1,
      1,
      38000
+    ],
+    "2026-12-21": [
+     1,
+     1,
+     38000
     ]
    },
    "7513": {
@@ -62175,6 +62180,11 @@
      1,
      1,
      64000
+    ],
+    "2026-12-21": [
+     1,
+     1,
+     25000
     ]
    },
    "6768": {
@@ -66537,10 +66547,48 @@
    "2026-12-18": 41,
    "2026-12-19": 45,
    "2026-12-20": 34,
-   "2026-12-21": 18
+   "2026-12-21": 20
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36618",
+   "d": "2026-12-21",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-1001MSA980",
+     "pid": 732965,
+     "qty": 1,
+     "price": 38000,
+     "discPct": 0,
+     "del": 0,
+     "var": "خاكي / Haki, 48"
+    }
+   ],
+   "src": "Facebook"
+  },
+  {
+   "id": "S36617",
+   "d": "2026-12-21",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-6943",
+     "pid": 720506,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "بيج / Bej, 1"
+    }
+   ],
+   "src": "Instagram"
+  },
   {
    "id": "S36616",
    "d": "2026-12-21",
