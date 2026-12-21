@@ -115192,5 +115192,43 @@
   "day": "2026-12-20",
   "result": "error",
   "reason": "{\"adset\": \"120253995139230723\", \"ads\": [], \"skipped_posts\": [\"115435042437123_1661319192697867\"], \"error_after_copy\": \"activate empty set: (#613) Calls to this API have exceeded the concurrent request rate limit of 1 calls per 30 seconds. | 4841018\"}"
+ },
+ {
+  "id": "ap-2026-12-21-retire-L-2908",
+  "op": "pause_model",
+  "target": "",
+  "why": "rules page §2: L-2908 graduated (SCALE live) → TEST ad off",
+  "at": "2026-12-21T10:10+03:00",
+  "day": "2026-12-21",
+  "paused": [
+   "TEST L-2908"
+  ],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-21-10h-test-L-6301",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: L-6301 1 pc(s) in 7 days with no own ad · supplier 398",
+  "at": "2026-12-21T10:10+03:00",
+  "day": "2026-12-21",
+  "adset": "120253995139230723",
+  "ads": [],
+  "skipped_posts": [
+   "115435042437123_1661319192697867"
+  ],
+  "needs_video": true,
+  "note": "Meta refused all 1 post(s) — the set stays open with no ads; the owner adds the video",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-21-10h-test-T-8009",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: T-8009 1 pc(s) in 7 days with no own ad · supplier 31",
+  "at": "2026-12-21T10:10+03:00",
+  "day": "2026-12-21",
+  "result": "error",
+  "reason": "(#613) Calls to this API have exceeded the concurrent request rate limit of 1 calls per 30 seconds. | 4841018"
  }
 ]
