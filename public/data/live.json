@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T18:34:04.112774+00:00",
+ "syncedAt": "2026-12-21T19:04:13.562714+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1097,19 +1097,19 @@
    "odooCreatedDate": "2026-12-17",
    "firstOrderDate": "2026-12-18",
    "lastOrderDate": "2026-12-21",
-   "orders": 6,
-   "units": 8,
-   "revenue": 592000,
+   "orders": 7,
+   "units": 9,
+   "revenue": 666000,
    "delivered": 1,
    "returned": 0,
-   "unitsBoughtFromSupplier": 8,
+   "unitsBoughtFromSupplier": 9,
    "returnedStock": 0,
    "unitPrice": 74000.0,
-   "orderVelocity7d": 0.86,
+   "orderVelocity7d": 1.0,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 123,
-    "lastChecked": "2026-12-21T06:29:30Z",
+    "qty": 91,
+    "lastChecked": "2026-12-21T18:53:27Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -1156,48 +1156,6 @@
       "product_id": 739874
      },
      {
-      "color": "أسود / Siyah",
-      "size": "42",
-      "qty": 5,
-      "product_id": 739875
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "44",
-      "qty": 5,
-      "product_id": 739876
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "46",
-      "qty": 4,
-      "product_id": 739877
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "48",
-      "qty": 4,
-      "product_id": 739878
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "52",
-      "qty": 5,
-      "product_id": 739879
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "54",
-      "qty": 4,
-      "product_id": 739880
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "50",
-      "qty": 3,
-      "product_id": 739881
-     },
-     {
       "color": "قهوائي / Kahve",
       "size": "42",
       "qty": 5,
@@ -1218,13 +1176,13 @@
      {
       "color": "قهوائي / Kahve",
       "size": "48",
-      "qty": 5,
+      "qty": 4,
       "product_id": 739885
      },
      {
       "color": "قهوائي / Kahve",
       "size": "52",
-      "qty": 5,
+      "qty": 4,
       "product_id": 739886
      },
      {
@@ -1437,20 +1395,20 @@
    "sku": "M-3038SL432",
    "category": "All",
    "supplier": null,
-   "stage": "created",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-12-17",
-   "firstOrderDate": null,
-   "lastOrderDate": null,
-   "orders": 0,
-   "units": 0,
-   "revenue": 0,
+   "firstOrderDate": "2026-12-21",
+   "lastOrderDate": "2026-12-21",
+   "orders": 1,
+   "units": 1,
+   "revenue": 88000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": 88000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": null,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -8209,8 +8167,8 @@
    "orderVelocity7d": 1.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 62,
-    "lastChecked": "2026-12-21T14:20:05Z",
+    "qty": 61,
+    "lastChecked": "2026-12-21T18:53:27Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -8283,7 +8241,7 @@
      {
       "color": "bebe mavisi",
       "size": "1",
-      "qty": 4,
+      "qty": 3,
       "product_id": 736463
      },
      {
@@ -45394,7 +45352,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 250,
-    "lastChecked": "2026-12-21T14:20:44Z",
+    "lastChecked": "2026-12-21T18:53:09Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -49294,9 +49252,16 @@
      74000
     ],
     "2026-12-21": [
+     2,
+     2,
+     148000
+    ]
+   },
+   "7835": {
+    "2026-12-21": [
      1,
      1,
-     74000
+     88000
     ]
    },
    "7833": {
@@ -66617,10 +66582,31 @@
    "2026-12-18": 41,
    "2026-12-19": 45,
    "2026-12-20": 34,
-   "2026-12-21": 21
+   "2026-12-21": 22
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36620",
+   "d": "2026-12-21",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-2007",
+     "pid": 739872,
+     "qty": 1,
+     "price": 74000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "نيلي / Laci, 52"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36619",
    "d": "2026-12-21",
@@ -66858,6 +66844,16 @@
      "del": 0,
      "route": "turkey",
      "var": "bebe mavisi, 1"
+    },
+    {
+     "sku": "M-3038SL432",
+     "pid": 739823,
+     "qty": 1,
+     "price": 88000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "بيج فاتح / Taş, 40"
     }
    ],
    "src": "WhatsApp",
