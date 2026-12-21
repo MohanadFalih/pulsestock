@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T12:04:40.028739+00:00",
+ "syncedAt": "2026-12-21T12:33:26.275353+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -19138,17 +19138,17 @@
    "stage": "selling",
    "odooCreatedDate": "2026-10-23",
    "firstOrderDate": "2026-10-30",
-   "lastOrderDate": "2026-12-16",
-   "orders": 15,
-   "units": 16,
-   "revenue": 2000000,
+   "lastOrderDate": "2026-12-21",
+   "orders": 16,
+   "units": 17,
+   "revenue": 2125000,
    "delivered": 14,
    "returned": 2,
    "unitsBoughtFromSupplier": 15,
    "returnedStock": 3,
    "unitPrice": 125000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 5,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 110,
     "lastChecked": "2026-12-20T15:27:37Z",
@@ -42937,17 +42937,17 @@
    "stage": "selling",
    "odooCreatedDate": "2025-11-05",
    "firstOrderDate": "2025-11-06",
-   "lastOrderDate": "2026-12-18",
-   "orders": 168,
-   "units": 177,
-   "revenue": 6832000,
+   "lastOrderDate": "2026-12-21",
+   "orders": 169,
+   "units": 178,
+   "revenue": 6908000,
    "delivered": 175,
    "returned": 39,
    "unitsBoughtFromSupplier": 130,
    "returnedStock": 1,
    "unitPrice": 76000.0,
-   "orderVelocity7d": 0.43,
-   "daysSinceLastOrder": 3,
+   "orderVelocity7d": 0.57,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 383,
     "lastChecked": "2026-12-20T15:16:48Z",
@@ -54043,6 +54043,11 @@
      1,
      2,
      250000
+    ],
+    "2026-12-21": [
+     1,
+     1,
+     125000
     ]
    },
    "7460": {
@@ -63421,6 +63426,11 @@
      2,
      2,
      152000
+    ],
+    "2026-12-21": [
+     1,
+     1,
+     76000
     ]
    },
    "6182": {
@@ -66361,10 +66371,50 @@
    "2026-12-18": 41,
    "2026-12-19": 45,
    "2026-12-20": 34,
-   "2026-12-21": 8
+   "2026-12-21": 10
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36607",
+   "d": "2026-12-21",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1606",
+     "pid": 683360,
+     "qty": 1,
+     "price": 76000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي / Antrasit, 2"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36606",
+   "d": "2026-12-21",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "K-6729",
+     "pid": 731899,
+     "qty": 1,
+     "price": 125000,
+     "discPct": 0,
+     "del": 0,
+     "var": "نيلي / Laci, 44"
+    }
+   ],
+   "src": "Instagram"
+  },
   {
    "id": "S36605",
    "d": "2026-12-21",
@@ -70908,6 +70958,7 @@
      "var": "أسود / Siyah"
     }
    ],
+   "pd": "2026-12-21",
    "src": "Instagram",
    "ful": "محمود"
   },
@@ -238611,6 +238662,13 @@
    "qty": 1,
    "cost": 35000,
    "created": "2025-11-05"
+  },
+  {
+   "sku": "L-1606",
+   "model": "L-1606",
+   "qty": 0,
+   "cost": 28571,
+   "created": "2025-12-01"
   },
   {
    "sku": "L-1606",
