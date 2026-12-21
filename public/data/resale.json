@@ -1,31 +1,31 @@
 {
- "syncedAt": "2026-12-21T22:34:13.389124+00:00",
+ "syncedAt": "2026-12-21T23:04:36.573246+00:00",
  "today": "2026-12-22",
  "window": 14,
  "byState": {
   "active": {
-   "lines": 619,
-   "pieces": 1008
+   "lines": 620,
+   "pieces": 1009
   }
  },
  "byStep": {
   "1": {
-   "lines": 454,
-   "pieces": 778,
+   "lines": 455,
+   "pieces": 779,
    "cost": 21203921,
-   "price": 21134000
+   "price": 21159000
   },
   "2": {
-   "lines": 21,
+   "lines": 20,
    "pieces": 24,
    "cost": 1214328,
    "price": 1301000
   },
   "0": {
-   "lines": 111,
+   "lines": 112,
    "pieces": 166,
-   "cost": 5005275,
-   "price": 10726000
+   "cost": 4952775,
+   "price": 10683000
   },
   "5": {
    "lines": 25,
@@ -48,20 +48,20 @@
  },
  "steps": {
   "0": {
-   "openVariants": 141,
-   "openPieces": 159,
-   "entered": 603,
+   "openVariants": 142,
+   "openPieces": 160,
+   "entered": 604,
    "sold": 68,
    "maturedPieces": 441,
    "maturedSold14": 48,
    "sellThrough14": 0.109,
    "medianDaysToSale": 2,
-   "soldLast7": 11.0
+   "soldLast7": 12.0
   },
   "1": {
-   "openVariants": 563,
-   "openPieces": 790,
-   "entered": 2065,
+   "openVariants": 564,
+   "openPieces": 791,
+   "entered": 2066,
    "sold": 159,
    "maturedPieces": 1301,
    "maturedSold14": 125,
@@ -70,14 +70,14 @@
    "soldLast7": 40.0
   },
   "2": {
-   "openVariants": 23,
-   "openPieces": 25,
+   "openVariants": 22,
+   "openPieces": 24,
    "entered": 96,
-   "sold": 15,
+   "sold": 16,
    "maturedPieces": 57,
    "maturedSold14": 8,
    "sellThrough14": 0.14,
-   "medianDaysToSale": 3,
+   "medianDaysToSale": 3.0,
    "soldLast7": 8.0
   },
   "3": {
@@ -255,15 +255,16 @@
    "2": 2
   },
   "2026-12-22": {
-   "1": 2
+   "1": 2,
+   "0": 1
   }
  },
  "priceCheck": {
-  "checked": 870,
+  "checked": 868,
   "mismatchCount": 3,
   "tasfiyaIntegrated": true,
   "modelPrices": {
-   "models": 566,
+   "models": 565,
    "multiPrice": 2,
    "examples": {
     "T-7001": [
@@ -2078,27 +2079,6 @@
    "offSeason": false,
    "costIssue": null,
    "qty": 1,
-   "stageStart": "2026-12-14",
-   "nextReview": "2026-12-28"
-  },
-  {
-   "code": "M-1001MSA980 / خاكي / Haki",
-   "colour": "color: خاكي / Haki",
-   "tmpl": 7514,
-   "colourId": 98568,
-   "state": "active",
-   "step": 2,
-   "proposedStep": 0,
-   "price": 38000,
-   "proposed": 0,
-   "full": 76000,
-   "cost": 38808,
-   "manual": 0,
-   "idle": 37,
-   "shown": 14,
-   "offSeason": false,
-   "costIssue": null,
-   "qty": 0,
    "stageStart": "2026-12-14",
    "nextReview": "2026-12-28"
   },
@@ -6298,7 +6278,7 @@
    "shown": 4,
    "offSeason": false,
    "costIssue": null,
-   "qty": 1,
+   "qty": 0,
    "stageStart": "2026-12-17",
    "nextReview": "2026-12-31"
   },
@@ -13315,9 +13295,81 @@
    "qty": 2,
    "stageStart": "2026-12-21",
    "nextReview": "2027-12-21"
+  },
+  {
+   "code": "H-1273 / رصاصي فاتح / Gri",
+   "colour": "color: رصاصي فاتح / Gri",
+   "tmpl": 7603,
+   "colourId": 99335,
+   "state": "active",
+   "step": 0,
+   "proposedStep": 0,
+   "price": 51000,
+   "proposed": 0,
+   "full": 51000,
+   "cost": 0,
+   "manual": 0,
+   "idle": 0,
+   "shown": 0,
+   "offSeason": false,
+   "costIssue": null,
+   "qty": 1,
+   "stageStart": "2026-12-21",
+   "nextReview": "2027-12-21"
+  },
+  {
+   "code": "T-6877 / أسود / Siyah",
+   "colour": "color: أسود / Siyah",
+   "tmpl": 6149,
+   "colourId": 86177,
+   "state": "active",
+   "step": 1,
+   "proposedStep": 0,
+   "price": 25000,
+   "proposed": 0,
+   "full": 39000,
+   "cost": 0,
+   "manual": 0,
+   "idle": 0,
+   "shown": 0,
+   "offSeason": false,
+   "costIssue": null,
+   "qty": 1,
+   "stageStart": "2026-12-21",
+   "nextReview": "2027-12-21"
   }
  ],
  "logs": [
+  {
+   "code": "T-6877 / أسود / Siyah",
+   "variant": "T-6877 (أسود / Siyah, 2)",
+   "step": 1,
+   "price": 25000,
+   "full": 39000,
+   "cost": 0,
+   "qty": 1,
+   "entry": "2026-12-21",
+   "exit": null,
+   "exitReason": null,
+   "sold": 0,
+   "sold14": 0,
+   "firstSale": null
+  },
+  {
+   "code": "H-1273 / رصاصي فاتح / Gri",
+   "variant": "H-1273",
+   "step": 0,
+   "price": 51000,
+   "full": 51000,
+   "cost": 0,
+   "qty": 1,
+   "entry": "2026-12-21",
+   "exit": null,
+   "exitReason": null,
+   "sold": 0,
+   "sold14": 0,
+   "firstSale": null
+  },
   {
    "code": "H-1885 / نيلي / Laci",
    "variant": "[H-1885-navy-1-44] H-1885 (نيلي / Laci, 44)",
@@ -23677,11 +23729,11 @@
    "cost": 38808,
    "qty": 1,
    "entry": "2026-12-14",
-   "exit": null,
-   "exitReason": null,
-   "sold": 0,
-   "sold14": 0,
-   "firstSale": null
+   "exit": "2026-12-21",
+   "exitReason": "sold_out",
+   "sold": 1,
+   "sold14": 1,
+   "firstSale": "2026-12-21"
   },
   {
    "code": "L-1056 / أخضر / Yesil",
