@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T06:03:52.020754+00:00",
+ "syncedAt": "2026-12-21T06:33:47.373616+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -890,20 +890,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-12-17",
    "firstOrderDate": "2026-12-18",
-   "lastOrderDate": "2026-12-20",
-   "orders": 5,
-   "units": 7,
-   "revenue": 518000,
+   "lastOrderDate": "2026-12-21",
+   "orders": 6,
+   "units": 8,
+   "revenue": 592000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 7,
+   "unitsBoughtFromSupplier": 8,
    "returnedStock": 0,
    "unitPrice": 74000.0,
-   "orderVelocity7d": 0.71,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.86,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 125,
-    "lastChecked": "2026-12-20T16:47:24Z",
+    "qty": 123,
+    "lastChecked": "2026-12-21T06:29:30Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -964,7 +964,7 @@
      {
       "color": "أسود / Siyah",
       "size": "46",
-      "qty": 5,
+      "qty": 4,
       "product_id": 739877
      },
      {
@@ -988,7 +988,7 @@
      {
       "color": "أسود / Siyah",
       "size": "50",
-      "qty": 4,
+      "qty": 3,
       "product_id": 739881
      },
      {
@@ -1580,7 +1580,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 69,
-    "lastChecked": "2026-12-21T05:33:06Z",
+    "lastChecked": "2026-12-21T06:04:54Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -49114,6 +49114,11 @@
      1,
      1,
      74000
+    ],
+    "2026-12-21": [
+     1,
+     1,
+     74000
     ]
    },
    "7833": {
@@ -66301,10 +66306,31 @@
    "2026-12-18": 41,
    "2026-12-19": 45,
    "2026-12-20": 34,
-   "2026-12-21": 1
+   "2026-12-21": 2
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36599",
+   "d": "2026-12-21",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-2007",
+     "pid": 739879,
+     "qty": 1,
+     "price": 74000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 52"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36598",
    "d": "2026-12-21",
