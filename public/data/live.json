@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T14:03:30.855703+00:00",
+ "syncedAt": "2026-12-21T14:33:47.957957+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -7955,29 +7955,23 @@
    "stage": "selling",
    "odooCreatedDate": "2026-11-25",
    "firstOrderDate": "2026-11-26",
-   "lastOrderDate": "2026-12-19",
-   "orders": 15,
-   "units": 17,
-   "revenue": 1666000,
+   "lastOrderDate": "2026-12-21",
+   "orders": 16,
+   "units": 18,
+   "revenue": 1764000,
    "delivered": 11,
    "returned": 2,
-   "unitsBoughtFromSupplier": 16,
+   "unitsBoughtFromSupplier": 17,
    "returnedStock": 3,
    "unitPrice": 98000.0,
-   "orderVelocity7d": 1.0,
-   "daysSinceLastOrder": 2,
+   "orderVelocity7d": 1.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 66,
-    "lastChecked": "2026-12-20T04:32:33Z",
+    "qty": 62,
+    "lastChecked": "2026-12-21T14:20:05Z",
     "source": "api",
     "status": "available",
     "variants": [
-     {
-      "color": "نيلي / Laci",
-      "size": "4",
-      "qty": 1,
-      "product_id": 736446
-     },
      {
       "color": "نيلي / Laci",
       "size": "1",
@@ -7987,14 +7981,8 @@
      {
       "color": "نيلي / Laci",
       "size": "2",
-      "qty": 4,
+      "qty": 3,
       "product_id": 736448
-     },
-     {
-      "color": "نيلي / Laci",
-      "size": "3",
-      "qty": 2,
-      "product_id": 736449
      },
      {
       "color": "أسود / Siyah",
@@ -45237,20 +45225,20 @@
    "stage": "selling",
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
-   "lastOrderDate": "2026-12-20",
-   "orders": 1017,
-   "units": 1183,
-   "revenue": 40211000,
+   "lastOrderDate": "2026-12-21",
+   "orders": 1018,
+   "units": 1184,
+   "revenue": 40250000,
    "delivered": 1176,
    "returned": 235,
-   "unitsBoughtFromSupplier": 958,
+   "unitsBoughtFromSupplier": 959,
    "returnedStock": 10,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 1.57,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.71,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 250,
-    "lastChecked": "2026-12-20T15:01:20Z",
+    "lastChecked": "2026-12-21T14:20:44Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -50452,6 +50440,11 @@
      3,
      3,
      294000
+    ],
+    "2026-12-21": [
+     1,
+     1,
+     98000
     ]
    },
    "7669": {
@@ -64735,6 +64728,11 @@
      1,
      1,
      39000
+    ],
+    "2026-12-21": [
+     1,
+     1,
+     39000
     ]
    },
    "5857": {
@@ -66381,10 +66379,41 @@
    "2026-12-18": 41,
    "2026-12-19": 45,
    "2026-12-20": 34,
-   "2026-12-21": 12
+   "2026-12-21": 13
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36610",
+   "d": "2026-12-21",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1800",
+     "pid": 672394,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "فيزون / Vizon"
+    },
+    {
+     "sku": "T-8045",
+     "pid": 736463,
+     "qty": 1,
+     "price": 98000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "bebe mavisi, 1"
+    }
+   ],
+   "src": "WhatsApp",
+   "ful": "turkey"
+  },
   {
    "id": "S36609",
    "d": "2026-12-21",
