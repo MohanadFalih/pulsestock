@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-21T13:11:40.557Z",
+ "generatedAt": "2026-12-21T18:12:45.716Z",
  "today": "2026-12-21",
- "mode": "enter",
+ "mode": "night",
  "summary": {
   "underAd": 30,
   "leaving": 7,
@@ -2916,14 +2916,6 @@
    "why": "autopilot rule 1: L-6301 1 pc(s) in 7 days with no own ad · supplier 398"
   },
   {
-   "id": "ap-2026-12-21-retire-L-2908",
-   "op": "pause_model",
-   "code": "L-2908",
-   "scope": "test",
-   "rule": "2",
-   "why": "rules page §2: L-2908 graduated (SCALE live) → TEST ad off"
-  },
-  {
    "id": "ap-2026-12-21-10h-test-L-6301",
    "op": "create_test",
    "code": "L-6301",
@@ -2938,6 +2930,62 @@
    "why": "autopilot rule 1: T-8009 1 pc(s) in 7 days with no own ad · supplier 31"
   },
   {
+   "id": "ap-2026-12-21-guard-H-1994",
+   "op": "pause_model",
+   "code": "H-1994",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: H-1994 7 days $139.5 for 6 pcs ($23.2/pc) > break-even $18.1 → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-21-guard-H-2002",
+   "op": "pause_model",
+   "code": "H-2002",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: H-2002 tired: last 3 days 0.7 pcs/day vs 2.6 the week before at the same spend → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-21-guard-L-1181",
+   "op": "pause_model",
+   "code": "L-1181",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: L-1181 7 days $52.6 for 2 pcs ($26.3/pc) > break-even $18.7 → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-21-off-L-1606",
+   "op": "pause_model",
+   "code": "L-1606",
+   "scope": "test",
+   "rule": "2",
+   "why": "autopilot rule 2: L-1606 day 7 (extended): 4 pcs < 5 → switch off and replace tonight"
+  },
+  {
+   "id": "ap-2026-12-21-guard-L-1729",
+   "op": "pause_model",
+   "code": "L-1729",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: L-1729 7 days $41.0 for 2 pcs ($20.5/pc) > break-even $19.3 → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-21-guard-T-8025",
+   "op": "pause_model",
+   "code": "T-8025",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: T-8025 7 days $41.5 for 2 pcs ($20.8/pc) > break-even $16.6 → all ads off, rest 7–10 days"
+  },
+  {
+   "id": "ap-2026-12-21-guard-T-8073",
+   "op": "pause_model",
+   "code": "T-8073",
+   "scope": "own",
+   "rule": "4",
+   "why": "autopilot rule 4: T-8073 tired: last 3 days 0.7 pcs/day vs 1.7 the week before at the same spend → all ads off, rest 7–10 days"
+  },
+  {
    "id": "ap-2026-12-21-retire-L-2908",
    "op": "pause_model",
    "code": "L-2908",
@@ -2946,7 +2994,27 @@
    "why": "rules page §2: L-2908 graduated (SCALE live) → TEST ad off"
   },
   {
-   "id": "ap-2026-12-21-16h-test-H-1981",
+   "id": "ap-2026-12-21-scale-H-2007",
+   "op": "create_test",
+   "code": "H-2007",
+   "prefix": "SCALE",
+   "budget": 12,
+   "template_adset": "120253585987270723",
+   "template_ad": "120253585987280723",
+   "rule": "2",
+   "why": "autopilot rule 2: H-2007 day 4: 7 pcs (5–7) → SCALE 12$"
+  },
+  {
+   "id": "ap-2026-12-21-test-K-66981",
+   "op": "create_test",
+   "code": "K-66981",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-17",
+   "rule": "1",
+   "why": "autopilot rule 1: K-66981 2 pc(s) in 7 days · trial ended 2026-12-17 → enters ONLY with a new video · supplier 85 · new video 2026-12-21"
+  },
+  {
+   "id": "ap-2026-12-21-test-H-1981",
    "op": "create_test",
    "code": "H-1981",
    "prefix": "TEST V2",
@@ -2955,18 +3023,50 @@
    "why": "autopilot rule 1: H-1981 1 pc(s) in 7 days · trial ended 2026-12-18 → enters ONLY with a new video · supplier 58 · new video 2026-12-20"
   },
   {
-   "id": "ap-2026-12-21-16h-test-T-8009",
+   "id": "ap-2026-12-21-test-K-6669",
+   "op": "create_test",
+   "code": "K-6669",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-17",
+   "rule": "1",
+   "why": "autopilot rule 1: K-6669 1 pc(s) in 7 days · trial ended 2026-12-17 → enters ONLY with a new video · supplier 71 · new video 2026-12-21"
+  },
+  {
+   "id": "ap-2026-12-21-test-T-8009",
    "op": "create_test",
    "code": "T-8009",
    "rule": "1",
    "why": "autopilot rule 1: T-8009 1 pc(s) in 7 days with no own ad · supplier 31"
   },
   {
-   "id": "ap-2026-12-21-16h-test-T-8047",
+   "id": "ap-2026-12-21-test-T-8047",
    "op": "create_test",
    "code": "T-8047",
    "rule": "1",
-   "why": "autopilot rule 1: T-8047 1 pc(s) in 7 days with no own ad · supplier 57"
+   "why": "autopilot rule 1: T-8047 1 pc(s) in 7 days with no own ad · supplier 54"
+  },
+  {
+   "id": "ap-2026-12-21-raise-T-8039",
+   "op": "raise_model",
+   "code": "T-8039",
+   "pct": 20,
+   "rule": "3",
+   "why": "autopilot rule 3: T-8039 3 days $6.9/pc < half break-even $9.1 with 5 pcs → +20% on the SCALE set"
+  },
+  {
+   "id": "ap-2026-12-21-raise-T-8045",
+   "op": "raise_model",
+   "code": "T-8045",
+   "pct": 20,
+   "rule": "3",
+   "why": "autopilot rule 3: T-8045 3 days $4.3/pc < half break-even $9.4 with 4 pcs → +20% on the SCALE set"
+  },
+  {
+   "id": "ap-2026-12-21-lp",
+   "op": "balance",
+   "rule": "6",
+   "lp_only": true,
+   "why": "rules page §6: LAST PIECES held at 50$; record the total vs the ceiling"
   }
  ]
 }
