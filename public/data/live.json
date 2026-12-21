@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T07:03:49.829733+00:00",
+ "syncedAt": "2026-12-21T07:34:29.234996+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1573,14 +1573,14 @@
    "revenue": 717000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 17,
+   "unitsBoughtFromSupplier": 18,
    "returnedStock": 0,
    "unitPrice": 39000.0,
    "orderVelocity7d": 2.14,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 69,
-    "lastChecked": "2026-12-21T06:36:48Z",
+    "qty": 89,
+    "lastChecked": "2026-12-21T07:21:22Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -1589,6 +1589,12 @@
       "size": "STD",
       "qty": 17,
       "product_id": 739697
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "STD",
+      "qty": 20,
+      "product_id": 739698
      },
      {
       "color": "قهوائي / Kahve",
@@ -2744,7 +2750,7 @@
    "sku": "K-3539",
    "category": "All",
    "supplier": null,
-   "stage": "ads-live",
+   "stage": "selling-returns",
    "odooCreatedDate": "2026-12-12",
    "firstOrderDate": "2026-12-13",
    "lastOrderDate": "2026-12-14",
@@ -2752,9 +2758,9 @@
    "units": 2,
    "revenue": 198000,
    "delivered": 1,
-   "returned": 0,
+   "returned": 1,
    "unitsBoughtFromSupplier": 2,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 99000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 7,
@@ -14577,9 +14583,9 @@
    "units": 42,
    "revenue": 4746000,
    "delivered": 30,
-   "returned": 2,
+   "returned": 3,
    "unitsBoughtFromSupplier": 40,
-   "returnedStock": 0,
+   "returnedStock": 1,
    "unitPrice": 113000.0,
    "orderVelocity7d": 2.29,
    "daysSinceLastOrder": 1,
@@ -45236,9 +45242,9 @@
    "units": 1183,
    "revenue": 40211000,
    "delivered": 1176,
-   "returned": 233,
-   "unitsBoughtFromSupplier": 959,
-   "returnedStock": 7,
+   "returned": 235,
+   "unitsBoughtFromSupplier": 958,
+   "returnedStock": 9,
    "unitPrice": 39000.0,
    "orderVelocity7d": 1.57,
    "daysSinceLastOrder": 1,
@@ -49045,9 +49051,9 @@
   }
  ],
  "shop": {
-  "stockUnits": 1566,
-  "stockValue": 47815263,
-  "stockVariants": 1182
+  "stockUnits": 1570,
+  "stockValue": 47981309,
+  "stockVariants": 1186
  },
  "daily": {
   "days": 90,
@@ -66213,6 +66219,10 @@
    "2026-12-20": [
     12,
     12
+   ],
+   "2026-12-21": [
+    0,
+    4
    ]
   },
   "orders": {
@@ -73956,9 +73966,11 @@
      "qty": 1,
      "price": 99000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "أسود / Siyah"
+     "var": "أسود / Siyah",
+     "ret": 1,
+     "rd": "2026-12-21"
     },
     {
      "sku": "T-8039",
@@ -73966,9 +73978,11 @@
      "qty": 1,
      "price": 113000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "نيلي / Laci, 2"
+     "var": "نيلي / Laci, 2",
+     "ret": 1,
+     "rd": "2026-12-21"
     }
    ],
    "src": "Facebook",
@@ -75443,8 +75457,10 @@
      "qty": 1,
      "price": 39000,
      "discPct": 0,
-     "del": 1,
-     "var": "قهوائي غامق / Acı Kahve"
+     "del": 0,
+     "var": "قهوائي غامق / Acı Kahve",
+     "ret": 1,
+     "rd": "2026-12-21"
     },
     {
      "sku": "L-1800",
@@ -75452,9 +75468,11 @@
      "qty": 1,
      "price": 39000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "عنابي / Murdum"
+     "var": "عنابي / Murdum",
+     "ret": 1,
+     "rd": "2026-12-21"
     }
    ],
    "src": "Instagram",
@@ -187737,7 +187755,7 @@
   {
    "sku": "L-1800",
    "model": "L-1800",
-   "qty": 0,
+   "qty": 1,
    "cost": 18624,
    "created": "2025-09-27"
   },
@@ -187765,8 +187783,8 @@
   {
    "sku": "L-1800",
    "model": "L-1800",
-   "qty": 0,
-   "cost": 18551,
+   "qty": 1,
+   "cost": 18552,
    "created": "2025-10-19"
   },
   {
@@ -201768,7 +201786,7 @@
   {
    "sku": "M-1983TRT545",
    "model": "M-1983TRT545",
-   "qty": 0,
+   "qty": 1,
    "cost": 48262,
    "created": "2026-02-23"
   },
@@ -225302,7 +225320,7 @@
   {
    "sku": "K-3539",
    "model": "K-3539",
-   "qty": 0,
+   "qty": 1,
    "cost": 57120,
    "created": "2026-12-12"
   },
@@ -299919,7 +299937,7 @@
   {
    "sku": "T-8039",
    "model": "T-8039",
-   "qty": 0,
+   "qty": 1,
    "cost": 71750,
    "created": "2026-11-07"
   },
