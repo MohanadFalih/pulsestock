@@ -1,38 +1,14 @@
 {
- "generatedAt": "2026-12-21T07:10:51.502Z",
+ "generatedAt": "2026-12-21T13:11:40.557Z",
  "today": "2026-12-21",
  "mode": "enter",
  "summary": {
-  "underAd": 29,
-  "leaving": 6,
+  "underAd": 30,
+  "leaving": 7,
   "ready": 3,
-  "needVideo": 6
+  "needVideo": 7
  },
  "actions": [
-  {
-   "id": "ap-2026-12-08-off-L-0666",
-   "op": "pause_model",
-   "code": "L-0666",
-   "scope": "test",
-   "rule": "1",
-   "why": "autopilot rule 1: L-0666 day 3: 0 pcs → switch off and replace tonight"
-  },
-  {
-   "id": "ap-2026-12-08-off-L-2020",
-   "op": "pause_model",
-   "code": "L-2020",
-   "scope": "test",
-   "rule": "1",
-   "why": "autopilot rule 1: L-2020 day 3: 1 pcs at $14.9/pc → switch off and replace tonight"
-  },
-  {
-   "id": "ap-2026-12-08-off-L-8888",
-   "op": "pause_model",
-   "code": "L-8888",
-   "scope": "test",
-   "rule": "1",
-   "why": "autopilot rule 1: L-8888 day 3: 2 pcs at $7.0/pc → switch off and replace tonight"
-  },
   {
    "id": "ap-2026-12-08-off-T-8043",
    "op": "pause_model",
@@ -2962,7 +2938,31 @@
    "why": "autopilot rule 1: T-8009 1 pc(s) in 7 days with no own ad · supplier 31"
   },
   {
-   "id": "ap-2026-12-21-10h-test-T-8047",
+   "id": "ap-2026-12-21-retire-L-2908",
+   "op": "pause_model",
+   "code": "L-2908",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: L-2908 graduated (SCALE live) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-21-16h-test-H-1981",
+   "op": "create_test",
+   "code": "H-1981",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-18",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1981 1 pc(s) in 7 days · trial ended 2026-12-18 → enters ONLY with a new video · supplier 58 · new video 2026-12-20"
+  },
+  {
+   "id": "ap-2026-12-21-16h-test-T-8009",
+   "op": "create_test",
+   "code": "T-8009",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8009 1 pc(s) in 7 days with no own ad · supplier 31"
+  },
+  {
+   "id": "ap-2026-12-21-16h-test-T-8047",
    "op": "create_test",
    "code": "T-8047",
    "rule": "1",
