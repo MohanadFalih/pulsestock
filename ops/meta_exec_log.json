@@ -115250,5 +115250,73 @@
   "day": "2026-12-21",
   "result": "error",
   "reason": "(#613) Calls to this API have exceeded the concurrent request rate limit of 1 calls per 30 seconds. | 4841018"
+ },
+ {
+  "id": "ap-2026-12-22-retire-L-2908",
+  "op": "pause_model",
+  "target": "",
+  "why": "rules page §2: L-2908 graduated (SCALE spent $20.2) → TEST ad off",
+  "at": "2026-12-22T10:11+03:00",
+  "day": "2026-12-22",
+  "note": "no active test ad set for L-2908",
+  "paused": [],
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-22-10h-test-K-24905",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: K-24905 2 pc(s) in 7 days · trial ended 2026-12-19 → enters ONLY with a new video · supplier 40 · new video 2026-12-21",
+  "at": "2026-12-22T10:11+03:00",
+  "day": "2026-12-22",
+  "adset": "120253995607270723",
+  "ads": [
+   {
+    "ad": "120254019250040723",
+    "post": "115435042437123_1664461079050345"
+   }
+  ],
+  "goal": "messaging",
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-22-10h-test-H-1981",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: H-1981 1 pc(s) in 7 days · trial ended 2026-12-18 → enters ONLY with a new video · supplier 58 · new video 2026-12-20",
+  "at": "2026-12-22T10:11+03:00",
+  "day": "2026-12-22",
+  "adset": "120253995607280723",
+  "ads": [
+   {
+    "ad": "120254019268970723",
+    "post": "115435042437123_1663114369185016"
+   }
+  ],
+  "goal": "messaging",
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
+ },
+ {
+  "id": "ap-2026-12-22-10h-test-K-6669",
+  "op": "create_test",
+  "target": "",
+  "why": "autopilot rule 1: K-6669 1 pc(s) in 7 days · trial ended 2026-12-17 → enters ONLY with a new video · supplier 71 · new video 2026-12-21",
+  "at": "2026-12-22T10:11+03:00",
+  "day": "2026-12-22",
+  "adset": "120253995607290723",
+  "ads": [
+   {
+    "ad": "120254019285590723",
+    "post": "115435042437123_1664447399051713"
+   }
+  ],
+  "goal": "messaging",
+  "offline_tracking": true,
+  "status": "IN_PROCESS",
+  "result": "done"
  }
 ]
