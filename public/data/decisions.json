@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:42:09.079Z",
+ "generatedAt": "2026-12-22T18:10:42.624Z",
  "today": "2026-12-22",
  "summary": {
   "byKind": {
@@ -8,6 +8,12 @@
     "wrong": 0,
     "pending": 6,
     "info": 6
+   },
+   "raise": {
+    "right": 3,
+    "wrong": 1,
+    "pending": 9,
+    "info": 4
    },
    "guard": {
     "right": 0,
@@ -26,12 +32,6 @@
     "wrong": 8,
     "pending": 22,
     "info": 13
-   },
-   "raise": {
-    "right": 3,
-    "wrong": 1,
-    "pending": 8,
-    "info": 4
    },
    "extend": {
     "right": 7,
@@ -87,6 +87,19 @@
    "why": "day 4: 10 pcs (≥ 8) → SCALE 24$ (one set)",
    "breakEven": 9.15,
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $9.2",
+   "dueOn": "2026-12-29",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-22:raise:T-8059",
+   "day": "2026-12-22",
+   "model": "T-8059",
+   "kind": "raise",
+   "rule": "3",
+   "why": "3 days $5.7/pc < half break-even $11.5 with 3 pcs → +20% on the SCALE set",
+   "breakEven": 22.96,
+   "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $23.0",
    "dueOn": "2026-12-29",
    "executed": false,
    "grade": "pending"
