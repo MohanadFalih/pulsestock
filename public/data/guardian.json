@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T00:10:22.928Z",
+ "generatedAt": "2026-12-22T00:39:50.783Z",
  "today": "2026-12-22",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 138213,
+  "operatingPerDay": 138210,
   "operatingPerDayLastMonthSameDays": 258679
  },
  "tonight": {
@@ -25,7 +25,7 @@
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-22T00:10:22.928Z",
-   "lastSeen": "2026-12-22T00:10:22.928Z"
+   "lastSeen": "2026-12-22T00:39:50.783Z"
   },
   {
    "id": "grow:2026-12-22",
@@ -36,7 +36,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-22T00:10:22.928Z",
-   "lastSeen": "2026-12-22T00:10:22.928Z"
+   "lastSeen": "2026-12-22T00:39:50.783Z"
   },
   {
    "id": "driver:demand:orders",
@@ -47,7 +47,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-22T00:10:22.928Z"
+   "lastSeen": "2026-12-22T00:39:50.783Z"
   },
   {
    "id": "driver:wave:models",
@@ -58,7 +58,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-22T00:10:22.928Z"
+   "lastSeen": "2026-12-22T00:39:50.783Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -69,7 +69,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-22T00:10:22.928Z"
+   "lastSeen": "2026-12-22T00:39:50.783Z"
   },
   {
    "id": "driver:supply:low",
@@ -80,7 +80,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-20T14:32:36.991Z",
-   "lastSeen": "2026-12-22T00:10:22.928Z"
+   "lastSeen": "2026-12-22T00:39:50.783Z"
   },
   {
    "id": "driver:channels:src-Instagram",
@@ -91,7 +91,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-22T00:10:22.928Z"
+   "lastSeen": "2026-12-22T00:39:50.783Z"
   }
  ],
  "closed": [
@@ -275,58 +275,6 @@
    "firstSeen": "2026-12-19T00:10:55.030Z",
    "lastSeen": "2026-12-19T14:54:03.257Z",
    "closedAt": "2026-12-19T15:10:19.082Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "wave:2026-12-18",
-   "severity": "red",
-   "title": "Wave: 6 leave the ads tonight, 4 ready to replace (35 → 33 tomorrow)",
-   "detail": "Switch off (0/6 done): H-1916, H-1980, H-1981, K-6720, L-1648, T-8053. Enter a trial (0/4 done): T-8009, L-1010, T-8047, T-8017. Need a new video first: K-6729, L-9803, H-1978, H-1908, T-8046, T-8043, T-8023.",
-   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
-   "owner": "Ads chat + posting chat",
-   "status": "closed",
-   "firstSeen": "2026-12-18T00:12:09.271Z",
-   "lastSeen": "2026-12-18T23:40:21.721Z",
-   "closedAt": "2026-12-19T00:10:55.030Z",
-   "closedWhy": "day ended — NOT fully executed (0/6 off, 0/4 trials)"
-  },
-  {
-   "id": "grow:2026-12-18",
-   "severity": "amber",
-   "title": "Grow the winners: 4 model(s) earned more budget today",
-   "detail": "H-1983 (star, rule 2), H-2002 (star, rule 2), L-2507 (raise, rule 3), T-8039 (raise, rule 3)",
-   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-18T00:12:09.271Z",
-   "lastSeen": "2026-12-18T23:40:21.721Z",
-   "closedAt": "2026-12-19T00:10:55.030Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "refused:2026-12-18",
-   "severity": "amber",
-   "title": "Autopilot could not open 6 trial(s) — a person is needed",
-   "detail": "L-1010: cap: 5 creates a day · T-8047: cap: 5 creates a day · T-8017: cap: 5 creates a day · L-1800: tried before (old TEST set) — needs a new video · T-8023: cap: 5 creates a day · T-8009: cap: 5 creates a day",
-   "fix": "Post a video for each (code first in the caption, no Instagram music); the autopilot opens the trial at its next run.",
-   "owner": "Posting (staff)",
-   "status": "closed",
-   "firstSeen": "2026-12-18T07:29:34.987Z",
-   "lastSeen": "2026-12-18T23:40:21.721Z",
-   "closedAt": "2026-12-19T00:10:55.030Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "driver:demand:orders",
-   "severity": "amber",
-   "title": "Demand: Turkey orders / day = 33.6 (39.9)",
-   "detail": "Bookings from Turkey per day. Falls with spend, weak models or slow chat replies.",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Owner",
-   "status": "closed",
-   "firstSeen": "2026-12-18T00:12:09.271Z",
-   "lastSeen": "2026-12-18T23:40:21.721Z",
-   "closedAt": "2026-12-19T00:10:55.030Z",
    "closedWhy": "condition no longer true"
   }
  ]
