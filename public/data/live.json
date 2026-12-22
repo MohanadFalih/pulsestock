@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-22T11:04:34.741122+00:00",
+ "syncedAt": "2026-12-22T11:27:49.189708+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -30762,15 +30762,15 @@
    "odooCreatedDate": "2026-09-13",
    "firstOrderDate": "2026-09-13",
    "lastOrderDate": "2026-12-22",
-   "orders": 61,
-   "units": 71,
-   "revenue": 4770000,
+   "orders": 62,
+   "units": 72,
+   "revenue": 4795000,
    "delivered": 69,
    "returned": 21,
    "unitsBoughtFromSupplier": 55,
    "returnedStock": 8,
    "unitPrice": 75000.0,
-   "orderVelocity7d": 0.43,
+   "orderVelocity7d": 0.57,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 121,
@@ -37888,20 +37888,20 @@
    "sku": "L-4114",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-05-13",
    "firstOrderDate": "2026-05-13",
-   "lastOrderDate": "2026-11-30",
-   "orders": 289,
-   "units": 319,
-   "revenue": 21872000,
+   "lastOrderDate": "2026-12-22",
+   "orders": 290,
+   "units": 320,
+   "revenue": 21898000,
    "delivered": 319,
    "returned": 94,
    "unitsBoughtFromSupplier": 225,
    "returnedStock": 1,
    "unitPrice": 74000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 22,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -59165,9 +59165,9 @@
      58000
     ],
     "2026-12-22": [
-     1,
-     1,
-     25000
+     2,
+     2,
+     50000
     ]
    },
    "7320": {
@@ -61439,6 +61439,11 @@
      1,
      1,
      33000
+    ],
+    "2026-12-22": [
+     1,
+     1,
+     26000
     ]
    },
    "7040": {
@@ -66731,10 +66736,38 @@
    "2026-12-19": 45,
    "2026-12-20": 33,
    "2026-12-21": 25,
-   "2026-12-22": 11
+   "2026-12-22": 12
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36635",
+   "d": "2026-12-22",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1892-haki-52",
+     "pid": 729704,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "خاكي / Haki, 52"
+    },
+    {
+     "sku": "L-4114-اسودsiyah-24854",
+     "pid": 724728,
+     "qty": 1,
+     "price": 26000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أسود / Siyah, 2"
+    }
+   ],
+   "src": "Instagram"
+  },
   {
    "id": "S36634",
    "d": "2026-12-22",
