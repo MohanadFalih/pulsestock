@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-22T04:04:20.938637+00:00",
+ "syncedAt": "2026-12-22T04:34:16.682148+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1856,7 +1856,7 @@
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 69,
-    "lastChecked": "2026-12-22T03:33:25Z",
+    "lastChecked": "2026-12-22T04:04:26Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -24402,7 +24402,7 @@
    "delivered": 16,
    "returned": 2,
    "unitsBoughtFromSupplier": 16,
-   "returnedStock": 3,
+   "returnedStock": 2,
    "unitPrice": 81000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 44,
@@ -47975,20 +47975,20 @@
    "sku": "H-1438",
    "category": "Takim (Tunik & Pantolon)",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2025-05-20",
    "firstOrderDate": "2025-07-08",
-   "lastOrderDate": "2026-12-13",
-   "orders": 124,
-   "units": 130,
-   "revenue": 4503000,
+   "lastOrderDate": "2026-12-22",
+   "orders": 125,
+   "units": 131,
+   "revenue": 4522000,
    "delivered": 128,
    "returned": 27,
    "unitsBoughtFromSupplier": 95,
    "returnedStock": 2,
    "unitPrice": 61000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 9,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": "2026-12-01T07:57:29Z",
@@ -49203,9 +49203,9 @@
   }
  ],
  "shop": {
-  "stockUnits": 1573,
-  "stockValue": 48151545,
-  "stockVariants": 1193
+  "stockUnits": 1572,
+  "stockValue": 48111614,
+  "stockVariants": 1192
  },
  "daily": {
   "days": 90,
@@ -65705,6 +65705,11 @@
      1,
      1,
      25000
+    ],
+    "2026-12-22": [
+     1,
+     1,
+     19000
     ]
    },
    "4513": {
@@ -66563,10 +66568,29 @@
    "2026-12-19": 45,
    "2026-12-20": 34,
    "2026-12-21": 25,
-   "2026-12-22": 5
+   "2026-12-22": 6
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36629",
+   "d": "2026-12-22",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1438",
+     "pid": 638900,
+     "qty": 1,
+     "price": 19000,
+     "discPct": 0,
+     "del": 0,
+     "var": "رصاصي فاتح / Gri, 52"
+    }
+   ],
+   "src": "Facebook"
+  },
   {
    "id": "S36628",
    "d": "2026-12-22",
@@ -212042,7 +212066,7 @@
   {
    "sku": "H-1925",
    "model": "H-1925",
-   "qty": 1,
+   "qty": 0,
    "cost": 39931,
    "created": "2026-10-08"
   },
