@@ -1,46 +1,14 @@
 {
- "generatedAt": "2026-12-22T07:11:20.946Z",
+ "generatedAt": "2026-12-22T13:12:30.502Z",
  "today": "2026-12-22",
  "mode": "enter",
  "summary": {
-  "underAd": 28,
+  "underAd": 36,
   "leaving": 7,
-  "ready": 2,
-  "needVideo": 9
+  "ready": 0,
+  "needVideo": 4
  },
  "actions": [
-  {
-   "id": "ap-2026-12-08-off-T-8043",
-   "op": "pause_model",
-   "code": "T-8043",
-   "scope": "test",
-   "rule": "1",
-   "why": "autopilot rule 1: T-8043 day 3: 0 pcs → switch off and replace tonight"
-  },
-  {
-   "id": "ap-2026-12-08-guard-T-8044",
-   "op": "pause_model",
-   "code": "T-8044",
-   "scope": "own",
-   "rule": "6",
-   "why": "autopilot rule 6: T-8044 7 days $227.7 for 10 pcs ($22.8/pc) > break-even $17.7 → all ads off, rest 7–10 days"
-  },
-  {
-   "id": "ap-2026-12-08-off-T-8046",
-   "op": "pause_model",
-   "code": "T-8046",
-   "scope": "test",
-   "rule": "1",
-   "why": "autopilot rule 1: T-8046 day 3: 2 pcs at $7.4/pc → switch off and replace tonight"
-  },
-  {
-   "id": "ap-2026-12-08-off-T-8056",
-   "op": "pause_model",
-   "code": "T-8056",
-   "scope": "test",
-   "rule": "1",
-   "why": "autopilot rule 1: T-8056 day 3: 0 pcs → switch off and replace tonight"
-  },
   {
    "id": "ap-2026-12-08-retire-H-1985",
    "op": "pause_model",
@@ -2971,6 +2939,14 @@
    "posts_after": "2026-12-17",
    "rule": "1",
    "why": "autopilot rule 1: K-6669 1 pc(s) in 7 days · trial ended 2026-12-17 → enters ONLY with a new video · supplier 71 · new video 2026-12-21"
+  },
+  {
+   "id": "ap-2026-12-22-retire-L-2908",
+   "op": "pause_model",
+   "code": "L-2908",
+   "scope": "test",
+   "rule": "2",
+   "why": "rules page §2: L-2908 graduated (SCALE spent $20.2) → TEST ad off"
   }
  ]
 }
