@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T12:11:41.300Z",
+ "generatedAt": "2026-12-23T12:40:20.091Z",
  "today": "2026-12-23",
  "summary": {
   "byKind": {
    "cut": {
     "right": 0,
     "wrong": 0,
-    "pending": 2,
+    "pending": 3,
     "info": 3
    },
    "graduate": {
@@ -84,8 +84,21 @@
    "model": "H-1998",
    "kind": "cut",
    "rule": "4",
-   "why": "$28.0 spent since the last booking (2026-12-20) > 1.5 × break-even $27.5 → switch the spending ad off",
+   "why": "$28.3 spent since the last booking (2026-12-20) > 1.5 × break-even $27.5 → switch the spending ad off",
    "breakEven": 18.3,
+   "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
+   "dueOn": "2026-12-26",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-23:cut:H-2003",
+   "day": "2026-12-23",
+   "model": "H-2003",
+   "kind": "cut",
+   "rule": "4",
+   "why": "$27.3 spent since the last booking (2026-12-20) > 1.5 × break-even $27.3 → switch the spending ad off",
+   "breakEven": 18.17,
    "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
    "dueOn": "2026-12-26",
    "executed": false,
@@ -136,7 +149,7 @@
    "model": "T-8014",
    "kind": "off",
    "rule": "2",
-   "why": "day 4: 2 pcs at $8.0/pc → switch off",
+   "why": "day 4: 2 pcs at $8.2/pc → switch off",
    "breakEven": 19.36,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-30",
@@ -149,7 +162,7 @@
    "model": "T-8017",
    "kind": "off",
    "rule": "2",
-   "why": "day 4: 1 pcs at $16.1/pc → switch off",
+   "why": "day 4: 1 pcs at $16.4/pc → switch off",
    "breakEven": 18.13,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-30",
@@ -162,7 +175,7 @@
    "model": "T-8029",
    "kind": "off",
    "rule": "2",
-   "why": "day 4: 1 pcs at $16.5/pc → switch off",
+   "why": "day 4: 1 pcs at $16.7/pc → switch off",
    "breakEven": 16.18,
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-30",
