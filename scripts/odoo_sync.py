@@ -201,6 +201,109 @@ def parse_dt(s):
     return datetime.date.fromisoformat(d) if d else None
 
 
+def selvim_sizes(row, page):
+    """Reconcile one colour's size buttons with its own contemporaneous total."""
+    from html.parser import HTMLParser
+
+    m = re.search(r"PRODUCT_DATA\.push\(JSON\.parse\('((?:[^'\\]|\\.)*)'\)\)", page)
+    if not m:
+        raise ValueError("missing product")
+    item = json.loads(re.sub(r"\\(.)", r"\1", m[1]))
+    pid = str(row["pid"])
+    code, sep, colour = item["code"].partition("-")
+    if (not pid.isdecimal() or str(item["id"]) != pid or code != row["code"]
+            or not sep or not colour or item["url"].strip("/") != row["url"].strip("/")):
+        raise ValueError("wrong product or colour")
+
+    sizes, variants = {}, {}
+
+    class Buttons(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if a.get("data-toggle") != "variant" or a.get("data-pid") != pid:
+                return
+            label = a["data-type"].strip()
+            variant = a["data-subproduct-id"]
+            qty = a["data-stock"]
+            if (not re.fullmatch(r"[\w /+.-]{1,32}", label) or not variant.isdecimal()
+                    or not re.fullmatch(r"[0-9]{1,8}", qty)
+                    or a["data-instock"] != str(int(int(qty) > 0))
+                    or a["data-wscode"] != f"{item['code']}|{colour}|{label}"
+                    or (variant in variants and variants[variant] != (label, qty))
+                    or (label in sizes and variant not in variants)):
+                raise ValueError("ambiguous variant")
+            sizes[label] = int(qty)
+            variants[variant] = (label, qty)
+
+    buttons = Buttons()
+    buttons.feed(page)
+    buttons.close()
+    if not sizes or str(sum(sizes.values())) != str(item["quantity"]):
+        raise ValueError("incomplete stock breakdown")
+    return sizes
+
+
+def selvim_page(slug):
+    import subprocess
+    if not re.fullmatch(r"[a-zA-Z0-9-]{1,240}", slug):
+        raise ValueError("invalid slug")
+    # Fixed origin, no redirects, cookies or ERP headers. Bound time and size.
+    return subprocess.check_output([
+        "curl", "-q", "-fs", "--max-time", "10", "--max-filesize", "3000000",
+        "https://www.modaselvim.com/" + slug], timeout=12).decode("utf-8")
+
+
+def enrich_selvim(rows, path, now):
+    """Only verify current shortlist. Unknown sizes never pass the posting filter."""
+    import subprocess
+    try:
+        with open(path, encoding="utf-8") as f:
+            prior = {r["url"]: r for r in json.load(f)["rows"]}
+    except (OSError, ValueError, KeyError, TypeError):
+        prior = {}
+    queue = []
+    for r in rows:
+        r["sizes_in"] = -1
+        r["size_status"] = "unchecked"
+        if (r["last_seen"] != now.date().isoformat() or not r["first_seen"]
+                or r["first_seen"] > (now.date() - datetime.timedelta(days=2)).isoformat()
+                or r["factory"] == "MSA980" or r["stock_total"] < 20 or r["sold_7d"] < 3):
+            continue
+        prev = prior.get(r["url"], {})
+        checked = ""
+        if all(prev.get(k) == r[k] for k in ("pid", "code", "last_seen")):
+            checked = prev.get("size_checked_at", "")
+            if checked and prev.get("size_status") in ("verified", "unknown"):
+                ttl = 6 if prev["size_status"] == "verified" else 1
+                if (now - datetime.timedelta(hours=ttl)).isoformat() < checked <= now.isoformat():
+                    for key in ("sizes", "size_checked_at", "size_status"):
+                        if key in prev:
+                            r[key] = prev[key]
+                    continue
+        queue.append((checked, r))
+
+    start = time.monotonic()
+    for i, (_, r) in enumerate(sorted(queue, key=lambda pair: (pair[0], -pair[1]["sold_7d"]))[:10]):
+        if time.monotonic() - start > 30:
+            break
+        if i:
+            time.sleep(2)
+        r.update(size_status="unknown", size_checked_at=now.isoformat())
+        try:
+            r["sizes"] = selvim_sizes(r, selvim_page(r["url"].strip("/")))
+            r["size_status"] = "verified"
+        except subprocess.CalledProcessError as exc:
+            if exc.returncode == 22:  # HTTP error: stop this batch
+                break
+        except Exception:
+            continue
+    for r in rows:
+        if r["size_status"] == "verified":
+            r["listing_total"] = r["stock_total"]
+            r["stock_total"] = sum(r["sizes"].values())
+            r["sizes_in"] = sum(n > 0 for n in r["sizes"].values())
+
+
 def main():
     t0 = time.time()
     env = load_env(ENV_PATH)
@@ -938,7 +1041,7 @@ def main():
     # Model codes and stock only. Missing model (ERP not merged yet) = file left as is.
     try:
         rows = odoo.kw("deniz.selvim.radar", "search_read", [[["last_seen", ">=", (today - datetime.timedelta(days=3)).isoformat()]]],
-                       {"fields": ["code", "factory", "stock_total", "sizes_in", "sold_7d", "url", "first_seen", "last_seen"],
+                       {"fields": ["pid", "code", "factory", "stock_total", "sizes_in", "sold_7d", "url", "first_seen", "last_seen"],
                         "limit": 2000})
         # 18 Dec: the radar stopped after its first night (last_seen 16 Dec) — expose the cron's state
         # (when it last ran, next run, active) so a stalled radar shows instead of silent zeros.
@@ -954,10 +1057,14 @@ def main():
             cron["lastRun"] = json.loads(lr) if lr else None
         except Exception as le:  # noqa: BLE001
             cron["lastRunError"] = str(le)[:160]
-        radar = {"syncedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(), "cron": cron, "rows": [{k: r[k] for k in ("code", "factory", "stock_total", "sizes_in", "sold_7d", "url", "first_seen", "last_seen")} for r in rows]}
-        with open(os.path.join(os.path.dirname(OUT_PATH), "selvim-radar.json"), "w") as f:
+        radar = {"syncedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(), "cron": cron, "rows": [{k: r[k] for k in ("pid", "code", "factory", "stock_total", "sizes_in", "sold_7d", "url", "first_seen", "last_seen")} for r in rows]}
+        radar_path = os.path.join(os.path.dirname(OUT_PATH), "selvim-radar.json")
+        enrich_selvim(radar["rows"], radar_path, now_local())
+        verified = sum(r["size_status"] == "verified" for r in radar["rows"])
+        with open(radar_path + ".tmp", "w", encoding="utf-8") as f:
             json.dump(radar, f, ensure_ascii=False, indent=1)
-        log(f"selvim radar: {len(rows)} rows")
+        os.replace(radar_path + ".tmp", radar_path)
+        log(f"selvim radar: {len(rows)} rows, {verified} colours size-verified")
     except Exception as e:  # noqa: BLE001
         log(f"selvim radar skipped: {str(e)[:120]}")
 
