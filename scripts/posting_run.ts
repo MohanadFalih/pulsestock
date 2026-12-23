@@ -239,19 +239,23 @@ const list = items.filter((it) => {
 // post the promising ones normally, cut the high-return ones, never MSA980.
 const SELVIM_BOOST = ["SL432", "UZ662", "KTR750", "DVL817", "ORG1169"];
 const SELVIM_REDUCE = ["BLU797", "BSK463", "PL"];
-const radar = opt("public/data/selvim-radar.json") as { rows?: { code: string; factory: string; stock_total: number; sizes_in: number; sold_7d: number; first_seen: string }[] } | null;
+const radar = opt("public/data/selvim-radar.json") as { rows?: { code: string; factory: string; stock_total: number; sizes_in: number; size_status?: string; size_checked_at?: string; last_seen?: string; sold_7d: number; first_seen: string }[] } | null;
 const selvimWeight = (f: string) => (BLOCKED_FACTORIES.includes(f) ? 0 : SELVIM_BOOST.includes(f) ? 2 : SELVIM_REDUCE.includes(f) ? 0.5 : 1);
 const selvimBest = new Map<string, number>();
 for (const r of radar?.rows ?? []) {
   const m = `M-${r.code}`;
-  // ≥ 3 days of history so a sale is a real drop, enough stock and sizes to take orders
+  // A stalled sync must never reuse an old colour's availability.
+  const elapsed = now.getTime() - Date.parse(r.size_checked_at ?? "");
+  if (r.last_seen !== today || r.size_status !== "verified" ||
+      !Number.isFinite(elapsed) || elapsed < 0 || elapsed >= 6 * 3_600_000) continue;
+  // Stock drops indicate movement, not confirmed sales.
   if (ageOf(r.first_seen) < 2 || r.stock_total < 20 || r.sizes_in < 3 || r.sold_7d < 3) continue;
   if (used.has(m) || postedByUs(m, 14) || (lastPost(m) && ageOf(lastPost(m)!) <= 14)) continue;
   const score = r.sold_7d * selvimWeight(r.factory);
   if (score > (selvimBest.get(m) ?? 0)) selvimBest.set(m, score);   // colours of one model: keep the best
 }
 const selvimPicks = [...selvimBest].sort((a, b) => b[1] - a[1]).slice(0, 3);
-for (const [m, score] of selvimPicks) list.push({ model: m, video: "ريل", kind: "سلفم قوي", ad: "لا", why: `رادار سلفم: نقاط ${score} (المبيع عدهم آخر 7 أيام × وزن المصنع)` });
+for (const [m, score] of selvimPicks) list.push({ model: m, video: "ريل", kind: "سلفم قوي", ad: "لا", why: `رادار سلفم: نقاط ${score} (انخفاض المخزون بآخر 7 أيام × وزن المصنع)` });
 
 // ─── Stories: clearance ─────────────────────────────────────────────────────
 interface Story {
