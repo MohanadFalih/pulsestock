@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-23T14:34:22.301452+00:00",
+ "syncedAt": "2026-12-23T14:54:33.103155+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -1599,7 +1599,7 @@
    "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": 33,
-    "lastChecked": "2026-12-23T14:08:12Z",
+    "lastChecked": "2026-12-23T14:38:18Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -45359,20 +45359,20 @@
    "sku": "T-6851",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2025-10-03",
    "firstOrderDate": "2025-10-03",
-   "lastOrderDate": "2026-11-15",
-   "orders": 196,
-   "units": 200,
-   "revenue": 10607000,
+   "lastOrderDate": "2026-12-23",
+   "orders": 197,
+   "units": 201,
+   "revenue": 10632000,
    "delivered": 199,
    "returned": 55,
    "unitsBoughtFromSupplier": 141,
    "returnedStock": 1,
    "unitPrice": 78000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 38,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -64910,6 +64910,11 @@
      1,
      1,
      25000
+    ],
+    "2026-12-23": [
+     1,
+     1,
+     25000
     ]
    },
    "5892": {
@@ -66987,10 +66992,29 @@
    "2026-12-20": 33,
    "2026-12-21": 25,
    "2026-12-22": 36,
-   "2026-12-23": 23
+   "2026-12-23": 24
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36685",
+   "d": "2026-12-23",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-6851",
+     "pid": 673227,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أحمر / Bordo, 1"
+    }
+   ],
+   "src": "Facebook"
+  },
   {
    "id": "S36684",
    "d": "2026-12-23",
