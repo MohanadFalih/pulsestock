@@ -1,6 +1,6 @@
 {
- "syncedAt": "2026-12-23T11:02:52.661805+00:00",
- "metaSyncedAt": "2026-12-23T10:34:45.755125+00:00",
+ "syncedAt": "2026-12-23T11:34:38.489704+00:00",
+ "metaSyncedAt": "2026-12-23T11:34:38.489704+00:00",
  "window": {
   "since": "2026-12-10",
   "until": "2026-12-23",
@@ -9,7 +9,7 @@
  "tz": "dates are in the ad account timezone as returned by Meta",
  "currency": "USD",
  "note": "Catalog campaigns (campaign name contains 'CATALOG') broken down by product (Meta breakdowns=product_id), DAILY over 14 days including today, rolled up per MODEL CODE: every color/size variant of a model is summed into one row. The model code is the first 'X-1234' token found in the product label (name + retailer id), upper-cased, digits only after the dash (M-3352NVX1208 -> M-3352). Labels without a code go to '?'. Per campaign: models{code: {name, variants, totals7, totalsPrev7, daily[]}}; each daily row: date, spendUSD, impressions, clicks, purchases (omni_purchase, fallback purchase; null when zero). totals7 = last 7 days incl. today, totalsPrev7 = the 7 days before. error!=null means the fetch failed — the other Meta files are unaffected.",
- "error": "meta catalog product fetch failed: The read operation timed out (showing data from metaSyncedAt)",
+ "error": null,
  "campaigns": [
   {
    "id": "120253327710670723",
@@ -19,9 +19,9 @@
      "name": "جمال ورقي واناقة في طقم واحد M-5696ZNNK1102",
      "variants": 15,
      "totals7": {
-      "spendUSD": 17.07,
-      "impressions": 22432,
-      "clicks": 7036,
+      "spendUSD": 17.11,
+      "impressions": 22527,
+      "clicks": 7077,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -118,15 +118,15 @@
       {
        "date": "2026-12-22",
        "spendUSD": 4.53,
-       "impressions": 5554,
+       "impressions": 5553,
        "clicks": 1568,
        "purchases": null
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.91,
-       "impressions": 1282,
-       "clicks": 378,
+       "spendUSD": 0.95,
+       "impressions": 1378,
+       "clicks": 419,
        "purchases": null
       }
      ]
@@ -135,9 +135,9 @@
      "name": "52675760914727, فستان ناعم وانيق لاطلالة مميزة || 52731008942375, كوت مميز وانيق يجمع بين الدفئ والفخامة || 52734240751911, كاب راقي وانيق لأطلالة مميزة M-PL9268 || 52734240784679, كاب راقي وانيق لأطلالة مميزة M-PL9268 || 52734240817447, كاب راقي وانيق لأطلالة مميزة M-PL9268 || 52734240850215, كاب راقي وانيق لأطلالة مميزة M-PL9268 || 52734240882983, كاب راقي وانيق لأطلالة مميزة M-PL9268 || 52734240915751, كاب راقي وانيق لأطلالة مميزة M-PL9268",
      "variants": 71,
      "totals7": {
-      "spendUSD": 15.32,
-      "impressions": 5985,
-      "clicks": 1164,
+      "spendUSD": 15.53,
+      "impressions": 6035,
+      "clicks": 1174,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -213,8 +213,8 @@
       {
        "date": "2026-12-19",
        "spendUSD": 2.18,
-       "impressions": 994,
-       "clicks": 169,
+       "impressions": 995,
+       "clicks": 170,
        "purchases": null
       },
       {
@@ -227,22 +227,22 @@
       {
        "date": "2026-12-21",
        "spendUSD": 2.43,
-       "impressions": 922,
-       "clicks": 143,
+       "impressions": 924,
+       "clicks": 145,
        "purchases": null
       },
       {
        "date": "2026-12-22",
        "spendUSD": 2.14,
-       "impressions": 780,
+       "impressions": 781,
        "clicks": 164,
        "purchases": null
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.68,
-       "impressions": 278,
-       "clicks": 41,
+       "spendUSD": 0.89,
+       "impressions": 324,
+       "clicks": 48,
        "purchases": null
       }
      ]
@@ -251,9 +251,9 @@
      "name": "تونك راقي لأطلالة مميزة M-269NZRK1200",
      "variants": 28,
      "totals7": {
-      "spendUSD": 9.93,
-      "impressions": 5480,
-      "clicks": 532,
+      "spendUSD": 10.15,
+      "impressions": 5518,
+      "clicks": 533,
       "purchases": 2
      },
      "totalsPrev7": {
@@ -350,15 +350,15 @@
       {
        "date": "2026-12-22",
        "spendUSD": 1.6,
-       "impressions": 692,
+       "impressions": 693,
        "clicks": 42,
        "purchases": null
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.9,
-       "impressions": 330,
-       "clicks": 23,
+       "spendUSD": 1.12,
+       "impressions": 367,
+       "clicks": 24,
        "purchases": 1
       }
      ]
@@ -367,9 +367,9 @@
      "name": "طقم عملي ومريح جدا M-5678ZNNK1102",
      "variants": 21,
      "totals7": {
-      "spendUSD": 8.77,
-      "impressions": 3381,
-      "clicks": 269,
+      "spendUSD": 8.81,
+      "impressions": 3400,
+      "clicks": 270,
       "purchases": 1
      },
      "totalsPrev7": {
@@ -472,9 +472,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 1.17,
-       "impressions": 208,
-       "clicks": 9,
+       "spendUSD": 1.21,
+       "impressions": 227,
+       "clicks": 10,
        "purchases": null
       }
      ]
@@ -483,8 +483,8 @@
      "name": "سوت انيق عملي ومريح M-5718ZNNK1102",
      "variants": 21,
      "totals7": {
-      "spendUSD": 5.35,
-      "impressions": 2556,
+      "spendUSD": 5.36,
+      "impressions": 2568,
       "clicks": 221,
       "purchases": 1
      },
@@ -588,8 +588,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.32,
-       "impressions": 142,
+       "spendUSD": 0.33,
+       "impressions": 154,
        "clicks": 4,
        "purchases": null
       }
@@ -599,9 +599,9 @@
      "name": "طقم انيق وعملي بقصة مريحة M-2823AYD574",
      "variants": 24,
      "totals7": {
-      "spendUSD": 4.5,
-      "impressions": 5444,
-      "clicks": 1894,
+      "spendUSD": 4.55,
+      "impressions": 5514,
+      "clicks": 1917,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -699,14 +699,14 @@
        "date": "2026-12-22",
        "spendUSD": 1.71,
        "impressions": 2020,
-       "clicks": 628,
+       "clicks": 629,
        "purchases": null
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.57,
-       "impressions": 635,
-       "clicks": 226,
+       "spendUSD": 0.62,
+       "impressions": 705,
+       "clicks": 248,
        "purchases": null
       }
      ]
@@ -715,9 +715,9 @@
      "name": "طقم انيق وتميز يعكس ذوقكم الجميل M-3023SLK540",
      "variants": 42,
      "totals7": {
-      "spendUSD": 3.35,
-      "impressions": 4154,
-      "clicks": 1283,
+      "spendUSD": 3.37,
+      "impressions": 4191,
+      "clicks": 1301,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -820,9 +820,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.3,
-       "impressions": 324,
-       "clicks": 108,
+       "spendUSD": 0.32,
+       "impressions": 361,
+       "clicks": 126,
        "purchases": null
       }
      ]
@@ -831,9 +831,9 @@
      "name": "خيارك المثالي لموسم الشتاء طقم عملي انيق M-2869AYD574",
      "variants": 6,
      "totals7": {
-      "spendUSD": 3.07,
-      "impressions": 3723,
-      "clicks": 1177,
+      "spendUSD": 3.1,
+      "impressions": 3780,
+      "clicks": 1207,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -936,9 +936,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.5,
-       "impressions": 575,
-       "clicks": 163,
+       "spendUSD": 0.53,
+       "impressions": 632,
+       "clicks": 193,
        "purchases": null
       }
      ]
@@ -948,8 +948,8 @@
      "variants": 6,
      "totals7": {
       "spendUSD": 2.76,
-      "impressions": 3941,
-      "clicks": 1172,
+      "impressions": 3953,
+      "clicks": 1174,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -1053,8 +1053,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.12,
-       "impressions": 180,
-       "clicks": 42,
+       "impressions": 192,
+       "clicks": 44,
        "purchases": null
       }
      ]
@@ -1063,9 +1063,9 @@
      "name": "طقم راقي لاناقة تليق بكم M-600ASNK1219",
      "variants": 22,
      "totals7": {
-      "spendUSD": 2.33,
-      "impressions": 2898,
-      "clicks": 926,
+      "spendUSD": 2.34,
+      "impressions": 2909,
+      "clicks": 928,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -1168,9 +1168,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.08,
-       "impressions": 82,
-       "clicks": 20,
+       "spendUSD": 0.09,
+       "impressions": 93,
+       "clicks": 22,
        "purchases": null
       }
      ]
@@ -1179,9 +1179,9 @@
      "name": "تونك راقي وعملي M-267NZRK1200",
      "variants": 4,
      "totals7": {
-      "spendUSD": 1.98,
-      "impressions": 2310,
-      "clicks": 749,
+      "spendUSD": 2.03,
+      "impressions": 2381,
+      "clicks": 772,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -1284,9 +1284,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.57,
-       "impressions": 600,
-       "clicks": 155,
+       "spendUSD": 0.62,
+       "impressions": 671,
+       "clicks": 178,
        "purchases": null
       }
      ]
@@ -1295,9 +1295,9 @@
      "name": "كاب راقي وانيق بتصميم ناعم M-3008SLK540",
      "variants": 36,
      "totals7": {
-      "spendUSD": 1.86,
-      "impressions": 2818,
-      "clicks": 898,
+      "spendUSD": 1.88,
+      "impressions": 2826,
+      "clicks": 902,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -1400,9 +1400,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.07,
-       "impressions": 87,
-       "clicks": 16,
+       "spendUSD": 0.09,
+       "impressions": 95,
+       "clicks": 20,
        "purchases": null
       }
      ]
@@ -1412,7 +1412,7 @@
      "variants": 39,
      "totals7": {
       "spendUSD": 1.73,
-      "impressions": 2233,
+      "impressions": 2237,
       "clicks": 842,
       "purchases": 0
      },
@@ -1517,7 +1517,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.04,
-       "impressions": 60,
+       "impressions": 64,
        "clicks": 13,
        "purchases": null
       }
@@ -1528,8 +1528,8 @@
      "variants": 6,
      "totals7": {
       "spendUSD": 1.54,
-      "impressions": 1889,
-      "clicks": 387,
+      "impressions": 1896,
+      "clicks": 391,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -1633,8 +1633,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.11,
-       "impressions": 112,
-       "clicks": 17,
+       "impressions": 119,
+       "clicks": 21,
        "purchases": null
       }
      ]
@@ -1644,8 +1644,8 @@
      "variants": 5,
      "totals7": {
       "spendUSD": 1.33,
-      "impressions": 1762,
-      "clicks": 614,
+      "impressions": 1766,
+      "clicks": 615,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -1749,8 +1749,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.04,
-       "impressions": 40,
-       "clicks": 12,
+       "impressions": 44,
+       "clicks": 13,
        "purchases": null
       }
      ]
@@ -1760,7 +1760,7 @@
      "variants": 7,
      "totals7": {
       "spendUSD": 1.31,
-      "impressions": 1593,
+      "impressions": 1596,
       "clicks": 216,
       "purchases": 0
      },
@@ -1865,7 +1865,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.05,
-       "impressions": 37,
+       "impressions": 40,
        "clicks": 6,
        "purchases": null
       }
@@ -1876,7 +1876,7 @@
      "variants": 17,
      "totals7": {
       "spendUSD": 1.26,
-      "impressions": 1228,
+      "impressions": 1232,
       "clicks": 185,
       "purchases": 0
      },
@@ -1981,7 +1981,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.04,
-       "impressions": 49,
+       "impressions": 53,
        "clicks": 6,
        "purchases": null
       }
@@ -1992,8 +1992,8 @@
      "variants": 27,
      "totals7": {
       "spendUSD": 1.25,
-      "impressions": 1181,
-      "clicks": 169,
+      "impressions": 1183,
+      "clicks": 170,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -2097,8 +2097,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.03,
-       "impressions": 53,
-       "clicks": 7,
+       "impressions": 55,
+       "clicks": 8,
        "purchases": null
       }
      ]
@@ -2108,7 +2108,7 @@
      "variants": 20,
      "totals7": {
       "spendUSD": 1.22,
-      "impressions": 1463,
+      "impressions": 1467,
       "clicks": 506,
       "purchases": 0
      },
@@ -2213,7 +2213,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.03,
-       "impressions": 49,
+       "impressions": 53,
        "clicks": 19,
        "purchases": null
       }
@@ -2223,8 +2223,8 @@
      "name": "فستان انيق وجذاب M-2756SL432",
      "variants": 28,
      "totals7": {
-      "spendUSD": 1.2,
-      "impressions": 1301,
+      "spendUSD": 1.21,
+      "impressions": 1307,
       "clicks": 182,
       "purchases": 0
      },
@@ -2328,8 +2328,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.06,
-       "impressions": 83,
+       "spendUSD": 0.07,
+       "impressions": 89,
        "clicks": 13,
        "purchases": null
       }
@@ -2340,7 +2340,7 @@
      "variants": 5,
      "totals7": {
       "spendUSD": 1.2,
-      "impressions": 1698,
+      "impressions": 1700,
       "clicks": 603,
       "purchases": 0
      },
@@ -2445,7 +2445,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.03,
-       "impressions": 47,
+       "impressions": 49,
        "clicks": 9,
        "purchases": null
       }
@@ -2456,8 +2456,8 @@
      "variants": 5,
      "totals7": {
       "spendUSD": 1.19,
-      "impressions": 1363,
-      "clicks": 434,
+      "impressions": 1367,
+      "clicks": 435,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -2561,8 +2561,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.03,
-       "impressions": 50,
-       "clicks": 14,
+       "impressions": 54,
+       "clicks": 15,
        "purchases": null
       }
      ]
@@ -2571,9 +2571,9 @@
      "name": "طقم انيق وعملي يجمع بين الاناقة والراحة M-046ZMRK1203",
      "variants": 16,
      "totals7": {
-      "spendUSD": 1.14,
-      "impressions": 1578,
-      "clicks": 555,
+      "spendUSD": 1.15,
+      "impressions": 1585,
+      "clicks": 557,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -2676,9 +2676,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.09,
-       "impressions": 81,
-       "clicks": 21,
+       "spendUSD": 0.1,
+       "impressions": 88,
+       "clicks": 23,
        "purchases": null
       }
      ]
@@ -2687,9 +2687,9 @@
      "name": "طقم عملي ومريح يناسب اطلالتك اليومية M-261NZRK1200",
      "variants": 24,
      "totals7": {
-      "spendUSD": 1.08,
-      "impressions": 1547,
-      "clicks": 496,
+      "spendUSD": 1.1,
+      "impressions": 1555,
+      "clicks": 497,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -2785,16 +2785,16 @@
       },
       {
        "date": "2026-12-22",
-       "spendUSD": 0.25,
-       "impressions": 345,
+       "spendUSD": 0.26,
+       "impressions": 346,
        "clicks": 84,
        "purchases": null
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.01,
-       "impressions": 54,
-       "clicks": 8,
+       "spendUSD": 0.02,
+       "impressions": 61,
+       "clicks": 9,
        "purchases": null
       }
      ]
@@ -2803,9 +2803,9 @@
      "name": "كوت انيق يمنحك اطلالة راقية M-6663YG95",
      "variants": 42,
      "totals7": {
-      "spendUSD": 1.08,
-      "impressions": 1271,
-      "clicks": 459,
+      "spendUSD": 1.1,
+      "impressions": 1280,
+      "clicks": 465,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -2908,9 +2908,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.06,
-       "impressions": 47,
-       "clicks": 17,
+       "spendUSD": 0.08,
+       "impressions": 56,
+       "clicks": 23,
        "purchases": null
       }
      ]
@@ -2920,8 +2920,8 @@
      "variants": 46,
      "totals7": {
       "spendUSD": 1.06,
-      "impressions": 1410,
-      "clicks": 523,
+      "impressions": 1418,
+      "clicks": 526,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -3025,8 +3025,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.04,
-       "impressions": 45,
-       "clicks": 18,
+       "impressions": 53,
+       "clicks": 21,
        "purchases": null
       }
      ]
@@ -3036,7 +3036,7 @@
      "variants": 7,
      "totals7": {
       "spendUSD": 1.06,
-      "impressions": 1094,
+      "impressions": 1097,
       "clicks": 151,
       "purchases": 0
      },
@@ -3141,7 +3141,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.07,
-       "impressions": 62,
+       "impressions": 65,
        "clicks": 11,
        "purchases": null
       }
@@ -3151,9 +3151,9 @@
      "name": "طقم راقي وانيق بتصميم ناعم ومريح M-2848AYD574",
      "variants": 5,
      "totals7": {
-      "spendUSD": 1.03,
-      "impressions": 1296,
-      "clicks": 421,
+      "spendUSD": 1.04,
+      "impressions": 1300,
+      "clicks": 423,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -3256,9 +3256,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.05,
-       "impressions": 118,
-       "clicks": 30,
+       "spendUSD": 0.06,
+       "impressions": 122,
+       "clicks": 32,
        "purchases": null
       }
      ]
@@ -3267,8 +3267,8 @@
      "name": "طقم بقماش مريح وعملي M-2602ERK1158",
      "variants": 22,
      "totals7": {
-      "spendUSD": 0.94,
-      "impressions": 923,
+      "spendUSD": 0.95,
+      "impressions": 927,
       "clicks": 174,
       "purchases": 0
      },
@@ -3372,8 +3372,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.08,
-       "impressions": 67,
+       "spendUSD": 0.09,
+       "impressions": 71,
        "clicks": 11,
        "purchases": null
       }
@@ -3384,8 +3384,8 @@
      "variants": 29,
      "totals7": {
       "spendUSD": 0.84,
-      "impressions": 836,
-      "clicks": 278,
+      "impressions": 838,
+      "clicks": 280,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -3489,8 +3489,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 11,
-       "clicks": 5,
+       "impressions": 13,
+       "clicks": 7,
        "purchases": null
       }
      ]
@@ -3500,7 +3500,7 @@
      "variants": 5,
      "totals7": {
       "spendUSD": 0.83,
-      "impressions": 1114,
+      "impressions": 1115,
       "clicks": 365,
       "purchases": 0
      },
@@ -3605,7 +3605,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.0,
-       "impressions": 15,
+       "impressions": 16,
        "clicks": 5,
        "purchases": null
       }
@@ -3616,7 +3616,7 @@
      "variants": 5,
      "totals7": {
       "spendUSD": 0.82,
-      "impressions": 1144,
+      "impressions": 1145,
       "clicks": 351,
       "purchases": 0
      },
@@ -3721,7 +3721,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 32,
+       "impressions": 33,
        "clicks": 6,
        "purchases": null
       }
@@ -3732,8 +3732,8 @@
      "variants": 29,
      "totals7": {
       "spendUSD": 0.8,
-      "impressions": 982,
-      "clicks": 290,
+      "impressions": 999,
+      "clicks": 294,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -3837,8 +3837,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.15,
-       "impressions": 211,
-       "clicks": 67,
+       "impressions": 228,
+       "clicks": 71,
        "purchases": null
       }
      ]
@@ -3848,7 +3848,7 @@
      "variants": 10,
      "totals7": {
       "spendUSD": 0.75,
-      "impressions": 781,
+      "impressions": 784,
       "clicks": 153,
       "purchases": 0
      },
@@ -3953,7 +3953,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 31,
+       "impressions": 34,
        "clicks": 5,
        "purchases": null
       }
@@ -3964,8 +3964,8 @@
      "variants": 31,
      "totals7": {
       "spendUSD": 0.73,
-      "impressions": 853,
-      "clicks": 330,
+      "impressions": 858,
+      "clicks": 332,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -4069,18 +4069,18 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.04,
-       "impressions": 48,
-       "clicks": 18,
+       "impressions": 53,
+       "clicks": 20,
        "purchases": null
       }
      ]
     },
     "M-6105": {
      "name": "كاب يجمع بين البساطة والجمال M-6105BLU797",
-     "variants": 34,
+     "variants": 35,
      "totals7": {
       "spendUSD": 0.73,
-      "impressions": 884,
+      "impressions": 889,
       "clicks": 225,
       "purchases": 0
      },
@@ -4185,7 +4185,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 37,
+       "impressions": 42,
        "clicks": 7,
        "purchases": null
       }
@@ -4196,7 +4196,7 @@
      "variants": 36,
      "totals7": {
       "spendUSD": 0.72,
-      "impressions": 847,
+      "impressions": 849,
       "clicks": 123,
       "purchases": 0
      },
@@ -4301,7 +4301,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.03,
-       "impressions": 18,
+       "impressions": 20,
        "clicks": 2,
        "purchases": null
       }
@@ -4312,8 +4312,8 @@
      "variants": 28,
      "totals7": {
       "spendUSD": 0.72,
-      "impressions": 1039,
-      "clicks": 346,
+      "impressions": 1042,
+      "clicks": 347,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -4417,8 +4417,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 21,
-       "clicks": 3,
+       "impressions": 24,
+       "clicks": 4,
        "purchases": null
       }
      ]
@@ -4427,9 +4427,9 @@
      "name": "طقم انيق وعملي بقصة مريحة M-3009SLK540",
      "variants": 28,
      "totals7": {
-      "spendUSD": 0.71,
-      "impressions": 739,
-      "clicks": 205,
+      "spendUSD": 0.72,
+      "impressions": 745,
+      "clicks": 206,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -4532,9 +4532,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.02,
-       "impressions": 53,
-       "clicks": 9,
+       "spendUSD": 0.03,
+       "impressions": 59,
+       "clicks": 10,
        "purchases": null
       }
      ]
@@ -4544,7 +4544,7 @@
      "variants": 35,
      "totals7": {
       "spendUSD": 0.7,
-      "impressions": 892,
+      "impressions": 896,
       "clicks": 149,
       "purchases": 0
      },
@@ -4642,14 +4642,14 @@
       {
        "date": "2026-12-22",
        "spendUSD": 0.07,
-       "impressions": 107,
+       "impressions": 108,
        "clicks": 18,
        "purchases": null
       },
       {
        "date": "2026-12-23",
        "spendUSD": 0.03,
-       "impressions": 36,
+       "impressions": 39,
        "clicks": 9,
        "purchases": null
       }
@@ -4776,7 +4776,7 @@
      "variants": 4,
      "totals7": {
       "spendUSD": 0.67,
-      "impressions": 671,
+      "impressions": 673,
       "clicks": 324,
       "purchases": 0
      },
@@ -4881,7 +4881,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 20,
+       "impressions": 22,
        "clicks": 7,
        "purchases": null
       }
@@ -4892,8 +4892,8 @@
      "variants": 31,
      "totals7": {
       "spendUSD": 0.64,
-      "impressions": 737,
-      "clicks": 247,
+      "impressions": 739,
+      "clicks": 248,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -4997,8 +4997,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 16,
-       "clicks": 6,
+       "impressions": 18,
+       "clicks": 7,
        "purchases": null
       }
      ]
@@ -5007,9 +5007,9 @@
      "name": "طقم انيق وعملي بقصة مريحة M-4061HBSK1217",
      "variants": 15,
      "totals7": {
-      "spendUSD": 0.63,
-      "impressions": 881,
-      "clicks": 281,
+      "spendUSD": 0.64,
+      "impressions": 885,
+      "clicks": 283,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -5112,9 +5112,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.04,
-       "impressions": 58,
-       "clicks": 19,
+       "spendUSD": 0.05,
+       "impressions": 62,
+       "clicks": 21,
        "purchases": null
       }
      ]
@@ -5123,9 +5123,9 @@
      "name": "كاب راقي لاطلالة مميزة M-3017BG354",
      "variants": 44,
      "totals7": {
-      "spendUSD": 0.6,
-      "impressions": 913,
-      "clicks": 362,
+      "spendUSD": 0.62,
+      "impressions": 915,
+      "clicks": 364,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -5228,9 +5228,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.0,
-       "impressions": 32,
-       "clicks": 11,
+       "spendUSD": 0.02,
+       "impressions": 34,
+       "clicks": 13,
        "purchases": null
       }
      ]
@@ -5240,7 +5240,7 @@
      "variants": 8,
      "totals7": {
       "spendUSD": 0.6,
-      "impressions": 732,
+      "impressions": 736,
       "clicks": 185,
       "purchases": 1
      },
@@ -5345,7 +5345,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.04,
-       "impressions": 38,
+       "impressions": 42,
        "clicks": 7,
        "purchases": null
       }
@@ -5465,7 +5465,7 @@
      "variants": 31,
      "totals7": {
       "spendUSD": 0.59,
-      "impressions": 791,
+      "impressions": 797,
       "clicks": 153,
       "purchases": 0
      },
@@ -5570,7 +5570,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 41,
+       "impressions": 47,
        "clicks": 6,
        "purchases": null
       }
@@ -5580,9 +5580,9 @@
      "name": "جبة على شكل فستان بتصميم ناعم M-3014SLK540",
      "variants": 24,
      "totals7": {
-      "spendUSD": 0.57,
-      "impressions": 749,
-      "clicks": 204,
+      "spendUSD": 0.58,
+      "impressions": 755,
+      "clicks": 207,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -5685,9 +5685,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.05,
-       "impressions": 65,
-       "clicks": 13,
+       "spendUSD": 0.06,
+       "impressions": 71,
+       "clicks": 16,
        "purchases": null
       }
      ]
@@ -5697,7 +5697,7 @@
      "variants": 24,
      "totals7": {
       "spendUSD": 0.54,
-      "impressions": 752,
+      "impressions": 755,
       "clicks": 245,
       "purchases": 0
      },
@@ -5802,7 +5802,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.03,
-       "impressions": 46,
+       "impressions": 49,
        "clicks": 14,
        "purchases": null
       }
@@ -5813,8 +5813,8 @@
      "variants": 8,
      "totals7": {
       "spendUSD": 0.54,
-      "impressions": 787,
-      "clicks": 147,
+      "impressions": 788,
+      "clicks": 148,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -5918,8 +5918,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 28,
-       "clicks": 4,
+       "impressions": 29,
+       "clicks": 5,
        "purchases": null
       }
      ]
@@ -5929,7 +5929,7 @@
      "variants": 38,
      "totals7": {
       "spendUSD": 0.46,
-      "impressions": 554,
+      "impressions": 556,
       "clicks": 244,
       "purchases": 0
      },
@@ -6034,7 +6034,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.05,
-       "impressions": 53,
+       "impressions": 55,
        "clicks": 20,
        "purchases": null
       }
@@ -6045,8 +6045,8 @@
      "variants": 26,
      "totals7": {
       "spendUSD": 0.45,
-      "impressions": 644,
-      "clicks": 137,
+      "impressions": 646,
+      "clicks": 139,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -6150,8 +6150,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.03,
-       "impressions": 26,
-       "clicks": 4,
+       "impressions": 28,
+       "clicks": 6,
        "purchases": null
       }
      ]
@@ -6277,8 +6277,8 @@
      "variants": 30,
      "totals7": {
       "spendUSD": 0.44,
-      "impressions": 350,
-      "clicks": 110,
+      "impressions": 353,
+      "clicks": 112,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -6382,8 +6382,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 27,
-       "clicks": 5,
+       "impressions": 30,
+       "clicks": 7,
        "purchases": null
       }
      ]
@@ -6393,7 +6393,7 @@
      "variants": 22,
      "totals7": {
       "spendUSD": 0.43,
-      "impressions": 512,
+      "impressions": 513,
       "clicks": 119,
       "purchases": 0
      },
@@ -6498,7 +6498,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 26,
+       "impressions": 27,
        "clicks": 5,
        "purchases": null
       }
@@ -6509,7 +6509,7 @@
      "variants": 23,
      "totals7": {
       "spendUSD": 0.42,
-      "impressions": 463,
+      "impressions": 464,
       "clicks": 160,
       "purchases": 0
      },
@@ -6614,7 +6614,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 27,
+       "impressions": 28,
        "clicks": 10,
        "purchases": null
       }
@@ -6625,8 +6625,8 @@
      "variants": 5,
      "totals7": {
       "spendUSD": 0.41,
-      "impressions": 461,
-      "clicks": 207,
+      "impressions": 463,
+      "clicks": 208,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -6730,8 +6730,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 17,
-       "clicks": 3,
+       "impressions": 19,
+       "clicks": 4,
        "purchases": null
       }
      ]
@@ -6968,13 +6968,129 @@
       }
      ]
     },
+    "M-617": {
+     "name": "طقم انيق وعملي بقصة مريحة M-617ASNK1219",
+     "variants": 15,
+     "totals7": {
+      "spendUSD": 0.37,
+      "impressions": 565,
+      "clicks": 184,
+      "purchases": 0
+     },
+     "totalsPrev7": {
+      "spendUSD": 0.78,
+      "impressions": 871,
+      "clicks": 322,
+      "purchases": 0
+     },
+     "daily": [
+      {
+       "date": "2026-12-10",
+       "spendUSD": 0.27,
+       "impressions": 252,
+       "clicks": 100,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-11",
+       "spendUSD": 0.06,
+       "impressions": 157,
+       "clicks": 62,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-12",
+       "spendUSD": 0.13,
+       "impressions": 192,
+       "clicks": 78,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-13",
+       "spendUSD": 0.13,
+       "impressions": 108,
+       "clicks": 40,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-14",
+       "spendUSD": 0.11,
+       "impressions": 76,
+       "clicks": 21,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-15",
+       "spendUSD": 0.06,
+       "impressions": 42,
+       "clicks": 9,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-16",
+       "spendUSD": 0.02,
+       "impressions": 44,
+       "clicks": 12,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-17",
+       "spendUSD": 0.03,
+       "impressions": 36,
+       "clicks": 10,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-18",
+       "spendUSD": 0.01,
+       "impressions": 19,
+       "clicks": 7,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-19",
+       "spendUSD": 0.05,
+       "impressions": 74,
+       "clicks": 26,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-20",
+       "spendUSD": 0.13,
+       "impressions": 153,
+       "clicks": 56,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-21",
+       "spendUSD": 0.0,
+       "impressions": 67,
+       "clicks": 21,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-22",
+       "spendUSD": 0.1,
+       "impressions": 177,
+       "clicks": 55,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-23",
+       "spendUSD": 0.05,
+       "impressions": 39,
+       "clicks": 9,
+       "purchases": null
+      }
+     ]
+    },
     "M-2633": {
      "name": "ترانكشوت راقي بلمسة عصرية انيقة M-2633MSA980",
      "variants": 5,
      "totals7": {
       "spendUSD": 0.36,
-      "impressions": 479,
-      "clicks": 156,
+      "impressions": 482,
+      "clicks": 157,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -7078,124 +7194,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 13,
-       "clicks": 1,
-       "purchases": null
-      }
-     ]
-    },
-    "M-617": {
-     "name": "طقم انيق وعملي بقصة مريحة M-617ASNK1219",
-     "variants": 15,
-     "totals7": {
-      "spendUSD": 0.36,
-      "impressions": 562,
-      "clicks": 183,
-      "purchases": 0
-     },
-     "totalsPrev7": {
-      "spendUSD": 0.78,
-      "impressions": 871,
-      "clicks": 322,
-      "purchases": 0
-     },
-     "daily": [
-      {
-       "date": "2026-12-10",
-       "spendUSD": 0.27,
-       "impressions": 252,
-       "clicks": 100,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-11",
-       "spendUSD": 0.06,
-       "impressions": 157,
-       "clicks": 62,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-12",
-       "spendUSD": 0.13,
-       "impressions": 192,
-       "clicks": 78,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-13",
-       "spendUSD": 0.13,
-       "impressions": 108,
-       "clicks": 40,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-14",
-       "spendUSD": 0.11,
-       "impressions": 76,
-       "clicks": 21,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-15",
-       "spendUSD": 0.06,
-       "impressions": 42,
-       "clicks": 9,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-16",
-       "spendUSD": 0.02,
-       "impressions": 44,
-       "clicks": 12,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-17",
-       "spendUSD": 0.03,
-       "impressions": 36,
-       "clicks": 10,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-18",
-       "spendUSD": 0.01,
-       "impressions": 19,
-       "clicks": 7,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-19",
-       "spendUSD": 0.05,
-       "impressions": 74,
-       "clicks": 26,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-20",
-       "spendUSD": 0.13,
-       "impressions": 153,
-       "clicks": 56,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-21",
-       "spendUSD": 0.0,
-       "impressions": 67,
-       "clicks": 21,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-22",
-       "spendUSD": 0.1,
-       "impressions": 177,
-       "clicks": 55,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-23",
-       "spendUSD": 0.04,
-       "impressions": 36,
-       "clicks": 8,
+       "impressions": 16,
+       "clicks": 2,
        "purchases": null
       }
      ]
@@ -7321,8 +7321,8 @@
      "variants": 7,
      "totals7": {
       "spendUSD": 0.35,
-      "impressions": 370,
-      "clicks": 101,
+      "impressions": 371,
+      "clicks": 102,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -7426,8 +7426,124 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 24,
-       "clicks": 2,
+       "impressions": 25,
+       "clicks": 3,
+       "purchases": null
+      }
+     ]
+    },
+    "M-2639": {
+     "name": "ترانشكوت انيق بتصميم راقي : M-2639MSA980",
+     "variants": 31,
+     "totals7": {
+      "spendUSD": 0.34,
+      "impressions": 345,
+      "clicks": 117,
+      "purchases": 0
+     },
+     "totalsPrev7": {
+      "spendUSD": 0.52,
+      "impressions": 532,
+      "clicks": 187,
+      "purchases": 0
+     },
+     "daily": [
+      {
+       "date": "2026-12-10",
+       "spendUSD": 0.19,
+       "impressions": 148,
+       "clicks": 52,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-11",
+       "spendUSD": 0.09,
+       "impressions": 86,
+       "clicks": 25,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-12",
+       "spendUSD": 0.11,
+       "impressions": 71,
+       "clicks": 25,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-13",
+       "spendUSD": 0.04,
+       "impressions": 66,
+       "clicks": 31,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-14",
+       "spendUSD": 0.04,
+       "impressions": 58,
+       "clicks": 19,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-15",
+       "spendUSD": 0.02,
+       "impressions": 41,
+       "clicks": 17,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-16",
+       "spendUSD": 0.03,
+       "impressions": 62,
+       "clicks": 18,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-17",
+       "spendUSD": 0.04,
+       "impressions": 51,
+       "clicks": 15,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-18",
+       "spendUSD": 0.08,
+       "impressions": 40,
+       "clicks": 9,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-19",
+       "spendUSD": 0.03,
+       "impressions": 49,
+       "clicks": 21,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-20",
+       "spendUSD": 0.05,
+       "impressions": 72,
+       "clicks": 27,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-21",
+       "spendUSD": 0.05,
+       "impressions": 53,
+       "clicks": 12,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-22",
+       "spendUSD": 0.05,
+       "impressions": 53,
+       "clicks": 20,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-23",
+       "spendUSD": 0.04,
+       "impressions": 27,
+       "clicks": 13,
        "purchases": null
       }
      ]
@@ -7664,122 +7780,6 @@
       }
      ]
     },
-    "M-2639": {
-     "name": "ترانشكوت انيق بتصميم راقي : M-2639MSA980",
-     "variants": 31,
-     "totals7": {
-      "spendUSD": 0.33,
-      "impressions": 340,
-      "clicks": 115,
-      "purchases": 0
-     },
-     "totalsPrev7": {
-      "spendUSD": 0.52,
-      "impressions": 532,
-      "clicks": 187,
-      "purchases": 0
-     },
-     "daily": [
-      {
-       "date": "2026-12-10",
-       "spendUSD": 0.19,
-       "impressions": 148,
-       "clicks": 52,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-11",
-       "spendUSD": 0.09,
-       "impressions": 86,
-       "clicks": 25,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-12",
-       "spendUSD": 0.11,
-       "impressions": 71,
-       "clicks": 25,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-13",
-       "spendUSD": 0.04,
-       "impressions": 66,
-       "clicks": 31,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-14",
-       "spendUSD": 0.04,
-       "impressions": 58,
-       "clicks": 19,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-15",
-       "spendUSD": 0.02,
-       "impressions": 41,
-       "clicks": 17,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-16",
-       "spendUSD": 0.03,
-       "impressions": 62,
-       "clicks": 18,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-17",
-       "spendUSD": 0.04,
-       "impressions": 51,
-       "clicks": 15,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-18",
-       "spendUSD": 0.08,
-       "impressions": 40,
-       "clicks": 9,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-19",
-       "spendUSD": 0.03,
-       "impressions": 49,
-       "clicks": 21,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-20",
-       "spendUSD": 0.05,
-       "impressions": 72,
-       "clicks": 27,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-21",
-       "spendUSD": 0.05,
-       "impressions": 53,
-       "clicks": 12,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-22",
-       "spendUSD": 0.05,
-       "impressions": 53,
-       "clicks": 20,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-23",
-       "spendUSD": 0.03,
-       "impressions": 22,
-       "clicks": 11,
-       "purchases": null
-      }
-     ]
-    },
     "M-7017": {
      "name": "طقم مميز وانيق لاطلالة راقية M-7017UZ662",
      "variants": 6,
@@ -7901,7 +7901,7 @@
      "variants": 21,
      "totals7": {
       "spendUSD": 0.31,
-      "impressions": 469,
+      "impressions": 470,
       "clicks": 188,
       "purchases": 0
      },
@@ -8006,7 +8006,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 22,
+       "impressions": 23,
        "clicks": 5,
        "purchases": null
       }
@@ -8249,8 +8249,8 @@
      "variants": 16,
      "totals7": {
       "spendUSD": 0.29,
-      "impressions": 364,
-      "clicks": 146,
+      "impressions": 367,
+      "clicks": 147,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -8354,8 +8354,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 12,
-       "clicks": 4,
+       "impressions": 15,
+       "clicks": 5,
        "purchases": null
       }
      ]
@@ -8787,8 +8787,8 @@
      "variants": 1,
      "totals7": {
       "spendUSD": 0.28,
-      "impressions": 298,
-      "clicks": 100,
+      "impressions": 301,
+      "clicks": 101,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -8857,8 +8857,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 2,
-       "clicks": 0,
+       "impressions": 5,
+       "clicks": 1,
        "purchases": null
       }
      ]
@@ -9209,8 +9209,8 @@
      "variants": 2,
      "totals7": {
       "spendUSD": 0.24,
-      "impressions": 399,
-      "clicks": 110,
+      "impressions": 405,
+      "clicks": 111,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -9293,8 +9293,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 36,
-       "clicks": 6,
+       "impressions": 42,
+       "clicks": 7,
        "purchases": null
       }
      ]
@@ -9420,7 +9420,7 @@
      "variants": 1,
      "totals7": {
       "spendUSD": 0.23,
-      "impressions": 308,
+      "impressions": 310,
       "clicks": 96,
       "purchases": 0
      },
@@ -9525,7 +9525,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.03,
-       "impressions": 20,
+       "impressions": 22,
        "clicks": 5,
        "purchases": null
       }
@@ -9536,7 +9536,7 @@
      "variants": 27,
      "totals7": {
       "spendUSD": 0.22,
-      "impressions": 336,
+      "impressions": 337,
       "clicks": 70,
       "purchases": 0
      },
@@ -9641,7 +9641,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 14,
+       "impressions": 15,
        "clicks": 4,
        "purchases": null
       }
@@ -9768,8 +9768,8 @@
      "variants": 28,
      "totals7": {
       "spendUSD": 0.21,
-      "impressions": 284,
-      "clicks": 121,
+      "impressions": 286,
+      "clicks": 122,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -9873,8 +9873,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.03,
-       "impressions": 21,
-       "clicks": 8,
+       "impressions": 23,
+       "clicks": 9,
        "purchases": null
       }
      ]
@@ -9884,8 +9884,8 @@
      "variants": 8,
      "totals7": {
       "spendUSD": 0.21,
-      "impressions": 170,
-      "clicks": 65,
+      "impressions": 172,
+      "clicks": 66,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -9989,8 +9989,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.0,
-       "impressions": 3,
-       "clicks": 1,
+       "impressions": 5,
+       "clicks": 2,
        "purchases": null
       }
      ]
@@ -10116,7 +10116,7 @@
      "variants": 16,
      "totals7": {
       "spendUSD": 0.2,
-      "impressions": 209,
+      "impressions": 210,
       "clicks": 57,
       "purchases": 0
      },
@@ -10221,7 +10221,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 13,
+       "impressions": 14,
        "clicks": 4,
        "purchases": null
       }
@@ -10464,7 +10464,7 @@
      "variants": 19,
      "totals7": {
       "spendUSD": 0.19,
-      "impressions": 274,
+      "impressions": 276,
       "clicks": 98,
       "purchases": 0
      },
@@ -10569,7 +10569,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.0,
-       "impressions": 14,
+       "impressions": 16,
        "clicks": 2,
        "purchases": null
       }
@@ -10909,6 +10909,122 @@
       }
      ]
     },
+    "M-803": {
+     "name": "تونك انيق يجمع بين الاناقة والراحة M-803MRK805",
+     "variants": 9,
+     "totals7": {
+      "spendUSD": 0.17,
+      "impressions": 245,
+      "clicks": 77,
+      "purchases": 0
+     },
+     "totalsPrev7": {
+      "spendUSD": 0.41,
+      "impressions": 477,
+      "clicks": 138,
+      "purchases": 0
+     },
+     "daily": [
+      {
+       "date": "2026-12-10",
+       "spendUSD": 0.1,
+       "impressions": 89,
+       "clicks": 21,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-11",
+       "spendUSD": 0.03,
+       "impressions": 41,
+       "clicks": 8,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-12",
+       "spendUSD": 0.03,
+       "impressions": 54,
+       "clicks": 17,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-13",
+       "spendUSD": 0.05,
+       "impressions": 64,
+       "clicks": 24,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-14",
+       "spendUSD": 0.1,
+       "impressions": 75,
+       "clicks": 19,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-15",
+       "spendUSD": 0.01,
+       "impressions": 22,
+       "clicks": 3,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-16",
+       "spendUSD": 0.09,
+       "impressions": 132,
+       "clicks": 46,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-17",
+       "spendUSD": 0.04,
+       "impressions": 97,
+       "clicks": 32,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-18",
+       "spendUSD": 0.04,
+       "impressions": 50,
+       "clicks": 13,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-19",
+       "spendUSD": 0.03,
+       "impressions": 28,
+       "clicks": 9,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-20",
+       "spendUSD": 0.05,
+       "impressions": 36,
+       "clicks": 11,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-21",
+       "spendUSD": 0.0,
+       "impressions": 10,
+       "clicks": 2,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-22",
+       "spendUSD": 0.0,
+       "impressions": 13,
+       "clicks": 6,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-23",
+       "spendUSD": 0.01,
+       "impressions": 11,
+       "clicks": 4,
+       "purchases": null
+      }
+     ]
+    },
     "M-2722": {
      "name": "ترانشكوت انيق يمنحك اطلالة راقية M-2722SL432",
      "variants": 4,
@@ -11030,7 +11146,7 @@
      "variants": 3,
      "totals7": {
       "spendUSD": 0.17,
-      "impressions": 155,
+      "impressions": 157,
       "clicks": 56,
       "purchases": 0
      },
@@ -11079,7 +11195,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 24,
+       "impressions": 26,
        "clicks": 8,
        "purchases": null
       }
@@ -11201,122 +11317,6 @@
       }
      ]
     },
-    "M-803": {
-     "name": "تونك انيق يجمع بين الاناقة والراحة M-803MRK805",
-     "variants": 9,
-     "totals7": {
-      "spendUSD": 0.16,
-      "impressions": 243,
-      "clicks": 76,
-      "purchases": 0
-     },
-     "totalsPrev7": {
-      "spendUSD": 0.41,
-      "impressions": 477,
-      "clicks": 138,
-      "purchases": 0
-     },
-     "daily": [
-      {
-       "date": "2026-12-10",
-       "spendUSD": 0.1,
-       "impressions": 89,
-       "clicks": 21,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-11",
-       "spendUSD": 0.03,
-       "impressions": 41,
-       "clicks": 8,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-12",
-       "spendUSD": 0.03,
-       "impressions": 54,
-       "clicks": 17,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-13",
-       "spendUSD": 0.05,
-       "impressions": 64,
-       "clicks": 24,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-14",
-       "spendUSD": 0.1,
-       "impressions": 75,
-       "clicks": 19,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-15",
-       "spendUSD": 0.01,
-       "impressions": 22,
-       "clicks": 3,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-16",
-       "spendUSD": 0.09,
-       "impressions": 132,
-       "clicks": 46,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-17",
-       "spendUSD": 0.04,
-       "impressions": 97,
-       "clicks": 32,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-18",
-       "spendUSD": 0.04,
-       "impressions": 50,
-       "clicks": 13,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-19",
-       "spendUSD": 0.03,
-       "impressions": 28,
-       "clicks": 9,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-20",
-       "spendUSD": 0.05,
-       "impressions": 36,
-       "clicks": 11,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-21",
-       "spendUSD": 0.0,
-       "impressions": 10,
-       "clicks": 2,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-22",
-       "spendUSD": 0.0,
-       "impressions": 13,
-       "clicks": 6,
-       "purchases": null
-      },
-      {
-       "date": "2026-12-23",
-       "spendUSD": 0.0,
-       "impressions": 9,
-       "clicks": 3,
-       "purchases": null
-      }
-     ]
-    },
     "M-2843": {
      "name": "طقم راقي يجمع بين الاناقة والبساطة M-2843AYD574",
      "variants": 3,
@@ -11431,7 +11431,7 @@
      "variants": 6,
      "totals7": {
       "spendUSD": 0.16,
-      "impressions": 199,
+      "impressions": 200,
       "clicks": 61,
       "purchases": 0
      },
@@ -11536,7 +11536,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.0,
-       "impressions": 4,
+       "impressions": 5,
        "clicks": 2,
        "purchases": null
       }
@@ -12454,7 +12454,7 @@
      "variants": 6,
      "totals7": {
       "spendUSD": 0.13,
-      "impressions": 181,
+      "impressions": 182,
       "clicks": 54,
       "purchases": 0
      },
@@ -12559,7 +12559,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.0,
-       "impressions": 4,
+       "impressions": 5,
        "clicks": 0,
        "purchases": null
       }
@@ -13361,7 +13361,7 @@
      "variants": 2,
      "totals7": {
       "spendUSD": 0.09,
-      "impressions": 138,
+      "impressions": 140,
       "clicks": 21,
       "purchases": 0
      },
@@ -13466,7 +13466,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.0,
-       "impressions": 5,
+       "impressions": 7,
        "clicks": 0,
        "purchases": null
       }
@@ -13973,7 +13973,7 @@
      "variants": 3,
      "totals7": {
       "spendUSD": 0.07,
-      "impressions": 134,
+      "impressions": 135,
       "clicks": 32,
       "purchases": 0
      },
@@ -14073,6 +14073,13 @@
        "spendUSD": 0.01,
        "impressions": 14,
        "clicks": 4,
+       "purchases": null
+      },
+      {
+       "date": "2026-12-23",
+       "spendUSD": 0.0,
+       "impressions": 1,
+       "clicks": 0,
        "purchases": null
       }
      ]
@@ -14198,8 +14205,8 @@
      "variants": 2,
      "totals7": {
       "spendUSD": 0.07,
-      "impressions": 54,
-      "clicks": 13,
+      "impressions": 57,
+      "clicks": 16,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -14303,8 +14310,8 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.0,
-       "impressions": 3,
-       "clicks": 1,
+       "impressions": 6,
+       "clicks": 4,
        "purchases": null
       }
      ]
@@ -15225,7 +15232,7 @@
      "variants": 1,
      "totals7": {
       "spendUSD": 0.04,
-      "impressions": 36,
+      "impressions": 37,
       "clicks": 18,
       "purchases": 0
      },
@@ -15309,7 +15316,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.0,
-       "impressions": 2,
+       "impressions": 3,
        "clicks": 0,
        "purchases": null
       }
@@ -15496,7 +15503,7 @@
      "variants": 4,
      "totals7": {
       "spendUSD": 0.03,
-      "impressions": 104,
+      "impressions": 106,
       "clicks": 43,
       "purchases": 0
      },
@@ -15601,7 +15608,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.01,
-       "impressions": 23,
+       "impressions": 25,
        "clicks": 9,
        "purchases": null
       }
@@ -17235,14 +17242,14 @@
      "name": "unknown",
      "variants": 1,
      "totals7": {
-      "spendUSD": 54.41,
-      "impressions": 9472,
-      "clicks": 2742,
+      "spendUSD": 54.93,
+      "impressions": 9571,
+      "clicks": 2785,
       "purchases": 2
      },
      "totalsPrev7": {
       "spendUSD": 100.96,
-      "impressions": 15489,
+      "impressions": 15490,
       "clicks": 3742,
       "purchases": 8
      },
@@ -17292,57 +17299,57 @@
       {
        "date": "2026-12-16",
        "spendUSD": 12.23,
-       "impressions": 2155,
+       "impressions": 2156,
        "clicks": 516,
        "purchases": 1
       },
       {
        "date": "2026-12-17",
        "spendUSD": 10.74,
-       "impressions": 1723,
+       "impressions": 1726,
        "clicks": 626,
        "purchases": 1
       },
       {
        "date": "2026-12-18",
        "spendUSD": 8.84,
-       "impressions": 2269,
-       "clicks": 695,
+       "impressions": 2273,
+       "clicks": 696,
        "purchases": null
       },
       {
        "date": "2026-12-19",
        "spendUSD": 9.02,
-       "impressions": 1459,
-       "clicks": 452,
+       "impressions": 1462,
+       "clicks": 454,
        "purchases": null
       },
       {
        "date": "2026-12-20",
        "spendUSD": 8.75,
-       "impressions": 1489,
-       "clicks": 396,
+       "impressions": 1492,
+       "clicks": 397,
        "purchases": 1
       },
       {
        "date": "2026-12-21",
        "spendUSD": 9.25,
-       "impressions": 1519,
+       "impressions": 1526,
        "clicks": 370,
        "purchases": null
       },
       {
        "date": "2026-12-22",
        "spendUSD": 5.53,
-       "impressions": 748,
-       "clicks": 146,
+       "impressions": 755,
+       "clicks": 154,
        "purchases": null
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 2.28,
-       "impressions": 265,
-       "clicks": 57,
+       "spendUSD": 2.8,
+       "impressions": 337,
+       "clicks": 88,
        "purchases": null
       }
      ]
@@ -17351,9 +17358,9 @@
      "name": "T-8002 ترانشكوت مميز",
      "variants": 15,
      "totals7": {
-      "spendUSD": 11.18,
-      "impressions": 3203,
-      "clicks": 225,
+      "spendUSD": 11.2,
+      "impressions": 3220,
+      "clicks": 224,
       "purchases": 5
      },
      "totalsPrev7": {
@@ -17456,9 +17463,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 1.13,
-       "impressions": 235,
-       "clicks": 20,
+       "spendUSD": 1.15,
+       "impressions": 252,
+       "clicks": 19,
        "purchases": 1
       }
      ]
@@ -17467,9 +17474,9 @@
      "name": "كاب طويل انيق وعملي H-1951",
      "variants": 27,
      "totals7": {
-      "spendUSD": 8.69,
-      "impressions": 3043,
-      "clicks": 180,
+      "spendUSD": 8.78,
+      "impressions": 3052,
+      "clicks": 179,
       "purchases": 1
      },
      "totalsPrev7": {
@@ -17572,9 +17579,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.29,
-       "impressions": 152,
-       "clicks": 13,
+       "spendUSD": 0.38,
+       "impressions": 161,
+       "clicks": 12,
        "purchases": null
       }
      ]
@@ -17583,8 +17590,8 @@
      "name": "طقم مميز وأنيق T-8054",
      "variants": 17,
      "totals7": {
-      "spendUSD": 7.01,
-      "impressions": 2192,
+      "spendUSD": 7.02,
+      "impressions": 2210,
       "clicks": 162,
       "purchases": 1
      },
@@ -17688,8 +17695,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.4,
-       "impressions": 122,
+       "spendUSD": 0.41,
+       "impressions": 140,
        "clicks": 5,
        "purchases": null
       }
@@ -17699,8 +17706,8 @@
      "name": "طقم انيق بأطلالة راقية ومميزة H-1954",
      "variants": 23,
      "totals7": {
-      "spendUSD": 6.78,
-      "impressions": 2010,
+      "spendUSD": 6.92,
+      "impressions": 2023,
       "clicks": 109,
       "purchases": 3
      },
@@ -17804,8 +17811,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 1.02,
-       "impressions": 156,
+       "spendUSD": 1.16,
+       "impressions": 169,
        "clicks": 8,
        "purchases": null
       }
@@ -17815,9 +17822,9 @@
      "name": "ترانشكوت مبطن أنيق وراقي T-8025",
      "variants": 15,
      "totals7": {
-      "spendUSD": 5.93,
-      "impressions": 2229,
-      "clicks": 99,
+      "spendUSD": 5.94,
+      "impressions": 2245,
+      "clicks": 98,
       "purchases": 1
      },
      "totalsPrev7": {
@@ -17920,9 +17927,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.94,
-       "impressions": 148,
-       "clicks": 16,
+       "spendUSD": 0.95,
+       "impressions": 164,
+       "clicks": 15,
        "purchases": null
       }
      ]
@@ -17931,8 +17938,8 @@
      "name": "طقم انيق ومميز لاطلالة راقية T-8059",
      "variants": 16,
      "totals7": {
-      "spendUSD": 4.89,
-      "impressions": 996,
+      "spendUSD": 4.91,
+      "impressions": 1000,
       "clicks": 57,
       "purchases": 2
      },
@@ -18036,8 +18043,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.49,
-       "impressions": 56,
+       "spendUSD": 0.51,
+       "impressions": 60,
        "clicks": 3,
        "purchases": null
       }
@@ -18048,7 +18055,7 @@
      "variants": 19,
      "totals7": {
       "spendUSD": 4.48,
-      "impressions": 1501,
+      "impressions": 1507,
       "clicks": 60,
       "purchases": 2
      },
@@ -18153,7 +18160,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.77,
-       "impressions": 104,
+       "impressions": 110,
        "clicks": 3,
        "purchases": null
       }
@@ -18164,7 +18171,7 @@
      "variants": 19,
      "totals7": {
       "spendUSD": 4.47,
-      "impressions": 1852,
+      "impressions": 1858,
       "clicks": 79,
       "purchases": 1
      },
@@ -18269,7 +18276,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.62,
-       "impressions": 76,
+       "impressions": 82,
        "clicks": 3,
        "purchases": null
       }
@@ -18279,9 +18286,9 @@
      "name": "فستان راقي بتصميم انيق H-1962",
      "variants": 23,
      "totals7": {
-      "spendUSD": 4.41,
-      "impressions": 1637,
-      "clicks": 121,
+      "spendUSD": 4.43,
+      "impressions": 1643,
+      "clicks": 123,
       "purchases": 4
      },
      "totalsPrev7": {
@@ -18384,9 +18391,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.17,
-       "impressions": 71,
-       "clicks": 4,
+       "spendUSD": 0.19,
+       "impressions": 77,
+       "clicks": 6,
        "purchases": 1
       }
      ]
@@ -18395,8 +18402,8 @@
      "name": "K-9909 طقم فخم وانيق",
      "variants": 17,
      "totals7": {
-      "spendUSD": 3.76,
-      "impressions": 1607,
+      "spendUSD": 3.78,
+      "impressions": 1618,
       "clicks": 68,
       "purchases": 1
      },
@@ -18500,8 +18507,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.46,
-       "impressions": 102,
+       "spendUSD": 0.48,
+       "impressions": 113,
        "clicks": 4,
        "purchases": null
       }
@@ -18511,9 +18518,9 @@
      "name": "H-1916 طقم سبورت",
      "variants": 33,
      "totals7": {
-      "spendUSD": 3.65,
-      "impressions": 1939,
-      "clicks": 105,
+      "spendUSD": 3.74,
+      "impressions": 1948,
+      "clicks": 106,
       "purchases": 5
      },
      "totalsPrev7": {
@@ -18616,9 +18623,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.64,
-       "impressions": 81,
-       "clicks": 6,
+       "spendUSD": 0.73,
+       "impressions": 90,
+       "clicks": 7,
        "purchases": 1
       }
      ]
@@ -18627,9 +18634,9 @@
      "name": "ترانشكوت خريفي أنيق T-8023",
      "variants": 15,
      "totals7": {
-      "spendUSD": 3.5,
-      "impressions": 1277,
-      "clicks": 67,
+      "spendUSD": 3.52,
+      "impressions": 1283,
+      "clicks": 68,
       "purchases": 1
      },
      "totalsPrev7": {
@@ -18732,9 +18739,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.23,
-       "impressions": 88,
-       "clicks": 5,
+       "spendUSD": 0.25,
+       "impressions": 94,
+       "clicks": 6,
        "purchases": null
       }
      ]
@@ -18743,8 +18750,8 @@
      "name": "H-1906 طقم راقي مريح",
      "variants": 21,
      "totals7": {
-      "spendUSD": 3.33,
-      "impressions": 1386,
+      "spendUSD": 3.37,
+      "impressions": 1397,
       "clicks": 129,
       "purchases": 2
      },
@@ -18848,8 +18855,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.38,
-       "impressions": 69,
+       "spendUSD": 0.42,
+       "impressions": 80,
        "clicks": 6,
        "purchases": null
       }
@@ -18859,9 +18866,9 @@
      "name": "T-8014 طقم جديد عملي",
      "variants": 18,
      "totals7": {
-      "spendUSD": 3.05,
-      "impressions": 1253,
-      "clicks": 71,
+      "spendUSD": 3.09,
+      "impressions": 1260,
+      "clicks": 72,
       "purchases": 0
      },
      "totalsPrev7": {
@@ -18964,9 +18971,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.2,
-       "impressions": 35,
-       "clicks": 2,
+       "spendUSD": 0.24,
+       "impressions": 42,
+       "clicks": 3,
        "purchases": null
       }
      ]
@@ -18975,9 +18982,9 @@
      "name": "قميص بتصميم أنيق ونقشة كاروهات جذابة L-1056",
      "variants": 6,
      "totals7": {
-      "spendUSD": 3.04,
-      "impressions": 653,
-      "clicks": 51,
+      "spendUSD": 3.09,
+      "impressions": 661,
+      "clicks": 54,
       "purchases": 2
      },
      "totalsPrev7": {
@@ -19080,9 +19087,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.49,
-       "impressions": 47,
-       "clicks": 8,
+       "spendUSD": 0.54,
+       "impressions": 55,
+       "clicks": 11,
        "purchases": null
       }
      ]
@@ -19091,9 +19098,9 @@
      "name": "ترانشكوت انيق بجودة عالية T-8017",
      "variants": 16,
      "totals7": {
-      "spendUSD": 2.45,
-      "impressions": 906,
-      "clicks": 71,
+      "spendUSD": 2.46,
+      "impressions": 915,
+      "clicks": 72,
       "purchases": 2
      },
      "totalsPrev7": {
@@ -19196,9 +19203,9 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.12,
-       "impressions": 58,
-       "clicks": 9,
+       "spendUSD": 0.13,
+       "impressions": 67,
+       "clicks": 10,
        "purchases": null
       }
      ]
@@ -19207,8 +19214,8 @@
      "name": "طقم عملي ومريح T-8050",
      "variants": 20,
      "totals7": {
-      "spendUSD": 2.45,
-      "impressions": 622,
+      "spendUSD": 2.46,
+      "impressions": 624,
       "clicks": 48,
       "purchases": 0
      },
@@ -19312,8 +19319,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.22,
-       "impressions": 55,
+       "spendUSD": 0.23,
+       "impressions": 57,
        "clicks": 2,
        "purchases": null
       }
@@ -19324,7 +19331,7 @@
      "variants": 15,
      "totals7": {
       "spendUSD": 2.26,
-      "impressions": 655,
+      "impressions": 656,
       "clicks": 47,
       "purchases": 0
      },
@@ -19429,7 +19436,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.06,
-       "impressions": 28,
+       "impressions": 29,
        "clicks": 1,
        "purchases": null
       }
@@ -19439,8 +19446,8 @@
      "name": "فستان صيفي راقي ومميز L-3434",
      "variants": 10,
      "totals7": {
-      "spendUSD": 2.03,
-      "impressions": 642,
+      "spendUSD": 2.02,
+      "impressions": 648,
       "clicks": 71,
       "purchases": 2
      },
@@ -19544,8 +19551,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.58,
-       "impressions": 28,
+       "spendUSD": 0.57,
+       "impressions": 34,
        "clicks": 4,
        "purchases": null
       }
@@ -19556,7 +19563,7 @@
      "variants": 11,
      "totals7": {
       "spendUSD": 1.9,
-      "impressions": 472,
+      "impressions": 476,
       "clicks": 40,
       "purchases": 0
      },
@@ -19661,7 +19668,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.21,
-       "impressions": 42,
+       "impressions": 46,
        "clicks": 2,
        "purchases": null
       }
@@ -19671,8 +19678,8 @@
      "name": "إطلالة محتشمة وعصرية H-1928",
      "variants": 22,
      "totals7": {
-      "spendUSD": 1.77,
-      "impressions": 539,
+      "spendUSD": 1.8,
+      "impressions": 544,
       "clicks": 47,
       "purchases": 0
      },
@@ -19776,8 +19783,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.42,
-       "impressions": 37,
+       "spendUSD": 0.45,
+       "impressions": 42,
        "clicks": 1,
        "purchases": null
       }
@@ -19787,8 +19794,8 @@
      "name": "طقم انيق ومميز يجمع بين الراحة والاناقة T-8057",
      "variants": 15,
      "totals7": {
-      "spendUSD": 1.49,
-      "impressions": 560,
+      "spendUSD": 1.53,
+      "impressions": 566,
       "clicks": 20,
       "purchases": 1
      },
@@ -19892,8 +19899,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.11,
-       "impressions": 51,
+       "spendUSD": 0.15,
+       "impressions": 57,
        "clicks": 3,
        "purchases": 1
       }
@@ -19904,7 +19911,7 @@
      "variants": 15,
      "totals7": {
       "spendUSD": 1.39,
-      "impressions": 408,
+      "impressions": 409,
       "clicks": 26,
       "purchases": 0
      },
@@ -20009,7 +20016,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.08,
-       "impressions": 18,
+       "impressions": 19,
        "clicks": 0,
        "purchases": null
       }
@@ -20019,8 +20026,8 @@
      "name": "T-8020 طقم مميز انيق",
      "variants": 15,
      "totals7": {
-      "spendUSD": 1.33,
-      "impressions": 384,
+      "spendUSD": 1.35,
+      "impressions": 388,
       "clicks": 30,
       "purchases": 0
      },
@@ -20124,8 +20131,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.04,
-       "impressions": 22,
+       "spendUSD": 0.06,
+       "impressions": 26,
        "clicks": 2,
        "purchases": null
       }
@@ -20135,8 +20142,8 @@
      "name": "طقم مميز أنيق ومحتشم H-1922",
      "variants": 27,
      "totals7": {
-      "spendUSD": 1.25,
-      "impressions": 656,
+      "spendUSD": 1.28,
+      "impressions": 662,
       "clicks": 47,
       "purchases": 0
      },
@@ -20240,8 +20247,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.06,
-       "impressions": 38,
+       "spendUSD": 0.09,
+       "impressions": 44,
        "clicks": 1,
        "purchases": null
       }
@@ -20252,7 +20259,7 @@
      "variants": 12,
      "totals7": {
       "spendUSD": 0.55,
-      "impressions": 380,
+      "impressions": 381,
       "clicks": 23,
       "purchases": 0
      },
@@ -20357,7 +20364,7 @@
       {
        "date": "2026-12-23",
        "spendUSD": 0.02,
-       "impressions": 17,
+       "impressions": 18,
        "clicks": 1,
        "purchases": null
       }
@@ -20367,8 +20374,8 @@
      "name": "H-1899 طقم شتائي",
      "variants": 12,
      "totals7": {
-      "spendUSD": 0.37,
-      "impressions": 329,
+      "spendUSD": 0.38,
+      "impressions": 331,
       "clicks": 13,
       "purchases": 0
      },
@@ -20472,8 +20479,8 @@
       },
       {
        "date": "2026-12-23",
-       "spendUSD": 0.04,
-       "impressions": 16,
+       "spendUSD": 0.05,
+       "impressions": 18,
        "clicks": 0,
        "purchases": null
       }
