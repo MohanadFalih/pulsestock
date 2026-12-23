@@ -12,11 +12,11 @@
  *  3. New sellers (first order ≤ 7 days, ≥ 2 pcs) — two videos (Selvim one).
  *  Fill to 7 with revivals (≥ 5 pcs in 30 days, none in the last 5, no ad).
  * Supplier: K/T/L/H available and ≥ 40; video colour ≥ 10 at the supplier.
- * Excluded: returns > 25% (≥ 8 settled), Selvim factory MSA980 (13 Dec), posted by us in the last 5 days (except ad videos),
+ * Excluded: returns > 25% (≥ 8 settled), Selvim MSA980 and BLU797 for new posts, posted by us in the last 5 days (except ad videos),
  * and (owner 9 Dec) models not posted on the page in 60 days.
  * Stories: 10 clearance pieces a day, in season, freshest price drop first, not repeated within 7 days.
  *
- * Writes public/data/posting.json; with POSTING_SEND=1 also sends to Telegram and
+ * Writes a proposal. posting_send.py finalizes the actual delivered list and
  * appends ops/posting_log.json. Model codes and prices only — no customer data.
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -32,6 +32,11 @@ const log: { day: string; model: string; kind: string; video: string }[] = opt("
 
 const now = new Date();
 const today = new Date(now.getTime() + 3 * 3_600_000).toISOString().slice(0, 10);
+if (log.some(x => x.day === today)) {
+  console.log("Already sent today. Keeping delivered list.");
+  process.exit(0);
+}
+const fullCode = (m: string) => !/^M-/i.test(m) || /^M-(?:\d{2,6}[A-Z]{1,8}\d{0,6}|[A-Z]{1,6}\d{3,6})$/.test(m);
 const addDays = (d: string, n: number) => {
   const x = new Date(`${d}T12:00:00Z`);
   x.setUTCDate(x.getUTCDate() + n);
@@ -115,7 +120,8 @@ const supOk = (m: string, min = 40) => {
 };
 // Selvim factories not posted (Amna + owner 13 Dec 2026: MSA980 returns ~40% in two months).
 // Pieces already in stock still sell, just no new videos.
-const BLOCKED_FACTORIES = ["MSA980"];
+// Existing BLU797 clearance items remain eligible for Stories only.
+const BLOCKED_FACTORIES = ["MSA980", "BLU797"];
 const blockedFactory = (m: string) => m.startsWith("M-") && BLOCKED_FACTORIES.some((f) => m.toUpperCase().endsWith(f));
 const returnsHigh = (m: string) => {
   if (blockedFactory(m)) return true;
@@ -229,6 +235,7 @@ if (items.length < 7) {
 // cheap models: at most one a day
 let cheap = 0;
 const list = items.filter((it) => {
+  if (!fullCode(it.model) || blockedFactory(it.model)) return false;
   const p = product.get(it.model)?.price ?? 0;
   if (p > 0 && p < 50_000) return ++cheap <= 1;
   return true;
@@ -236,14 +243,15 @@ const list = items.filter((it) => {
 
 // ─── Selvim picks (owner 15 Dec): from the nightly radar of their own stock, not staff guesswork ──
 // Factory tiers from Amna's returns study (15 Dec, review after two weeks): boost the low-return factories,
-// post the promising ones normally, cut the high-return ones, never MSA980.
+// post the promising ones normally, cut the high-return ones, never MSA980 or BLU797.
 const SELVIM_BOOST = ["SL432", "UZ662", "KTR750", "DVL817", "ORG1169"];
-const SELVIM_REDUCE = ["BLU797", "BSK463", "PL"];
+const SELVIM_REDUCE = ["BSK463", "PL"];
 const radar = opt("public/data/selvim-radar.json") as { rows?: { code: string; factory: string; stock_total: number; sizes_in: number; size_status?: string; size_checked_at?: string; last_seen?: string; sold_7d: number; first_seen: string }[] } | null;
 const selvimWeight = (f: string) => (BLOCKED_FACTORIES.includes(f) ? 0 : SELVIM_BOOST.includes(f) ? 2 : SELVIM_REDUCE.includes(f) ? 0.5 : 1);
 const selvimBest = new Map<string, number>();
 for (const r of radar?.rows ?? []) {
   const m = `M-${r.code}`;
+  if (!fullCode(m) || blockedFactory(m)) continue;
   // A stalled sync must never reuse an old colour's availability.
   const elapsed = now.getTime() - Date.parse(r.size_checked_at ?? "");
   if (r.last_seen !== today || r.size_status !== "verified" ||
@@ -271,20 +279,25 @@ const baseModel = (c: string) => c.split("/")[0].trim();
 const storyPool = ((resale?.items ?? []) as ResaleItem[])
   .filter((x) => x.state === "active" && !x.offSeason && x.qty > 0 && x.price > 0 && x.full > x.price && !storyLog.includes(x.code))
   // owner 13 Dec: factory MSA980 (high returns) is not posted anywhere, clearance stories included
-  .filter((x) => !blockedFactory(baseModel(x.code).toUpperCase()));
+  .filter((x) => fullCode(baseModel(x.code)) && !/^M-.*MSA980$/i.test(baseModel(x.code)));
 const oneColour = (arr: ResaleItem[]) => arr.filter((x, i) => arr.findIndex((y) => baseModel(y.code) === baseModel(x.code)) === i);
 // Owner 14 Dec: the stories were almost all fresh returns — mix half newest, half oldest (longest without a sale).
 const newest = oneColour([...storyPool].sort((a, b) => (b.stageStart ?? "").localeCompare(a.stageStart ?? "") || b.full - b.price - (a.full - a.price))).slice(0, 5);
 const taken = new Set(newest.map((x) => baseModel(x.code)));
 const oldest = oneColour([...storyPool].filter((x) => !taken.has(baseModel(x.code))).sort((a, b) => (b.idle ?? 0) - (a.idle ?? 0) || (a.stageStart ?? "").localeCompare(b.stageStart ?? ""))).slice(0, 10 - newest.length);
-const stories: Story[] = [...newest, ...oldest].map((x) => ({ code: x.code, price: x.price, full: x.full, tmpl: x.tmpl ?? null, colourId: x.colourId ?? null }));
+// Keep a bounded replacement pool, preserving season, stock, factory and recency filters.
+const first = [...newest, ...oldest];
+const selected = new Set(first.map(x => baseModel(x.code)));
+const reserve = oneColour(storyPool.filter(x => !selected.has(baseModel(x.code)))
+  .sort((a,b) => (b.idle ?? 0) - (a.idle ?? 0))).slice(0, 20);
+const candidates: Story[] = [...first, ...reserve].map((x) => ({ code: x.code, price: x.price, full: x.full, tmpl: x.tmpl ?? null, colourId: x.colourId ?? null }));
 
 // ─── Output ──────────────────────────────────────────────────────────────────
 const dm = (d: string) => `${Number(d.slice(8, 10))}/${Number(d.slice(5, 7))}`;
 // Staff message (owner 9 Dec): codes and the video colour only — the reasons stay in posting.json.
-const lines = [`📋 نشر اليوم ${dm(today)}`, "", ...list.map((it) => `${it.model} — ${it.video}`), "", "الكود بأول الكابشن"];
-const out = { generatedAt: now.toISOString(), today, postedIndex: !!posted, items: list, followUp, stories, text: lines.join("\n") };
+const lines = [`📋 نشر اليوم ${dm(today)}`, "", ...list.map((it) => `${it.model} — ${it.video}`), "", "الكود كامل بأول الكابشن، ويشمل رمز المصنع لسلفم"];
+const stories = candidates.slice(0, 10);
+const out = { storyReserve: candidates.slice(10), generatedAt: now.toISOString(), today, postedIndex: !!posted, items: list, followUp, stories, text: lines.join("\n") };
 writeFileSync("public/data/posting.json", JSON.stringify(out, null, 1) + "\n");
 console.log(out.text);
 for (const f of followUp) console.log("follow-up: " + f);
-

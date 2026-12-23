@@ -9,6 +9,7 @@ import base64
 import datetime as dt
 import json
 import os
+import re
 import sys
 import urllib.request
 import uuid
@@ -24,7 +25,9 @@ log_path = "ops/posting_log.json"
 log = json.load(open(log_path)) if os.path.exists(log_path) else []
 today = post["today"]
 
-if any(x["day"] == today and x["kind"] != "story" for x in log):
+if today != dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date().isoformat():
+    sys.exit("Refusing a stale posting list")
+if any(x["day"] == today for x in log):
     print("already sent today — not sending again")
     sys.exit(0)
 if not TOKEN:
@@ -57,42 +60,94 @@ def tg(method, fields, files=None):
     return out
 
 
-# 1. the video list
-if post["items"]:
-    tg("sendMessage", {"chat_id": chat, "text": post["text"]})
+def save(path, value):
+    with open(path + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(value, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    os.replace(path + ".tmp", path)
 
-# 2. clearance stories: one album with the product photos
-k = lambda n: f"{round(n / 1000)} ألف"
-sent_stories = []
-stories = [s for s in post.get("stories", []) if s.get("tmpl")]
-if stories:
+
+def valid(code, *, clearance=False):
+    if not code.upper().startswith("M-"):
+        return True
+    return bool(re.fullmatch(r"M-(?:\d{2,6}[A-Z]{1,8}\d{0,6}|[A-Z]{1,6}\d{3,6})", code)) and not code.endswith(("MSA980",) if clearance else ("MSA980", "BLU797"))
+
+
+def photo(odoo, story):
+    if not story.get("tmpl") or not story.get("colourId"):
+        return None
+    dom = [["product_tmpl_id", "=", story["tmpl"]],
+           ["product_template_attribute_value_ids.product_attribute_value_id", "=", story["colourId"]]]
+    # A generic template photo could show a different colour.
+    rows = odoo.kw("product.product", "search_read", [dom], {"fields": ["image_1024"], "limit": 1})
+    img = rows[0].get("image_1024") if rows else None
+    if not img:
+        return None
+    try:
+        data = base64.b64decode(img, validate=True)
+    except (ValueError, TypeError):
+        return None
+    if not data.startswith((b"\xff\xd8\xff", b"\x89PNG\r\n\x1a\n")) or len(data) > 10_000_000:
+        return None
+    return data
+
+
+def stamp(message):
+    return dt.datetime.fromtimestamp(message["date"], dt.timezone.utc).isoformat()
+
+
+def record(entries, delivered):
+    log.extend(entries)
+    cut = (dt.date.fromisoformat(today) - dt.timedelta(days=90)).isoformat()
+    save(log_path, [x for x in log if x["day"] >= cut])
+    save("public/data/posting.json", delivered)
+
+
+# Resolve replacements before sending. Commit the text receipt independently
+# so a failed album does not repeat the video list on a retry.
+if not all(valid(it["model"]) for it in post["items"]):
+    sys.exit("Review incomplete Selvim code")
+pool = post.get("stories", []) + post.pop("storyReserve", [])
+chosen, files, media, skipped, seen = [], {}, [], [], set()
+if pool:
     odoo = Odoo(load_env(ENV_PATH))
-    media, files = [], {}
-    for i, s in enumerate(stories):
-        dom = [["product_tmpl_id", "=", s["tmpl"]]]
-        if s.get("colourId"):
-            dom.append(["product_template_attribute_value_ids.product_attribute_value_id", "=", s["colourId"]])
-        rows = odoo.kw("product.product", "search_read", [dom], {"fields": ["image_1024"], "limit": 1})
-        img = rows[0].get("image_1024") if rows else None
-        if not img:
-            rows = odoo.kw("product.template", "read", [[s["tmpl"]]], {"fields": ["image_1024"]})
-            img = rows[0].get("image_1024") if rows else None
-        if not img:
-            print(f"no photo: {s['code']}")
+    for s in pool:
+        if len(chosen) == 10:
+            break
+        code = s["code"].split("/")[0].strip()
+        if not valid(code, clearance=True) or code in seen:
             continue
-        name = f"p{i}"
-        files[name] = base64.b64decode(img)
-        media.append({"type": "photo", "media": f"attach://{name}",
-                      "caption": f"{s['code'].split(' / ')[0]} — {k(s['price'])} بدل {k(s['full'])}"})
-        sent_stories.append(s["code"])
-    if media:
-        tg("sendMessage", {"chat_id": chat, "text": f"📸 ستوري التصفية — {len(media)} قطع"})
-        tg("sendMediaGroup", {"chat_id": chat, "media": json.dumps(media, ensure_ascii=False)}, files)
+        img = photo(odoo, s)
+        if not img:
+            skipped.append(s["code"])
+            continue
+        seen.add(code)
+        name = f"p{len(chosen)}"
+        files[name] = img
+        caption = f"{s['code']} — {s['price']:,} بدل {s['full']:,} د.ع"
+        media.append({"type": "photo", "media": f"attach://{name}", "caption": caption})
+        chosen.append(s)
 
-for it in post["items"]:
-    log.append({"day": today, "model": it["model"], "kind": it["kind"], "video": it["video"]})
-for c in sent_stories:
-    log.append({"day": today, "model": c, "kind": "story", "video": ""})
-cut = (dt.date.fromisoformat(today) - dt.timedelta(days=90)).isoformat()
-json.dump([x for x in log if x["day"] >= cut], open(log_path, "w"), ensure_ascii=False, indent=1)
-print(f"sent: {len(post['items'])} videos, {len(sent_stories)} stories")
+post["stories"] = []
+post["delivery"] = {"skippedPhotos": skipped, "album": "pending" if chosen else "no_photos"}
+if post["items"]:
+    message = tg("sendMessage", {"chat_id": chat, "text": post["text"]})["result"]
+    record([dict(day=today, model=it["model"], kind=it["kind"], video=it["video"],
+                 sentAt=stamp(message)) for it in post["items"]], post)
+
+if media:
+    if len(media) == 1:
+        messages = [tg("sendPhoto", {"chat_id": chat, "photo": media[0]["media"],
+                                     "caption": media[0]["caption"]}, files)["result"]]
+    else:
+        messages = tg("sendMediaGroup", {"chat_id": chat, "media": json.dumps(media, ensure_ascii=False)}, files)["result"]
+    if len(messages) != len(chosen):
+        sys.exit("Incomplete Telegram album receipt; review manually")
+    post["stories"] = chosen
+    post["delivery"]["album"] = "sent"
+    record([dict(day=today, model=s["code"], kind="story", video="", sentAt=stamp(msg))
+            for s, msg in zip(chosen, messages)], post)
+elif not post["items"]:
+    save("public/data/posting.json", post)
+
+print(f"sent: {len(post['items'])} suggestions, {len(chosen)} photos; skipped {len(skipped)}")

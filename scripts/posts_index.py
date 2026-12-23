@@ -20,7 +20,44 @@ import meta_exec as mx  # noqa: E402  (page_token, BASE, PAGE_ID)
 
 DAYS = 60
 since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=DAYS)
-CODE = re.compile(r"(?<![A-Z0-9])([HLTKM])\s*-\s*(\d{3,6})(?!\d)")
+# Preserve the complete Selvim factory suffix, leading zeros and PL-style codes.
+CODE = re.compile(r"(?<![A-Z0-9])(?:M\s*[-–—]\s*((?:\d{2,6}[A-Z]{1,8}\d{0,6}|[A-Z]{1,6}\d{3,6}))|([HLTK])\s*[-–—]\s*(\d{3,6}))(?![A-Z0-9])")
+def codes(text):
+    return {"M-" + m if m else a + "-" + b for m, a, b in CODE.findall(text.upper())}
+
+
+# Only match distinct page posts after the request. No claims about author,
+# colour, or Stories, which the feed endpoint does not prove.
+def reconcile(log, events, now):
+    report, used = [], set()
+    for entry in sorted(log, key=lambda x: x["day"], reverse=True):
+        if not 0 <= (now.date() - dt.date.fromisoformat(entry["day"])).days <= 7:
+            continue
+        model = entry["model"]
+        row = dict(day=entry["day"], model=model, requested=entry["video"])
+        report.append(row)
+        if entry["kind"] == "story":
+            row["status"] = "story_needs_evidence"
+            continue
+        sent = entry.get("sentAt")
+        if not sent:
+            row["status"] = "legacy_no_send_time"
+            continue
+        start = dt.datetime.fromisoformat(sent)
+        hits = [(at, key, video) for at, key, video in events.get(model, [])
+                if key not in used and start < at <= min(now, start + dt.timedelta(hours=24))]
+        hits.sort(key=lambda h: (not h[2], h[0]))
+        if not hits:
+            row["status"] = "unverified" if now >= start + dt.timedelta(hours=24) else "pending"
+            continue
+        at, key, video = hits[0]
+        used.add(key)
+        row.update(status="video_seen" if video else "post_seen_check_format",
+                   seenAt=at.isoformat())
+    return report
+
+
+events = {}
 models = {}
 after, n_posts = None, 0
 for _ in range(25):
@@ -37,9 +74,9 @@ for _ in range(25):
             break
         n_posts += 1
         video = x.get("status_type") in ("added_video",) or "video" in (x.get("status_type") or "")
-        day = (at + dt.timedelta(hours=3)).date().isoformat()
-        for a, b in set(CODE.findall((x.get("message") or "").upper())):
-            k = f"{a}-{b}"
+        day = at.astimezone(dt.timezone(dt.timedelta(hours=3))).date().isoformat()
+        for k in codes(x.get("message") or ""):
+            events.setdefault(k, []).append((at, x["id"], video))
             m = models.setdefault(k, {"last": day, "lastVideo": None, "posts": 0})
             m["posts"] += 1
             m["last"] = max(m["last"], day)
@@ -50,6 +87,9 @@ for _ in range(25):
         break
 out = {"generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "days": DAYS,
        "posts": n_posts, "models": dict(sorted(models.items()))}
+if os.path.exists("ops/posting_log.json"):
+    with open("ops/posting_log.json", encoding="utf-8") as f:
+        out["postingReview"] = reconcile(json.load(f), events, dt.datetime.now(dt.timezone(dt.timedelta(hours=3))))
 os.makedirs("public/data", exist_ok=True)
 json.dump(out, open("public/data/posted.json", "w"), ensure_ascii=False, indent=1)
 print(f"posted index: {n_posts} posts, {len(models)} models in {DAYS} days")
