@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-23T07:34:21.083753+00:00",
+ "syncedAt": "2026-12-23T08:03:44.171003+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -287,23 +287,23 @@
    "sku": "T-8070",
    "category": "All",
    "supplier": null,
-   "stage": "created",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-12-22",
-   "firstOrderDate": null,
-   "lastOrderDate": null,
-   "orders": 0,
-   "units": 0,
-   "revenue": 0,
+   "firstOrderDate": "2026-12-23",
+   "lastOrderDate": "2026-12-23",
+   "orders": 1,
+   "units": 1,
+   "revenue": 92000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 0,
+   "unitsBoughtFromSupplier": 1,
    "returnedStock": 0,
    "unitPrice": 92000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": null,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 185,
-    "lastChecked": "2026-12-22T17:53:40Z",
+    "qty": 180,
+    "lastChecked": "2026-12-23T07:40:39Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -334,7 +334,7 @@
      {
       "color": "أسود / Siyah",
       "size": "4",
-      "qty": 14,
+      "qty": 13,
       "product_id": 740582
      },
      {
@@ -364,19 +364,19 @@
      {
       "color": "قهوائي / Kahve",
       "size": "1",
-      "qty": 11,
+      "qty": 10,
       "product_id": 740587
      },
      {
       "color": "قهوائي / Kahve",
       "size": "2",
-      "qty": 10,
+      "qty": 9,
       "product_id": 740588
      },
      {
       "color": "قهوائي / Kahve",
       "size": "3",
-      "qty": 9,
+      "qty": 7,
       "product_id": 740589
      }
     ]
@@ -1599,7 +1599,7 @@
    "daysSinceLastOrder": 1,
    "supplierStock": {
     "qty": 62,
-    "lastChecked": "2026-12-23T07:05:44Z",
+    "lastChecked": "2026-12-23T07:36:43Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -9182,9 +9182,9 @@
    "units": 69,
    "revenue": 4209000,
    "delivered": 68,
-   "returned": 14,
+   "returned": 15,
    "unitsBoughtFromSupplier": 65,
-   "returnedStock": 8,
+   "returnedStock": 9,
    "unitPrice": 61000.0,
    "orderVelocity7d": 0.29,
    "daysSinceLastOrder": 1,
@@ -33230,17 +33230,17 @@
    "stage": "selling",
    "odooCreatedDate": "2026-08-31",
    "firstOrderDate": "2026-08-31",
-   "lastOrderDate": "2026-12-19",
-   "orders": 142,
-   "units": 147,
-   "revenue": 16116950,
+   "lastOrderDate": "2026-12-23",
+   "orders": 143,
+   "units": 148,
+   "revenue": 16141950,
    "delivered": 147,
    "returned": 29,
    "unitsBoughtFromSupplier": 123,
    "returnedStock": 5,
    "unitPrice": 116000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 4,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 83,
     "lastChecked": "2026-12-22T17:51:55Z",
@@ -49442,8 +49442,8 @@
   }
  ],
  "shop": {
-  "stockUnits": 1559,
-  "stockValue": 47449871,
+  "stockUnits": 1560,
+  "stockValue": 47469121,
   "stockVariants": 1178
  },
  "daily": {
@@ -49463,6 +49463,13 @@
      1,
      1,
      107000
+    ]
+   },
+   "7866": {
+    "2026-12-23": [
+     1,
+     1,
+     92000
     ]
    },
    "7865": {
@@ -59916,6 +59923,11 @@
      1,
      2,
      148000
+    ],
+    "2026-12-23": [
+     1,
+     1,
+     25000
     ]
    },
    "7284": {
@@ -66845,6 +66857,10 @@
    "2026-12-22": [
     29,
     15
+   ],
+   "2026-12-23": [
+    0,
+    1
    ]
   },
   "orders": {
@@ -66938,10 +66954,50 @@
    "2026-12-20": 33,
    "2026-12-21": 25,
    "2026-12-22": 37,
-   "2026-12-23": 8
+   "2026-12-23": 10
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36670",
+   "d": "2026-12-23",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "K-6647-siyah-42",
+     "pid": 729033,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أسود / Siyah, 42"
+    }
+   ],
+   "src": "Facebook"
+  },
+  {
+   "id": "S36669",
+   "d": "2026-12-23",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-8070",
+     "pid": 740585,
+     "qty": 1,
+     "price": 92000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 3"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36668",
    "d": "2026-12-23",
@@ -93385,9 +93441,11 @@
      "qty": 1,
      "price": 61000,
      "discPct": 0,
-     "del": 1,
+     "del": 0,
      "route": "turkey",
-     "var": "أحمر / Bordo, 1"
+     "var": "أحمر / Bordo, 1",
+     "ret": 1,
+     "rd": "2026-12-23"
     }
    ],
    "src": "Instagram",
@@ -237580,7 +237638,7 @@
   {
    "sku": "L-1240",
    "model": "L-1240",
-   "qty": 1,
+   "qty": 2,
    "cost": 19250,
    "created": "2026-11-23"
   },
