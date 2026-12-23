@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T07:19:30.294Z",
+ "generatedAt": "2026-12-23T13:11:16.114Z",
  "today": "2026-12-23",
  "mode": "enter",
  "summary": {
-  "underAd": 41,
+  "underAd": 44,
   "leaving": 13,
   "ready": 0,
-  "needVideo": 2
+  "needVideo": 3
  },
  "actions": [
   {
@@ -2939,6 +2939,15 @@
    "scope": "test",
    "rule": "2",
    "why": "rules page §2: L-2908 graduated (SCALE spent $20.2) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-23-16h-test-T-8023",
+   "op": "create_test",
+   "code": "T-8023",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-15",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8023 1 pc(s) in 7 days · trial ended 2026-12-15 → enters ONLY with a new video · supplier 80 · new video 2026-12-17"
   }
  ]
 }
