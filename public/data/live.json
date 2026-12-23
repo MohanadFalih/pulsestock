@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-23T23:04:13.038154+00:00",
+ "syncedAt": "2026-12-23T23:24:15.388714+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -277,21 +277,21 @@
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 1,
    "supplierStock": {
-    "qty": 365,
-    "lastChecked": "2026-12-23T15:25:39Z",
+    "qty": 357,
+    "lastChecked": "2026-12-23T23:14:26Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
       "color": "نيلي / Laci",
       "size": "4",
-      "qty": 23,
+      "qty": 22,
       "product_id": 740638
      },
      {
       "color": "نيلي / Laci",
       "size": "1",
-      "qty": 22,
+      "qty": 21,
       "product_id": 740639
      },
      {
@@ -303,31 +303,31 @@
      {
       "color": "نيلي / Laci",
       "size": "3",
-      "qty": 21,
+      "qty": 20,
       "product_id": 740641
      },
      {
       "color": "أسود / Siyah",
       "size": "4",
-      "qty": 24,
+      "qty": 23,
       "product_id": 740642
      },
      {
       "color": "أسود / Siyah",
       "size": "1",
-      "qty": 25,
+      "qty": 24,
       "product_id": 740643
      },
      {
       "color": "أسود / Siyah",
       "size": "2",
-      "qty": 21,
+      "qty": 22,
       "product_id": 740644
      },
      {
       "color": "أسود / Siyah",
       "size": "3",
-      "qty": 22,
+      "qty": 19,
       "product_id": 740645
      },
      {
@@ -339,7 +339,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "1",
-      "qty": 22,
+      "qty": 21,
       "product_id": 740647
      },
      {
@@ -1975,7 +1975,7 @@
    "daysSinceLastOrder": 2,
    "supplierStock": {
     "qty": 33,
-    "lastChecked": "2026-12-23T22:37:08Z",
+    "lastChecked": "2026-12-23T23:14:25Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -2264,17 +2264,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-12-16",
    "firstOrderDate": "2026-12-16",
-   "lastOrderDate": "2026-12-23",
-   "orders": 7,
-   "units": 7,
-   "revenue": 560000,
+   "lastOrderDate": "2026-12-24",
+   "orders": 8,
+   "units": 8,
+   "revenue": 640000,
    "delivered": 4,
    "returned": 0,
    "unitsBoughtFromSupplier": 7,
    "returnedStock": 0,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 0.86,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.0,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 20,
     "lastChecked": "2026-12-23T20:33:10Z",
@@ -49662,6 +49662,11 @@
      1,
      1,
      80000
+    ],
+    "2026-12-24": [
+     1,
+     1,
+     80000
     ]
    },
    "7829": {
@@ -66883,10 +66888,31 @@
    "2026-12-21": 25,
    "2026-12-22": 35,
    "2026-12-23": 35,
-   "2026-12-24": 1
+   "2026-12-24": 2
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36698",
+   "d": "2026-12-24",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-2006",
+     "pid": 739727,
+     "qty": 1,
+     "price": 80000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 2"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36697",
    "d": "2026-12-24",
@@ -78752,6 +78778,7 @@
      "var": "رصاصي / Antrasit"
     }
    ],
+   "pd": "2026-12-21",
    "src": "Facebook",
    "ful": "محمود"
   },
