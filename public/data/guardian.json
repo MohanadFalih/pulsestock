@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23T13:40:26.149Z",
+ "generatedAt": "2026-12-23T14:12:53.055Z",
  "today": "2026-12-23",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 115668,
+  "operatingPerDay": 114209,
   "operatingPerDayLastMonthSameDays": 239717
  },
  "tonight": {
@@ -25,7 +25,7 @@
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-23T06:11:42.193Z",
-   "lastSeen": "2026-12-23T13:40:26.149Z"
+   "lastSeen": "2026-12-23T14:12:53.055Z"
   },
   {
    "id": "grow:2026-12-23",
@@ -36,18 +36,18 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-23T06:11:42.193Z",
-   "lastSeen": "2026-12-23T13:40:26.149Z"
+   "lastSeen": "2026-12-23T14:12:53.055Z"
   },
   {
    "id": "driver:demand:orders",
    "severity": "amber",
-   "title": "Demand: Turkey orders / day = 31.4 (38.8)",
+   "title": "Demand: Turkey orders / day = 31.3 (38.8)",
    "detail": "Bookings from Turkey per day. Falls with spend, weak models or slow chat replies.",
    "fix": "See the driver on the Guardian page.",
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-23T13:40:26.149Z"
+   "lastSeen": "2026-12-23T14:12:53.055Z"
   },
   {
    "id": "driver:wave:models",
@@ -58,7 +58,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-23T13:40:26.149Z"
+   "lastSeen": "2026-12-23T14:12:53.055Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -69,18 +69,18 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-23T13:40:26.149Z"
+   "lastSeen": "2026-12-23T14:12:53.055Z"
   },
   {
    "id": "driver:supply:low",
    "severity": "amber",
-   "title": "Supplier stock: Advertised models under 30 at the supplier = 3 of 39 (target 0)",
+   "title": "Supplier stock: Advertised models under 30 at the supplier = 3 of 46 (target 0)",
    "detail": "An ad on a colour about to run out books orders we cannot ship. Under 30 = new video in a stocked colour now (rule 8). · H-1998: 5 · H-2006: 22 · T-8009: 29",
    "fix": "See the driver on the Guardian page.",
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-23T06:11:42.193Z",
-   "lastSeen": "2026-12-23T13:40:26.149Z"
+   "lastSeen": "2026-12-23T14:12:53.055Z"
   },
   {
    "id": "driver:channels:src-Instagram",
@@ -91,7 +91,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-23T13:40:26.149Z"
+   "lastSeen": "2026-12-23T14:12:53.055Z"
   }
  ],
  "closed": [
@@ -353,45 +353,6 @@
    "firstSeen": "2026-12-20T14:02:00.158Z",
    "lastSeen": "2026-12-20T14:02:00.158Z",
    "closedAt": "2026-12-20T14:32:36.991Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "wave:2026-12-20",
-   "severity": "red",
-   "title": "Wave: 6 leave the ads tonight, 3 ready to replace (34 → 31 tomorrow)",
-   "detail": "Switch off (0/6 done): H-1983, H-1986, H-1987, L-0968, L-3317, T-8003. Enter a trial (0/3 done): L-6301, T-8009, T-8047. Need a new video first: K-66981, K-6669, T-8046.",
-   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
-   "owner": "Ads chat + posting chat",
-   "status": "closed",
-   "firstSeen": "2026-12-20T00:10:02.012Z",
-   "lastSeen": "2026-12-20T13:41:04.139Z",
-   "closedAt": "2026-12-20T14:02:00.158Z",
-   "closedWhy": "executed: switch-offs and trials done"
-  },
-  {
-   "id": "grow:2026-12-20",
-   "severity": "amber",
-   "title": "Grow the winners: 5 model(s) earned more budget today",
-   "detail": "H-2003 (star, rule 2), L-2507 (raise, rule 3), L-2908 (star, rule 2), T-8039 (raise, rule 3), T-8045 (raise, rule 3)",
-   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-20T00:10:02.012Z",
-   "lastSeen": "2026-12-20T13:41:04.139Z",
-   "closedAt": "2026-12-20T14:02:00.158Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "driver:supply:low",
-   "severity": "amber",
-   "title": "Supplier stock: Advertised models under 30 at the supplier = 2 of 29 (target 0)",
-   "detail": "An ad on a colour about to run out books orders we cannot ship. Under 30 = new video in a stocked colour now (rule 8). · H-1998: 8 · H-2006: 22",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-19T15:42:23.225Z",
-   "lastSeen": "2026-12-20T13:41:04.139Z",
-   "closedAt": "2026-12-20T14:02:00.158Z",
    "closedWhy": "condition no longer true"
   }
  ]
