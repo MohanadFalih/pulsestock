@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:07:53.954Z",
+ "generatedAt": "2026-12-24T11:39:46.714Z",
  "today": "2026-12-24",
  "summary": {
   "byKind": {
@@ -14,6 +14,12 @@
     "wrong": 0,
     "pending": 6,
     "info": 4
+   },
+   "raise": {
+    "right": 4,
+    "wrong": 1,
+    "pending": 8,
+    "info": 5
    },
    "enter": {
     "right": 6,
@@ -38,12 +44,6 @@
     "wrong": 1,
     "pending": 5,
     "info": 6
-   },
-   "raise": {
-    "right": 4,
-    "wrong": 1,
-    "pending": 7,
-    "info": 5
    },
    "extend": {
     "right": 8,
@@ -113,6 +113,19 @@
    "why": "day 7 (extended): 10 pcs ≥ 5 → SCALE 12$",
    "breakEven": 17.95,
    "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $17.9",
+   "dueOn": "2026-12-31",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-24:raise:Q-0015",
+   "day": "2026-12-24",
+   "model": "Q-0015",
+   "kind": "raise",
+   "rule": "3",
+   "why": "3 days $1.1/pc < half break-even $5.2 with 6 pcs → +20% on the SCALE set",
+   "breakEven": 10.4,
+   "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $10.4",
    "dueOn": "2026-12-31",
    "executed": false,
    "grade": "pending"
