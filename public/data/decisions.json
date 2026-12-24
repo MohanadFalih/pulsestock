@@ -1,18 +1,24 @@
 {
- "generatedAt": "2026-12-23T23:41:44.052Z",
- "today": "2026-12-23",
+ "generatedAt": "2026-12-24T00:11:18.523Z",
+ "today": "2026-12-24",
  "summary": {
   "byKind": {
-   "cut": {
+   "guard": {
     "right": 0,
     "wrong": 0,
-    "pending": 4,
-    "info": 3
+    "pending": 18,
+    "info": 12
    },
    "graduate": {
     "right": 2,
     "wrong": 0,
-    "pending": 5,
+    "pending": 6,
+    "info": 4
+   },
+   "cut": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 3,
     "info": 4
    },
    "off": {
@@ -21,40 +27,34 @@
     "pending": 19,
     "info": 4
    },
-   "guard": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 20,
-    "info": 8
-   },
    "enter": {
     "right": 6,
-    "wrong": 9,
-    "pending": 22,
-    "info": 15
+    "wrong": 11,
+    "pending": 17,
+    "info": 18
    },
    "star": {
     "right": 2,
-    "wrong": 0,
-    "pending": 6,
+    "wrong": 1,
+    "pending": 5,
     "info": 6
    },
    "raise": {
-    "right": 3,
+    "right": 4,
     "wrong": 1,
-    "pending": 8,
+    "pending": 7,
     "info": 5
    },
    "extend": {
-    "right": 7,
-    "wrong": 9,
-    "pending": 2,
+    "right": 8,
+    "wrong": 10,
+    "pending": 0,
     "info": 0
    },
    "second": {
-    "right": 2,
-    "wrong": 1,
-    "pending": 2,
+    "right": 3,
+    "wrong": 2,
+    "pending": 0,
     "info": 3
    }
   },
@@ -78,6 +78,45 @@
   }
  },
  "decisions": [
+  {
+   "id": "2026-12-24:guard:H-1951",
+   "day": "2026-12-24",
+   "model": "H-1951",
+   "kind": "guard",
+   "rule": "4",
+   "why": "tired: last 3 days 0.3 pcs/day vs 1.0 the week before at the same spend → all ads off, rest 7–10 days",
+   "breakEven": 20.44,
+   "prediction": "resting 7 days saves the spend above break-even $20.4; pieces without ads recorded",
+   "dueOn": "2026-12-31",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-24:guard:H-2003",
+   "day": "2026-12-24",
+   "model": "H-2003",
+   "kind": "guard",
+   "rule": "4",
+   "why": "7 days $61.4 for 3 pcs ($20.5/pc) > break-even $18.1 → all ads off, rest 7–10 days",
+   "breakEven": 18.09,
+   "prediction": "resting 7 days saves the spend above break-even $18.1; pieces without ads recorded",
+   "dueOn": "2026-12-31",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-24:graduate:H-2007",
+   "day": "2026-12-24",
+   "model": "H-2007",
+   "kind": "graduate",
+   "rule": "2",
+   "why": "day 7 (extended): 10 pcs ≥ 5 → SCALE 12$",
+   "breakEven": 17.95,
+   "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $17.9",
+   "dueOn": "2026-12-31",
+   "executed": false,
+   "grade": "pending"
+  },
   {
    "id": "2026-12-23:cut:H-1985",
    "day": "2026-12-23",
@@ -453,7 +492,9 @@
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $18.5",
    "dueOn": "2026-12-23",
    "executed": null,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "2 pcs, $23.1 spent, $11.6/pc vs break-even $18.5",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-20:extend:L-0968",
@@ -466,7 +507,9 @@
    "prediction": "3 more days: ≥ 2 pcs at cost/pc ≤ break-even $19.2",
    "dueOn": "2026-12-23",
    "executed": null,
-   "grade": "pending"
+   "grade": "wrong",
+   "outcome": "0 pcs, $14.8 spent, no pcs vs break-even $19.2",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-20:star:L-2908",
@@ -518,7 +561,9 @@
    "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
    "dueOn": "2026-12-23",
    "executed": false,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "not executed — not graded",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-19:enter:H-1908",
@@ -1094,7 +1139,9 @@
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $20.2",
    "dueOn": "2026-12-23",
    "executed": true,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "5 pcs, $79.2 spent, $15.8/pc vs break-even $20.2",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:star:H-1983",
@@ -1107,7 +1154,9 @@
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $9.6",
    "dueOn": "2026-12-23",
    "executed": true,
-   "grade": "pending"
+   "grade": "wrong",
+   "outcome": "0 pcs, $70.2 spent, no pcs vs break-even $9.6",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:second:H-1983",
@@ -1120,7 +1169,9 @@
    "prediction": "next 7 days: pieces at cost/pc ≤ break-even $9.6",
    "dueOn": "2026-12-23",
    "executed": true,
-   "grade": "pending"
+   "grade": "wrong",
+   "outcome": "0 pcs, $70.2 spent, no pcs vs break-even $9.6",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:raise:H-1986",
@@ -1133,7 +1184,9 @@
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $18.1",
    "dueOn": "2026-12-23",
    "executed": true,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "5 pcs, $84.3 spent, $16.9/pc vs break-even $18.1",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:enter:H-2006",
@@ -1146,7 +1199,9 @@
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-23",
    "executed": false,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "not executed — not graded",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:enter:K-24905",
@@ -1159,7 +1214,9 @@
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-23",
    "executed": true,
-   "grade": "pending"
+   "grade": "wrong",
+   "outcome": "lost its trial",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:enter:L-0968",
@@ -1172,7 +1229,9 @@
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-23",
    "executed": false,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "not executed — not graded",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:extend:L-1181",
@@ -1200,7 +1259,9 @@
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-23",
    "executed": true,
-   "grade": "pending"
+   "grade": "wrong",
+   "outcome": "lost its trial",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:enter:L-2908",
@@ -1213,7 +1274,9 @@
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-23",
    "executed": false,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "not executed — not graded",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:guard:L-6336",
@@ -1226,7 +1289,9 @@
    "prediction": "resting 7 days saves the spend above break-even $16.8; pieces without ads recorded",
    "dueOn": "2026-12-23",
    "executed": true,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "0 pcs in 7 days of rest, $0.0 still spent",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:extend:T-8003",
@@ -1254,7 +1319,9 @@
    "prediction": "resting 7 days saves the spend above break-even $15.5; pieces without ads recorded",
    "dueOn": "2026-12-23",
    "executed": true,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "1 pcs in 7 days of rest, $0.0 still spent",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:guard:T-8024",
@@ -1267,7 +1334,9 @@
    "prediction": "resting 7 days saves the spend above break-even $16.3; pieces without ads recorded",
    "dueOn": "2026-12-23",
    "executed": true,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "2 pcs in 7 days of rest, $0.0 still spent",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-16:guard:T-8029",
@@ -1280,7 +1349,9 @@
    "prediction": "resting 7 days saves the spend above break-even $15.8; pieces without ads recorded",
    "dueOn": "2026-12-23",
    "executed": true,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "1 pcs in 7 days of rest, $17.0 still spent",
+   "gradedOn": "2026-12-24"
   },
   {
    "id": "2026-12-15:off:H-1908",
