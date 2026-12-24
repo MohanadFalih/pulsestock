@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-24T09:34:16.438777+00:00",
+ "syncedAt": "2026-12-24T10:04:31.688391+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -10914,8 +10914,8 @@
    "stage": "selling",
    "odooCreatedDate": "2026-11-19",
    "firstOrderDate": "2026-11-20",
-   "lastOrderDate": "2026-12-23",
-   "orders": 58,
+   "lastOrderDate": "2026-12-24",
+   "orders": 59,
    "units": 64,
    "revenue": 5120000,
    "delivered": 63,
@@ -10923,8 +10923,8 @@
    "unitsBoughtFromSupplier": 55,
    "returnedStock": 9,
    "unitPrice": 80000.0,
-   "orderVelocity7d": 0.29,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 0.43,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 100,
     "lastChecked": "2026-12-23T15:21:24Z",
@@ -51566,6 +51566,11 @@
      1,
      1,
      80000
+    ],
+    "2026-12-24": [
+     1,
+     1,
+     80000
     ]
    },
    "7626": {
@@ -66788,10 +66793,31 @@
    "2026-12-21": 25,
    "2026-12-22": 35,
    "2026-12-23": 35,
-   "2026-12-24": 9
+   "2026-12-24": 10
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36706",
+   "d": "2026-12-24",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1978",
+     "pid": 735436,
+     "qty": 1,
+     "price": 80000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 52"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36705",
    "d": "2026-12-24",
