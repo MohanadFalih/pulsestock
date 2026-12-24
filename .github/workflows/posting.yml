@@ -5,6 +5,9 @@ name: Daily posting list (Telegram)
 # 10:00 Baghdad hour; sends once a day (ops/posting_log.json).
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ops/verified-2026-12-24.json']
 
 permissions:
   contents: write
@@ -41,7 +44,12 @@ jobs:
           ODOO_DB: ${{ secrets.ODOO_DB }}
           ODOO_USER: ${{ secrets.ODOO_USER }}
           ODOO_API_KEY: ${{ secrets.ODOO_API_KEY }}
-        run: python3 scripts/posting_send.py
+        run: |
+          if [ "${{ github.event_name }}" = push ]; then
+            python3 scripts/posting_send.py --reviewed-2026-12-24
+          else
+            python3 scripts/posting_send.py
+          fi
       - name: Commit
         if: always()
         run: |
@@ -50,4 +58,5 @@ jobs:
           git add public/data/posted.json public/data/posting.json ops/posting_log.json
           git diff --cached --quiet && exit 0
           git commit -m "posting: daily list $(TZ=Asia/Baghdad date +%Y-%m-%d)"
-          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
