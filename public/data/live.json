@@ -1,9 +1,37 @@
 {
- "syncedAt": "2026-12-24T19:04:20.024881+00:00",
+ "syncedAt": "2026-12-24T19:33:49.634485+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
  "products": [
+  {
+   "odooId": 7891,
+   "name": "M-053ZMRK1203",
+   "sku": "M-053ZMRK1203",
+   "category": "All",
+   "supplier": null,
+   "stage": "created",
+   "odooCreatedDate": "2026-12-24",
+   "firstOrderDate": null,
+   "lastOrderDate": null,
+   "orders": 0,
+   "units": 0,
+   "revenue": 0,
+   "delivered": 0,
+   "returned": 0,
+   "unitsBoughtFromSupplier": 0,
+   "returnedStock": 0,
+   "unitPrice": 79000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": null,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
   {
    "odooId": 7890,
    "name": "M-1093KLN570",
@@ -21472,15 +21500,15 @@
    "odooCreatedDate": "2026-10-19",
    "firstOrderDate": "2026-10-22",
    "lastOrderDate": "2026-12-24",
-   "orders": 181,
-   "units": 181,
-   "revenue": -1371751,
+   "orders": 182,
+   "units": 182,
+   "revenue": -1376751,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
    "unitPrice": null,
-   "orderVelocity7d": 1.86,
+   "orderVelocity7d": 2.0,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
@@ -37681,20 +37709,20 @@
    "sku": "T-7010",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-06-09",
    "firstOrderDate": "2026-06-09",
-   "lastOrderDate": "2026-11-13",
-   "orders": 4,
-   "units": 4,
-   "revenue": 278000,
+   "lastOrderDate": "2026-12-24",
+   "orders": 5,
+   "units": 5,
+   "revenue": 303000,
    "delivered": 4,
    "returned": 2,
    "unitsBoughtFromSupplier": 3,
    "returnedStock": 2,
    "unitPrice": 83000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 41,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -40454,20 +40482,20 @@
    "sku": "L-1427",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-02-05",
    "firstOrderDate": "2026-02-05",
-   "lastOrderDate": "2026-12-14",
-   "orders": 40,
-   "units": 41,
-   "revenue": 2489000,
+   "lastOrderDate": "2026-12-24",
+   "orders": 41,
+   "units": 42,
+   "revenue": 2514000,
    "delivered": 41,
    "returned": 6,
    "unitsBoughtFromSupplier": 37,
    "returnedStock": 1,
    "unitPrice": 63000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 10,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -42101,7 +42129,7 @@
    "returned": 16,
    "unitsBoughtFromSupplier": 77,
    "returnedStock": 0,
-   "unitPrice": 39000.0,
+   "unitPrice": 81000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 14,
    "supplierStock": {
@@ -47466,34 +47494,6 @@
    }
   },
   {
-   "odooId": 5578,
-   "name": "H-1508",
-   "sku": "H-1508",
-   "category": "Elbise",
-   "supplier": null,
-   "stage": "selling",
-   "odooCreatedDate": "2025-07-02",
-   "firstOrderDate": "2025-07-07",
-   "lastOrderDate": "2026-12-18",
-   "orders": 17,
-   "units": 17,
-   "revenue": 467000,
-   "delivered": 17,
-   "returned": 4,
-   "unitsBoughtFromSupplier": 13,
-   "returnedStock": 1,
-   "unitPrice": 57000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 6,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
    "odooId": 5576,
    "name": "T-6827",
    "sku": "T-6827",
@@ -47513,6 +47513,34 @@
    "unitPrice": 49000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 32,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 5578,
+   "name": "H-1508",
+   "sku": "H-1508",
+   "category": "Elbise",
+   "supplier": null,
+   "stage": "selling",
+   "odooCreatedDate": "2025-07-02",
+   "firstOrderDate": "2025-07-07",
+   "lastOrderDate": "2026-12-18",
+   "orders": 17,
+   "units": 17,
+   "revenue": 467000,
+   "delivered": 17,
+   "returned": 4,
+   "unitsBoughtFromSupplier": 13,
+   "returnedStock": 1,
+   "unitPrice": 57000.0,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 6,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -47634,34 +47662,6 @@
    }
   },
   {
-   "odooId": 5281,
-   "name": "T-6805",
-   "sku": "T-6805",
-   "category": "Elbise",
-   "supplier": null,
-   "stage": "selling-returns",
-   "odooCreatedDate": "2025-06-14",
-   "firstOrderDate": "2025-07-17",
-   "lastOrderDate": "2026-11-21",
-   "orders": 29,
-   "units": 31,
-   "revenue": 1055000,
-   "delivered": 32,
-   "returned": 13,
-   "unitsBoughtFromSupplier": 18,
-   "returnedStock": 1,
-   "unitPrice": 41000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 33,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
    "odooId": 5266,
    "name": "L-1999",
    "sku": "L-1999",
@@ -47718,25 +47718,25 @@
    }
   },
   {
-   "odooId": 4738,
-   "name": "T-6798",
-   "sku": "T-6798",
-   "category": "All",
+   "odooId": 5281,
+   "name": "T-6805",
+   "sku": "T-6805",
+   "category": "Elbise",
    "supplier": null,
-   "stage": "completed",
-   "odooCreatedDate": "2025-05-26",
-   "firstOrderDate": "2025-07-07",
-   "lastOrderDate": "2026-11-07",
-   "orders": 23,
-   "units": 23,
-   "revenue": 1121000,
-   "delivered": 22,
-   "returned": 4,
-   "unitsBoughtFromSupplier": 8,
-   "returnedStock": 0,
-   "unitPrice": 78000.0,
+   "stage": "selling-returns",
+   "odooCreatedDate": "2025-06-14",
+   "firstOrderDate": "2025-07-17",
+   "lastOrderDate": "2026-11-21",
+   "orders": 29,
+   "units": 31,
+   "revenue": 1055000,
+   "delivered": 32,
+   "returned": 13,
+   "unitsBoughtFromSupplier": 18,
+   "returnedStock": 1,
+   "unitPrice": 41000.0,
    "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 47,
+   "daysSinceLastOrder": 33,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -47895,34 +47895,6 @@
    }
   },
   {
-   "odooId": 4740,
-   "name": "T-6800",
-   "sku": "T-6800",
-   "category": "All",
-   "supplier": null,
-   "stage": "completed",
-   "odooCreatedDate": "2025-05-26",
-   "firstOrderDate": "2025-07-08",
-   "lastOrderDate": "2026-12-05",
-   "orders": 117,
-   "units": 120,
-   "revenue": 5607000,
-   "delivered": 119,
-   "returned": 26,
-   "unitsBoughtFromSupplier": 93,
-   "returnedStock": 0,
-   "unitPrice": 41000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 19,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
    "odooId": 4744,
    "name": "L-2023",
    "sku": "L-2023",
@@ -47942,62 +47914,6 @@
    "unitPrice": 69000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 34,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4739,
-   "name": "T-6799",
-   "sku": "T-6799",
-   "category": "All",
-   "supplier": null,
-   "stage": "completed",
-   "odooCreatedDate": "2025-05-26",
-   "firstOrderDate": "2025-12-02",
-   "lastOrderDate": "2026-10-22",
-   "orders": 3,
-   "units": 3,
-   "revenue": 82000,
-   "delivered": 3,
-   "returned": 1,
-   "unitsBoughtFromSupplier": 0,
-   "returnedStock": 0,
-   "unitPrice": 76000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 63,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4748,
-   "name": "L-2050",
-   "sku": "L-2050",
-   "category": "Ferace",
-   "supplier": null,
-   "stage": "selling",
-   "odooCreatedDate": "2025-05-26",
-   "firstOrderDate": "2025-07-07",
-   "lastOrderDate": "2026-12-20",
-   "orders": 237,
-   "units": 268,
-   "revenue": 9345000,
-   "delivered": 265,
-   "returned": 89,
-   "unitsBoughtFromSupplier": 172,
-   "returnedStock": 2,
-   "unitPrice": 62000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 4,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -48035,23 +47951,23 @@
    }
   },
   {
-   "odooId": 4473,
-   "name": "H-1436",
-   "sku": "H-1436",
-   "category": "Elbise",
+   "odooId": 4739,
+   "name": "T-6799",
+   "sku": "T-6799",
+   "category": "All",
    "supplier": null,
    "stage": "completed",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-15",
+   "odooCreatedDate": "2025-05-26",
+   "firstOrderDate": "2025-12-02",
    "lastOrderDate": "2026-10-22",
-   "orders": 13,
-   "units": 14,
-   "revenue": 402000,
-   "delivered": 14,
-   "returned": 4,
+   "orders": 3,
+   "units": 3,
+   "revenue": 82000,
+   "delivered": 3,
+   "returned": 1,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
-   "unitPrice": 56000.0,
+   "unitPrice": 76000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 63,
    "supplierStock": {
@@ -48063,25 +47979,25 @@
    }
   },
   {
-   "odooId": 4502,
-   "name": "H-1465",
-   "sku": "H-1465",
-   "category": "Takim (Tunik & Pantolon)",
+   "odooId": 4738,
+   "name": "T-6798",
+   "sku": "T-6798",
+   "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-08-15",
-   "lastOrderDate": "2026-12-04",
-   "orders": 3,
-   "units": 3,
-   "revenue": 94000,
-   "delivered": 3,
-   "returned": 0,
-   "unitsBoughtFromSupplier": 1,
-   "returnedStock": 1,
-   "unitPrice": 60000.0,
+   "stage": "completed",
+   "odooCreatedDate": "2025-05-26",
+   "firstOrderDate": "2025-07-07",
+   "lastOrderDate": "2026-11-07",
+   "orders": 23,
+   "units": 23,
+   "revenue": 1121000,
+   "delivered": 22,
+   "returned": 4,
+   "unitsBoughtFromSupplier": 8,
+   "returnedStock": 0,
+   "unitPrice": 78000.0,
    "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 20,
+   "daysSinceLastOrder": 47,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -48091,330 +48007,53 @@
    }
   },
   {
-   "odooId": 4532,
-   "name": "L-1521",
-   "sku": "L-1521",
+   "odooId": 4740,
+   "name": "T-6800",
+   "sku": "T-6800",
+   "category": "All",
+   "supplier": null,
+   "stage": "completed",
+   "odooCreatedDate": "2025-05-26",
+   "firstOrderDate": "2025-07-08",
+   "lastOrderDate": "2026-12-05",
+   "orders": 117,
+   "units": 120,
+   "revenue": 5607000,
+   "delivered": 119,
+   "returned": 26,
+   "unitsBoughtFromSupplier": 93,
+   "returnedStock": 0,
+   "unitPrice": 41000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 19,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4748,
+   "name": "L-2050",
+   "sku": "L-2050",
    "category": "Ferace",
    "supplier": null,
-   "stage": "completed",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2026-11-03",
-   "lastOrderDate": "2026-11-03",
-   "orders": 1,
-   "units": 1,
-   "revenue": 25000,
-   "delivered": 1,
-   "returned": 0,
-   "unitsBoughtFromSupplier": 0,
-   "returnedStock": 0,
-   "unitPrice": 71000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 51,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4548,
-   "name": "L-1727",
-   "sku": "L-1727",
-   "category": "Takim (Tunik & Pantolon)",
-   "supplier": null,
    "stage": "selling",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-08",
-   "lastOrderDate": "2026-12-22",
-   "orders": 55,
-   "units": 62,
-   "revenue": 2071000,
-   "delivered": 60,
-   "returned": 14,
-   "unitsBoughtFromSupplier": 25,
-   "returnedStock": 7,
-   "unitPrice": 61000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 2,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4518,
-   "name": "L-1153",
-   "sku": "L-1153",
-   "category": "Takim (Tunik & Pantolon)",
-   "supplier": null,
-   "stage": "selling",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-09",
-   "lastOrderDate": "2026-12-23",
-   "orders": 85,
-   "units": 95,
-   "revenue": 4428000,
-   "delivered": 95,
-   "returned": 13,
-   "unitsBoughtFromSupplier": 40,
-   "returnedStock": 10,
-   "unitPrice": 81000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 1,
-   "supplierStock": {
-    "qty": 913,
-    "lastChecked": "2026-11-04T15:02:33Z",
-    "source": "api",
-    "status": "available",
-    "variants": [
-     {
-      "color": "نيلي / Laci",
-      "size": "1",
-      "qty": 20,
-      "product_id": 641315
-     },
-     {
-      "color": "نيلي / Laci",
-      "size": "2",
-      "qty": 24,
-      "product_id": 641316
-     },
-     {
-      "color": "نيلي / Laci",
-      "size": "3",
-      "qty": 29,
-      "product_id": 641317
-     },
-     {
-      "color": "نيلي / Laci",
-      "size": "4",
-      "qty": 25,
-      "product_id": 641318
-     },
-     {
-      "color": "زمردي / Zumrut",
-      "size": "1",
-      "qty": 31,
-      "product_id": 641319
-     },
-     {
-      "color": "زمردي / Zumrut",
-      "size": "2",
-      "qty": 27,
-      "product_id": 641320
-     },
-     {
-      "color": "زمردي / Zumrut",
-      "size": "3",
-      "qty": 39,
-      "product_id": 641321
-     },
-     {
-      "color": "زمردي / Zumrut",
-      "size": "4",
-      "qty": 34,
-      "product_id": 641322
-     },
-     {
-      "color": "أزرق / Indigo",
-      "size": "1",
-      "qty": 29,
-      "product_id": 641327
-     },
-     {
-      "color": "أزرق / Indigo",
-      "size": "2",
-      "qty": 27,
-      "product_id": 641328
-     },
-     {
-      "color": "أزرق / Indigo",
-      "size": "3",
-      "qty": 27,
-      "product_id": 641329
-     },
-     {
-      "color": "أزرق / Indigo",
-      "size": "4",
-      "qty": 28,
-      "product_id": 641330
-     },
-     {
-      "color": "أحمر / Bordo",
-      "size": "1",
-      "qty": 20,
-      "product_id": 641335
-     },
-     {
-      "color": "أحمر / Bordo",
-      "size": "2",
-      "qty": 21,
-      "product_id": 641336
-     },
-     {
-      "color": "أحمر / Bordo",
-      "size": "3",
-      "qty": 27,
-      "product_id": 641337
-     },
-     {
-      "color": "أحمر / Bordo",
-      "size": "4",
-      "qty": 26,
-      "product_id": 641338
-     },
-     {
-      "color": "قهوائي غامق / Acı Kahve",
-      "size": "1",
-      "qty": 22,
-      "product_id": 642425
-     },
-     {
-      "color": "قهوائي غامق / Acı Kahve",
-      "size": "2",
-      "qty": 19,
-      "product_id": 642426
-     },
-     {
-      "color": "قهوائي غامق / Acı Kahve",
-      "size": "3",
-      "qty": 27,
-      "product_id": 642427
-     },
-     {
-      "color": "قهوائي غامق / Acı Kahve",
-      "size": "4",
-      "qty": 23,
-      "product_id": 642428
-     },
-     {
-      "color": "DUMAN",
-      "size": "1",
-      "qty": 29,
-      "product_id": 689845
-     },
-     {
-      "color": "DUMAN",
-      "size": "2",
-      "qty": 30,
-      "product_id": 689846
-     },
-     {
-      "color": "DUMAN",
-      "size": "3",
-      "qty": 42,
-      "product_id": 689847
-     },
-     {
-      "color": "DUMAN",
-      "size": "4",
-      "qty": 37,
-      "product_id": 689848
-     },
-     {
-      "color": "زهري / Gul",
-      "size": "1",
-      "qty": 40,
-      "product_id": 690093
-     },
-     {
-      "color": "زهري / Gul",
-      "size": "2",
-      "qty": 39,
-      "product_id": 690094
-     },
-     {
-      "color": "زهري / Gul",
-      "size": "3",
-      "qty": 41,
-      "product_id": 690095
-     },
-     {
-      "color": "زهري / Gul",
-      "size": "4",
-      "qty": 41,
-      "product_id": 690096
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "1",
-      "qty": 24,
-      "product_id": 717016
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "2",
-      "qty": 26,
-      "product_id": 717017
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "3",
-      "qty": 19,
-      "product_id": 717018
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "4",
-      "qty": 20,
-      "product_id": 717019
-     }
-    ]
-   }
-  },
-  {
-   "odooId": 4644,
-   "name": "T-6796",
-   "sku": "T-6796",
-   "category": "Takim (Tunik & Pantolon)",
-   "supplier": null,
-   "stage": "completed",
-   "odooCreatedDate": "2025-05-20",
+   "odooCreatedDate": "2025-05-26",
    "firstOrderDate": "2025-07-07",
-   "lastOrderDate": "2026-11-23",
-   "orders": 39,
-   "units": 41,
-   "revenue": 1612000,
-   "delivered": 41,
-   "returned": 14,
-   "unitsBoughtFromSupplier": 20,
-   "returnedStock": 0,
-   "unitPrice": 41000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 31,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4624,
-   "name": "T-6776",
-   "sku": "T-6776",
-   "category": "Kap",
-   "supplier": null,
-   "stage": "selling-returns",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-07",
-   "lastOrderDate": "2026-11-21",
-   "orders": 91,
-   "units": 92,
-   "revenue": 3166000,
-   "delivered": 92,
-   "returned": 10,
-   "unitsBoughtFromSupplier": 14,
-   "returnedStock": 10,
-   "unitPrice": 41000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 33,
+   "lastOrderDate": "2026-12-20",
+   "orders": 237,
+   "units": 268,
+   "revenue": 9345000,
+   "delivered": 265,
+   "returned": 89,
+   "unitsBoughtFromSupplier": 172,
+   "returnedStock": 2,
+   "unitPrice": 62000.0,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 4,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -48452,81 +48091,53 @@
    }
   },
   {
-   "odooId": 4623,
-   "name": "T-6775",
-   "sku": "T-6775",
-   "category": "Takim (Tunik & Pantolon)",
+   "odooId": 4515,
+   "name": "L-1077",
+   "sku": "L-1077",
+   "category": "Kap",
    "supplier": null,
    "stage": "completed",
    "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-07",
-   "lastOrderDate": "2026-10-23",
-   "orders": 54,
-   "units": 56,
-   "revenue": 2108000,
-   "delivered": 56,
-   "returned": 6,
-   "unitsBoughtFromSupplier": 15,
+   "firstOrderDate": "2025-07-14",
+   "lastOrderDate": "2026-10-11",
+   "orders": 32,
+   "units": 33,
+   "revenue": 1199000,
+   "delivered": 32,
+   "returned": 9,
+   "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
-   "unitPrice": 41000.0,
+   "unitPrice": 76000.0,
    "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 62,
+   "daysSinceLastOrder": 74,
    "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
+    "qty": 0,
+    "lastChecked": "2026-12-09T15:02:03Z",
+    "source": "api",
+    "status": "out",
     "variants": []
    }
   },
   {
-   "odooId": 4620,
-   "name": "T-6771",
-   "sku": "T-6771",
-   "category": "Takim (Tunik & Etek)",
-   "supplier": null,
-   "stage": "completed",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-15",
-   "lastOrderDate": "2026-11-07",
-   "orders": 75,
-   "units": 77,
-   "revenue": 2663000,
-   "delivered": 78,
-   "returned": 29,
-   "unitsBoughtFromSupplier": 13,
-   "returnedStock": 0,
-   "unitPrice": 69000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 47,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4577,
-   "name": "L-2025",
-   "sku": "L-2025",
-   "category": "Takim (Tunik & Pantolon)",
+   "odooId": 4624,
+   "name": "T-6776",
+   "sku": "T-6776",
+   "category": "Kap",
    "supplier": null,
    "stage": "selling-returns",
    "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-08",
-   "lastOrderDate": "2026-11-12",
-   "orders": 170,
-   "units": 184,
-   "revenue": 7256000,
-   "delivered": 181,
-   "returned": 39,
-   "unitsBoughtFromSupplier": 95,
-   "returnedStock": 1,
-   "unitPrice": 69000.0,
+   "firstOrderDate": "2025-07-07",
+   "lastOrderDate": "2026-11-21",
+   "orders": 91,
+   "units": 92,
+   "revenue": 3166000,
+   "delivered": 92,
+   "returned": 10,
+   "unitsBoughtFromSupplier": 14,
+   "returnedStock": 10,
+   "unitPrice": 41000.0,
    "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 42,
+   "daysSinceLastOrder": 33,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -48536,150 +48147,25 @@
    }
   },
   {
-   "odooId": 4562,
-   "name": "L-1907",
-   "sku": "L-1907",
-   "category": "Takim (Tunik & Pantolon)",
+   "odooId": 4588,
+   "name": "L-3729",
+   "sku": "L-3729",
+   "category": "Kap",
    "supplier": null,
    "stage": "selling-returns",
    "odooCreatedDate": "2025-05-20",
    "firstOrderDate": "2025-09-14",
-   "lastOrderDate": "2026-11-29",
-   "orders": 189,
-   "units": 202,
-   "revenue": 10399000,
-   "delivered": 200,
-   "returned": 36,
-   "unitsBoughtFromSupplier": 175,
+   "lastOrderDate": "2026-12-15",
+   "orders": 13,
+   "units": 13,
+   "revenue": 541000,
+   "delivered": 13,
+   "returned": 6,
+   "unitsBoughtFromSupplier": 9,
    "returnedStock": 2,
-   "unitPrice": 64000.0,
+   "unitPrice": 59000.0,
    "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 25,
-   "supplierStock": {
-    "qty": 355,
-    "lastChecked": "2026-12-23T15:01:32Z",
-    "source": "api",
-    "status": "available",
-    "variants": [
-     {
-      "color": "رصاصي فاتح / Gri",
-      "size": "1",
-      "qty": 40,
-      "product_id": 640807
-     },
-     {
-      "color": "رصاصي فاتح / Gri",
-      "size": "2",
-      "qty": 37,
-      "product_id": 640808
-     },
-     {
-      "color": "رصاصي فاتح / Gri",
-      "size": "3",
-      "qty": 35,
-      "product_id": 640809
-     },
-     {
-      "color": "رصاصي فاتح / Gri",
-      "size": "4",
-      "qty": 39,
-      "product_id": 640810
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "1",
-      "qty": 25,
-      "product_id": 640811
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "2",
-      "qty": 6,
-      "product_id": 640812
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "3",
-      "qty": 17,
-      "product_id": 640813
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "4",
-      "qty": 16,
-      "product_id": 640814
-     },
-     {
-      "color": "نيلي / Laci",
-      "size": "1",
-      "qty": 33,
-      "product_id": 640815
-     },
-     {
-      "color": "نيلي / Laci",
-      "size": "2",
-      "qty": 9,
-      "product_id": 640816
-     },
-     {
-      "color": "نيلي / Laci",
-      "size": "3",
-      "qty": 15,
-      "product_id": 640817
-     },
-     {
-      "color": "نيلي / Laci",
-      "size": "4",
-      "qty": 27,
-      "product_id": 640818
-     },
-     {
-      "color": "قهوائي / Kahve",
-      "size": "1",
-      "qty": 8,
-      "product_id": 640823
-     },
-     {
-      "color": "قهوائي / Kahve",
-      "size": "2",
-      "qty": 13,
-      "product_id": 640824
-     },
-     {
-      "color": "قهوائي / Kahve",
-      "size": "3",
-      "qty": 15,
-      "product_id": 640825
-     },
-     {
-      "color": "قهوائي / Kahve",
-      "size": "4",
-      "qty": 20,
-      "product_id": 640826
-     }
-    ]
-   }
-  },
-  {
-   "odooId": 4643,
-   "name": "T-6795",
-   "sku": "T-6795",
-   "category": "Takim (Tunik & Pantolon)",
-   "supplier": null,
-   "stage": "selling-returns",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-21",
-   "lastOrderDate": "2026-10-27",
-   "orders": 58,
-   "units": 62,
-   "revenue": 2247000,
-   "delivered": 61,
-   "returned": 20,
-   "unitsBoughtFromSupplier": 37,
-   "returnedStock": 2,
-   "unitPrice": 41000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 58,
+   "daysSinceLastOrder": 9,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -48689,51 +48175,23 @@
    }
   },
   {
-   "odooId": 4466,
-   "name": "H-1429",
-   "sku": "H-1429",
-   "category": "Elbise",
-   "supplier": null,
-   "stage": "selling-returns",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-14",
-   "lastOrderDate": "2026-12-10",
-   "orders": 71,
-   "units": 72,
-   "revenue": 1811000,
-   "delivered": 71,
-   "returned": 15,
-   "unitsBoughtFromSupplier": 54,
-   "returnedStock": 2,
-   "unitPrice": 55000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 14,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4614,
-   "name": "T-6765",
-   "sku": "T-6765",
-   "category": "Takim (Tunik & Pantolon)",
+   "odooId": 4544,
+   "name": "L-1670",
+   "sku": "L-1670",
+   "category": "Takim (Tunik & Etek)",
    "supplier": null,
    "stage": "completed",
    "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-10-02",
+   "firstOrderDate": "2026-11-19",
    "lastOrderDate": "2026-11-19",
-   "orders": 3,
-   "units": 3,
-   "revenue": 98000,
-   "delivered": 3,
+   "orders": 1,
+   "units": 1,
+   "revenue": 25000,
+   "delivered": 1,
    "returned": 0,
-   "unitsBoughtFromSupplier": 0,
+   "unitsBoughtFromSupplier": 1,
    "returnedStock": 0,
-   "unitPrice": 41000.0,
+   "unitPrice": 34000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 35,
    "supplierStock": {
@@ -48745,53 +48203,25 @@
    }
   },
   {
-   "odooId": 4610,
-   "name": "T-6761",
-   "sku": "T-6761",
-   "category": "Takim (Caket & Pantolon)",
+   "odooId": 4522,
+   "name": "L-1309",
+   "sku": "L-1309",
+   "category": "Elbise",
    "supplier": null,
    "stage": "completed",
    "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-09-26",
-   "lastOrderDate": "2026-11-02",
-   "orders": 12,
-   "units": 12,
-   "revenue": 352000,
-   "delivered": 12,
-   "returned": 3,
-   "unitsBoughtFromSupplier": 0,
-   "returnedStock": 0,
-   "unitPrice": 41000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 52,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4606,
-   "name": "T-6757",
-   "sku": "T-6757",
-   "category": "Takim (Tunik & Pantolon)",
-   "supplier": null,
-   "stage": "completed",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-09-22",
-   "lastOrderDate": "2026-10-31",
-   "orders": 12,
-   "units": 13,
-   "revenue": 389000,
-   "delivered": 13,
+   "firstOrderDate": "2025-09-24",
+   "lastOrderDate": "2026-11-20",
+   "orders": 3,
+   "units": 3,
+   "revenue": 87000,
+   "delivered": 3,
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
-   "unitPrice": 71000.0,
+   "unitPrice": 63000.0,
    "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 54,
+   "daysSinceLastOrder": 34,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -48801,25 +48231,25 @@
    }
   },
   {
-   "odooId": 4525,
-   "name": "L-1323",
-   "sku": "L-1323",
-   "category": "Elbise",
+   "odooId": 4608,
+   "name": "T-6759",
+   "sku": "T-6759",
+   "category": "Takim ( Elbise & Abaya)",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "completed",
    "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-09",
-   "lastOrderDate": "2026-09-27",
-   "orders": 10,
+   "firstOrderDate": "2025-07-27",
+   "lastOrderDate": "2026-11-18",
+   "orders": 12,
    "units": 12,
-   "revenue": 442000,
-   "delivered": 11,
-   "returned": 1,
-   "unitsBoughtFromSupplier": 8,
-   "returnedStock": 1,
-   "unitPrice": 38000.0,
+   "revenue": 329000,
+   "delivered": 12,
+   "returned": 2,
+   "unitsBoughtFromSupplier": 0,
+   "returnedStock": 0,
+   "unitPrice": 70000.0,
    "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 88,
+   "daysSinceLastOrder": 36,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -48857,6 +48287,34 @@
    }
   },
   {
+   "odooId": 4466,
+   "name": "H-1429",
+   "sku": "H-1429",
+   "category": "Elbise",
+   "supplier": null,
+   "stage": "selling-returns",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-07-14",
+   "lastOrderDate": "2026-12-10",
+   "orders": 71,
+   "units": 72,
+   "revenue": 1811000,
+   "delivered": 71,
+   "returned": 15,
+   "unitsBoughtFromSupplier": 54,
+   "returnedStock": 2,
+   "unitPrice": 55000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 14,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
    "odooId": 4529,
    "name": "L-1444",
    "sku": "L-1444",
@@ -48876,6 +48334,34 @@
    "unitPrice": 62000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 34,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4643,
+   "name": "T-6795",
+   "sku": "T-6795",
+   "category": "Takim (Tunik & Pantolon)",
+   "supplier": null,
+   "stage": "selling-returns",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-07-21",
+   "lastOrderDate": "2026-10-27",
+   "orders": 58,
+   "units": 62,
+   "revenue": 2247000,
+   "delivered": 61,
+   "returned": 20,
+   "unitsBoughtFromSupplier": 37,
+   "returnedStock": 2,
+   "unitPrice": 41000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 58,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -49081,25 +48567,25 @@
    }
   },
   {
-   "odooId": 4600,
-   "name": "L-9745",
-   "sku": "L-9745",
-   "category": "Takim (Tunik & Pantolon)",
+   "odooId": 4504,
+   "name": "H-1467",
+   "sku": "H-1467",
+   "category": "Elbise",
    "supplier": null,
    "stage": "completed",
    "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-07-09",
-   "lastOrderDate": "2026-11-01",
-   "orders": 216,
-   "units": 239,
-   "revenue": 9430000,
-   "delivered": 241,
-   "returned": 42,
-   "unitsBoughtFromSupplier": 176,
+   "firstOrderDate": "2025-11-25",
+   "lastOrderDate": "2026-11-19",
+   "orders": 3,
+   "units": 3,
+   "revenue": 67000,
+   "delivered": 4,
+   "returned": 1,
+   "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
-   "unitPrice": 41000.0,
+   "unitPrice": 56000.0,
    "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 53,
+   "daysSinceLastOrder": 35,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -49165,6 +48651,187 @@
    }
   },
   {
+   "odooId": 4562,
+   "name": "L-1907",
+   "sku": "L-1907",
+   "category": "Takim (Tunik & Pantolon)",
+   "supplier": null,
+   "stage": "selling-returns",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-09-14",
+   "lastOrderDate": "2026-11-29",
+   "orders": 189,
+   "units": 202,
+   "revenue": 10399000,
+   "delivered": 200,
+   "returned": 36,
+   "unitsBoughtFromSupplier": 175,
+   "returnedStock": 2,
+   "unitPrice": 64000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 25,
+   "supplierStock": {
+    "qty": 355,
+    "lastChecked": "2026-12-23T15:01:32Z",
+    "source": "api",
+    "status": "available",
+    "variants": [
+     {
+      "color": "رصاصي فاتح / Gri",
+      "size": "1",
+      "qty": 40,
+      "product_id": 640807
+     },
+     {
+      "color": "رصاصي فاتح / Gri",
+      "size": "2",
+      "qty": 37,
+      "product_id": 640808
+     },
+     {
+      "color": "رصاصي فاتح / Gri",
+      "size": "3",
+      "qty": 35,
+      "product_id": 640809
+     },
+     {
+      "color": "رصاصي فاتح / Gri",
+      "size": "4",
+      "qty": 39,
+      "product_id": 640810
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "1",
+      "qty": 25,
+      "product_id": 640811
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "2",
+      "qty": 6,
+      "product_id": 640812
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "3",
+      "qty": 17,
+      "product_id": 640813
+     },
+     {
+      "color": "أسود / Siyah",
+      "size": "4",
+      "qty": 16,
+      "product_id": 640814
+     },
+     {
+      "color": "نيلي / Laci",
+      "size": "1",
+      "qty": 33,
+      "product_id": 640815
+     },
+     {
+      "color": "نيلي / Laci",
+      "size": "2",
+      "qty": 9,
+      "product_id": 640816
+     },
+     {
+      "color": "نيلي / Laci",
+      "size": "3",
+      "qty": 15,
+      "product_id": 640817
+     },
+     {
+      "color": "نيلي / Laci",
+      "size": "4",
+      "qty": 27,
+      "product_id": 640818
+     },
+     {
+      "color": "قهوائي / Kahve",
+      "size": "1",
+      "qty": 8,
+      "product_id": 640823
+     },
+     {
+      "color": "قهوائي / Kahve",
+      "size": "2",
+      "qty": 13,
+      "product_id": 640824
+     },
+     {
+      "color": "قهوائي / Kahve",
+      "size": "3",
+      "qty": 15,
+      "product_id": 640825
+     },
+     {
+      "color": "قهوائي / Kahve",
+      "size": "4",
+      "qty": 20,
+      "product_id": 640826
+     }
+    ]
+   }
+  },
+  {
+   "odooId": 4537,
+   "name": "L-1565",
+   "sku": "L-1565",
+   "category": "Takim (Tunik & Pantolon)",
+   "supplier": null,
+   "stage": "selling-returns",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-09-04",
+   "lastOrderDate": "2026-10-21",
+   "orders": 49,
+   "units": 53,
+   "revenue": 2420000,
+   "delivered": 53,
+   "returned": 18,
+   "unitsBoughtFromSupplier": 30,
+   "returnedStock": 1,
+   "unitPrice": 64000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 64,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4577,
+   "name": "L-2025",
+   "sku": "L-2025",
+   "category": "Takim (Tunik & Pantolon)",
+   "supplier": null,
+   "stage": "selling-returns",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-07-08",
+   "lastOrderDate": "2026-11-12",
+   "orders": 170,
+   "units": 184,
+   "revenue": 7256000,
+   "delivered": 181,
+   "returned": 39,
+   "unitsBoughtFromSupplier": 95,
+   "returnedStock": 1,
+   "unitPrice": 69000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 42,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
    "odooId": 4565,
    "name": "L-1933",
    "sku": "L-1933",
@@ -49184,62 +48851,6 @@
    "unitPrice": 32000.0,
    "orderVelocity7d": 0.14,
    "daysSinceLastOrder": 2,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4588,
-   "name": "L-3729",
-   "sku": "L-3729",
-   "category": "Kap",
-   "supplier": null,
-   "stage": "selling-returns",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-09-14",
-   "lastOrderDate": "2026-12-15",
-   "orders": 13,
-   "units": 13,
-   "revenue": 541000,
-   "delivered": 13,
-   "returned": 6,
-   "unitsBoughtFromSupplier": 9,
-   "returnedStock": 2,
-   "unitPrice": 59000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 9,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4597,
-   "name": "L-7300",
-   "sku": "L-7300",
-   "category": "Kap",
-   "supplier": null,
-   "stage": "completed",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-08-05",
-   "lastOrderDate": "2026-11-01",
-   "orders": 57,
-   "units": 63,
-   "revenue": 2633000,
-   "delivered": 62,
-   "returned": 7,
-   "unitsBoughtFromSupplier": 57,
-   "returnedStock": 0,
-   "unitPrice": 64000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 53,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -49277,25 +48888,25 @@
    }
   },
   {
-   "odooId": 4512,
-   "name": "L-0668",
-   "sku": "L-0668",
-   "category": "Takim (Tunik & Pantolon)",
+   "odooId": 4473,
+   "name": "H-1436",
+   "sku": "H-1436",
+   "category": "Elbise",
    "supplier": null,
    "stage": "completed",
    "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2026-02-02",
-   "lastOrderDate": "2026-10-23",
-   "orders": 2,
-   "units": 2,
-   "revenue": 83000,
-   "delivered": 2,
-   "returned": 0,
+   "firstOrderDate": "2025-07-15",
+   "lastOrderDate": "2026-10-22",
+   "orders": 13,
+   "units": 14,
+   "revenue": 402000,
+   "delivered": 14,
+   "returned": 4,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
-   "unitPrice": 83000.0,
+   "unitPrice": 56000.0,
    "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 62,
+   "daysSinceLastOrder": 63,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -49305,25 +48916,53 @@
    }
   },
   {
-   "odooId": 4538,
-   "name": "L-1575",
-   "sku": "L-1575",
-   "category": "Tunik",
+   "odooId": 4484,
+   "name": "H-1447",
+   "sku": "H-1447",
+   "category": "Takim (Tunik & Pantolon)",
    "supplier": null,
-   "stage": "selling",
+   "stage": "ads-live",
    "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-09-12",
-   "lastOrderDate": "2026-12-22",
-   "orders": 28,
-   "units": 29,
-   "revenue": 982000,
-   "delivered": 29,
-   "returned": 6,
-   "unitsBoughtFromSupplier": 23,
+   "firstOrderDate": "2025-09-29",
+   "lastOrderDate": "2026-12-18",
+   "orders": 8,
+   "units": 8,
+   "revenue": 183000,
+   "delivered": 8,
+   "returned": 1,
+   "unitsBoughtFromSupplier": 0,
    "returnedStock": 2,
-   "unitPrice": 64000.0,
+   "unitPrice": 57000.0,
    "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 2,
+   "daysSinceLastOrder": 6,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4499,
+   "name": "H-1462",
+   "sku": "H-1462",
+   "category": "Takim (Tunik & Pantolon)",
+   "supplier": null,
+   "stage": "completed",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2026-11-27",
+   "lastOrderDate": "2026-11-27",
+   "orders": 1,
+   "units": 1,
+   "revenue": 25000,
+   "delivered": 1,
+   "returned": 0,
+   "unitsBoughtFromSupplier": 0,
+   "returnedStock": 0,
+   "unitPrice": 60000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 27,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -49361,25 +49000,165 @@
    }
   },
   {
-   "odooId": 4484,
-   "name": "H-1447",
-   "sku": "H-1447",
+   "odooId": 4538,
+   "name": "L-1575",
+   "sku": "L-1575",
+   "category": "Tunik",
+   "supplier": null,
+   "stage": "selling",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-09-12",
+   "lastOrderDate": "2026-12-22",
+   "orders": 28,
+   "units": 29,
+   "revenue": 982000,
+   "delivered": 29,
+   "returned": 6,
+   "unitsBoughtFromSupplier": 23,
+   "returnedStock": 2,
+   "unitPrice": 64000.0,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 2,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4543,
+   "name": "L-1655",
+   "sku": "L-1655",
+   "category": "Takim (Caket & Pantolon)",
+   "supplier": null,
+   "stage": "selling",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-07-07",
+   "lastOrderDate": "2026-12-24",
+   "orders": 37,
+   "units": 37,
+   "revenue": 2023000,
+   "delivered": 35,
+   "returned": 12,
+   "unitsBoughtFromSupplier": 26,
+   "returnedStock": 2,
+   "unitPrice": 69000.0,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4512,
+   "name": "L-0668",
+   "sku": "L-0668",
    "category": "Takim (Tunik & Pantolon)",
    "supplier": null,
-   "stage": "ads-live",
+   "stage": "completed",
    "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-09-29",
-   "lastOrderDate": "2026-12-18",
-   "orders": 8,
-   "units": 8,
-   "revenue": 183000,
-   "delivered": 8,
-   "returned": 1,
+   "firstOrderDate": "2026-02-02",
+   "lastOrderDate": "2026-10-23",
+   "orders": 2,
+   "units": 2,
+   "revenue": 83000,
+   "delivered": 2,
+   "returned": 0,
    "unitsBoughtFromSupplier": 0,
-   "returnedStock": 2,
-   "unitPrice": 57000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 6,
+   "returnedStock": 0,
+   "unitPrice": 83000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 62,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4475,
+   "name": "H-1438",
+   "sku": "H-1438",
+   "category": "Takim (Tunik & Pantolon)",
+   "supplier": null,
+   "stage": "selling",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-07-08",
+   "lastOrderDate": "2026-12-22",
+   "orders": 126,
+   "units": 132,
+   "revenue": 4541000,
+   "delivered": 130,
+   "returned": 27,
+   "unitsBoughtFromSupplier": 95,
+   "returnedStock": 0,
+   "unitPrice": 61000.0,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 2,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": "2026-12-01T07:57:29Z",
+    "source": "api",
+    "status": "not_found",
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4468,
+   "name": "H-1431",
+   "sku": "H-1431",
+   "category": "Takim (Tunik & Pantolon)",
+   "supplier": null,
+   "stage": "selling",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-07-07",
+   "lastOrderDate": "2026-12-14",
+   "orders": 70,
+   "units": 71,
+   "revenue": 2419000,
+   "delivered": 75,
+   "returned": 14,
+   "unitsBoughtFromSupplier": 67,
+   "returnedStock": 0,
+   "unitPrice": 61000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 10,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": "2026-12-01T07:57:28Z",
+    "source": "api",
+    "status": "not_found",
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4597,
+   "name": "L-7300",
+   "sku": "L-7300",
+   "category": "Kap",
+   "supplier": null,
+   "stage": "completed",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-08-05",
+   "lastOrderDate": "2026-11-01",
+   "orders": 57,
+   "units": 63,
+   "revenue": 2633000,
+   "delivered": 62,
+   "returned": 7,
+   "unitsBoughtFromSupplier": 57,
+   "returnedStock": 0,
+   "unitPrice": 64000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 53,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -49436,6 +49215,34 @@
    "unitPrice": 33000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 88,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4600,
+   "name": "L-9745",
+   "sku": "L-9745",
+   "category": "Takim (Tunik & Pantolon)",
+   "supplier": null,
+   "stage": "completed",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-07-09",
+   "lastOrderDate": "2026-11-01",
+   "orders": 216,
+   "units": 239,
+   "revenue": 9430000,
+   "delivered": 241,
+   "returned": 42,
+   "unitsBoughtFromSupplier": 176,
+   "returnedStock": 0,
+   "unitPrice": 41000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 53,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -55253,9 +55060,9 @@
      -5000
     ],
     "2026-12-24": [
-     1,
-     1,
-     -7500
+     2,
+     2,
+     -12500
     ]
    },
    "7436": {
@@ -61411,6 +61218,11 @@
      1,
      1,
      29000
+    ],
+    "2026-12-24": [
+     1,
+     1,
+     25000
     ]
    },
    "7096": {
@@ -62655,6 +62467,11 @@
      1,
      1,
      29000
+    ],
+    "2026-12-24": [
+     1,
+     1,
+     25000
     ]
    },
    "6724": {
@@ -65755,23 +65572,6 @@
      19000
     ]
    },
-   "5578": {
-    "2026-10-26": [
-     1,
-     1,
-     25000
-    ],
-    "2026-12-15": [
-     1,
-     1,
-     19000
-    ],
-    "2026-12-18": [
-     1,
-     1,
-     19000
-    ]
-   },
    "5576": {
     "2026-11-07": [
      1,
@@ -65787,6 +65587,23 @@
      2,
      2,
      50000
+    ]
+   },
+   "5578": {
+    "2026-10-26": [
+     1,
+     1,
+     25000
+    ],
+    "2026-12-15": [
+     1,
+     1,
+     19000
+    ],
+    "2026-12-18": [
+     1,
+     1,
+     19000
     ]
    },
    "5482": {
@@ -65817,13 +65634,6 @@
      25000
     ]
    },
-   "5281": {
-    "2026-11-21": [
-     1,
-     1,
-     25000
-    ]
-   },
    "5266": {
     "2026-12-14": [
      1,
@@ -65838,13 +65648,8 @@
      31000
     ]
    },
-   "4738": {
-    "2026-09-27": [
-     1,
-     1,
-     41000
-    ],
-    "2026-11-07": [
+   "5281": {
+    "2026-11-21": [
      1,
      1,
      25000
@@ -65887,37 +65692,11 @@
      38000
     ]
    },
-   "4740": {
-    "2026-11-16": [
-     1,
-     1,
-     25000
-    ],
-    "2026-12-05": [
-     1,
-     1,
-     19000
-    ]
-   },
    "4744": {
     "2026-11-20": [
      1,
      1,
      25000
-    ]
-   },
-   "4739": {
-    "2026-10-22": [
-     1,
-     1,
-     25000
-    ]
-   },
-   "4748": {
-    "2026-12-20": [
-     1,
-     1,
-     19000
     ]
    },
    "4747": {
@@ -65937,88 +65716,42 @@
      25000
     ]
    },
-   "4473": {
+   "4739": {
     "2026-10-22": [
-     1,
-     1,
-     39000
-    ]
-   },
-   "4502": {
-    "2026-10-07": [
-     1,
-     1,
-     39000
-    ],
-    "2026-12-04": [
-     1,
-     1,
-     27000
-    ]
-   },
-   "4532": {
-    "2026-11-03": [
      1,
      1,
      25000
     ]
    },
-   "4548": {
-    "2026-10-24": [
+   "4738": {
+    "2026-09-27": [
      1,
-     2,
-     122000
+     1,
+     41000
+    ],
+    "2026-11-07": [
+     1,
+     1,
+     25000
+    ]
+   },
+   "4740": {
+    "2026-11-16": [
+     1,
+     1,
+     25000
     ],
     "2026-12-05": [
      1,
      1,
-     25000
-    ],
-    "2026-12-22": [
-     1,
-     1,
      19000
     ]
    },
-   "4518": {
-    "2026-10-12": [
-     1,
-     0,
-     0
-    ],
-    "2026-10-26": [
-     1,
-     1,
-     25000
-    ],
-    "2026-11-09": [
-     1,
-     1,
-     25000
-    ],
-    "2026-12-23": [
+   "4748": {
+    "2026-12-20": [
      1,
      1,
      19000
-    ]
-   },
-   "4644": {
-    "2026-11-21": [
-     1,
-     1,
-     25000
-    ],
-    "2026-11-23": [
-     1,
-     1,
-     41000
-    ]
-   },
-   "4624": {
-    "2026-11-21": [
-     1,
-     1,
-     25000
     ]
    },
    "4564": {
@@ -66033,76 +65766,65 @@
      39000
     ]
    },
-   "4623": {
-    "2026-10-23": [
+   "4515": {
+    "2026-10-06": [
      1,
      1,
-     25000
-    ]
-   },
-   "4620": {
-    "2026-09-30": [
-     1,
-     1,
-     41000
+     29000
     ],
-    "2026-11-07": [
-     1,
-     1,
-     25000
-    ]
-   },
-   "4577": {
-    "2026-11-12": [
-     1,
-     1,
-     25000
-    ]
-   },
-   "4562": {
-    "2026-10-02": [
-     1,
+    "2026-10-11": [
      2,
-     118000
-    ],
-    "2026-10-04": [
+     2,
+     152000
+    ]
+   },
+   "4624": {
+    "2026-11-21": [
+     1,
+     1,
+     25000
+    ]
+   },
+   "4588": {
+    "2026-10-01": [
      1,
      1,
      59000
     ],
-    "2026-10-10": [
-     1,
-     0,
-     0
-    ],
-    "2026-10-28": [
-     1,
-     1,
-     64000
-    ],
-    "2026-11-22": [
+    "2026-12-09": [
      1,
      1,
      25000
     ],
-    "2026-11-27": [
+    "2026-12-15": [
      1,
      1,
-     25000
-    ],
-    "2026-11-29": [
+     19000
+    ]
+   },
+   "4544": {
+    "2026-11-19": [
      1,
      1,
      25000
     ]
    },
-   "4643": {
-    "2026-10-25": [
+   "4522": {
+    "2026-11-20": [
      1,
      1,
      25000
-    ],
-    "2026-10-27": [
+    ]
+   },
+   "4608": {
+    "2026-11-18": [
+     1,
+     1,
+     31000
+    ]
+   },
+   "4513": {
+    "2026-11-02": [
      1,
      1,
      25000
@@ -66130,46 +65852,23 @@
      25000
     ]
    },
-   "4614": {
-    "2026-11-19": [
-     1,
-     1,
-     25000
-    ]
-   },
-   "4610": {
-    "2026-11-02": [
-     1,
-     1,
-     25000
-    ]
-   },
-   "4606": {
-    "2026-10-31": [
-     1,
-     1,
-     25000
-    ]
-   },
-   "4525": {
-    "2026-09-27": [
-     2,
-     2,
-     76000
-    ]
-   },
-   "4513": {
-    "2026-11-02": [
-     1,
-     1,
-     25000
-    ]
-   },
    "4529": {
     "2026-11-20": [
      1,
      2,
      50000
+    ]
+   },
+   "4643": {
+    "2026-10-25": [
+     1,
+     1,
+     25000
+    ],
+    "2026-10-27": [
+     1,
+     1,
+     25000
     ]
    },
    "4553": {
@@ -66251,13 +65950,8 @@
      38000
     ]
    },
-   "4600": {
-    "2026-10-23": [
-     2,
-     2,
-     50000
-    ],
-    "2026-11-01": [
+   "4504": {
+    "2026-11-19": [
      1,
      1,
      25000
@@ -66282,32 +65976,59 @@
      25000
     ]
    },
-   "4565": {
-    "2026-12-22": [
+   "4562": {
+    "2026-10-02": [
      1,
-     1,
-     25000
-    ]
-   },
-   "4588": {
-    "2026-10-01": [
+     2,
+     118000
+    ],
+    "2026-10-04": [
      1,
      1,
      59000
     ],
-    "2026-12-09": [
+    "2026-10-10": [
+     1,
+     0,
+     0
+    ],
+    "2026-10-28": [
+     1,
+     1,
+     64000
+    ],
+    "2026-11-22": [
      1,
      1,
      25000
     ],
-    "2026-12-15": [
+    "2026-11-27": [
      1,
      1,
-     19000
+     25000
+    ],
+    "2026-11-29": [
+     1,
+     1,
+     25000
     ]
    },
-   "4597": {
-    "2026-11-01": [
+   "4537": {
+    "2026-10-21": [
+     2,
+     2,
+     128000
+    ]
+   },
+   "4577": {
+    "2026-11-12": [
+     1,
+     1,
+     25000
+    ]
+   },
+   "4565": {
+    "2026-12-22": [
      1,
      1,
      25000
@@ -66320,8 +66041,39 @@
      39000
     ]
    },
-   "4512": {
-    "2026-10-23": [
+   "4473": {
+    "2026-10-22": [
+     1,
+     1,
+     39000
+    ]
+   },
+   "4484": {
+    "2026-12-18": [
+     1,
+     1,
+     19000
+    ]
+   },
+   "4499": {
+    "2026-11-27": [
+     1,
+     1,
+     25000
+    ]
+   },
+   "4603": {
+    "2026-11-04": [
+     1,
+     1,
+     25000
+    ],
+    "2026-11-07": [
+     1,
+     1,
+     25000
+    ],
+    "2026-11-19": [
      1,
      1,
      25000
@@ -66344,28 +66096,59 @@
      19000
     ]
    },
-   "4603": {
-    "2026-11-04": [
+   "4543": {
+    "2026-12-20": [
      1,
      1,
-     25000
+     30000
     ],
-    "2026-11-07": [
-     1,
-     1,
-     25000
-    ],
-    "2026-11-19": [
+    "2026-12-24": [
      1,
      1,
      25000
     ]
    },
-   "4484": {
-    "2026-12-18": [
+   "4512": {
+    "2026-10-23": [
      1,
      1,
-     19000
+     25000
+    ]
+   },
+   "4475": {
+    "2026-11-21": [
+     1,
+     1,
+     25000
+    ],
+    "2026-12-13": [
+     1,
+     1,
+     25000
+    ],
+    "2026-12-22": [
+     2,
+     2,
+     38000
+    ]
+   },
+   "4468": {
+    "2026-12-01": [
+     1,
+     1,
+     25000
+    ],
+    "2026-12-14": [
+     1,
+     1,
+     25000
+    ]
+   },
+   "4597": {
+    "2026-11-01": [
+     1,
+     1,
+     25000
     ]
    },
    "4469": {
@@ -66381,6 +66164,18 @@
      1,
      33000
     ]
+   },
+   "4600": {
+    "2026-10-23": [
+     2,
+     2,
+     50000
+    ],
+    "2026-11-01": [
+     1,
+     1,
+     25000
+    ]
    }
   },
   "moves": {
@@ -66389,11 +66184,11 @@
     0
    ],
    "2026-09-27": [
-    15,
+    14,
     25
    ],
    "2026-09-28": [
-    35,
+    34,
     0
    ],
    "2026-09-29": [
@@ -66405,7 +66200,7 @@
     22
    ],
    "2026-10-01": [
-    13,
+    12,
     7
    ],
    "2026-10-02": [
@@ -66418,14 +66213,14 @@
    ],
    "2026-10-04": [
     30,
-    2
+    1
    ],
    "2026-10-05": [
     76,
     2
    ],
    "2026-10-06": [
-    11,
+    12,
     17
    ],
    "2026-10-07": [
@@ -66433,7 +66228,7 @@
     7
    ],
    "2026-10-08": [
-    11,
+    10,
     13
    ],
    "2026-10-09": [
@@ -66445,7 +66240,7 @@
     12
    ],
    "2026-10-11": [
-    64,
+    66,
     7
    ],
    "2026-10-12": [
@@ -66485,15 +66280,15 @@
     3
    ],
    "2026-10-22": [
-    6,
+    8,
     12
    ],
    "2026-10-24": [
-    117,
+    116,
     21
    ],
    "2026-10-25": [
-    75,
+    73,
     13
    ],
    "2026-10-26": [
@@ -66501,7 +66296,7 @@
     9
    ],
    "2026-10-27": [
-    27,
+    26,
     10
    ],
    "2026-10-28": [
@@ -66517,11 +66312,11 @@
     14
    ],
    "2026-11-01": [
-    10,
+    9,
     0
    ],
    "2026-11-02": [
-    141,
+    140,
     17
    ],
    "2026-11-03": [
@@ -66529,7 +66324,7 @@
     14
    ],
    "2026-11-04": [
-    97,
+    96,
     7
    ],
    "2026-11-05": [
@@ -66545,7 +66340,7 @@
     24
    ],
    "2026-11-08": [
-    103,
+    102,
     11
    ],
    "2026-11-09": [
@@ -66553,7 +66348,7 @@
     5
    ],
    "2026-11-10": [
-    19,
+    18,
     3
    ],
    "2026-11-11": [
@@ -66585,7 +66380,7 @@
     17
    ],
    "2026-11-19": [
-    183,
+    184,
     0
    ],
    "2026-11-20": [
@@ -66593,15 +66388,15 @@
     25
    ],
    "2026-11-21": [
-    72,
+    73,
     12
    ],
    "2026-11-22": [
-    72,
+    73,
     40
    ],
    "2026-11-23": [
-    29,
+    28,
     0
    ],
    "2026-11-24": [
@@ -66625,7 +66420,7 @@
     11
    ],
    "2026-11-29": [
-    23,
+    24,
     21
    ],
    "2026-11-30": [
@@ -66633,7 +66428,7 @@
     10
    ],
    "2026-12-01": [
-    88,
+    89,
     0
    ],
    "2026-12-02": [
@@ -66649,11 +66444,11 @@
     13
    ],
    "2026-12-05": [
-    119,
-    15
+    118,
+    16
    ],
    "2026-12-06": [
-    15,
+    14,
     15
    ],
    "2026-12-07": [
@@ -66685,7 +66480,7 @@
     1
    ],
    "2026-12-14": [
-    12,
+    13,
     8
    ],
    "2026-12-15": [
@@ -66701,7 +66496,7 @@
     10
    ],
    "2026-12-19": [
-    84,
+    85,
     21
    ],
    "2026-12-20": [
@@ -66713,7 +66508,7 @@
     15
    ],
    "2026-12-22": [
-    27,
+    28,
     14
    ],
    "2026-12-23": [
@@ -66816,10 +66611,55 @@
    "2026-12-21": 25,
    "2026-12-22": 35,
    "2026-12-23": 35,
-   "2026-12-24": 38
+   "2026-12-24": 39
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36735",
+   "d": "2026-12-24",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1427",
+     "pid": 689730,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "رصاصي / Antrasit, 3"
+    },
+    {
+     "sku": "T-7010-احمرbordo-34850",
+     "pid": 725448,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "أحمر / Bordo, 3"
+    },
+    {
+     "sku": "L-1655",
+     "pid": 641375,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "زهري / Gul, 3"
+    },
+    {
+     "sku": "خصم الرصيد الترحيبي — حملة الاستعادة",
+     "pid": 731683,
+     "qty": 1,
+     "price": -5000,
+     "discPct": 0,
+     "del": 0
+    }
+   ],
+   "src": "Facebook"
+  },
   {
    "id": "S36734",
    "d": "2026-12-24",
@@ -244772,6 +244612,126 @@
    "qty": 0,
    "cost": 28050,
    "created": "2026-12-19",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "M-053ZMRK1203",
+   "model": "M-053ZMRK1203",
+   "qty": 0,
+   "cost": 38958,
+   "created": "2026-12-24",
    "costSrc": "vendor"
   },
   {
