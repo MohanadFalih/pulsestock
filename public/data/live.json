@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-24T15:03:40.746776+00:00",
+ "syncedAt": "2026-12-24T15:33:51.566211+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -21,7 +21,7 @@
    "returned": 0,
    "unitsBoughtFromSupplier": 0,
    "returnedStock": 0,
-   "unitPrice": 1.0,
+   "unitPrice": 49000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": null,
    "supplierStock": {
@@ -14578,20 +14578,20 @@
    "sku": "M-249NZRK1200",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "ads-live",
    "odooCreatedDate": "2026-11-10",
    "firstOrderDate": "2026-11-12",
-   "lastOrderDate": "2026-12-08",
-   "orders": 4,
-   "units": 4,
-   "revenue": 284000,
+   "lastOrderDate": "2026-12-24",
+   "orders": 5,
+   "units": 5,
+   "revenue": 317000,
    "delivered": 4,
    "returned": 1,
    "unitsBoughtFromSupplier": 4,
    "returnedStock": 2,
    "unitPrice": 71000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 16,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -43118,15 +43118,15 @@
    "odooCreatedDate": "2025-11-23",
    "firstOrderDate": "2025-11-23",
    "lastOrderDate": "2026-12-24",
-   "orders": 26,
-   "units": 26,
-   "revenue": 1330000,
+   "orders": 27,
+   "units": 27,
+   "revenue": 1355000,
    "delivered": 24,
    "returned": 8,
    "unitsBoughtFromSupplier": 17,
    "returnedStock": 3,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 0.14,
+   "orderVelocity7d": 0.29,
    "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
@@ -52699,6 +52699,11 @@
      1,
      0,
      0
+    ],
+    "2026-12-24": [
+     1,
+     1,
+     33000
     ]
    },
    "7544": {
@@ -63778,9 +63783,9 @@
      25000
     ],
     "2026-12-24": [
-     1,
-     1,
-     25000
+     2,
+     2,
+     50000
     ]
    },
    "6303": {
@@ -66964,10 +66969,48 @@
    "2026-12-21": 25,
    "2026-12-22": 35,
    "2026-12-23": 35,
-   "2026-12-24": 26
+   "2026-12-24": 28
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36724",
+   "d": "2026-12-24",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "T-6896",
+     "pid": 681798,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "بيج / Bej, 1"
+    }
+   ],
+   "src": "Instagram"
+  },
+  {
+   "id": "S36723",
+   "d": "2026-12-24",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "M-249NZRK1200",
+     "pid": 733650,
+     "qty": 1,
+     "price": 33000,
+     "discPct": 0,
+     "del": 0,
+     "var": "Vizyon, 2"
+    }
+   ],
+   "src": "Instagram"
+  },
   {
    "id": "S36722",
    "d": "2026-12-24",
@@ -239621,8 +239664,105 @@
    "sku": "L-1807",
    "model": "L-1807",
    "qty": 0,
-   "cost": 0,
-   "created": "2026-12-24"
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
+  },
+  {
+   "sku": "L-1807",
+   "model": "L-1807",
+   "qty": 0,
+   "cost": 25500,
+   "created": "2026-12-24",
+   "costSrc": "vendor"
   },
   {
    "sku": "L-1812",
