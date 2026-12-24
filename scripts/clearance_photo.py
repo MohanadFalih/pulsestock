@@ -30,6 +30,11 @@ def photo(odoo, story):
             or row["color_value_id"][0] != colour or row["product_tmpl_id"][0] != tmpl
             or (story.get("imageId") and row["id"] != story["imageId"])):
         return None
+    # Visual audit: wrong shade on L-127; printed 35k on M-2707 contradicts 30k.
+    if (tmpl, colour, row["id"]) == (6081, 75139, 1832):
+        return None
+    if (tmpl, colour, row["id"]) == (5755, 86895, 2278) and story["price"] != 35000:
+        return None
     for field in ("image", "image_512"):
         if field == "image_512":
             smaller = odoo.kw("deniz.catalog.image", "search_read",
