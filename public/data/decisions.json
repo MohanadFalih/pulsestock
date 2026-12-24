@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T06:41:35.060Z",
+ "generatedAt": "2026-12-24T07:09:41.046Z",
  "today": "2026-12-24",
  "summary": {
   "byKind": {
@@ -15,6 +15,12 @@
     "pending": 6,
     "info": 4
    },
+   "enter": {
+    "right": 6,
+    "wrong": 11,
+    "pending": 18,
+    "info": 18
+   },
    "cut": {
     "right": 0,
     "wrong": 0,
@@ -26,12 +32,6 @@
     "wrong": 1,
     "pending": 19,
     "info": 4
-   },
-   "enter": {
-    "right": 6,
-    "wrong": 11,
-    "pending": 17,
-    "info": 18
    },
    "star": {
     "right": 2,
@@ -113,6 +113,19 @@
    "why": "day 7 (extended): 10 pcs ≥ 5 → SCALE 12$",
    "breakEven": 17.95,
    "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $17.9",
+   "dueOn": "2026-12-31",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-24:enter:T-8057",
+   "day": "2026-12-24",
+   "model": "T-8057",
+   "kind": "enter",
+   "rule": "1",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 173",
+   "breakEven": 13.6,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-31",
    "executed": false,
    "grade": "pending"
