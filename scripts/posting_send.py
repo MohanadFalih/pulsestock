@@ -9,6 +9,7 @@ import base64
 import datetime as dt
 import json
 import os
+from pathlib import Path
 import re
 import sys
 import urllib.request
@@ -17,18 +18,23 @@ import uuid
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from odoo_sync import Odoo, load_env, ENV_PATH  # noqa: E402
 
+from leila_posting import current, render, sent, BAGHDAD
+
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 API = f"https://api.telegram.org/bot{TOKEN}"
-post = json.load(open("public/data/posting.json"))
-chat = json.load(open("ops/telegram.json"))["posting_chat_id"]
+post = json.loads(Path("public/data/posting.json").read_text())
+chat = json.loads(Path("ops/telegram.json").read_text())["posting_chat_id"]
 log_path = "ops/posting_log.json"
-log = json.load(open(log_path)) if os.path.exists(log_path) else []
+log = json.loads(Path(log_path).read_text()) if os.path.exists(log_path) else []
 today = post["today"]
 
 if today != dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date().isoformat():
     sys.exit("Refusing a stale posting list")
-if any(x["day"] == today for x in log):
+if sent(log, today):
     print("already sent today — not sending again")
+    sys.exit(0)
+album_sent = sent(log, today, stories=True)
+if album_sent and not post["items"]:
     sys.exit(0)
 if not TOKEN:
     sys.exit("TELEGRAM_BOT_TOKEN missing")
@@ -107,7 +113,7 @@ def record(entries, delivered):
 # so a failed album does not repeat the video list on a retry.
 if not all(valid(it["model"]) for it in post["items"]):
     sys.exit("Review incomplete Selvim code")
-pool = post.get("stories", []) + post.pop("storyReserve", [])
+pool = [] if album_sent else post.get("stories", []) + post.pop("storyReserve", [])
 chosen, files, media, skipped, seen = [], {}, [], [], set()
 if pool:
     odoo = Odoo(load_env(ENV_PATH))
@@ -128,8 +134,17 @@ if pool:
         media.append({"type": "photo", "media": f"attach://{name}", "caption": caption})
         chosen.append(s)
 
-post["stories"] = []
-post["delivery"] = {"skippedPhotos": skipped, "album": "pending" if chosen else "no_photos"}
+if not album_sent:
+    post["stories"] = []
+    post["delivery"] = {"skippedPhotos": skipped, "album": "pending" if chosen else "no_photos"}
+now = dt.datetime.now(BAGHDAD)
+if now.date().isoformat() != today:
+    sys.exit("Posting day changed")
+approved, reasons = current(now)
+if post["items"] != approved or post.get("text") != render(today, approved):
+    # Never forward old or edited text. Still allow the clearance album.
+    print("Video proposal differs from Leila approval; withholding videos")
+    post.update(items=[], text="", followUp=reasons + ["rebuild_required"])
 if post["items"]:
     message = tg("sendMessage", {"chat_id": chat, "text": post["text"]})["result"]
     record([dict(day=today, model=it["model"], kind=it["kind"], video=it["video"],
