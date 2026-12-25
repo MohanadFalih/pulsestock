@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-25T09:03:33.619051+00:00",
+ "syncedAt": "2026-12-25T09:33:46.449999+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -47752,6 +47752,62 @@
    }
   },
   {
+   "odooId": 4747,
+   "name": "L-5015",
+   "sku": "L-5015",
+   "category": "All",
+   "supplier": null,
+   "stage": "selling-returns",
+   "odooCreatedDate": "2025-05-26",
+   "firstOrderDate": "2026-01-12",
+   "lastOrderDate": "2026-11-02",
+   "orders": 15,
+   "units": 18,
+   "revenue": 541000,
+   "delivered": 17,
+   "returned": 8,
+   "unitsBoughtFromSupplier": 5,
+   "returnedStock": 3,
+   "unitPrice": 63000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 53,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4739,
+   "name": "T-6799",
+   "sku": "T-6799",
+   "category": "All",
+   "supplier": null,
+   "stage": "completed",
+   "odooCreatedDate": "2025-05-26",
+   "firstOrderDate": "2025-12-02",
+   "lastOrderDate": "2026-10-22",
+   "orders": 3,
+   "units": 3,
+   "revenue": 82000,
+   "delivered": 3,
+   "returned": 1,
+   "unitsBoughtFromSupplier": 0,
+   "returnedStock": 0,
+   "unitPrice": 76000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 64,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
    "odooId": 4749,
    "name": "L-1000",
    "sku": "L-1000",
@@ -47898,62 +47954,6 @@
       "in_odoo": null
      }
     ]
-   }
-  },
-  {
-   "odooId": 4739,
-   "name": "T-6799",
-   "sku": "T-6799",
-   "category": "All",
-   "supplier": null,
-   "stage": "completed",
-   "odooCreatedDate": "2025-05-26",
-   "firstOrderDate": "2025-12-02",
-   "lastOrderDate": "2026-10-22",
-   "orders": 3,
-   "units": 3,
-   "revenue": 82000,
-   "delivered": 3,
-   "returned": 1,
-   "unitsBoughtFromSupplier": 0,
-   "returnedStock": 0,
-   "unitPrice": 76000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 64,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
-   "odooId": 4747,
-   "name": "L-5015",
-   "sku": "L-5015",
-   "category": "All",
-   "supplier": null,
-   "stage": "selling-returns",
-   "odooCreatedDate": "2025-05-26",
-   "firstOrderDate": "2026-01-12",
-   "lastOrderDate": "2026-11-02",
-   "orders": 15,
-   "units": 18,
-   "revenue": 541000,
-   "delivered": 17,
-   "returned": 8,
-   "unitsBoughtFromSupplier": 5,
-   "returnedStock": 3,
-   "unitPrice": 63000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 53,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
    }
   },
   {
@@ -65558,6 +65558,30 @@
      19000
     ]
    },
+   "4747": {
+    "2026-10-11": [
+     2,
+     2,
+     72000
+    ],
+    "2026-10-31": [
+     1,
+     1,
+     25000
+    ],
+    "2026-11-02": [
+     1,
+     1,
+     25000
+    ]
+   },
+   "4739": {
+    "2026-10-22": [
+     1,
+     1,
+     25000
+    ]
+   },
    "4749": {
     "2026-09-28": [
      1,
@@ -65593,30 +65617,6 @@
      1,
      2,
      38000
-    ]
-   },
-   "4739": {
-    "2026-10-22": [
-     1,
-     1,
-     25000
-    ]
-   },
-   "4747": {
-    "2026-10-11": [
-     2,
-     2,
-     72000
-    ],
-    "2026-10-31": [
-     1,
-     1,
-     25000
-    ],
-    "2026-11-02": [
-     1,
-     1,
-     25000
     ]
    },
    "4738": {
@@ -220930,9 +220930,8 @@
    "sku": "H-2003",
    "model": "H-2003",
    "qty": 0,
-   "cost": 38958,
-   "created": "2026-12-14",
-   "costSrc": "vendor"
+   "cost": 38500,
+   "created": "2026-12-14"
   },
   {
    "sku": "H-2003",
@@ -221302,9 +221301,8 @@
    "sku": "H-2007",
    "model": "H-2007",
    "qty": 0,
-   "cost": 33646,
-   "created": "2026-12-17",
-   "costSrc": "vendor"
+   "cost": 33250,
+   "created": "2026-12-17"
   },
   {
    "sku": "H-2007",
@@ -221856,9 +221854,8 @@
    "sku": "H-2013",
    "model": "H-2013",
    "qty": 0,
-   "cost": 42500,
-   "created": "2026-12-20",
-   "costSrc": "vendor"
+   "cost": 42000,
+   "created": "2026-12-20"
   },
   {
    "sku": "H-2013",
@@ -294115,9 +294112,8 @@
    "sku": "Q-0015",
    "model": "Q-0015",
    "qty": 0,
-   "cost": 19479,
-   "created": "2026-12-23",
-   "costSrc": "vendor"
+   "cost": 19250,
+   "created": "2026-12-23"
   },
   {
    "sku": "Q-0015",
@@ -294139,9 +294135,15 @@
    "sku": "Q-0015",
    "model": "Q-0015",
    "qty": 0,
-   "cost": 19479,
-   "created": "2026-12-23",
-   "costSrc": "vendor"
+   "cost": 19250,
+   "created": "2026-12-23"
+  },
+  {
+   "sku": "Q-0015",
+   "model": "Q-0015",
+   "qty": 0,
+   "cost": 19250,
+   "created": "2026-12-23"
   },
   {
    "sku": "Q-0015",
@@ -294155,9 +294157,8 @@
    "sku": "Q-0015",
    "model": "Q-0015",
    "qty": 0,
-   "cost": 19479,
-   "created": "2026-12-23",
-   "costSrc": "vendor"
+   "cost": 19250,
+   "created": "2026-12-23"
   },
   {
    "sku": "Q-0015",
@@ -294171,9 +294172,8 @@
    "sku": "Q-0015",
    "model": "Q-0015",
    "qty": 0,
-   "cost": 19479,
-   "created": "2026-12-23",
-   "costSrc": "vendor"
+   "cost": 19250,
+   "created": "2026-12-23"
   },
   {
    "sku": "Q-0015",
@@ -294187,9 +294187,15 @@
    "sku": "Q-0015",
    "model": "Q-0015",
    "qty": 0,
-   "cost": 19479,
-   "created": "2026-12-23",
-   "costSrc": "vendor"
+   "cost": 19250,
+   "created": "2026-12-23"
+  },
+  {
+   "sku": "Q-0015",
+   "model": "Q-0015",
+   "qty": 0,
+   "cost": 19250,
+   "created": "2026-12-23"
   },
   {
    "sku": "Q-0015",
@@ -294203,25 +294209,8 @@
    "sku": "Q-0015",
    "model": "Q-0015",
    "qty": 0,
-   "cost": 19479,
-   "created": "2026-12-23",
-   "costSrc": "vendor"
-  },
-  {
-   "sku": "Q-0015",
-   "model": "Q-0015",
-   "qty": 0,
-   "cost": 19479,
-   "created": "2026-12-23",
-   "costSrc": "vendor"
-  },
-  {
-   "sku": "Q-0015",
-   "model": "Q-0015",
-   "qty": 0,
-   "cost": 19479,
-   "created": "2026-12-23",
-   "costSrc": "vendor"
+   "cost": 19250,
+   "created": "2026-12-23"
   },
   {
    "sku": "Q-0015",
@@ -294275,9 +294264,23 @@
    "sku": "Q-0016",
    "model": "Q-0016",
    "qty": 0,
+   "cost": 28000,
+   "created": "2026-12-22"
+  },
+  {
+   "sku": "Q-0016",
+   "model": "Q-0016",
+   "qty": 0,
    "cost": 28333,
    "created": "2026-12-22",
    "costSrc": "vendor"
+  },
+  {
+   "sku": "Q-0016",
+   "model": "Q-0016",
+   "qty": 0,
+   "cost": 28000,
+   "created": "2026-12-22"
   },
   {
    "sku": "Q-0016",
@@ -294307,9 +294310,8 @@
    "sku": "Q-0016",
    "model": "Q-0016",
    "qty": 0,
-   "cost": 28333,
-   "created": "2026-12-22",
-   "costSrc": "vendor"
+   "cost": 28000,
+   "created": "2026-12-22"
   },
   {
    "sku": "Q-0016",
@@ -294323,33 +294325,15 @@
    "sku": "Q-0016",
    "model": "Q-0016",
    "qty": 0,
-   "cost": 28333,
-   "created": "2026-12-22",
-   "costSrc": "vendor"
+   "cost": 28000,
+   "created": "2026-12-22"
   },
   {
    "sku": "Q-0016",
    "model": "Q-0016",
    "qty": 0,
-   "cost": 28333,
-   "created": "2026-12-22",
-   "costSrc": "vendor"
-  },
-  {
-   "sku": "Q-0016",
-   "model": "Q-0016",
-   "qty": 0,
-   "cost": 28333,
-   "created": "2026-12-22",
-   "costSrc": "vendor"
-  },
-  {
-   "sku": "Q-0016",
-   "model": "Q-0016",
-   "qty": 0,
-   "cost": 28333,
-   "created": "2026-12-22",
-   "costSrc": "vendor"
+   "cost": 28000,
+   "created": "2026-12-22"
   },
   {
    "sku": "Q-0016",
@@ -303258,9 +303242,8 @@
    "sku": "T-8041",
    "model": "T-8041",
    "qty": 0,
-   "cost": 69062,
-   "created": "2026-11-12",
-   "costSrc": "vendor"
+   "cost": 68250,
+   "created": "2026-11-12"
   },
   {
    "sku": "T-8041",
@@ -305343,9 +305326,8 @@
    "sku": "T-8057",
    "model": "T-8057",
    "qty": 0,
-   "cost": 35417,
-   "created": "2026-12-24",
-   "costSrc": "vendor"
+   "cost": 35000,
+   "created": "2026-12-24"
   },
   {
    "sku": "T-8058",
