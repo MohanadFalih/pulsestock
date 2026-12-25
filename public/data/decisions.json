@@ -1,12 +1,18 @@
 {
- "generatedAt": "2026-12-25T19:38:43.672Z",
+ "generatedAt": "2026-12-25T20:10:00.359Z",
  "today": "2026-12-25",
  "summary": {
   "byKind": {
+   "cut": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 5,
+    "info": 4
+   },
    "enter": {
     "right": 8,
     "wrong": 12,
-    "pending": 16,
+    "pending": 17,
     "info": 19
    },
    "off": {
@@ -20,12 +26,6 @@
     "wrong": 0,
     "pending": 6,
     "info": 5
-   },
-   "cut": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 4,
-    "info": 4
    },
    "guard": {
     "right": 0,
@@ -78,6 +78,19 @@
   }
  },
  "decisions": [
+  {
+   "id": "2026-12-25:cut:H-1954",
+   "day": "2026-12-25",
+   "model": "H-1954",
+   "kind": "cut",
+   "rule": "4",
+   "why": "$27.6 spent since the last booking (2026-12-07) > 1.5 × break-even $27.6 → switch the spending ad off",
+   "breakEven": 18.4,
+   "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
+   "dueOn": "2026-12-28",
+   "executed": false,
+   "grade": "pending"
+  },
   {
    "id": "2026-12-25:enter:H-2008",
    "day": "2026-12-25",
@@ -162,10 +175,23 @@
    "model": "L-2908",
    "kind": "cut",
    "rule": "4",
-   "why": "$13.6 spent since the last booking (2026-12-23) > 1.5 × break-even $13.4 → switch the spending ad off",
+   "why": "$13.8 spent since the last booking (2026-12-23) > 1.5 × break-even $13.4 → switch the spending ad off",
    "breakEven": 8.91,
    "prediction": "cutting the spending ad loses < 2 pcs in the next 3 days",
    "dueOn": "2026-12-28",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-25:enter:L-6337",
+   "day": "2026-12-25",
+   "model": "L-6337",
+   "kind": "enter",
+   "rule": "1",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 119",
+   "breakEven": 18.47,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2027-01-01",
    "executed": false,
    "grade": "pending"
   },

@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-25T19:33:45.012202+00:00",
+ "syncedAt": "2026-12-25T20:05:10.553588+00:00",
  "today": "2026-12-25",
  "window": 14,
  "byState": {
@@ -13,7 +13,7 @@
    "lines": 420,
    "pieces": 737,
    "cost": 19826970,
-   "price": 20064000
+   "price": 20042000
   },
   "2": {
    "lines": 12,
@@ -61,7 +61,7 @@
   "1": {
    "openVariants": 525,
    "openPieces": 752,
-   "entered": 2088,
+   "entered": 2091,
    "sold": 207,
    "maturedPieces": 1327,
    "maturedSold14": 126,
@@ -4368,27 +4368,6 @@
    "nextReview": "2026-12-30"
   },
   {
-   "code": "M-442DVL817 / أسود / Siyah",
-   "colour": "color: أسود / Siyah",
-   "tmpl": 5741,
-   "colourId": 86865,
-   "state": "active",
-   "step": 1,
-   "proposedStep": 0,
-   "price": 25000,
-   "proposed": 0,
-   "full": 68000,
-   "cost": 28442,
-   "manual": 25000,
-   "idle": 434,
-   "shown": 12,
-   "offSeason": false,
-   "costIssue": null,
-   "qty": 1,
-   "stageStart": "2026-12-15",
-   "nextReview": "2026-12-30"
-  },
-  {
    "code": "H-1426 / نيلي / Laci",
    "colour": "color: نيلي / Laci",
    "tmpl": 4463,
@@ -8673,6 +8652,27 @@
    "nextReview": "2027-12-20"
   },
   {
+   "code": "M-442DVL817 / أسود / Siyah",
+   "colour": "color: أسود / Siyah",
+   "tmpl": 5741,
+   "colourId": 86865,
+   "state": "active",
+   "step": 1,
+   "proposedStep": 0,
+   "price": 19000,
+   "proposed": 0,
+   "full": 68000,
+   "cost": 28442,
+   "manual": 25000,
+   "idle": 434,
+   "shown": 12,
+   "offSeason": false,
+   "costIssue": null,
+   "qty": 1,
+   "stageStart": "2026-12-25",
+   "nextReview": "2027-12-20"
+  },
+  {
    "code": "H-1489 / أسود / Siyah",
    "colour": "color: أسود / Siyah",
    "tmpl": 5276,
@@ -9583,7 +9583,7 @@
    "state": "active",
    "step": 1,
    "proposedStep": 0,
-   "price": 25000,
+   "price": 19000,
    "proposed": 0,
    "full": 99000,
    "cost": 65520,
@@ -9593,7 +9593,7 @@
    "offSeason": true,
    "costIssue": null,
    "qty": 1,
-   "stageStart": "2026-12-21",
+   "stageStart": "2026-12-25",
    "nextReview": "2027-12-21"
   },
   {
@@ -10759,7 +10759,7 @@
    "state": "active",
    "step": 1,
    "proposedStep": 0,
-   "price": 57000,
+   "price": 47000,
    "proposed": 0,
    "full": 124000,
    "cost": 71300,
@@ -10769,7 +10769,7 @@
    "offSeason": true,
    "costIssue": null,
    "qty": 1,
-   "stageStart": "2026-12-21",
+   "stageStart": "2026-12-25",
    "nextReview": "2027-12-21"
   },
   {
@@ -12875,6 +12875,51 @@
  ],
  "logs": [
   {
+   "code": "K-1978 / نيلي / Laci",
+   "variant": "[K-1978-navy-1-44] K-1978 (نيلي / Laci, 44)",
+   "step": 1,
+   "price": 47000,
+   "full": 124000,
+   "cost": 71300,
+   "qty": 1,
+   "entry": "2026-12-25",
+   "exit": null,
+   "exitReason": null,
+   "sold": 0,
+   "sold14": 0,
+   "firstSale": null
+  },
+  {
+   "code": "K-6606 / نعناعي / Mint",
+   "variant": "[K-6606-نعناعيmint-13840] K-6606 (نعناعي / Mint, 1)",
+   "step": 1,
+   "price": 19000,
+   "full": 99000,
+   "cost": 65520,
+   "qty": 1,
+   "entry": "2026-12-25",
+   "exit": null,
+   "exitReason": null,
+   "sold": 0,
+   "sold14": 0,
+   "firstSale": null
+  },
+  {
+   "code": "M-442DVL817 / أسود / Siyah",
+   "variant": "M-442DVL817 (أسود / Siyah, 38)",
+   "step": 1,
+   "price": 19000,
+   "full": 68000,
+   "cost": 28442,
+   "qty": 1,
+   "entry": "2026-12-25",
+   "exit": null,
+   "exitReason": null,
+   "sold": 0,
+   "sold14": 0,
+   "firstSale": null
+  },
+  {
    "code": "K-6576 / عنابي / Murdum",
    "variant": "K-6576 (عنابي / Murdum, 40)",
    "step": 1,
@@ -14518,8 +14563,8 @@
    "cost": 71300,
    "qty": 1,
    "entry": "2026-12-21",
-   "exit": null,
-   "exitReason": null,
+   "exit": "2026-12-25",
+   "exitReason": "next_step",
    "sold": 0,
    "sold14": 0,
    "firstSale": null
@@ -16783,8 +16828,8 @@
    "cost": 65520,
    "qty": 1,
    "entry": "2026-12-21",
-   "exit": null,
-   "exitReason": null,
+   "exit": "2026-12-25",
+   "exitReason": "next_step",
    "sold": 0,
    "sold14": 0,
    "firstSale": null
@@ -22558,8 +22603,8 @@
    "cost": 28442,
    "qty": 1,
    "entry": "2026-12-15",
-   "exit": null,
-   "exitReason": null,
+   "exit": "2026-12-25",
+   "exitReason": "next_step",
    "sold": 0,
    "sold14": 0,
    "firstSale": null
