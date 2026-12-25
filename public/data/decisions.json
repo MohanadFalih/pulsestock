@@ -1,8 +1,14 @@
 {
- "generatedAt": "2026-12-25T13:40:20.702Z",
+ "generatedAt": "2026-12-25T14:10:52.878Z",
  "today": "2026-12-25",
  "summary": {
   "byKind": {
+   "enter": {
+    "right": 8,
+    "wrong": 12,
+    "pending": 16,
+    "info": 19
+   },
    "off": {
     "right": 22,
     "wrong": 1,
@@ -26,12 +32,6 @@
     "wrong": 1,
     "pending": 7,
     "info": 5
-   },
-   "enter": {
-    "right": 8,
-    "wrong": 12,
-    "pending": 14,
-    "info": 19
    },
    "cut": {
     "right": 0,
@@ -79,6 +79,19 @@
  },
  "decisions": [
   {
+   "id": "2026-12-25:enter:H-2008",
+   "day": "2026-12-25",
+   "model": "H-2008",
+   "kind": "enter",
+   "rule": "1",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 87",
+   "breakEven": 18.1,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2027-01-01",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
    "id": "2026-12-25:off:K-6669",
    "day": "2026-12-25",
    "model": "K-6669",
@@ -118,12 +131,25 @@
    "grade": "pending"
   },
   {
+   "id": "2026-12-25:enter:L-0657",
+   "day": "2026-12-25",
+   "model": "L-0657",
+   "kind": "enter",
+   "rule": "1",
+   "why": "1 pc(s) in 7 days with no own ad · supplier 10 (low — check the video colour ≥ 10)",
+   "breakEven": 18.81,
+   "prediction": "trial opens and wins on day 3 (graduate / star)",
+   "dueOn": "2027-01-01",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
    "id": "2026-12-25:graduate:L-1800",
    "day": "2026-12-25",
    "model": "L-1800",
    "kind": "graduate",
    "rule": "2",
-   "why": "day 7 (extended): 15 pcs ≥ 5 → SCALE 12$",
+   "why": "day 7 (extended): 16 pcs ≥ 5 → SCALE 12$",
    "breakEven": 9.16,
    "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $9.2",
    "dueOn": "2027-01-01",
