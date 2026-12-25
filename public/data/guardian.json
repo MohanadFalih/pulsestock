@@ -1,31 +1,42 @@
 {
- "generatedAt": "2026-12-25T02:34:31.500Z",
+ "generatedAt": "2026-12-25T03:08:52.055Z",
  "today": "2026-12-25",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 93620,
+  "operatingPerDay": 93611,
   "operatingPerDayLastMonthSameDays": 235809
  },
  "tonight": {
-  "underAd": 0,
-  "leaving": 0,
-  "ready": 42,
-  "needVideo": 0,
-  "tomorrowIfReplaced": 42,
+  "underAd": 29,
+  "leaving": 8,
+  "ready": 1,
+  "needVideo": 2,
+  "tomorrowIfReplaced": 22,
   "offDone": 0,
   "enterDone": 0
  },
  "open": [
   {
-   "id": "trust:spendMatch",
+   "id": "wave:2026-12-25",
    "severity": "red",
-   "title": "Data: Spend by model adds up to the account — failing",
-   "detail": "2026-12-24: no spend by model — per-model numbers are blind today",
-   "fix": "Do not act on the affected numbers until fixed. Check the sync in GitHub Actions or the cost in Odoo.",
-   "owner": "Dashboard chat / owner",
+   "title": "Wave: 8 leave the ads tonight, 1 ready to replace (29 → 22 tomorrow)",
+   "detail": "Switch off (0/8 done): H-1916, H-1980, H-1981, K-6669, K-66981, K-6729, T-8009, T-8047. Enter a trial (0/1 done): T-8057. Need a new video first: T-8023, T-8046.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
    "status": "open",
-   "firstSeen": "2026-12-25T02:34:31.500Z",
-   "lastSeen": "2026-12-25T02:34:31.500Z"
+   "firstSeen": "2026-12-25T03:08:52.055Z",
+   "lastSeen": "2026-12-25T03:08:52.055Z"
+  },
+  {
+   "id": "grow:2026-12-25",
+   "severity": "amber",
+   "title": "Grow the winners: 3 model(s) earned more budget today",
+   "detail": "L-1800 (graduate, rule 2), Q-0015 (raise, rule 3), Q-0016 (raise, rule 3)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-25T03:08:52.055Z",
+   "lastSeen": "2026-12-25T03:08:52.055Z"
   },
   {
    "id": "driver:demand:orders",
@@ -36,7 +47,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-25T02:34:31.500Z"
+   "lastSeen": "2026-12-25T03:08:52.055Z"
   },
   {
    "id": "driver:wave:models",
@@ -47,7 +58,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-25T02:34:31.500Z"
+   "lastSeen": "2026-12-25T03:08:52.055Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,7 +69,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-25T02:34:31.500Z"
+   "lastSeen": "2026-12-25T03:08:52.055Z"
   },
   {
    "id": "driver:channels:src-Instagram",
@@ -69,10 +80,23 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-25T02:34:31.500Z"
+   "lastSeen": "2026-12-25T03:08:52.055Z"
   }
  ],
  "closed": [
+  {
+   "id": "trust:spendMatch",
+   "severity": "red",
+   "title": "Data: Spend by model adds up to the account — failing",
+   "detail": "2026-12-24: no spend by model — per-model numbers are blind today",
+   "fix": "Do not act on the affected numbers until fixed. Check the sync in GitHub Actions or the cost in Odoo.",
+   "owner": "Dashboard chat / owner",
+   "status": "closed",
+   "firstSeen": "2026-12-25T02:34:31.500Z",
+   "lastSeen": "2026-12-25T02:34:31.500Z",
+   "closedAt": "2026-12-25T03:08:52.055Z",
+   "closedWhy": "condition no longer true"
+  },
   {
    "id": "wave:2026-12-25",
    "severity": "red",
