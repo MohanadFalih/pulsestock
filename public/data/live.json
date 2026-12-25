@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-25T17:03:31.849376+00:00",
+ "syncedAt": "2026-12-25T17:33:46.706576+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -800,26 +800,26 @@
    "odooCreatedDate": "2026-12-23",
    "firstOrderDate": "2026-12-24",
    "lastOrderDate": "2026-12-25",
-   "orders": 13,
-   "units": 15,
-   "revenue": 660000,
+   "orders": 14,
+   "units": 16,
+   "revenue": 704000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 15,
+   "unitsBoughtFromSupplier": 16,
    "returnedStock": 0,
    "unitPrice": 44000.0,
-   "orderVelocity7d": 1.86,
+   "orderVelocity7d": 2.0,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 1077,
-    "lastChecked": "2026-12-25T16:48:26Z",
+    "qty": 1076,
+    "lastChecked": "2026-12-25T17:29:24Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
       "color": "نيلي / Laci",
       "size": "4",
-      "qty": 68,
+      "qty": 67,
       "product_id": 740752
      },
      {
@@ -6282,20 +6282,20 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-12-05",
    "firstOrderDate": "2026-12-06",
-   "lastOrderDate": "2026-12-21",
-   "orders": 4,
-   "units": 4,
-   "revenue": 296000,
+   "lastOrderDate": "2026-12-25",
+   "orders": 5,
+   "units": 5,
+   "revenue": 370000,
    "delivered": 4,
    "returned": 1,
-   "unitsBoughtFromSupplier": 3,
+   "unitsBoughtFromSupplier": 4,
    "returnedStock": 0,
    "unitPrice": 74000.0,
-   "orderVelocity7d": 0.14,
-   "daysSinceLastOrder": 4,
+   "orderVelocity7d": 0.29,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 140,
-    "lastChecked": "2026-12-25T15:27:34Z",
+    "lastChecked": "2026-12-25T17:21:20Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -40988,20 +40988,20 @@
    "stage": "selling",
    "odooCreatedDate": "2026-01-24",
    "firstOrderDate": "2026-01-24",
-   "lastOrderDate": "2026-12-22",
-   "orders": 67,
-   "units": 72,
-   "revenue": 4088000,
+   "lastOrderDate": "2026-12-25",
+   "orders": 68,
+   "units": 73,
+   "revenue": 4171000,
    "delivered": 72,
    "returned": 16,
-   "unitsBoughtFromSupplier": 62,
+   "unitsBoughtFromSupplier": 63,
    "returnedStock": 4,
    "unitPrice": 83000.0,
-   "orderVelocity7d": 0.29,
-   "daysSinceLastOrder": 3,
+   "orderVelocity7d": 0.43,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 46,
-    "lastChecked": "2026-12-25T15:14:34Z",
+    "lastChecked": "2026-12-25T17:24:43Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -49367,9 +49367,9 @@
      528000
     ],
     "2026-12-25": [
-     3,
-     3,
-     132000
+     4,
+     4,
+     176000
     ]
    },
    "7875": {
@@ -50065,6 +50065,11 @@
      74000
     ],
     "2026-12-21": [
+     1,
+     1,
+     74000
+    ],
+    "2026-12-25": [
      1,
      1,
      74000
@@ -62753,6 +62758,11 @@
      1,
      1,
      83000
+    ],
+    "2026-12-25": [
+     1,
+     1,
+     83000
     ]
    },
    "6674": {
@@ -66735,10 +66745,73 @@
    "2026-12-22": 34,
    "2026-12-23": 35,
    "2026-12-24": 41,
-   "2026-12-25": 27
+   "2026-12-25": 30
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36768",
+   "d": "2026-12-25",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "Q-0015",
+     "pid": 740752,
+     "qty": 1,
+     "price": 44000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "نيلي / Laci, 4"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36767",
+   "d": "2026-12-25",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1648",
+     "pid": 689454,
+     "qty": 1,
+     "price": 83000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي / Antrasit, 2"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36766",
+   "d": "2026-12-25",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1992",
+     "pid": 738193,
+     "qty": 1,
+     "price": 74000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "أسود / Siyah, 4"
+    }
+   ],
+   "src": "Instagram",
+   "ful": "turkey"
+  },
   {
    "id": "S36765",
    "d": "2026-12-25",
