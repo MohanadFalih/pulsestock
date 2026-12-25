@@ -1,42 +1,42 @@
 {
- "generatedAt": "2026-12-24T23:39:51.673Z",
- "today": "2026-12-24",
+ "generatedAt": "2026-12-25T00:09:10.458Z",
+ "today": "2026-12-25",
  "summary": {
   "byKind": {
-   "guard": {
-    "right": 0,
-    "wrong": 0,
-    "pending": 18,
-    "info": 12
+   "off": {
+    "right": 22,
+    "wrong": 1,
+    "pending": 20,
+    "info": 4
    },
    "graduate": {
     "right": 2,
     "wrong": 0,
     "pending": 6,
-    "info": 4
+    "info": 5
+   },
+   "guard": {
+    "right": 0,
+    "wrong": 0,
+    "pending": 17,
+    "info": 13
    },
    "raise": {
-    "right": 4,
+    "right": 6,
     "wrong": 1,
-    "pending": 9,
+    "pending": 7,
     "info": 5
    },
    "enter": {
-    "right": 6,
-    "wrong": 11,
-    "pending": 18,
-    "info": 18
+    "right": 8,
+    "wrong": 12,
+    "pending": 14,
+    "info": 19
    },
    "cut": {
     "right": 0,
     "wrong": 0,
     "pending": 3,
-    "info": 4
-   },
-   "off": {
-    "right": 18,
-    "wrong": 1,
-    "pending": 19,
     "info": 4
    },
    "star": {
@@ -78,6 +78,84 @@
   }
  },
  "decisions": [
+  {
+   "id": "2026-12-25:off:K-6669",
+   "day": "2026-12-25",
+   "model": "K-6669",
+   "kind": "off",
+   "rule": "2",
+   "why": "day 4: 0 pcs → switch off",
+   "breakEven": 21.8,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2027-01-01",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-25:off:K-66981",
+   "day": "2026-12-25",
+   "model": "K-66981",
+   "kind": "off",
+   "rule": "2",
+   "why": "day 4: 0 pcs → switch off",
+   "breakEven": 20.37,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2027-01-01",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-25:off:K-6729",
+   "day": "2026-12-25",
+   "model": "K-6729",
+   "kind": "off",
+   "rule": "2",
+   "why": "day 7 (extended): 1 pcs < 5 → switch off and replace tonight",
+   "breakEven": 19.39,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2027-01-01",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-25:graduate:L-1800",
+   "day": "2026-12-25",
+   "model": "L-1800",
+   "kind": "graduate",
+   "rule": "2",
+   "why": "day 7 (extended): 15 pcs ≥ 5 → SCALE 12$",
+   "breakEven": 9.16,
+   "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even $9.2",
+   "dueOn": "2027-01-01",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-25:off:T-8009",
+   "day": "2026-12-25",
+   "model": "T-8009",
+   "kind": "off",
+   "rule": "2",
+   "why": "day 4: 0 pcs → switch off",
+   "breakEven": 18.56,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2027-01-01",
+   "executed": false,
+   "grade": "pending"
+  },
+  {
+   "id": "2026-12-25:off:T-8047",
+   "day": "2026-12-25",
+   "model": "T-8047",
+   "kind": "off",
+   "rule": "2",
+   "why": "day 4: 0 pcs → switch off",
+   "breakEven": 18.36,
+   "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
+   "dueOn": "2027-01-01",
+   "executed": false,
+   "grade": "pending"
+  },
   {
    "id": "2026-12-24:guard:H-1951",
    "day": "2026-12-24",
@@ -1007,7 +1085,9 @@
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $20.2",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "5 pcs, $71.9 spent, $14.4/pc vs break-even $20.2",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:off:H-1992",
@@ -1020,7 +1100,9 @@
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "0 pcs in 7 days after switching off",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:graduate:H-2002-retry",
@@ -1033,7 +1115,9 @@
    "prediction": "on SCALE the next 7 days: pieces at cost/pc ≤ break-even ?",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "0 pcs, $0.0 spent, no pcs vs break-even ?",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:enter:H-2006",
@@ -1046,7 +1130,9 @@
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "won its trial",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:off:K-3539",
@@ -1059,7 +1145,9 @@
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "0 pcs in 7 days after switching off",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:off:K-6669",
@@ -1072,7 +1160,9 @@
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "1 pcs in 7 days after switching off",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:off:K-66981",
@@ -1085,7 +1175,9 @@
    "prediction": "without its trial ad: < 5 pcs in the next 7 days (a lost trial)",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "0 pcs in 7 days after switching off",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:enter:L-0968",
@@ -1098,7 +1190,9 @@
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "wrong",
+   "outcome": "lost its trial",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:guard:L-1648",
@@ -1111,7 +1205,9 @@
    "prediction": "resting 7 days saves the spend above break-even $19.4; pieces without ads recorded",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "1 pcs in 7 days of rest, $0.0 still spent",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:raise:L-2507",
@@ -1124,7 +1220,9 @@
    "prediction": "next 7 days after +20%: cost/pc still ≤ break-even $10.0",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "8 pcs, $37.1 spent, $4.6/pc vs break-even $10.0",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:enter:L-2908",
@@ -1137,7 +1235,9 @@
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-24",
    "executed": true,
-   "grade": "pending"
+   "grade": "right",
+   "outcome": "won its trial",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:enter:T-8047",
@@ -1150,7 +1250,9 @@
    "prediction": "trial opens and wins on day 3 (graduate / star)",
    "dueOn": "2026-12-24",
    "executed": false,
-   "grade": "pending"
+   "grade": "info",
+   "outcome": "not executed — not graded",
+   "gradedOn": "2026-12-25"
   },
   {
    "id": "2026-12-17:cut:T-8053",

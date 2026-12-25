@@ -1,21 +1,89 @@
 {
- "generatedAt": "2026-12-24T23:39:50.968Z",
- "today": "2026-12-24",
+ "generatedAt": "2026-12-25T00:09:10.138Z",
+ "today": "2026-12-25",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 86760,
-  "operatingPerDayLastMonthSameDays": 231242
+  "operatingPerDay": 93648,
+  "operatingPerDayLastMonthSameDays": 235809
  },
  "tonight": {
-  "underAd": 47,
-  "leaving": 5,
+  "underAd": 29,
+  "leaving": 8,
   "ready": 1,
   "needVideo": 2,
-  "tomorrowIfReplaced": 43,
+  "tomorrowIfReplaced": 22,
   "offDone": 0,
   "enterDone": 0
  },
  "open": [
+  {
+   "id": "wave:2026-12-25",
+   "severity": "red",
+   "title": "Wave: 8 leave the ads tonight, 1 ready to replace (29 → 22 tomorrow)",
+   "detail": "Switch off (0/8 done): H-1916, H-1980, H-1981, K-6669, K-66981, K-6729, T-8009, T-8047. Enter a trial (0/1 done): T-8057. Need a new video first: T-8023, T-8046.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
+   "status": "open",
+   "firstSeen": "2026-12-25T00:09:10.138Z",
+   "lastSeen": "2026-12-25T00:09:10.138Z"
+  },
+  {
+   "id": "grow:2026-12-25",
+   "severity": "amber",
+   "title": "Grow the winners: 3 model(s) earned more budget today",
+   "detail": "L-1800 (graduate, rule 2), Q-0015 (raise, rule 3), Q-0016 (raise, rule 3)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-25T00:09:10.138Z",
+   "lastSeen": "2026-12-25T00:09:10.138Z"
+  },
+  {
+   "id": "driver:demand:orders",
+   "severity": "amber",
+   "title": "Demand: Turkey orders / day = 30.5 (38.4)",
+   "detail": "Bookings from Turkey per day. Falls with spend, weak models or slow chat replies.",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Owner",
+   "status": "open",
+   "firstSeen": "2026-12-21T00:12:01.930Z",
+   "lastSeen": "2026-12-25T00:09:10.138Z"
+  },
+  {
+   "id": "driver:wave:models",
+   "severity": "amber",
+   "title": "Wave: Models selling a day = 22.1 (target ≥ 30)",
+   "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
+   "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-17T20:42:14.836Z",
+   "lastSeen": "2026-12-25T00:09:10.138Z"
+  },
+  {
+   "id": "driver:ads:cpp",
+   "severity": "amber",
+   "title": "Ads: Ad cost per Turkey piece = $9.5 ($8.0)",
+   "detail": "Under half the break-even = raise (rule 6); above the break-even = losing.",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-08T10:52:58.073Z",
+   "lastSeen": "2026-12-25T00:09:10.138Z"
+  },
+  {
+   "id": "driver:channels:src-Instagram",
+   "severity": "amber",
+   "title": "Channels: Instagram — Turkey orders / day = 12.9 (16.3)",
+   "detail": "Orders by the page the customer came from.",
+   "fix": "See the driver on the Guardian page.",
+   "owner": "Owner",
+   "status": "open",
+   "firstSeen": "2026-12-21T00:12:01.930Z",
+   "lastSeen": "2026-12-25T00:09:10.138Z"
+  }
+ ],
+ "closed": [
   {
    "id": "wave:2026-12-24",
    "severity": "red",
@@ -23,9 +91,11 @@
    "detail": "Switch off (0/5 done): H-1951, H-2002, H-2003, T-8039, T-8073. Enter a trial (0/1 done): T-8057. Need a new video first: T-8023, T-8046.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-24T00:11:18.189Z",
-   "lastSeen": "2026-12-24T23:39:50.968Z"
+   "lastSeen": "2026-12-24T23:39:50.968Z",
+   "closedAt": "2026-12-25T00:09:10.138Z",
+   "closedWhy": "day ended — NOT fully executed (0/5 off, 0/1 trials)"
   },
   {
    "id": "grow:2026-12-24",
@@ -34,56 +104,12 @@
    "detail": "H-2007 (graduate, rule 2), Q-0015 (raise, rule 3), Q-0016 (raise, rule 3)",
    "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
    "owner": "Ads chat",
-   "status": "open",
+   "status": "closed",
    "firstSeen": "2026-12-24T00:11:18.189Z",
-   "lastSeen": "2026-12-24T23:39:50.968Z"
+   "lastSeen": "2026-12-24T23:39:50.968Z",
+   "closedAt": "2026-12-25T00:09:10.138Z",
+   "closedWhy": "condition no longer true"
   },
-  {
-   "id": "driver:demand:orders",
-   "severity": "amber",
-   "title": "Demand: Turkey orders / day = 30.5 (38.7)",
-   "detail": "Bookings from Turkey per day. Falls with spend, weak models or slow chat replies.",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Owner",
-   "status": "open",
-   "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-24T23:39:50.968Z"
-  },
-  {
-   "id": "driver:wave:models",
-   "severity": "amber",
-   "title": "Wave: Models selling a day = 22.4 (target ≥ 30)",
-   "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
-   "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-24T23:39:50.968Z"
-  },
-  {
-   "id": "driver:ads:cpp",
-   "severity": "amber",
-   "title": "Ads: Ad cost per Turkey piece = $9.5 ($7.9)",
-   "detail": "Under half the break-even = raise (rule 6); above the break-even = losing.",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Ads chat",
-   "status": "open",
-   "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-24T23:39:50.968Z"
-  },
-  {
-   "id": "driver:channels:src-Instagram",
-   "severity": "amber",
-   "title": "Channels: Instagram — Turkey orders / day = 13.0 (16.5)",
-   "detail": "Orders by the page the customer came from.",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Owner",
-   "status": "open",
-   "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-24T23:39:50.968Z"
-  }
- ],
- "closed": [
   {
    "id": "wave:2026-12-23",
    "severity": "red",
