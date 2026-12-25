@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:52:32.864Z",
+ "generatedAt": "2026-12-25T21:09:03.375Z",
  "today": "2026-12-25",
  "goal": {
   "month": "2026-12",
@@ -25,7 +25,7 @@
    "owner": "Ads chat + posting chat",
    "status": "open",
    "firstSeen": "2026-12-25T18:39:05.704Z",
-   "lastSeen": "2026-12-25T20:52:32.864Z"
+   "lastSeen": "2026-12-25T21:09:03.375Z"
   },
   {
    "id": "grow:2026-12-25",
@@ -36,7 +36,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-25T18:39:05.704Z",
-   "lastSeen": "2026-12-25T20:52:32.864Z"
+   "lastSeen": "2026-12-25T21:09:03.375Z"
   },
   {
    "id": "driver:demand:orders",
@@ -47,7 +47,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-25T20:52:32.864Z"
+   "lastSeen": "2026-12-25T21:09:03.375Z"
   },
   {
    "id": "driver:wave:models",
@@ -58,7 +58,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-25T20:52:32.864Z"
+   "lastSeen": "2026-12-25T21:09:03.375Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -69,7 +69,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-25T20:52:32.864Z"
+   "lastSeen": "2026-12-25T21:09:03.375Z"
   },
   {
    "id": "driver:channels:src-Instagram",
@@ -80,7 +80,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-25T20:52:32.864Z"
+   "lastSeen": "2026-12-25T21:09:03.375Z"
   }
  ],
  "closed": [
@@ -368,45 +368,6 @@
    "firstSeen": "2026-12-22T21:08:59.398Z",
    "lastSeen": "2026-12-22T21:08:59.398Z",
    "closedAt": "2026-12-22T21:40:56.068Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "wave:2026-12-22",
-   "severity": "red",
-   "title": "Wave: 7 leave the ads tonight, 0 ready to replace (41 → 34 tomorrow)",
-   "detail": "Switch off (0/7 done): H-1908, H-1994, H-2002, K-6729, L-1181, T-8025, T-8043. Enter a trial (0/0 done): —. Need a new video first: T-8046, T-8003, K-6720.",
-   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
-   "owner": "Ads chat + posting chat",
-   "status": "closed",
-   "firstSeen": "2026-12-22T00:10:22.928Z",
-   "lastSeen": "2026-12-22T20:40:11.036Z",
-   "closedAt": "2026-12-22T21:08:59.398Z",
-   "closedWhy": "executed: switch-offs and trials done"
-  },
-  {
-   "id": "grow:2026-12-22",
-   "severity": "amber",
-   "title": "Grow the winners: 3 model(s) earned more budget today",
-   "detail": "L-1800 (star, rule 2), L-2908 (star, rule 2), T-8059 (raise, rule 3)",
-   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-22T00:10:22.928Z",
-   "lastSeen": "2026-12-22T20:40:11.036Z",
-   "closedAt": "2026-12-22T21:08:59.398Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "driver:supply:low",
-   "severity": "amber",
-   "title": "Supplier stock: Advertised models under 30 at the supplier = 3 of 41 (target 0)",
-   "detail": "An ad on a colour about to run out books orders we cannot ship. Under 30 = new video in a stocked colour now (rule 8). · H-1998: 5 · H-2006: 22 · T-8009: 29",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-22T18:10:42.061Z",
-   "lastSeen": "2026-12-22T20:40:11.036Z",
-   "closedAt": "2026-12-22T21:08:59.398Z",
    "closedWhy": "condition no longer true"
   }
  ]
