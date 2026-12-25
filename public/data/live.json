@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-25T06:03:50.036671+00:00",
+ "syncedAt": "2026-12-25T06:34:26.206382+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -405,17 +405,17 @@
    "stage": "ads-live",
    "odooCreatedDate": "2026-12-23",
    "firstOrderDate": "2026-12-24",
-   "lastOrderDate": "2026-12-24",
-   "orders": 10,
-   "units": 12,
-   "revenue": 528000,
+   "lastOrderDate": "2026-12-25",
+   "orders": 11,
+   "units": 13,
+   "revenue": 572000,
    "delivered": 0,
    "returned": 0,
    "unitsBoughtFromSupplier": 12,
    "returnedStock": 0,
    "unitPrice": 44000.0,
-   "orderVelocity7d": 1.43,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.57,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": 219,
     "lastChecked": "2026-12-24T22:14:55Z",
@@ -40376,20 +40376,20 @@
    "sku": "H-1718",
    "category": "All",
    "supplier": null,
-   "stage": "selling-returns",
+   "stage": "selling",
    "odooCreatedDate": "2026-02-12",
    "firstOrderDate": "2026-02-13",
-   "lastOrderDate": "2026-11-06",
-   "orders": 37,
-   "units": 43,
-   "revenue": 2083000,
+   "lastOrderDate": "2026-12-25",
+   "orders": 38,
+   "units": 44,
+   "revenue": 2108000,
    "delivered": 43,
    "returned": 3,
    "unitsBoughtFromSupplier": 42,
    "returnedStock": 1,
    "unitPrice": 33000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 49,
+   "orderVelocity7d": 0.14,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -49369,6 +49369,11 @@
      10,
      12,
      528000
+    ],
+    "2026-12-25": [
+     1,
+     1,
+     44000
     ]
    },
    "7875": {
@@ -62478,6 +62483,11 @@
      1,
      1,
      25000
+    ],
+    "2026-12-25": [
+     1,
+     1,
+     25000
     ]
    },
    "6732": {
@@ -66615,10 +66625,50 @@
    "2026-12-22": 34,
    "2026-12-23": 35,
    "2026-12-24": 41,
-   "2026-12-25": 1
+   "2026-12-25": 3
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36741",
+   "d": "2026-12-25",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "Q-0015",
+     "pid": 740765,
+     "qty": 1,
+     "price": 44000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "رصاصي / Antrasit, 1"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
+  {
+   "id": "S36740",
+   "d": "2026-12-25",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "H-1718",
+     "pid": 689898,
+     "qty": 1,
+     "price": 25000,
+     "discPct": 0,
+     "del": 0,
+     "var": "عنابي / Murdum, 48"
+    }
+   ],
+   "src": "Facebook"
+  },
   {
    "id": "S36739",
    "d": "2026-12-25",
