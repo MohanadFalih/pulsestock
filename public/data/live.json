@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-25T16:34:17.846347+00:00",
+ "syncedAt": "2026-12-25T17:03:31.849376+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -800,19 +800,19 @@
    "odooCreatedDate": "2026-12-23",
    "firstOrderDate": "2026-12-24",
    "lastOrderDate": "2026-12-25",
-   "orders": 12,
-   "units": 14,
-   "revenue": 616000,
+   "orders": 13,
+   "units": 15,
+   "revenue": 660000,
    "delivered": 0,
    "returned": 0,
-   "unitsBoughtFromSupplier": 14,
+   "unitsBoughtFromSupplier": 15,
    "returnedStock": 0,
    "unitPrice": 44000.0,
-   "orderVelocity7d": 1.71,
+   "orderVelocity7d": 1.86,
    "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 1081,
-    "lastChecked": "2026-12-25T10:21:55Z",
+    "qty": 1077,
+    "lastChecked": "2026-12-25T16:48:26Z",
     "source": "api",
     "status": "available",
     "variants": [
@@ -861,7 +861,7 @@
      {
       "color": "أسود / Siyah",
       "size": "3",
-      "qty": 83,
+      "qty": 82,
       "product_id": 740759
      },
      {
@@ -885,7 +885,7 @@
      {
       "color": "قهوائي / Kahve",
       "size": "3",
-      "qty": 58,
+      "qty": 57,
       "product_id": 740763
      },
      {
@@ -903,13 +903,13 @@
      {
       "color": "رصاصي / Antrasit",
       "size": "2",
-      "qty": 66,
+      "qty": 65,
       "product_id": 740766
      },
      {
       "color": "رصاصي / Antrasit",
       "size": "3",
-      "qty": 67,
+      "qty": 66,
       "product_id": 740767
      }
     ]
@@ -48329,34 +48329,6 @@
    }
   },
   {
-   "odooId": 4597,
-   "name": "L-7300",
-   "sku": "L-7300",
-   "category": "Kap",
-   "supplier": null,
-   "stage": "completed",
-   "odooCreatedDate": "2025-05-20",
-   "firstOrderDate": "2025-08-05",
-   "lastOrderDate": "2026-11-01",
-   "orders": 57,
-   "units": 63,
-   "revenue": 2633000,
-   "delivered": 62,
-   "returned": 7,
-   "unitsBoughtFromSupplier": 57,
-   "returnedStock": 0,
-   "unitPrice": 64000.0,
-   "orderVelocity7d": 0.0,
-   "daysSinceLastOrder": 54,
-   "supplierStock": {
-    "qty": null,
-    "lastChecked": null,
-    "source": "manual",
-    "status": null,
-    "variants": []
-   }
-  },
-  {
    "odooId": 4512,
    "name": "L-0668",
    "sku": "L-0668",
@@ -48376,6 +48348,34 @@
    "unitPrice": 83000.0,
    "orderVelocity7d": 0.0,
    "daysSinceLastOrder": 63,
+   "supplierStock": {
+    "qty": null,
+    "lastChecked": null,
+    "source": "manual",
+    "status": null,
+    "variants": []
+   }
+  },
+  {
+   "odooId": 4597,
+   "name": "L-7300",
+   "sku": "L-7300",
+   "category": "Kap",
+   "supplier": null,
+   "stage": "completed",
+   "odooCreatedDate": "2025-05-20",
+   "firstOrderDate": "2025-08-05",
+   "lastOrderDate": "2026-11-01",
+   "orders": 57,
+   "units": 63,
+   "revenue": 2633000,
+   "delivered": 62,
+   "returned": 7,
+   "unitsBoughtFromSupplier": 57,
+   "returnedStock": 0,
+   "unitPrice": 64000.0,
+   "orderVelocity7d": 0.0,
+   "daysSinceLastOrder": 54,
    "supplierStock": {
     "qty": null,
     "lastChecked": null,
@@ -49367,9 +49367,9 @@
      528000
     ],
     "2026-12-25": [
-     2,
-     2,
-     88000
+     3,
+     3,
+     132000
     ]
    },
    "7875": {
@@ -65955,15 +65955,15 @@
      19000
     ]
    },
-   "4597": {
-    "2026-11-01": [
+   "4512": {
+    "2026-10-23": [
      1,
      1,
      25000
     ]
    },
-   "4512": {
-    "2026-10-23": [
+   "4597": {
+    "2026-11-01": [
      1,
      1,
      25000
@@ -66735,10 +66735,31 @@
    "2026-12-22": 34,
    "2026-12-23": 35,
    "2026-12-24": 41,
-   "2026-12-25": 26
+   "2026-12-25": 27
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36765",
+   "d": "2026-12-25",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "Q-0015",
+     "pid": 740752,
+     "qty": 1,
+     "price": 44000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "نيلي / Laci, 4"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36764",
    "d": "2026-12-25",
