@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-26T08:34:17.360684+00:00",
+ "syncedAt": "2026-12-26T08:55:44.022684+00:00",
  "currency": "IQD",
  "source": "odoo-live",
  "tz": "Asia/Baghdad",
@@ -46006,27 +46006,27 @@
    "stage": "selling",
    "odooCreatedDate": "2025-09-27",
    "firstOrderDate": "2025-09-27",
-   "lastOrderDate": "2026-12-25",
-   "orders": 1027,
-   "units": 1193,
-   "revenue": 40601000,
+   "lastOrderDate": "2026-12-26",
+   "orders": 1028,
+   "units": 1194,
+   "revenue": 40640000,
    "delivered": 1187,
    "returned": 235,
-   "unitsBoughtFromSupplier": 967,
+   "unitsBoughtFromSupplier": 968,
    "returnedStock": 6,
    "unitPrice": 39000.0,
-   "orderVelocity7d": 1.57,
-   "daysSinceLastOrder": 1,
+   "orderVelocity7d": 1.71,
+   "daysSinceLastOrder": 0,
    "supplierStock": {
-    "qty": 240,
-    "lastChecked": "2026-12-25T13:53:29Z",
+    "qty": 238,
+    "lastChecked": "2026-12-26T08:47:59Z",
     "source": "api",
     "status": "available",
     "variants": [
      {
       "color": "فيزون / Vizon",
       "size": "STD",
-      "qty": 10,
+      "qty": 9,
       "product_id": 672394
      },
      {
@@ -46076,12 +46076,6 @@
       "size": "STD",
       "qty": 18,
       "product_id": 688392
-     },
-     {
-      "color": "أسود / Siyah",
-      "size": "STD",
-      "qty": 1,
-      "product_id": 715723
      },
      {
       "color": "خاكي / Haki",
@@ -65219,6 +65213,11 @@
      2,
      2,
      78000
+    ],
+    "2026-12-26": [
+     1,
+     1,
+     39000
     ]
    },
    "5857": {
@@ -66737,10 +66736,31 @@
    "2026-12-23": 35,
    "2026-12-24": 41,
    "2026-12-25": 38,
-   "2026-12-26": 4
+   "2026-12-26": 5
   }
  },
  "ordersDetail": [
+  {
+   "id": "S36781",
+   "d": "2026-12-26",
+   "st": "sale",
+   "fee": 5000,
+   "disc": 0,
+   "lines": [
+    {
+     "sku": "L-1800",
+     "pid": 672394,
+     "qty": 1,
+     "price": 39000,
+     "discPct": 0,
+     "del": 0,
+     "route": "turkey",
+     "var": "فيزون / Vizon"
+    }
+   ],
+   "src": "Facebook",
+   "ful": "turkey"
+  },
   {
    "id": "S36780",
    "d": "2026-12-26",
