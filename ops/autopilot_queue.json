@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-25T18:10:17.694Z",
- "today": "2026-12-25",
- "mode": "night",
+ "generatedAt": "2026-12-26T07:09:25.626Z",
+ "today": "2026-12-26",
+ "mode": "enter",
  "summary": {
-  "underAd": 0,
-  "leaving": 0,
-  "ready": 46,
-  "needVideo": 0
+  "underAd": 28,
+  "leaving": 7,
+  "ready": 4,
+  "needVideo": 9
  },
  "actions": [
   {
@@ -2939,6 +2939,33 @@
    "scope": "test",
    "rule": "2",
    "why": "rules page §2: L-2908 graduated (SCALE spent $20.2) → TEST ad off"
+  },
+  {
+   "id": "ap-2026-12-26-10h-test-H-1986",
+   "op": "create_test",
+   "code": "H-1986",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-23",
+   "rule": "1",
+   "why": "autopilot rule 1: H-1986 2 pc(s) in 7 days · trial ended 2026-12-23 → enters ONLY with a new video · supplier 106 · new video 2026-12-24"
+  },
+  {
+   "id": "ap-2026-12-26-10h-test-L-1240",
+   "op": "create_test",
+   "code": "L-1240",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-19",
+   "rule": "1",
+   "why": "autopilot rule 1: L-1240 1 pc(s) in 7 days · trial ended 2026-12-19 → enters ONLY with a new video · supplier 109 · new video 2026-12-23"
+  },
+  {
+   "id": "ap-2026-12-26-10h-test-T-8023",
+   "op": "create_test",
+   "code": "T-8023",
+   "prefix": "TEST V2",
+   "posts_after": "2026-12-15",
+   "rule": "1",
+   "why": "autopilot rule 1: T-8023 1 pc(s) in 7 days · trial ended 2026-12-15 → enters ONLY with a new video · supplier 79 · new video 2026-12-23"
   }
  ]
 }
