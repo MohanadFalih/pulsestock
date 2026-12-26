@@ -1,64 +1,64 @@
 {
- "generatedAt": "2026-12-25T23:40:07.445Z",
- "today": "2026-12-25",
+ "generatedAt": "2026-12-26T00:09:41.645Z",
+ "today": "2026-12-26",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 90654,
-  "operatingPerDayLastMonthSameDays": 235826
+  "operatingPerDay": 95017,
+  "operatingPerDayLastMonthSameDays": 252663
  },
  "tonight": {
-  "underAd": 29,
-  "leaving": 8,
+  "underAd": 28,
+  "leaving": 7,
   "ready": 4,
-  "needVideo": 3,
+  "needVideo": 9,
   "tomorrowIfReplaced": 25,
   "offDone": 0,
   "enterDone": 0
  },
  "open": [
   {
-   "id": "wave:2026-12-25",
+   "id": "wave:2026-12-26",
    "severity": "red",
-   "title": "Wave: 8 leave the ads tonight, 4 ready to replace (29 → 25 tomorrow)",
-   "detail": "Switch off (0/8 done): H-1916, H-1980, H-1981, K-6669, K-66981, K-6729, T-8009, T-8047. Enter a trial (0/4 done): L-6337, L-0657, H-2008, T-8057. Need a new video first: L-1240, T-8023, T-8046.",
+   "title": "Wave: 7 leave the ads tonight, 4 ready to replace (28 → 25 tomorrow)",
+   "detail": "Switch off (0/7 done): H-1978, K-6729, L-1800, L-2908, T-8014, T-8017, T-8070. Enter a trial (0/4 done): L-6337, L-0657, H-2008, T-8057. Need a new video first: L-9803, L-6301, H-1986, T-8038, L-1240, T-8023, T-8029, T-8046, L-3317.",
    "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
    "owner": "Ads chat + posting chat",
    "status": "open",
-   "firstSeen": "2026-12-25T18:39:05.704Z",
-   "lastSeen": "2026-12-25T23:40:07.445Z"
+   "firstSeen": "2026-12-26T00:09:41.645Z",
+   "lastSeen": "2026-12-26T00:09:41.645Z"
   },
   {
-   "id": "grow:2026-12-25",
+   "id": "grow:2026-12-26",
    "severity": "amber",
-   "title": "Grow the winners: 3 model(s) earned more budget today",
-   "detail": "L-1800 (graduate, rule 2), Q-0015 (raise, rule 3), Q-0016 (raise, rule 3)",
+   "title": "Grow the winners: 2 model(s) earned more budget today",
+   "detail": "Q-0015 (raise, rule 3), Q-0016 (raise, rule 3)",
    "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
    "owner": "Ads chat",
    "status": "open",
-   "firstSeen": "2026-12-25T18:39:05.704Z",
-   "lastSeen": "2026-12-25T23:40:07.445Z"
+   "firstSeen": "2026-12-26T00:09:41.645Z",
+   "lastSeen": "2026-12-26T00:09:41.645Z"
   },
   {
    "id": "driver:demand:orders",
    "severity": "amber",
-   "title": "Demand: Turkey orders / day = 30.4 (38.4)",
+   "title": "Demand: Turkey orders / day = 30.2 (38.3)",
    "detail": "Bookings from Turkey per day. Falls with spend, weak models or slow chat replies.",
    "fix": "See the driver on the Guardian page.",
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-25T23:40:07.445Z"
+   "lastSeen": "2026-12-26T00:09:41.645Z"
   },
   {
    "id": "driver:wave:models",
    "severity": "amber",
-   "title": "Wave: Models selling a day = 22.1 (target ≥ 30)",
+   "title": "Wave: Models selling a day = 22.0 (target ≥ 30)",
    "detail": "How many models get at least one Turkey order a day (rule 11). Fewer = the business hangs on a few models.",
    "fix": "Feed the wave: new models from suppliers, videos within 2 days, every ready trial in (rule 11).",
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-25T23:40:07.445Z"
+   "lastSeen": "2026-12-26T00:09:41.645Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -69,21 +69,47 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-25T23:40:07.445Z"
+   "lastSeen": "2026-12-26T00:09:41.645Z"
   },
   {
    "id": "driver:channels:src-Instagram",
    "severity": "amber",
-   "title": "Channels: Instagram — Turkey orders / day = 12.8 (16.3)",
+   "title": "Channels: Instagram — Turkey orders / day = 12.8 (16.4)",
    "detail": "Orders by the page the customer came from.",
    "fix": "See the driver on the Guardian page.",
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-25T23:40:07.445Z"
+   "lastSeen": "2026-12-26T00:09:41.645Z"
   }
  ],
  "closed": [
+  {
+   "id": "wave:2026-12-25",
+   "severity": "red",
+   "title": "Wave: 8 leave the ads tonight, 4 ready to replace (29 → 25 tomorrow)",
+   "detail": "Switch off (0/8 done): H-1916, H-1980, H-1981, K-6669, K-66981, K-6729, T-8009, T-8047. Enter a trial (0/4 done): L-6337, L-0657, H-2008, T-8057. Need a new video first: L-1240, T-8023, T-8046.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
+   "status": "closed",
+   "firstSeen": "2026-12-25T18:39:05.704Z",
+   "lastSeen": "2026-12-25T23:40:07.445Z",
+   "closedAt": "2026-12-26T00:09:41.645Z",
+   "closedWhy": "day ended — NOT fully executed (0/8 off, 0/4 trials)"
+  },
+  {
+   "id": "grow:2026-12-25",
+   "severity": "amber",
+   "title": "Grow the winners: 3 model(s) earned more budget today",
+   "detail": "L-1800 (graduate, rule 2), Q-0015 (raise, rule 3), Q-0016 (raise, rule 3)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "closed",
+   "firstSeen": "2026-12-25T18:39:05.704Z",
+   "lastSeen": "2026-12-25T23:40:07.445Z",
+   "closedAt": "2026-12-26T00:09:41.645Z",
+   "closedWhy": "condition no longer true"
+  },
   {
    "id": "trust:spendMatch",
    "severity": "red",
