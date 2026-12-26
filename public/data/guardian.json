@@ -1,31 +1,42 @@
 {
- "generatedAt": "2026-12-26T05:08:41.316Z",
+ "generatedAt": "2026-12-26T05:39:36.774Z",
  "today": "2026-12-26",
  "goal": {
   "month": "2026-12",
-  "operatingPerDay": 94962,
+  "operatingPerDay": 94952,
   "operatingPerDayLastMonthSameDays": 252663
  },
  "tonight": {
-  "underAd": 0,
-  "leaving": 0,
-  "ready": 44,
-  "needVideo": 0,
-  "tomorrowIfReplaced": 44,
+  "underAd": 28,
+  "leaving": 7,
+  "ready": 4,
+  "needVideo": 9,
+  "tomorrowIfReplaced": 25,
   "offDone": 0,
   "enterDone": 0
  },
  "open": [
   {
-   "id": "trust:spendMatch",
+   "id": "wave:2026-12-26",
    "severity": "red",
-   "title": "Data: Spend by model adds up to the account — failing",
-   "detail": "2026-12-25: no spend by model — per-model numbers are blind today",
-   "fix": "Do not act on the affected numbers until fixed. Check the sync in GitHub Actions or the cost in Odoo.",
-   "owner": "Dashboard chat / owner",
+   "title": "Wave: 7 leave the ads tonight, 4 ready to replace (28 → 25 tomorrow)",
+   "detail": "Switch off (0/7 done): H-1978, K-6729, L-1800, L-2908, T-8014, T-8017, T-8070. Enter a trial (0/4 done): L-6337, L-0657, H-2008, T-8057. Need a new video first: L-9803, L-6301, H-1986, T-8038, L-1240, T-8023, T-8029, T-8046, L-3317.",
+   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
+   "owner": "Ads chat + posting chat",
    "status": "open",
-   "firstSeen": "2026-12-26T05:08:41.316Z",
-   "lastSeen": "2026-12-26T05:08:41.316Z"
+   "firstSeen": "2026-12-26T05:39:36.774Z",
+   "lastSeen": "2026-12-26T05:39:36.774Z"
+  },
+  {
+   "id": "grow:2026-12-26",
+   "severity": "amber",
+   "title": "Grow the winners: 2 model(s) earned more budget today",
+   "detail": "Q-0015 (raise, rule 3), Q-0016 (raise, rule 3)",
+   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
+   "owner": "Ads chat",
+   "status": "open",
+   "firstSeen": "2026-12-26T05:39:36.774Z",
+   "lastSeen": "2026-12-26T05:39:36.774Z"
   },
   {
    "id": "driver:demand:orders",
@@ -36,7 +47,7 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-26T05:08:41.316Z"
+   "lastSeen": "2026-12-26T05:39:36.774Z"
   },
   {
    "id": "driver:wave:models",
@@ -47,7 +58,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-17T20:42:14.836Z",
-   "lastSeen": "2026-12-26T05:08:41.316Z"
+   "lastSeen": "2026-12-26T05:39:36.774Z"
   },
   {
    "id": "driver:ads:cpp",
@@ -58,7 +69,7 @@
    "owner": "Ads chat",
    "status": "open",
    "firstSeen": "2026-12-08T10:52:58.073Z",
-   "lastSeen": "2026-12-26T05:08:41.316Z"
+   "lastSeen": "2026-12-26T05:39:36.774Z"
   },
   {
    "id": "driver:channels:src-Instagram",
@@ -69,10 +80,23 @@
    "owner": "Owner",
    "status": "open",
    "firstSeen": "2026-12-21T00:12:01.930Z",
-   "lastSeen": "2026-12-26T05:08:41.316Z"
+   "lastSeen": "2026-12-26T05:39:36.774Z"
   }
  ],
  "closed": [
+  {
+   "id": "trust:spendMatch",
+   "severity": "red",
+   "title": "Data: Spend by model adds up to the account — failing",
+   "detail": "2026-12-25: no spend by model — per-model numbers are blind today",
+   "fix": "Do not act on the affected numbers until fixed. Check the sync in GitHub Actions or the cost in Odoo.",
+   "owner": "Dashboard chat / owner",
+   "status": "closed",
+   "firstSeen": "2026-12-26T05:08:41.316Z",
+   "lastSeen": "2026-12-26T05:08:41.316Z",
+   "closedAt": "2026-12-26T05:39:36.774Z",
+   "closedWhy": "condition no longer true"
+  },
   {
    "id": "wave:2026-12-26",
    "severity": "red",
@@ -279,45 +303,6 @@
    "firstSeen": "2026-12-23T05:39:01.496Z",
    "lastSeen": "2026-12-23T05:39:01.496Z",
    "closedAt": "2026-12-23T06:11:42.193Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "wave:2026-12-23",
-   "severity": "red",
-   "title": "Wave: 13 leave the ads tonight, 0 ready to replace (41 → 28 tomorrow)",
-   "detail": "Switch off (0/13 done): H-1994, H-2002, L-0968, L-1010, L-1181, T-8014, T-8017, T-8025, T-8029, T-8038, T-8039, T-8063, T-8073. Enter a trial (0/0 done): —. Need a new video first: T-8046, T-8003.",
-   "fix": "Ads chat at the 9 pm check: apply the verdicts and open every ready trial (rules 1, 4, 10). Posting chat: videos for the models that need one (rule 11).",
-   "owner": "Ads chat + posting chat",
-   "status": "closed",
-   "firstSeen": "2026-12-23T03:41:18.377Z",
-   "lastSeen": "2026-12-23T05:10:31.446Z",
-   "closedAt": "2026-12-23T05:39:01.496Z",
-   "closedWhy": "executed: switch-offs and trials done"
-  },
-  {
-   "id": "grow:2026-12-23",
-   "severity": "amber",
-   "title": "Grow the winners: 3 model(s) earned more budget today",
-   "detail": "H-2006 (graduate, rule 2), L-2908 (star, rule 2), T-8059 (raise, rule 3)",
-   "fix": "Ads chat: execute tonight — the winner lives 2–3 weeks, every day late is lost profit (mother rule).",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-23T03:41:18.377Z",
-   "lastSeen": "2026-12-23T05:10:31.446Z",
-   "closedAt": "2026-12-23T05:39:01.496Z",
-   "closedWhy": "condition no longer true"
-  },
-  {
-   "id": "driver:supply:low",
-   "severity": "amber",
-   "title": "Supplier stock: Advertised models under 30 at the supplier = 3 of 36 (target 0)",
-   "detail": "An ad on a colour about to run out books orders we cannot ship. Under 30 = new video in a stocked colour now (rule 8). · H-1998: 5 · H-2006: 22 · T-8009: 29",
-   "fix": "See the driver on the Guardian page.",
-   "owner": "Ads chat",
-   "status": "closed",
-   "firstSeen": "2026-12-23T03:41:18.377Z",
-   "lastSeen": "2026-12-23T05:10:31.446Z",
-   "closedAt": "2026-12-23T05:39:01.496Z",
    "closedWhy": "condition no longer true"
   }
  ]
